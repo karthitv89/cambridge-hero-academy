@@ -311,6 +311,8 @@ td.num { text-align: right; white-space: nowrap; }
 /* student login, theme picker */
 .who { display: inline-flex; align-items: center; gap: 8px; border: 2.5px solid var(--line); background: var(--panel); border-radius: 999px; padding: 4px 12px 4px 4px; font-weight: 800; font-size: .95rem; }
 .who .out-lbl { font-size: .78rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--red-soft); color: var(--ink); white-space: nowrap; }
+.bubble .goal { display: block; margin-top: 6px; font-size: .92em; font-weight: 800; }
+.practise-tag { display: inline-block; font-size: .78rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--gold-soft); border: 2px solid var(--gold); justify-self: start; }
 .who .av { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--gold-soft); font-size: 1.1rem; }
 body.out .tabs, body.out #btn-theme, body.out #btn-who, body.out #btn-voice, body.out #btn-sound, body.out .status { display: none; }
 .login-head { text-align: center; display: flex; flex-direction: column; gap: 6px; align-items: center; }
@@ -847,7 +849,7 @@ function savePrefs() { try { localStorage.setItem("ca-prefs", JSON.stringify(pre
 
 /* ---------- profile & storage ---------- */
 function blankProfile() {
-  return { name: student ? student.name : "", theme: "", cur: "", other: {}, xp: 0, ch: {}, q: {}, streak: { n: 0, last: "" }, badges: [], secs: 0, quizzes: 0, battles: 0, updated: 0 };
+  return { name: student ? student.name : "", theme: "", cur: "", other: {}, xp: 0, ch: {}, q: {}, streak: { n: 0, last: "" }, badges: [], secs: 0, quizzes: 0, battles: 0, practice: {}, limit: 0, breakOff: "", updated: 0 };
 }
 let prof = blankProfile();
 let sessions = [];
@@ -861,6 +863,8 @@ function normalise(p) {
   out.streak = Object.assign({ n: 0, last: "" }, out.streak);
   out.badges = Array.isArray(out.badges) ? out.badges.slice() : [];
   out.other = Object.assign({}, out.other); // progress of the other boards/grades: { curId: { ch, q, badges } }
+  out.practice = Object.assign({}, out.practice); // chapters a parent queued: { curId: [chapterId, ...] }
+  if (![0, 20, 30, 45].includes(out.limit)) out.limit = 0; // daily screen-time limit in minutes (0 = off)
   if (!out.cur && out.updated) out.cur = LEGACY_CUR;
   delete out.starsTotal;
   return out;
@@ -1041,6 +1045,52 @@ function bumpStreak() {
   prof.streak.n = prof.streak.last === dayKey(y.getTime()) ? prof.streak.n + 1 : 1;
   prof.streak.last = today;
 }
+/* ---------- helpers for the sidekick line, weekly summary, practice queue and screen time ---------- */
+// Seconds studied on the day of `now` (quizzes and card reading).
+function todaySecs(sess, now) { const d = dayKey(now); return (sess || []).reduce((t, x) => t + (x && x.day === d ? x.secs || 0 : 0), 0); }
+// True when a parent's daily limit is used up and they haven't allowed more time today.
+function breakDue(p, sess, now) { return !!(p && p.limit > 0 && p.breakOff !== dayKey(now) && todaySecs(sess, now) >= p.limit * 60); }
+// Chapters a parent queued for this board.
+function practiceList(p, curId) { return (p.practice && Array.isArray(p.practice[curId])) ? p.practice[curId] : []; }
+function togglePractice(p, curId, chId) {
+  const list = practiceList(p, curId).filter((x) => String(x) !== String(chId));
+  const on = list.length === practiceList(p, curId).length; // it wasn't queued, so add it
+  p.practice = Object.assign({}, p.practice, { [curId]: on ? list.concat([chId]).slice(-5) : list });
+  return on;
+}
+function donePractice(p, curId, chId) {
+  if (!practiceList(p, curId).some((x) => String(x) === String(chId))) return;
+  p.practice = Object.assign({}, p.practice, { [curId]: practiceList(p, curId).filter((x) => String(x) !== String(chId)) });
+}
+// One short line for the sidekick on home. chapters: this subject's chapters; stat(id) -> chapter stats.
+function sidekickLine(chapters, stat, queued) {
+  if (queued) return "🎯 Your grown-up picked “" + queued.title + "” for you. Let's practise it!";
+  const close = chapters.filter((c) => stat(c.id).plays > 0 && stat(c.id).stars < 3)
+    .sort((a, b) => (stat(b.id).stars - stat(a.id).stars) || (stat(b.id).last - stat(a.id).last))[0];
+  if (close) { const n = 3 - stat(close.id).stars; return "🎯 " + n + " more star" + (n > 1 ? "s" : "") + " to master “" + close.title + "”!"; }
+  const left = chapters.reduce((t, c) => t + 3 - stat(c.id).stars, 0);
+  if (left === 0) return "🏆 Every star in this subject! You're a legend!";
+  return chapters.some((c) => stat(c.id).plays > 0) ? "🎯 " + left + " stars left to collect here. Keep going!" : "";
+}
+// The last 7 days for the Parents page. qindex: question id -> { q, c } for this board.
+function weekSummary(sess, answers, qindex, now) {
+  const days = new Set(); for (let i = 0; i < 7; i++) { const d = new Date(now); d.setDate(d.getDate() - i); days.add(dayKey(d.getTime())); }
+  const week = (sess || []).filter((x) => x && days.has(x.day));
+  const mins = Math.round(week.reduce((t, x) => t + (x.secs || 0), 0) / 60);
+  const quizzes = week.filter((x) => x.mode !== "learn").length;
+  const bySubj = {}, byCh = {};
+  for (const [id, r] of Object.entries(answers || {})) {
+    const e = qindex[id]; if (!e) continue;
+    const a = bySubj[e.c.sid] || (bySubj[e.c.sid] = { sid: e.c.sid, r: 0, n: 0 }); a.r += r[0]; a.n += r[0] + r[1];
+    const b = byCh[e.c.id] || (byCh[e.c.id] = { c: e.c, r: 0, n: 0 }); b.r += r[0]; b.n += r[0] + r[1];
+  }
+  const pct = (x) => x.r / x.n;
+  const strong = Object.values(bySubj).filter((x) => x.n >= 5).sort((a, b) => pct(b) - pct(a))[0] || null;
+  const weak = Object.values(byCh).filter((x) => x.n >= 3 && pct(x) < 0.8).sort((a, b) => pct(a) - pct(b))[0] || null;
+  return { mins, quizzes,
+    strong: strong ? { sid: strong.sid, acc: Math.round(pct(strong) * 100) } : null,
+    weak: weak ? { c: weak.c, acc: Math.round(pct(weak) * 100) } : null };
+}
 function liveStreak() {
   const y = new Date(); y.setDate(y.getDate() - 1);
   return (prof.streak.last === dayKey(Date.now()) || prof.streak.last === dayKey(y.getTime())) ? prof.streak.n : 0;
@@ -1219,9 +1269,11 @@ function render(scroll) {
   if (!student && view.name !== "login") view = { name: "login" };
   if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
   if (view.name === "parent" && (!student || parentOk !== student.id)) view = { name: "pgate", next: view };
+  // daily screen-time limit: never stops a quiz half-way, but no new mission starts
+  if (student && SCI && ["home", "map", "brief", "learn", "themes"].includes(view.name) && breakDue(prof, sessions, Date.now())) view = { name: "rest" };
   if (student && prof.theme) applyTheme(prof.theme);
   renderStatus();
-  const fn = { pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent }[view.name] || Home;
+  const fn = { rest: Rest, pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent }[view.name] || Home;
   app.replaceChildren(fn(view));
   if (scroll) window.scrollTo(0, 0);
 }
@@ -1234,7 +1286,9 @@ function refresh() {
 
 /* ---------- screens ---------- */
 function currentSubject() { return CONTENT[prefs.subject] ? prefs.subject : "science"; }
+function queuedChapter() { return practiceList(prof, prof.cur).map((id) => chap(id)).find(Boolean) || null; }
 function suggestMission() {
+  const q = queuedChapter(); if (q) return q; // a parent asked for this one
   const order = CONTENT[currentSubject()].chapters.slice();
   const unplayed = order.find((c) => chStat(c.id).plays === 0);
   if (unplayed) return unplayed;
@@ -1252,8 +1306,9 @@ function Home() {
   const st = chStat(m.id);
   const lines = prof.quizzes === 0
     ? `${greeting()}, ${student.name}! ${T.buddyIntro} ${T.world} Read the ${T.cards}, then beat the quiz to earn stars!`
-    : `${greeting()}, ${T.pre}${student.name}! Your next ${subj(sid).name} mission: "${m.title}". ${st.plays ? "Let's win more stars!" : "Let's crack it together!"}`;
-  const bubble = h("div", { class: "bubble" }, lines);
+    : `${greeting()}, ${T.pre}${student.name}! Your next ${subj(m.sid).name} mission: "${m.title}". ${st.plays ? "Let's win more stars!" : "Let's crack it together!"}`;
+  const goal = prof.quizzes === 0 ? "" : sidekickLine(CONTENT[m.sid].chapters, chStat, queuedChapter());
+  const bubble = h("div", { class: "bubble" }, lines, goal ? h("span", { class: "goal" }, goal) : null);
   const canBattle = allChapters().some((c) => chStat(c.id).plays > 0);
   const hero = h("section", { class: "panel hero" },
     buddy("happy"),
@@ -1264,9 +1319,9 @@ function Home() {
         h("span", { class: "note" }, curLabel(CUR)),
         h("button", { class: "btn ghost", type: "button", style: "padding:3px 10px;font-size:.85rem", onclick: () => go({ name: "curpick" }) }, "📚 Change class")),
       h("div", { class: "row" },
-        h("button", { class: "btn primary big", type: "button", onclick: () => go({ name: "brief", ch: m.id }) }, T.go + " Next " + subj(sid).name + " mission"),
+        h("button", { class: "btn primary big", type: "button", onclick: () => go({ name: "brief", ch: m.id }) }, T.go + " Next " + subj(m.sid).name + " mission"),
         h("button", { class: "btn gold", type: "button", disabled: !canBattle, title: canBattle ? "" : "Play one mission to unlock", onclick: () => startQuiz("battle") }, T.villain.btn),
-        speakBtn(() => lines)
+        speakBtn(() => lines + (goal ? " " + goal.replace(/^\S+ /, "") : ""))
       ),
       !canBattle ? h("p", { class: "note", style: "margin:8px 0 0" }, T.villain.intro) : null
     )
@@ -1303,6 +1358,7 @@ function SubjectMap(v) {
     return h("button", { class: "mission", type: "button", style: "border-left:10px solid " + u.color, onclick: () => go({ name: "brief", ch: c.id }) },
       h("span", { class: "emo" }, c.emoji),
       h("span", { class: "num" }, "Chapter " + chNum(c) + (s.learned ? " · 📚 cards read" : "")),
+      practiceList(prof, prof.cur).some((x) => String(x) === String(c.id)) ? h("span", { class: "practise-tag" }, "🎯 Practise this") : null,
       h("span", { class: "name" }, c.title),
       h("span", { class: "row", style: "gap:8px" }, starsEl(s.stars), s.plays ? h("span", { class: "note" }, "Best " + s.best + "/10") : null));
   }));
@@ -1423,6 +1479,7 @@ function prepare(q) {
   return { q, opts: q.type === "tf" ? opts : shuffle(opts) };
 }
 function startQuiz(mode, chId) {
+  if (breakDue(prof, sessions, Date.now())) { go({ name: "rest" }); return; }
   let pool;
   if (mode === "battle") pool = allChapters().filter((c) => chStat(c.id).plays > 0).flatMap((c) => c.questions);
   else pool = chap(chId).questions;
@@ -1602,6 +1659,7 @@ function finishQuiz(v) {
     improved = stars > s.stars;
     s.plays++; s.right += score; s.total += total; s.best = Math.max(s.best, score); s.stars = Math.max(s.stars, stars); s.last = Date.now();
     prof.ch[v.ch] = s;
+    donePractice(prof, prof.cur, v.ch); // a parent's "Practise this" is done once it's played
   }
   if (score === total) extra.push("perfect");
   prof.quizzes++;
@@ -1680,15 +1738,31 @@ async function gateKey(k) {
   render(false);
 }
 function unlockParent(msg) {
+  if (view.next && view.next.name === "more-time") { // a grown-up allowed more time today
+    gate = { entered: "", first: "", err: "", wait: 0, tries: 0 };
+    prof.breakOff = dayKey(Date.now()); persist(); blip("ok"); toast("More time allowed for today");
+    go({ name: "home" }); return;
+  }
   const next = (view.next && view.next.name === "parent") ? view.next : { name: "parent" };
   gate = { entered: "", first: "", err: "", wait: 0, tries: 0 };
   parentOk = student.id; blip("ok"); if (msg) toast(msg);
   go(next);
 }
+function Rest() {
+  const mins = Math.round(todaySecs(sessions, Date.now()) / 60);
+  return h("section", { class: "panel pinbox" },
+    buddy("happy"),
+    h("h2", { style: "font-size:2rem" }, "Great work! Time for a break"),
+    h("p", { style: "margin:0;font-weight:800;max-width:44ch" }, "You studied " + mins + " minutes today, " + student.name + ". Your stars are saved. Play outside, read a book, and come back tomorrow to keep your streak!"),
+    h("div", { class: "row", style: "justify-content:center" },
+      h("button", { class: "btn", type: "button", onclick: logout }, "🚪 Log out"),
+      h("button", { class: "btn ghost", type: "button", onclick: () => { gate = { entered: "", first: "", err: "", wait: gate.wait, tries: gate.tries }; view = { name: "pgate", next: { name: "more-time" } }; render(true); } }, "🔐 Grown-up: allow more time")),
+    speakBtn(() => "Great work! Time for a break. You studied " + mins + " minutes today."));
+}
 function ParentGate() {
   const g = gate, setting = !prof.parentPin;
   if (g.err && g.wait && g.wait <= Date.now()) { g.err = ""; g.wait = 0; }
-  const title = setting ? (g.first ? "Type the parent PIN again" : "Set a parent PIN") : "Parents only";
+  const title = setting ? (g.first ? "Type the parent PIN again" : "Set a parent PIN") : view.next && view.next.name === "more-time" ? "Allow more time?" : "Parents only";
   const note = setting
     ? "The Parents page shows the progress dashboard and lets you change PINs, back up and reset. Pick a 4-number PIN that " + student.name + " doesn't know."
     : "Type the parent PIN to open " + student.name + "'s dashboard.";
@@ -1723,6 +1797,17 @@ function Parent(v) {
     [["Quizzes played", prof.quizzes], ["Time studying", fmtMins(prof.secs)], ["Overall accuracy", acc == null ? "—" : acc + "%"], ["Questions answered", answered], ["Day streak", liveStreak()], ["Level", L.n + " · " + L.title]]
       .map(([k, val]) => h("div", { class: "tile" }, h("span", null, k), h("b", null, val))));
 
+  // 5. this week, at a glance
+  const wk = weekSummary(sessions, prof.q, QINDEX, Date.now());
+  const weekCard = h("section", { class: "panel week" },
+    h("div", { class: "section-title" }, h("h2", null, "This week"), h("span", { class: "kicker" }, "Last 7 days")),
+    h("div", { class: "tiles", style: "margin-top:10px" },
+      h("div", { class: "tile" }, h("span", null, "Minutes"), h("b", null, wk.mins)),
+      h("div", { class: "tile" }, h("span", null, "Quizzes"), h("b", null, wk.quizzes)),
+      h("div", { class: "tile" }, h("span", null, "Strongest subject"), h("b", null, wk.strong ? subj(wk.strong.sid).emo + " " + subj(wk.strong.sid).name + " · " + wk.strong.acc + "%" : "—")),
+      h("div", { class: "tile" }, h("span", null, "Needs practice"), h("b", null, wk.weak ? wk.weak.c.title + " · " + wk.weak.acc + "%" : "—"))),
+    wk.weak ? h("div", { class: "row", style: "margin-top:10px" }, practiseBtn(wk.weak.c)) : null);
+
   // per chapter
   const rows = CONTENT[psid].chapters.slice().sort((a, b) => chNum(a) - chNum(b)).map((c) => {
     const s = chStat(c.id);
@@ -1735,7 +1820,7 @@ function Parent(v) {
       h("td", null, h("b", null, chNum(c) + ". " + c.title)),
       h("td", null, starsEl(s.stars)),
       h("td", null, h("div", { class: "acc" }, h("div", { class: "bar" }, h("i", { style: `width:${a || 0}%;background:${col}` })), h("span", null, a == null ? "—" : a + "%"))),
-      h("td", null, pill),
+      h("td", null, h("div", { class: "row", style: "gap:6px;flex-wrap:nowrap" }, pill, a != null && a < 80 ? practiseBtn(c, true) : null)),
       h("td", { class: "num" }, s.plays),
       h("td", { class: "num" }, qs.length + "/" + c.questions.length),
       h("td", { class: "num" }, s.learned ? "✓" : "—"),
@@ -1758,7 +1843,8 @@ function Parent(v) {
   const weakEl = weak.length
     ? h("div", { class: "weak" }, weak.map((t) => h("div", { class: "weak-item" },
         h("b", null, t.topic), h("span", null, subj(t.ch.sid).name + " Ch " + chNum(t.ch) + " · " + t.ch.title + " · " + Math.round((t.r / (t.r + t.w)) * 100) + "% right (" + (t.r + t.w) + " tries)"),
-        t.missed[0] ? h("div", { class: "note", style: "margin-top:4px;color:var(--ink)" }, "Often missed: “" + t.missed[0].q + "”") : null)))
+        t.missed[0] ? h("div", { class: "note", style: "margin-top:4px;color:var(--ink)" }, "Often missed: “" + t.missed[0].q + "”") : null,
+        h("div", { style: "margin-top:6px" }, practiseBtn(t.ch)))))
     : h("p", { class: "note", style: "margin:0" }, answered ? "No weak topics yet. Topics show up here once the same idea is missed a few times." : "Once " + student.name + " plays a few quizzes, the topics they find hard will show up here.");
 
   // last 14 days minutes
@@ -1798,14 +1884,16 @@ function Parent(v) {
 
   const reset = confirmReset
     ? h("div", { class: "confirm" }, "Erase all of " + student.name + "'s stars, XP and history, in every board and grade? This can't be undone.",
-        h("button", { class: "btn primary", type: "button", onclick: () => { const th = prof.theme, cu = prof.cur, pp = prof.parentPin; prof = blankProfile(); prof.theme = th; prof.cur = cu; if (pp) prof.parentPin = pp; prof.updated = Date.now(); confirmReset = false; persist(); toast("Stars, XP and badges erased"); render(false); } }, "Yes, erase"),
+        h("button", { class: "btn primary", type: "button", onclick: () => { const th = prof.theme, cu = prof.cur, pp = prof.parentPin, lim = prof.limit; prof = blankProfile(); prof.theme = th; prof.cur = cu; prof.limit = lim || 0; if (pp) prof.parentPin = pp; prof.updated = Date.now(); confirmReset = false; persist(); toast("Stars, XP and badges erased"); render(false); } }, "Yes, erase"),
         h("button", { class: "btn", type: "button", onclick: () => { confirmReset = false; render(false); } }, "Cancel"))
     : h("button", { class: "btn ghost", type: "button", onclick: () => { confirmReset = true; render(false); } }, "Reset progress…");
 
   return h("div", { class: "wrap", style: "padding:0" },
     h("div", { class: "screen-head" }, h("h2", null, "Parent dashboard"), h("span", { class: "kicker" }, student.name + " · " + curLabel(CUR))),
     h("p", { class: "note", style: "margin:-6px 0 0" }, storeState === "online" ? "Synced online. Log in on a phone with the same class code, name and PIN to check progress. To see another child, use the name button at the top to switch student." : storeState === "local" ? "Saved on this device only (it stays after a restart)." : storeState === "offline" ? "Offline right now: progress is kept on this device and syncs later." : storeState === "relogin" ? "Log in again to sync." : "Syncing…"),
+    weekCard,
     tiles,
+    ScreenTimePanel(),
     h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, subj(psid).name + " chapters"), h("span", { class: "kicker" }, CONTENT[psid].book)), h("div", { style: "margin-top:12px" }, subjTabs), h("div", { style: "margin-top:10px" }, table)),
     h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, "Needs practice"), h("span", { class: "kicker" }, "Topics below 70% right")), h("div", { style: "margin-top:12px" }, weakEl)),
     h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, "Last 14 days"), h("span", { class: "kicker" }, "Minutes of study per day")), chart),
@@ -1819,6 +1907,24 @@ function Parent(v) {
     BackupPanel(),
     VoiceCheck(),
     h("div", null, reset));
+}
+
+// "Practise this": queues a chapter so it's the next mission on the child's home.
+function practiseBtn(c, small) {
+  const on = practiceList(prof, prof.cur).some((x) => String(x) === String(c.id));
+  return h("button", { class: "btn " + (on ? "primary" : "ghost"), type: "button", "aria-pressed": String(on), style: small ? "padding:2px 8px;font-size:.8rem" : "",
+    onclick: () => { const added = togglePractice(prof, prof.cur, c.id); persist(); toast(added ? "“" + c.title + "” will be suggested first on " + student.name + "'s home" : "Removed from practice"); render(false); } },
+    on ? "✓ Queued" : "🎯 Practise this");
+}
+function ScreenTimePanel() {
+  const mins = Math.round(todaySecs(sessions, Date.now()) / 60);
+  return h("section", { class: "panel" },
+    h("div", { class: "section-title" }, h("h2", null, "Screen time"), h("span", { class: "kicker" }, "Today: " + mins + " min")),
+    h("p", { class: "note", style: "margin:8px 0 10px" }, "After this much study in a day, " + student.name + " sees a friendly “time for a break” screen. A quiz is never stopped half-way. You can allow more time with the parent PIN."),
+    h("div", { class: "row", role: "group", "aria-label": "Daily limit" }, [0, 20, 30, 45].map((m) =>
+      h("button", { class: "btn" + (prof.limit === m ? " primary" : ""), type: "button", "aria-pressed": String(prof.limit === m),
+        onclick: () => { prof.limit = m; if (m) prof.breakOff = ""; persist(); toast(m ? "Daily limit: " + m + " minutes" : "No daily limit"); render(false); } },
+        m ? m + " min" : "Off"))));
 }
 
 /* ---------- login & world picker ---------- */

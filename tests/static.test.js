@@ -63,6 +63,7 @@ test("progress rules: switching world or board never resets progress", () => {
   assert.match(APP, /prof\.other\[prof\.cur\] = \{/, "current board's progress is stashed before switching");
   const reset = APP.slice(APP.indexOf("prof = blankProfile(); prof.theme = th"), APP.indexOf("prof = blankProfile(); prof.theme = th") + 200);
   assert.match(reset, /if \(pp\) prof\.parentPin = pp/, "reset (parents only) keeps the parent PIN");
+  assert.match(reset, /prof\.limit = lim/, "and the screen-time limit");
 });
 
 test("the Parents page cannot be shown without the parent PIN", () => {
