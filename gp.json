@@ -1,0 +1,775 @@
+{
+ "subject": "gp",
+ "book": "Cambridge Primary Global Perspectives Learner's Skills Book 3",
+ "units": [
+  {
+   "id": "gu1",
+   "num": 1,
+   "name": "Our world, our choices",
+   "power": "World Changer",
+   "color": "#0E9AA7",
+   "icon": "🌏"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "g1",
+   "n": 1,
+   "unit": "gu1",
+   "title": "How do we travel to school?",
+   "emoji": "🚌",
+   "mission": "Research how people travel, compare choices and think about safety and the planet.",
+   "cards": [
+    {
+     "e": "🚶",
+     "t": "Ways to travel",
+     "d": "Walking, cycling, bus, MRT, car, school bus, scooter. Each way has good points and problems."
+    },
+    {
+     "e": "🌱",
+     "t": "Better for the planet",
+     "d": "Walking, cycling and public transport (buses, MRT) make less pollution than everyone driving cars."
+    },
+    {
+     "e": "🦺",
+     "t": "Staying safe",
+     "d": "Use pedestrian crossings, wait for the green man, look both ways, and wear a helmet when cycling."
+    },
+    {
+     "e": "🔎",
+     "t": "Research skill",
+     "d": "Ask a question, collect information (surveys, tally charts, interviews), then look for patterns."
+    },
+    {
+     "e": "🤔",
+     "t": "Different views",
+     "d": "People choose different ways for different reasons: distance, cost, time, safety. Listen to other views."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g1-1",
+     "q": "Which way to school makes NO pollution?",
+     "o": [
+      "Walking",
+      "Car",
+      "Taxi",
+      "Motorbike"
+     ],
+     "a": 0,
+     "w": "Walking uses only your own energy.",
+     "t": "Ways to travel",
+     "l": 1
+    },
+    {
+     "id": "g1-2",
+     "q": "Why is taking the MRT better for the planet than everyone driving?",
+     "o": [
+      "One train carries many people, so less fuel per person",
+      "Trains are faster than light",
+      "Cars are not real",
+      "MRT trains run on water"
+     ],
+     "a": 0,
+     "w": "Sharing transport means less pollution per person.",
+     "t": "Better for the planet",
+     "l": 2
+    },
+    {
+     "id": "g1-3",
+     "q": "Where is the safest place to cross the road?",
+     "o": [
+      "At a pedestrian crossing",
+      "Between parked cars",
+      "Around a bend",
+      "Anywhere you like"
+     ],
+     "a": 0,
+     "w": "Crossings and traffic lights keep you safe.",
+     "t": "Staying safe",
+     "l": 1
+    },
+    {
+     "id": "g1-4",
+     "q": "Your class wants to know how pupils travel to school. What's the best way to find out?",
+     "o": [
+      "Do a survey with a tally chart",
+      "Guess",
+      "Ask only one friend",
+      "Look at the sky"
+     ],
+     "a": 0,
+     "w": "A survey collects data from many people.",
+     "t": "Research skill",
+     "l": 2
+    },
+    {
+     "id": "g1-5",
+     "q": "Why might a family choose a car even though buses exist?",
+     "o": [
+      "They live far from a bus stop or carry heavy things",
+      "Cars are always greener",
+      "Buses are illegal",
+      "They don't like the colour of buses"
+     ],
+     "a": 0,
+     "w": "People have different needs and reasons.",
+     "t": "Different views",
+     "l": 2
+    },
+    {
+     "id": "g1-6",
+     "type": "tf",
+     "q": "You should wear a helmet when cycling.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Helmets protect your head.",
+     "t": "Staying safe",
+     "l": 1
+    },
+    {
+     "id": "g1-7",
+     "q": "Survey results: walk 8, bus 12, car 6, MRT 4. Which is most common?",
+     "o": [
+      "Bus",
+      "Walk",
+      "Car",
+      "MRT"
+     ],
+     "a": 0,
+     "w": "12 is the biggest number.",
+     "t": "Research skill",
+     "l": 3
+    },
+    {
+     "id": "g1-8",
+     "q": "Which source is most reliable for bus times?",
+     "o": [
+      "The official bus app or timetable",
+      "A rumour from a friend",
+      "A cartoon",
+      "A guess"
+     ],
+     "a": 0,
+     "w": "Official sources are checked and updated.",
+     "t": "Evaluation",
+     "l": 3
+    },
+    {
+     "id": "g1-9",
+     "q": "Which is a way to reduce traffic jams near school?",
+     "o": [
+      "Walk, cycle or carpool",
+      "Everyone drives separately",
+      "Honk more",
+      "Leave cars running"
+     ],
+     "a": 0,
+     "w": "Fewer cars means fewer jams.",
+     "t": "Better for the planet",
+     "l": 2
+    },
+    {
+     "id": "g1-10",
+     "q": "After the project, reflecting means…",
+     "o": [
+      "Thinking about what you learned and what you could do better",
+      "Looking in a mirror",
+      "Forgetting it",
+      "Copying a friend"
+     ],
+     "a": 0,
+     "w": "Reflection helps you improve next time.",
+     "t": "Reflection",
+     "l": 3
+    },
+    {
+     "id": "g1-11",
+     "q": "In Singapore, the ez-link card is used to…",
+     "o": [
+      "Pay for bus and MRT rides",
+      "Open the school gate",
+      "Buy a car",
+      "Charge a phone"
+     ],
+     "a": 0,
+     "w": "It's a fare card for public transport.",
+     "t": "Ways to travel",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "n": 2,
+   "unit": "gu1",
+   "title": "Can we help children to eat well?",
+   "emoji": "🥗",
+   "mission": "Investigate healthy eating, plan balanced meals and share ideas with others.",
+   "cards": [
+    {
+     "e": "🍽️",
+     "t": "My Healthy Plate",
+     "d": "Singapore's Health Promotion Board guide: fill half your plate with fruit and vegetables, a quarter with wholegrains (brown rice), a quarter with protein (fish, tofu, egg)."
+    },
+    {
+     "e": "💧",
+     "t": "Drinks",
+     "d": "Water is the best drink. Sugary drinks (bubble tea, soft drinks) should be rare treats."
+    },
+    {
+     "e": "🍟",
+     "t": "Everyday vs sometimes",
+     "d": "Fruit, vegetables and wholegrains are everyday foods. Chips, sweets and fried food are sometimes foods."
+    },
+    {
+     "e": "🌎",
+     "t": "Food around the world",
+     "d": "Families eat different foods: nasi lemak, idli, dim sum, pasta. Every culture can make healthy choices."
+    },
+    {
+     "e": "🤝",
+     "t": "Collaboration",
+     "d": "Working in a group: share jobs, listen to everyone, take turns, and agree on a plan."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g2-1",
+     "q": "How much of your plate should be fruit and vegetables?",
+     "o": [
+      "Half",
+      "A tiny bit",
+      "None",
+      "All of it"
+     ],
+     "a": 0,
+     "w": "My Healthy Plate: half fruit and vegetables.",
+     "t": "My Healthy Plate",
+     "l": 1
+    },
+    {
+     "id": "g2-2",
+     "q": "The healthiest everyday drink is…",
+     "o": [
+      "Water",
+      "Bubble tea",
+      "Soft drink",
+      "Syrup drink"
+     ],
+     "a": 0,
+     "w": "Water has no sugar.",
+     "t": "Drinks",
+     "l": 1
+    },
+    {
+     "id": "g2-3",
+     "q": "Which is a wholegrain?",
+     "o": [
+      "Brown rice",
+      "Sugar",
+      "Butter",
+      "Cola"
+     ],
+     "a": 0,
+     "w": "Brown rice keeps the healthy outer layer of the grain.",
+     "t": "My Healthy Plate",
+     "l": 2
+    },
+    {
+     "id": "g2-4",
+     "q": "Which is a 'sometimes' food?",
+     "o": [
+      "Potato chips",
+      "Apples",
+      "Broccoli",
+      "Brown rice"
+     ],
+     "a": 0,
+     "w": "Chips are high in fat and salt.",
+     "t": "Everyday vs sometimes",
+     "l": 2
+    },
+    {
+     "id": "g2-5",
+     "q": "Which food gives protein?",
+     "o": [
+      "Fish",
+      "Cucumber",
+      "Lettuce",
+      "Watermelon"
+     ],
+     "a": 0,
+     "w": "Fish, eggs, tofu, beans and meat give protein for growing.",
+     "t": "My Healthy Plate",
+     "l": 2
+    },
+    {
+     "id": "g2-6",
+     "type": "tf",
+     "q": "It's fine to drink sugary drinks every day.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Too much sugar harms teeth and health.",
+     "t": "Everyday vs sometimes",
+     "l": 1
+    },
+    {
+     "id": "g2-7",
+     "q": "You want to know which fruits classmates like. Which question is clearest?",
+     "o": [
+      "Which ONE fruit do you like best: apple, banana, mango or papaya?",
+      "Do you like food?",
+      "Fruit?",
+      "What's your favourite thing?"
+     ],
+     "a": 0,
+     "w": "Clear questions give useful answers.",
+     "t": "Research skill",
+     "l": 3
+    },
+    {
+     "id": "g2-8",
+     "q": "To persuade the canteen to sell more fruit, which is most convincing?",
+     "o": [
+      "A poster with survey results showing many pupils want fruit",
+      "Shouting",
+      "A secret note",
+      "Doing nothing"
+     ],
+     "a": 0,
+     "w": "Evidence makes your message stronger.",
+     "t": "Communication",
+     "l": 3
+    },
+    {
+     "id": "g2-9",
+     "q": "In good group work, everyone should…",
+     "o": [
+      "Share ideas and listen",
+      "Let one person do everything",
+      "Talk at the same time",
+      "Work alone"
+     ],
+     "a": 0,
+     "w": "Collaboration means working together.",
+     "t": "Collaboration",
+     "l": 2
+    },
+    {
+     "id": "g2-10",
+     "type": "tf",
+     "q": "Healthy eating is only possible with Western food.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Every culture's food can be made healthy, like steamed fish, idli or vegetable soup.",
+     "t": "Food around the world",
+     "l": 2
+    },
+    {
+     "id": "g2-11",
+     "q": "A juice advert says 'Our juice is the healthiest drink ever!' What should you think?",
+     "o": [
+      "It may be an opinion; check the sugar on the label",
+      "It must be true",
+      "Adverts never lie",
+      "Juice is the same as water"
+     ],
+     "a": 0,
+     "w": "Adverts try to sell. Check facts like sugar content.",
+     "t": "Evaluation",
+     "l": 3
+    },
+    {
+     "id": "g2-12",
+     "q": "A food label can tell you…",
+     "o": [
+      "How much sugar and salt is inside",
+      "Who will eat it",
+      "Tomorrow's weather",
+      "The shop's opening hours only"
+     ],
+     "a": 0,
+     "w": "Labels show nutrition information.",
+     "t": "Reading labels",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "n": 3,
+   "unit": "gu1",
+   "title": "Can we learn outside school?",
+   "emoji": "🌳",
+   "mission": "Explore learning in parks, museums, kitchens and libraries, and share your experiences.",
+   "cards": [
+    {
+     "e": "🌳",
+     "t": "Learning everywhere",
+     "d": "We learn at parks, beaches, museums, libraries, markets, kitchens, and from family and community members."
+    },
+    {
+     "e": "🏛️",
+     "t": "Places in Singapore",
+     "d": "The Science Centre, Gardens by the Bay, the National Museum, the zoo and public libraries are great places to learn."
+    },
+    {
+     "e": "👵",
+     "t": "Learning from people",
+     "d": "Grandparents, neighbours and community helpers can teach us cooking, crafts, languages and stories."
+    },
+    {
+     "e": "📝",
+     "t": "Recording learning",
+     "d": "Take notes, draw sketches, take photos or keep a journal to remember what you discovered."
+    },
+    {
+     "e": "🪞",
+     "t": "Reflection",
+     "d": "Ask yourself: What did I learn? How did I learn it? What else do I want to find out?"
+    }
+   ],
+   "questions": [
+    {
+     "id": "g3-1",
+     "q": "Can we learn things outside school?",
+     "o": [
+      "Yes, everywhere: parks, museums, home",
+      "No, never",
+      "Only at night",
+      "Only from TV"
+     ],
+     "a": 0,
+     "w": "Learning happens everywhere!",
+     "t": "Learning everywhere",
+     "l": 1
+    },
+    {
+     "id": "g3-2",
+     "q": "Where could you learn about plants from around the world?",
+     "o": [
+      "Gardens by the Bay",
+      "A car park",
+      "A cinema",
+      "A bus stop"
+     ],
+     "a": 0,
+     "w": "It has huge domes with plants from many climates.",
+     "t": "Places in Singapore",
+     "l": 2
+    },
+    {
+     "id": "g3-3",
+     "q": "Your grandmother teaches you to make kolam patterns. This is learning from…",
+     "o": [
+      "Family and culture",
+      "A robot",
+      "A textbook only",
+      "Nobody"
+     ],
+     "a": 0,
+     "w": "Family members share skills and traditions.",
+     "t": "Learning from people",
+     "l": 2
+    },
+    {
+     "id": "g3-4",
+     "q": "What is a good way to remember what you learned on a museum trip?",
+     "o": [
+      "Keep notes, sketches or photos in a journal",
+      "Forget it",
+      "Only buy a toy",
+      "Sleep on the bus"
+     ],
+     "a": 0,
+     "w": "Recording helps you remember and share.",
+     "t": "Recording learning",
+     "l": 2
+    },
+    {
+     "id": "g3-5",
+     "type": "tf",
+     "q": "Public libraries let you borrow books for free.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Libraries are great places to learn.",
+     "t": "Places in Singapore",
+     "l": 1
+    },
+    {
+     "id": "g3-6",
+     "q": "Which is a good reflection question?",
+     "o": [
+      "What did I learn and how could I find out more?",
+      "Where is lunch?",
+      "Is it raining?",
+      "How tall is my friend?"
+     ],
+     "a": 0,
+     "w": "Reflection is thinking about your own learning.",
+     "t": "Reflection",
+     "l": 3
+    },
+    {
+     "id": "g3-7",
+     "q": "You want to compare learning in a park and in a museum. What should you do?",
+     "o": [
+      "List what you learned at each and compare",
+      "Only visit one",
+      "Guess",
+      "Copy the internet"
+     ],
+     "a": 0,
+     "w": "Comparing needs information from both.",
+     "t": "Research skill",
+     "l": 3
+    },
+    {
+     "id": "g3-8",
+     "q": "On a trip outside school, you should…",
+     "o": [
+      "Stay with your group and follow the adult's rules",
+      "Wander off alone",
+      "Talk to strangers",
+      "Run ahead"
+     ],
+     "a": 0,
+     "w": "Staying together keeps everyone safe.",
+     "t": "Safety",
+     "l": 2
+    },
+    {
+     "id": "g3-9",
+     "q": "Helping to cook at home can teach you…",
+     "o": [
+      "Measuring, following steps and healthy eating",
+      "Nothing",
+      "Only washing up",
+      "How to fly"
+     ],
+     "a": 0,
+     "w": "Cooking uses maths, reading and science!",
+     "t": "Learning everywhere",
+     "l": 2
+    },
+    {
+     "id": "g3-10",
+     "q": "Sharing your learning with the class could be done by…",
+     "o": [
+      "Giving a short talk with pictures",
+      "Keeping it secret",
+      "Whispering to yourself",
+      "Throwing your notes away"
+     ],
+     "a": 0,
+     "w": "Talks, posters and slides help share ideas.",
+     "t": "Communication",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "n": 4,
+   "unit": "gu1",
+   "title": "How can we look after our oceans?",
+   "emoji": "🌊",
+   "mission": "Discover what harms oceans and plan actions to protect sea life.",
+   "cards": [
+    {
+     "e": "🌊",
+     "t": "Amazing oceans",
+     "d": "Oceans cover most of the Earth. They are home to fish, turtles, dolphins, coral reefs and give us food and oxygen."
+    },
+    {
+     "e": "🥤",
+     "t": "Plastic problem",
+     "d": "Plastic bags, straws and bottles can end up in the sea. Turtles can mistake bags for jellyfish and get sick."
+    },
+    {
+     "e": "♻️",
+     "t": "Reduce, reuse, recycle",
+     "d": "Use reusable bottles and bags, say no to straws, and recycle properly (the blue bins in Singapore)."
+    },
+    {
+     "e": "🏖️",
+     "t": "Taking action",
+     "d": "Beach clean-ups at places like East Coast Park help remove rubbish before it reaches the sea."
+    },
+    {
+     "e": "🐠",
+     "t": "Coral reefs",
+     "d": "Singapore has coral reefs too, around the southern islands. Corals need clean, cool water to survive."
+    }
+   ],
+   "questions": [
+    {
+     "id": "g4-1",
+     "q": "Why are plastic bags dangerous to sea turtles?",
+     "o": [
+      "Turtles may eat them, thinking they are jellyfish",
+      "Turtles use them as hats",
+      "Plastic is food",
+      "They aren't dangerous"
+     ],
+     "a": 0,
+     "w": "Plastic can block a turtle's stomach.",
+     "t": "Plastic problem",
+     "l": 1
+    },
+    {
+     "id": "g4-2",
+     "q": "Which is a way to REDUCE plastic?",
+     "o": [
+      "Bring your own water bottle",
+      "Buy more bottled water",
+      "Use 10 straws",
+      "Throw rubbish in drains"
+     ],
+     "a": 0,
+     "w": "Reusable bottles mean fewer plastic bottles.",
+     "t": "Reduce, reuse, recycle",
+     "l": 1
+    },
+    {
+     "id": "g4-3",
+     "q": "A beach clean-up helps because…",
+     "o": [
+      "It removes rubbish before it gets into the sea",
+      "It makes the sand hotter",
+      "It feeds the fish rubbish",
+      "It doesn't help"
+     ],
+     "a": 0,
+     "w": "Less litter on beaches means less in the sea.",
+     "t": "Taking action",
+     "l": 2
+    },
+    {
+     "id": "g4-4",
+     "q": "Corals need…",
+     "o": [
+      "Clean water",
+      "Plastic",
+      "Oil",
+      "Rubbish"
+     ],
+     "a": 0,
+     "w": "Pollution and warm water harm coral.",
+     "t": "Coral reefs",
+     "l": 2
+    },
+    {
+     "id": "g4-5",
+     "q": "In Singapore, recyclables go into the…",
+     "o": [
+      "Blue recycling bin",
+      "Drain",
+      "Sea",
+      "Flower pot"
+     ],
+     "a": 0,
+     "w": "The blue bins collect paper, plastic, metal and glass.",
+     "t": "Reduce, reuse, recycle",
+     "l": 2
+    },
+    {
+     "id": "g4-6",
+     "type": "tf",
+     "q": "Rubbish dropped in a drain can end up in the sea.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Drains and canals flow to rivers and the sea.",
+     "t": "Amazing oceans",
+     "l": 1
+    },
+    {
+     "id": "g4-7",
+     "q": "Which action helps oceans MOST over a long time?",
+     "o": [
+      "Using less single-use plastic every day",
+      "One photo of the sea",
+      "Buying a toy fish",
+      "Talking about it once"
+     ],
+     "a": 0,
+     "w": "Daily habits add up to a big difference.",
+     "t": "Evaluation",
+     "l": 3
+    },
+    {
+     "id": "g4-8",
+     "q": "Best way to encourage your school to use less plastic?",
+     "o": [
+      "Make posters with facts and a clear request",
+      "Hide all the bottles",
+      "Complain without reasons",
+      "Do nothing"
+     ],
+     "a": 0,
+     "w": "Clear facts and a request persuade people.",
+     "t": "Communication",
+     "l": 3
+    },
+    {
+     "id": "g4-9",
+     "q": "Oceans give us…",
+     "o": [
+      "Food, oxygen and homes for sea life",
+      "Nothing useful",
+      "Only salt",
+      "Only waves"
+     ],
+     "a": 0,
+     "w": "Ocean plants (plankton) make lots of our oxygen.",
+     "t": "Amazing oceans",
+     "l": 2
+    },
+    {
+     "id": "g4-10",
+     "q": "Your group plans a clean-up. What should you do first?",
+     "o": [
+      "Agree on a plan and share jobs",
+      "Argue",
+      "Each go somewhere alone",
+      "Skip planning"
+     ],
+     "a": 0,
+     "w": "Planning together makes action work.",
+     "t": "Collaboration",
+     "l": 2
+    },
+    {
+     "id": "g4-11",
+     "q": "You count rubbish on a beach: plastic 34, paper 9, glass 3, metal 5. What conclusion fits?",
+     "o": [
+      "Plastic is the biggest problem on this beach",
+      "Glass is the biggest problem",
+      "The beach is clean",
+      "Metal is most common"
+     ],
+     "a": 0,
+     "w": "34 is far more than the others.",
+     "t": "Research skill",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

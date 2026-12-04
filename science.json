@@ -1,0 +1,5069 @@
+{
+ "subject": "science",
+ "book": "Cambridge Primary Science Learner's Book 3 (2nd edition)",
+ "units": [
+  {
+   "id": "su1",
+   "num": 1,
+   "name": "Plants are living things",
+   "power": "Green Guardian",
+   "color": "#17955A",
+   "icon": "🌱"
+  },
+  {
+   "id": "su2",
+   "num": 2,
+   "name": "Mixing materials",
+   "power": "Potion Master",
+   "color": "#7E57C2",
+   "icon": "🧪"
+  },
+  {
+   "id": "su3",
+   "num": 3,
+   "name": "Light and shadows",
+   "power": "Shadow Shifter",
+   "color": "#F29D0A",
+   "icon": "🔦"
+  },
+  {
+   "id": "su4",
+   "num": 4,
+   "name": "Staying alive",
+   "power": "Life Defender",
+   "color": "#E23744",
+   "icon": "❤️"
+  },
+  {
+   "id": "su5",
+   "num": 5,
+   "name": "Forces and magnets",
+   "power": "Force Field",
+   "color": "#2F5BEA",
+   "icon": "🧲"
+  },
+  {
+   "id": "su6",
+   "num": 6,
+   "name": "The Earth and the Moon",
+   "power": "Space Ranger",
+   "color": "#1D2B64",
+   "icon": "🌙"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "s1",
+   "n": 1,
+   "unit": "su1",
+   "title": "Alive or not alive?",
+   "emoji": "🔍",
+   "mission": "Find out how scientists decide if something is alive.",
+   "cards": [
+    {
+     "e": "🧬",
+     "t": "Signs of life",
+     "d": "Living things move, breathe (respire), feel (are sensitive), grow, get rid of waste (excrete), reproduce and need nutrition. A trick to remember: MRS GREN."
+    },
+    {
+     "e": "🌳",
+     "t": "Plants are alive too",
+     "d": "Plants grow, make seeds, need water and air, and turn towards light. They move slowly, so we often forget they are alive!"
+    },
+    {
+     "e": "🪨",
+     "t": "Never alive",
+     "d": "A rock, a plastic toy or a metal spoon were never alive. They don't grow, feed or reproduce."
+    },
+    {
+     "e": "🪵",
+     "t": "Once alive",
+     "d": "A wooden table, a dry leaf and cotton were once alive. They came from living things but are not alive now."
+    },
+    {
+     "e": "🔥",
+     "t": "Tricky ones",
+     "d": "Fire grows and 'eats' fuel, and a car moves, but they do not reproduce or grow like living things. They are not alive."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s1-1",
+     "q": "Which of these is a living thing?",
+     "o": [
+      "A mango tree",
+      "A rock",
+      "A plastic chair",
+      "A pencil"
+     ],
+     "a": 0,
+     "w": "A mango tree grows, needs water and makes seeds, so it is alive.",
+     "t": "Signs of life",
+     "l": 1
+    },
+    {
+     "id": "s1-2",
+     "q": "In MRS GREN, what does the 'R' for 'reproduce' mean?",
+     "o": [
+      "Making new living things like yourself",
+      "Running fast",
+      "Resting at night",
+      "Reading books"
+     ],
+     "a": 0,
+     "w": "To reproduce means to make young ones: seeds, babies or eggs.",
+     "t": "Signs of life",
+     "l": 1
+    },
+    {
+     "id": "s1-3",
+     "q": "A wooden ruler was…",
+     "o": [
+      "Once alive",
+      "Never alive",
+      "Alive now",
+      "Made of rock"
+     ],
+     "a": 0,
+     "w": "Wood comes from trees, so a wooden ruler was once alive.",
+     "t": "Once alive",
+     "l": 1
+    },
+    {
+     "id": "s1-4",
+     "q": "Which of these was NEVER alive?",
+     "o": [
+      "A glass marble",
+      "A dry leaf",
+      "A cotton shirt",
+      "A feather"
+     ],
+     "a": 0,
+     "w": "Glass is made from sand. The others came from plants or animals.",
+     "t": "Never alive",
+     "l": 1
+    },
+    {
+     "id": "s1-5",
+     "q": "How do we know a plant is sensitive?",
+     "o": [
+      "Its leaves turn towards the light",
+      "It makes a noise",
+      "It walks to water",
+      "It changes colour to blue"
+     ],
+     "a": 0,
+     "w": "Plants sense light and grow towards it. That is being sensitive.",
+     "t": "Plants are alive too",
+     "l": 2
+    },
+    {
+     "id": "s1-6",
+     "q": "A car moves and uses fuel. Why is it NOT alive?",
+     "o": [
+      "It cannot grow or reproduce",
+      "It is too big",
+      "It has wheels",
+      "It is made in a factory in Singapore"
+     ],
+     "a": 0,
+     "w": "Living things must do ALL the life processes. A car cannot grow or make baby cars.",
+     "t": "Tricky ones",
+     "l": 2
+    },
+    {
+     "id": "s1-7",
+     "q": "Plants and animals both need…",
+     "o": [
+      "Water and nutrition",
+      "Electricity",
+      "Batteries",
+      "Televisions"
+     ],
+     "a": 0,
+     "w": "All living things need water and food (nutrition) to stay alive.",
+     "t": "Signs of life",
+     "l": 1
+    },
+    {
+     "id": "s1-8",
+     "q": "Which life process is 'getting rid of waste'?",
+     "o": [
+      "Excretion",
+      "Growth",
+      "Movement",
+      "Sensitivity"
+     ],
+     "a": 0,
+     "w": "Excretion means removing waste from the body.",
+     "t": "Signs of life",
+     "l": 2
+    },
+    {
+     "id": "s1-9",
+     "q": "Sort it: a leather shoe is…",
+     "o": [
+      "Once alive",
+      "Never alive",
+      "Alive now",
+      "A plant"
+     ],
+     "a": 0,
+     "w": "Leather is made from animal skin, so it was once alive.",
+     "t": "Once alive",
+     "l": 2
+    },
+    {
+     "id": "s1-10",
+     "q": "Plants reproduce by making…",
+     "o": [
+      "Seeds",
+      "Batteries",
+      "Bricks",
+      "Stones"
+     ],
+     "a": 0,
+     "w": "Many plants make flowers, then seeds that grow into new plants.",
+     "t": "Plants are alive too",
+     "l": 1
+    },
+    {
+     "id": "s1-11",
+     "q": "Fire grows and needs air. A scientist still says fire is not alive. What is the best reason?",
+     "o": [
+      "Fire does not reproduce or have life processes of its own",
+      "Fire is hot",
+      "Fire is orange",
+      "Fire is dangerous"
+     ],
+     "a": 0,
+     "w": "Fire spreads, but it is not made of cells and does not feed, excrete or reproduce like living things.",
+     "t": "Tricky ones",
+     "l": 3
+    },
+    {
+     "id": "s1-12",
+     "q": "A seed in a packet is not growing. Is it alive?",
+     "o": [
+      "Yes, it is alive but resting until it gets water and warmth",
+      "No, it is a stone",
+      "No, it was never alive",
+      "Only on Sundays"
+     ],
+     "a": 0,
+     "w": "Seeds are alive but dormant (resting). Give them water and warmth and they grow.",
+     "t": "Signs of life",
+     "l": 2
+    },
+    {
+     "id": "s1-13",
+     "type": "tf",
+     "q": "A metal spoon is a living thing.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "A spoon cannot grow, feed or reproduce. It was never alive.",
+     "t": "Never alive",
+     "l": 1
+    },
+    {
+     "id": "s1-14",
+     "type": "order",
+     "q": "Put these in order of how a bean plant's life goes.",
+     "o": [
+      "Seed",
+      "Seed sprouts (germinates)",
+      "Young plant grows leaves",
+      "Plant flowers",
+      "New seeds form"
+     ],
+     "w": "Seed → germination → growth → flowers → new seeds. Then the cycle starts again.",
+     "t": "Signs of life",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "n": 2,
+   "unit": "su1",
+   "title": "Plant parts",
+   "emoji": "🌻",
+   "mission": "Meet the roots, stem, leaves and flowers, and the job each one does.",
+   "cards": [
+    {
+     "e": "🌱",
+     "t": "Roots",
+     "d": "Roots hold the plant firmly in the soil and take in water and minerals."
+    },
+    {
+     "e": "🌿",
+     "t": "Stem",
+     "d": "The stem holds the plant up towards the light and carries water from the roots to the leaves, like a straw."
+    },
+    {
+     "e": "🍃",
+     "t": "Leaves",
+     "d": "Leaves use sunlight, air and water to make food for the plant."
+    },
+    {
+     "e": "🌸",
+     "t": "Flowers",
+     "d": "Flowers make seeds so new plants can grow. Bright colours and scent attract insects like bees."
+    },
+    {
+     "e": "🥕",
+     "t": "Parts we eat",
+     "d": "Carrot = root, celery = stem, spinach (bayam) = leaves, broccoli = flowers, peas = seeds."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s2-1",
+     "q": "Which part of a plant takes in water from the soil?",
+     "o": [
+      "Roots",
+      "Leaves",
+      "Flowers",
+      "Fruits"
+     ],
+     "a": 0,
+     "w": "Roots soak up water and minerals and hold the plant in place.",
+     "t": "Roots",
+     "l": 1
+    },
+    {
+     "id": "s2-2",
+     "q": "What does the stem do?",
+     "o": [
+      "Holds the plant up and carries water",
+      "Makes seeds",
+      "Makes food from sunlight",
+      "Smells nice"
+     ],
+     "a": 0,
+     "w": "The stem supports the plant and is a pathway for water.",
+     "t": "Stem",
+     "l": 1
+    },
+    {
+     "id": "s2-3",
+     "q": "Which part makes food for the plant?",
+     "o": [
+      "Leaves",
+      "Roots",
+      "Stem",
+      "Seeds"
+     ],
+     "a": 0,
+     "w": "Leaves make food using sunlight, water and air.",
+     "t": "Leaves",
+     "l": 1
+    },
+    {
+     "id": "s2-4",
+     "q": "What is the main job of a flower?",
+     "o": [
+      "To make seeds",
+      "To hold the plant up",
+      "To take in water",
+      "To store food in the soil"
+     ],
+     "a": 0,
+     "w": "Flowers make seeds so new plants can grow.",
+     "t": "Flowers",
+     "l": 1
+    },
+    {
+     "id": "s2-5",
+     "q": "When you eat a carrot, which plant part are you eating?",
+     "o": [
+      "Root",
+      "Stem",
+      "Leaf",
+      "Flower"
+     ],
+     "a": 0,
+     "w": "A carrot is a big root that stores food.",
+     "t": "Parts we eat",
+     "l": 2
+    },
+    {
+     "id": "s2-6",
+     "q": "Broccoli is a bunch of tiny…",
+     "o": [
+      "Flowers",
+      "Roots",
+      "Seeds",
+      "Stems only"
+     ],
+     "a": 0,
+     "w": "Broccoli heads are clusters of flower buds.",
+     "t": "Parts we eat",
+     "l": 2
+    },
+    {
+     "id": "s2-7",
+     "q": "A white flower is put in coloured water. After a day its petals turn blue. What does this show?",
+     "o": [
+      "The stem carries water up to the flower",
+      "Flowers like blue",
+      "Roots make colour",
+      "The petals were painted"
+     ],
+     "a": 0,
+     "w": "The coloured water travelled up the stem to the petals.",
+     "t": "Stem",
+     "l": 2
+    },
+    {
+     "id": "s2-8",
+     "q": "Why are many flowers brightly coloured?",
+     "o": [
+      "To attract insects like bees",
+      "To scare away the sun",
+      "To keep warm",
+      "To drink water"
+     ],
+     "a": 0,
+     "w": "Insects visit bright flowers and help carry pollen so seeds can form.",
+     "t": "Flowers",
+     "l": 2
+    },
+    {
+     "id": "s2-9",
+     "type": "tf",
+     "q": "Roots also hold the plant firmly in the ground.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Yes! Roots anchor the plant so wind and rain don't knock it over.",
+     "t": "Roots",
+     "l": 1
+    },
+    {
+     "id": "s2-10",
+     "q": "A plant's leaves are all removed. What will happen?",
+     "o": [
+      "It cannot make food and will become weak",
+      "It will grow faster",
+      "It will make more flowers",
+      "Nothing will change"
+     ],
+     "a": 0,
+     "w": "Without leaves the plant cannot make its food, so it weakens.",
+     "t": "Leaves",
+     "l": 3
+    },
+    {
+     "id": "s2-11",
+     "q": "Which of these do we eat as leaves?",
+     "o": [
+      "Kangkong",
+      "Potato",
+      "Peanut",
+      "Corn kernel"
+     ],
+     "a": 0,
+     "w": "Kangkong is a leafy vegetable, popular in Singapore.",
+     "t": "Parts we eat",
+     "l": 2
+    },
+    {
+     "id": "s2-12",
+     "q": "Match the job: 'carries water like a drinking straw' is the…",
+     "o": [
+      "Stem",
+      "Flower",
+      "Seed",
+      "Petal"
+     ],
+     "a": 0,
+     "w": "The stem has tiny tubes that carry water upwards.",
+     "t": "Plant parts",
+     "l": 3
+    },
+    {
+     "id": "s2-13",
+     "q": "A mango seed is found inside the…",
+     "o": [
+      "Fruit",
+      "Root",
+      "Leaf",
+      "Stem"
+     ],
+     "a": 0,
+     "w": "Fruits grow from flowers and protect the seeds inside.",
+     "t": "Seeds",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "n": 3,
+   "unit": "su1",
+   "title": "Plants and light",
+   "emoji": "☀️",
+   "mission": "Test what happens to plants with and without light.",
+   "cards": [
+    {
+     "e": "☀️",
+     "t": "Plants need light",
+     "d": "Plants need light to make their food in their leaves. Without light they grow weak and pale."
+    },
+    {
+     "e": "🌗",
+     "t": "Growing towards light",
+     "d": "A plant on a windowsill bends towards the window. Plants grow towards light."
+    },
+    {
+     "e": "📦",
+     "t": "Plants in the dark",
+     "d": "A plant kept in a dark cupboard turns yellow and grows tall and thin, looking for light."
+    },
+    {
+     "e": "🧪",
+     "t": "A fair test",
+     "d": "To test light, change ONE thing (light or dark) and keep everything else the same: same plant, pot, soil and water."
+    },
+    {
+     "e": "📏",
+     "t": "Measuring",
+     "d": "Scientists measure plant height with a ruler in centimetres and record the results in a table."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s3-1",
+     "q": "Why do plants need light?",
+     "o": [
+      "To make their food",
+      "To keep them cold",
+      "To make them heavy",
+      "To stop them growing"
+     ],
+     "a": 0,
+     "w": "Leaves use light to make food for the plant.",
+     "t": "Plants need light",
+     "l": 1
+    },
+    {
+     "id": "s3-2",
+     "q": "A bean plant is kept in a dark cupboard for two weeks. Its leaves will most likely be…",
+     "o": [
+      "Yellow and pale",
+      "Dark green and strong",
+      "Red",
+      "Blue"
+     ],
+     "a": 0,
+     "w": "Without light the leaves can't stay green and healthy.",
+     "t": "Plants in the dark",
+     "l": 2
+    },
+    {
+     "id": "s3-3",
+     "q": "A plant on the windowsill bends towards the window because…",
+     "o": [
+      "It grows towards the light",
+      "The wind pushes it",
+      "It wants to see outside",
+      "The pot is crooked"
+     ],
+     "a": 0,
+     "w": "Plants sense light and grow towards it.",
+     "t": "Growing towards light",
+     "l": 2
+    },
+    {
+     "id": "s3-4",
+     "q": "In a fair test about light, what should be DIFFERENT between the two plants?",
+     "o": [
+      "The amount of light",
+      "The amount of water",
+      "The type of plant",
+      "The size of the pot"
+     ],
+     "a": 0,
+     "w": "Change only one thing: the light. Keep everything else the same.",
+     "t": "A fair test",
+     "l": 2
+    },
+    {
+     "id": "s3-5",
+     "q": "Ali gives his plant in the light more water than the plant in the dark. Why is this not a fair test?",
+     "o": [
+      "He changed two things, so he can't tell which one made the difference",
+      "Plants don't need water",
+      "The plants are too small",
+      "He should use more pots"
+     ],
+     "a": 0,
+     "w": "Only one thing should change. Otherwise you don't know what caused the result.",
+     "t": "A fair test",
+     "l": 3
+    },
+    {
+     "id": "s3-6",
+     "q": "Which tool measures how tall a plant has grown?",
+     "o": [
+      "Ruler",
+      "Thermometer",
+      "Clock",
+      "Weighing scale"
+     ],
+     "a": 0,
+     "w": "A ruler measures length in centimetres.",
+     "t": "Measuring",
+     "l": 1
+    },
+    {
+     "id": "s3-7",
+     "type": "tf",
+     "q": "A plant can grow healthily forever in a totally dark room.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Plants need light to make food. In the dark they become weak and die.",
+     "t": "Plants need light",
+     "l": 1
+    },
+    {
+     "id": "s3-8",
+     "q": "A plant in the dark grows tall and thin. Why?",
+     "o": [
+      "It is stretching to find light",
+      "It has too much food",
+      "It is very healthy",
+      "The soil is magic"
+     ],
+     "a": 0,
+     "w": "The plant uses its stored food to grow taller, looking for light.",
+     "t": "Plants in the dark",
+     "l": 2
+    },
+    {
+     "id": "s3-9",
+     "type": "num",
+     "q": "A plant was 5 cm tall. After a week in the light it was 12 cm. How many cm did it grow?",
+     "a": "7",
+     "w": "12 − 5 = 7 cm.",
+     "t": "Measuring",
+     "l": 3
+    },
+    {
+     "id": "s3-10",
+     "q": "Plants in a rainforest grow very tall because…",
+     "o": [
+      "They compete to reach the sunlight",
+      "They want to touch clouds",
+      "Rain pushes them up",
+      "They are scared of animals"
+     ],
+     "a": 0,
+     "w": "Under the thick forest roof it is shady, so trees grow tall to reach light.",
+     "t": "Growing towards light",
+     "l": 2
+    },
+    {
+     "id": "s3-11",
+     "type": "order",
+     "q": "Put the steps of a plant investigation in order.",
+     "o": [
+      "Ask a question",
+      "Plan a fair test",
+      "Do the test and measure",
+      "Record results in a table",
+      "Make a conclusion"
+     ],
+     "w": "Question → plan → test → record → conclude. That's how scientists work.",
+     "t": "A fair test",
+     "l": 3
+    },
+    {
+     "id": "s3-12",
+     "q": "Which place is best for a potted plant in a flat?",
+     "o": [
+      "Near a sunny window",
+      "Inside a closed cupboard",
+      "Under the bed",
+      "Inside the fridge"
+     ],
+     "a": 0,
+     "w": "A sunny window gives the plant the light it needs.",
+     "t": "Plants need light",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "n": 4,
+   "unit": "su1",
+   "title": "Plants need water and the right temperature",
+   "emoji": "💧",
+   "mission": "Discover how water and warmth help plants grow.",
+   "cards": [
+    {
+     "e": "💧",
+     "t": "Water",
+     "d": "Plants need water to stay firm and to make food. Too little water and they wilt (droop). Too much and the roots can rot."
+    },
+    {
+     "e": "🌡️",
+     "t": "Temperature",
+     "d": "Most plants grow best when it is warm, not too hot and not freezing. Frost can kill many plants."
+    },
+    {
+     "e": "🥀",
+     "t": "Wilting",
+     "d": "A wilted plant droops because it has lost water. Watering it often makes it stand up again."
+    },
+    {
+     "e": "🌵",
+     "t": "Different needs",
+     "d": "A cactus needs very little water. A rice plant grows in wet, flooded fields. Plants are suited to where they live."
+    },
+    {
+     "e": "📊",
+     "t": "Healthy plants checklist",
+     "d": "Light + water + warmth + air + nutrients from soil = a healthy plant."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s4-1",
+     "q": "A plant has not been watered for a week. Its leaves droop. This is called…",
+     "o": [
+      "Wilting",
+      "Flowering",
+      "Sprouting",
+      "Shining"
+     ],
+     "a": 0,
+     "w": "Wilting means drooping because the plant has lost water.",
+     "t": "Water",
+     "l": 1
+    },
+    {
+     "id": "s4-2",
+     "q": "What do plants need to grow well?",
+     "o": [
+      "Light, water, air and warmth",
+      "Only darkness",
+      "Only salt water",
+      "Plastic and sand"
+     ],
+     "a": 0,
+     "w": "Plants need light, water, air, warmth and nutrients from the soil.",
+     "t": "Water",
+     "l": 1
+    },
+    {
+     "id": "s4-3",
+     "q": "Too much water can harm a plant because…",
+     "o": [
+      "The roots can rot",
+      "The leaves get too big",
+      "The plant turns into a tree",
+      "It makes the plant cold"
+     ],
+     "a": 0,
+     "w": "Roots also need air. Soggy soil can rot them.",
+     "t": "Water",
+     "l": 2
+    },
+    {
+     "id": "s4-4",
+     "q": "Two seed trays: one in a warm room, one in the freezer. Which seeds will sprout?",
+     "o": [
+      "The ones in the warm room",
+      "The ones in the freezer",
+      "Both the same",
+      "Neither ever"
+     ],
+     "a": 0,
+     "w": "Seeds need warmth to germinate. Freezing stops them.",
+     "t": "Temperature",
+     "l": 2
+    },
+    {
+     "id": "s4-5",
+     "q": "Which plant needs the LEAST water?",
+     "o": [
+      "Cactus",
+      "Rice",
+      "Water lily",
+      "Lotus"
+     ],
+     "a": 0,
+     "w": "Cacti store water in their thick stems and live in dry deserts.",
+     "t": "Different needs",
+     "l": 2
+    },
+    {
+     "id": "s4-6",
+     "type": "tf",
+     "q": "Frost can kill many plants.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Freezing temperatures damage plant cells.",
+     "t": "Temperature",
+     "l": 1
+    },
+    {
+     "id": "s4-7",
+     "q": "A wilted plant is watered. After an hour it stands up again. What does this tell us?",
+     "o": [
+      "Water helps keep the plant firm",
+      "The plant was asleep",
+      "Water makes flowers grow instantly",
+      "Plants dislike water"
+     ],
+     "a": 0,
+     "w": "Water fills the plant's cells and makes it firm again.",
+     "t": "Wilting",
+     "l": 3
+    },
+    {
+     "id": "s4-8",
+     "q": "Why can plants grow so well all year round in Singapore?",
+     "o": [
+      "It is warm and rainy all year",
+      "It snows a lot",
+      "There is no sunlight",
+      "It is very dry"
+     ],
+     "a": 0,
+     "w": "Singapore's warm, wet climate is great for plant growth.",
+     "t": "Different needs",
+     "l": 2
+    },
+    {
+     "id": "s4-9",
+     "q": "Mei wants to know if warmth affects how fast cress grows. What must she keep the SAME?",
+     "o": [
+      "Water, light, soil and type of seed",
+      "The temperature",
+      "Nothing",
+      "Only the colour of the pot"
+     ],
+     "a": 0,
+     "w": "Only the temperature changes. Everything else must stay the same.",
+     "t": "A fair test",
+     "l": 3
+    },
+    {
+     "id": "s4-10",
+     "q": "How does water get from the soil to the leaves?",
+     "o": [
+      "In through the roots and up the stem",
+      "Through the flowers",
+      "Through the air only",
+      "It falls on the leaves only"
+     ],
+     "a": 0,
+     "w": "Roots take in water; the stem carries it to the leaves.",
+     "t": "Water",
+     "l": 2
+    },
+    {
+     "id": "s4-11",
+     "q": "Cress grown at 5 °C grew 1 cm; at 20 °C it grew 6 cm. Which is the best conclusion?",
+     "o": [
+      "Cress grows more when it is warmer (up to a point)",
+      "Cress grows best in the cold",
+      "Temperature makes no difference",
+      "Cress needs no water"
+     ],
+     "a": 0,
+     "w": "The warmer cress grew more, so warmth helps it grow.",
+     "t": "Temperature",
+     "l": 3
+    },
+    {
+     "id": "s4-12",
+     "q": "Soil gives plants…",
+     "o": [
+      "Nutrients (minerals)",
+      "Light",
+      "Electricity",
+      "Sugar cubes"
+     ],
+     "a": 0,
+     "w": "Soil holds water and minerals the plant needs.",
+     "t": "Healthy plants checklist",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "n": 5,
+   "unit": "su2",
+   "title": "Solids, liquids and gases",
+   "emoji": "🧊",
+   "mission": "Sort materials into solids, liquids and gases.",
+   "cards": [
+    {
+     "e": "🧊",
+     "t": "Solids",
+     "d": "Solids keep their own shape. You can hold them. Examples: ice, wood, a coin."
+    },
+    {
+     "e": "💧",
+     "t": "Liquids",
+     "d": "Liquids flow and take the shape of their container. They can be poured. Examples: water, milk, oil."
+    },
+    {
+     "e": "💨",
+     "t": "Gases",
+     "d": "Gases spread out to fill any space. Most are invisible. Examples: air, steam, the gas in a balloon."
+    },
+    {
+     "e": "🍚",
+     "t": "Tricky solids",
+     "d": "Sand, rice and sugar can be poured, but each tiny grain keeps its shape, so they are solids."
+    },
+    {
+     "e": "♨️",
+     "t": "Changing state",
+     "d": "Heating ice turns it into water (melting). Heating water turns it into steam. Cooling reverses it."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s5-1",
+     "q": "Which of these is a solid?",
+     "o": [
+      "A wooden block",
+      "Orange juice",
+      "Air",
+      "Steam"
+     ],
+     "a": 0,
+     "w": "A wooden block keeps its own shape, so it is solid.",
+     "t": "Solids",
+     "l": 1
+    },
+    {
+     "id": "s5-2",
+     "q": "Which of these is a liquid?",
+     "o": [
+      "Milk",
+      "Ice cube",
+      "Pencil",
+      "Air"
+     ],
+     "a": 0,
+     "w": "Milk flows and takes the shape of its cup.",
+     "t": "Liquids",
+     "l": 1
+    },
+    {
+     "id": "s5-3",
+     "q": "The air inside a balloon is a…",
+     "o": [
+      "Gas",
+      "Solid",
+      "Liquid",
+      "Metal"
+     ],
+     "a": 0,
+     "w": "Air is a gas. It spreads out to fill the balloon.",
+     "t": "Gases",
+     "l": 1
+    },
+    {
+     "id": "s5-4",
+     "q": "When you pour water from a tall glass into a bowl, its shape…",
+     "o": [
+      "Changes to fit the bowl",
+      "Stays tall",
+      "Turns square",
+      "Becomes solid"
+     ],
+     "a": 0,
+     "w": "Liquids take the shape of whatever container they are in.",
+     "t": "Liquids",
+     "l": 2
+    },
+    {
+     "id": "s5-5",
+     "q": "Sand can be poured. Why is it still a solid?",
+     "o": [
+      "Each grain keeps its own shape",
+      "It is wet",
+      "It is brown",
+      "It is heavy"
+     ],
+     "a": 0,
+     "w": "Sand is lots of tiny solid grains, each with its own shape.",
+     "t": "Tricky solids",
+     "l": 2
+    },
+    {
+     "id": "s5-6",
+     "q": "Ice turning into water is called…",
+     "o": [
+      "Melting",
+      "Freezing",
+      "Boiling",
+      "Mixing"
+     ],
+     "a": 0,
+     "w": "Melting happens when a solid is heated and becomes a liquid.",
+     "t": "Changing state",
+     "l": 2
+    },
+    {
+     "id": "s5-7",
+     "q": "Water turning into ice is called…",
+     "o": [
+      "Freezing",
+      "Melting",
+      "Evaporating",
+      "Dissolving"
+     ],
+     "a": 0,
+     "w": "Cooling water below 0 °C freezes it into ice.",
+     "t": "Changing state",
+     "l": 2
+    },
+    {
+     "id": "s5-8",
+     "type": "tf",
+     "q": "Gases spread out to fill the space they are in.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "That's why you can smell perfume across a room.",
+     "t": "Gases",
+     "l": 1
+    },
+    {
+     "id": "s5-9",
+     "q": "Steam from a kettle is water as a…",
+     "o": [
+      "Gas",
+      "Solid",
+      "Metal",
+      "Powder"
+     ],
+     "a": 0,
+     "w": "When water boils, it becomes water vapour, a gas. (The white cloud you see is tiny droplets cooling down.)",
+     "t": "Gases",
+     "l": 3
+    },
+    {
+     "id": "s5-10",
+     "q": "Which group lists ONE solid, ONE liquid and ONE gas?",
+     "o": [
+      "Coin, honey, air",
+      "Ice, rock, wood",
+      "Juice, oil, milk",
+      "Steam, air, oxygen"
+     ],
+     "a": 0,
+     "w": "Coin is solid, honey is liquid (thick, but it flows), air is gas.",
+     "t": "Sorting",
+     "l": 3
+    },
+    {
+     "id": "s5-11",
+     "q": "Honey flows slowly. It is a…",
+     "o": [
+      "Liquid",
+      "Solid",
+      "Gas",
+      "Rock"
+     ],
+     "a": 0,
+     "w": "Honey is a thick (viscous) liquid. It still flows and takes the container's shape.",
+     "t": "Liquids",
+     "l": 2
+    },
+    {
+     "id": "s5-12",
+     "type": "tf",
+     "q": "Solids can be poured like water.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Solids keep their shape. Only powders and grains can be poured, and each grain is still solid.",
+     "t": "Solids",
+     "l": 1
+    },
+    {
+     "id": "s5-13",
+     "type": "order",
+     "q": "Put these in order as ice is heated.",
+     "o": [
+      "Solid ice",
+      "Ice melts",
+      "Liquid water",
+      "Water boils",
+      "Steam (gas)"
+     ],
+     "w": "Heating: solid → melting → liquid → boiling → gas.",
+     "t": "Changing state",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "n": 6,
+   "unit": "su2",
+   "title": "Separating mixtures",
+   "emoji": "🥣",
+   "mission": "Learn to separate mixed-up materials like a scientist.",
+   "cards": [
+    {
+     "e": "🥗",
+     "t": "What is a mixture?",
+     "d": "A mixture is two or more materials mixed together, like rice and beans, or sand and pebbles. They can usually be separated again."
+    },
+    {
+     "e": "✋",
+     "t": "Picking out",
+     "d": "Big pieces can be picked out by hand, like taking peanuts out of a bowl of raisins."
+    },
+    {
+     "e": "🕳️",
+     "t": "Sieving",
+     "d": "A sieve has holes. Small bits fall through, big bits stay on top. It separates solids of different sizes."
+    },
+    {
+     "e": "🧲",
+     "t": "Using a magnet",
+     "d": "A magnet can pull iron paper clips or iron filings out of a mixture with sand."
+    },
+    {
+     "e": "🔬",
+     "t": "Choose the best way",
+     "d": "Scientists choose the method that fits the materials: size → sieve, iron → magnet."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s6-1",
+     "q": "Which of these is a mixture?",
+     "o": [
+      "Rice mixed with dried beans",
+      "A single coin",
+      "Pure water",
+      "One pebble"
+     ],
+     "a": 0,
+     "w": "Rice and beans together are two materials mixed: a mixture.",
+     "t": "What is a mixture?",
+     "l": 1
+    },
+    {
+     "id": "s6-2",
+     "q": "Which tool separates small grains of sand from bigger pebbles?",
+     "o": [
+      "A sieve",
+      "A spoon",
+      "A thermometer",
+      "A torch"
+     ],
+     "a": 0,
+     "w": "Sand falls through the holes; pebbles stay on top.",
+     "t": "Sieving",
+     "l": 1
+    },
+    {
+     "id": "s6-3",
+     "q": "How can you separate iron paper clips from sand?",
+     "o": [
+      "Use a magnet",
+      "Add water",
+      "Use a torch",
+      "Shake it in a bag"
+     ],
+     "a": 0,
+     "w": "The magnet attracts the iron clips but not the sand.",
+     "t": "Using a magnet",
+     "l": 2
+    },
+    {
+     "id": "s6-4",
+     "q": "In a sieve, which part stays on top?",
+     "o": [
+      "The bigger pieces",
+      "The smaller pieces",
+      "The water only",
+      "Nothing"
+     ],
+     "a": 0,
+     "w": "Only pieces smaller than the holes can fall through.",
+     "t": "Sieving",
+     "l": 2
+    },
+    {
+     "id": "s6-5",
+     "q": "Best way to separate big marbles from flour?",
+     "o": [
+      "Sieve",
+      "Magnet",
+      "Filter paper and water",
+      "Melting"
+     ],
+     "a": 0,
+     "w": "Flour falls through the sieve and marbles stay behind.",
+     "t": "Choose the best way",
+     "l": 2
+    },
+    {
+     "id": "s6-6",
+     "type": "tf",
+     "q": "Mixtures can often be separated again.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "The materials in a mixture are not joined, so we can separate them.",
+     "t": "What is a mixture?",
+     "l": 1
+    },
+    {
+     "id": "s6-7",
+     "q": "A mixture has sand, plastic beads and iron nails. Which TWO steps separate all three?",
+     "o": [
+      "Magnet for nails, then sieve for beads and sand",
+      "Only a magnet",
+      "Only water",
+      "Only shaking"
+     ],
+     "a": 0,
+     "w": "The magnet removes iron nails; the sieve separates big beads from fine sand.",
+     "t": "Using a magnet",
+     "l": 3
+    },
+    {
+     "id": "s6-8",
+     "q": "Which mixture is easiest to separate by hand?",
+     "o": [
+      "Apples and oranges",
+      "Salt and sugar",
+      "Sand and flour",
+      "Milk and water"
+     ],
+     "a": 0,
+     "w": "Apples and oranges are big, so you can pick them out.",
+     "t": "Picking out",
+     "l": 2
+    },
+    {
+     "id": "s6-9",
+     "q": "Why won't a magnet separate copper coins from sand?",
+     "o": [
+      "Copper is not magnetic",
+      "Copper is too heavy",
+      "Sand is magnetic",
+      "Coins are too small"
+     ],
+     "a": 0,
+     "w": "Only some metals, like iron and steel, are attracted to magnets.",
+     "t": "Choose the best way",
+     "l": 3
+    },
+    {
+     "id": "s6-10",
+     "q": "A cook uses a sieve to remove lumps from flour. The lumps are…",
+     "o": [
+      "Too big to pass through the holes",
+      "Magnetic",
+      "Liquid",
+      "Invisible"
+     ],
+     "a": 0,
+     "w": "Fine flour passes through; lumps stay in the sieve.",
+     "t": "Sieving",
+     "l": 2
+    },
+    {
+     "id": "s6-11",
+     "q": "A magnet attracts…",
+     "o": [
+      "Iron filings",
+      "Sand",
+      "Plastic",
+      "Wood"
+     ],
+     "a": 0,
+     "w": "Iron is a magnetic material.",
+     "t": "Using a magnet",
+     "l": 1
+    },
+    {
+     "id": "s6-12",
+     "type": "order",
+     "q": "Put the steps in order to separate paper clips, rice and flour.",
+     "o": [
+      "Use a magnet to lift out the paper clips",
+      "Pour the rest into a sieve",
+      "Shake so the flour falls through",
+      "Rice is left in the sieve"
+     ],
+     "w": "Magnet first for iron, then sieve to separate by size.",
+     "t": "Choose the best way",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "n": 7,
+   "unit": "su2",
+   "title": "Dissolving materials",
+   "emoji": "🥤",
+   "mission": "Find out which materials vanish into water, and where they go.",
+   "cards": [
+    {
+     "e": "🧂",
+     "t": "Dissolving",
+     "d": "When salt or sugar is stirred into water, it seems to disappear. It has dissolved: broken into tiny bits spread through the water."
+    },
+    {
+     "e": "👅",
+     "t": "Still there!",
+     "d": "Dissolved sugar is still there: the water tastes sweet. (Never taste things in science class unless a teacher says it's safe!)"
+    },
+    {
+     "e": "🚫",
+     "t": "Insoluble",
+     "d": "Sand, chalk and pepper do NOT dissolve. They are insoluble and you can still see them."
+    },
+    {
+     "e": "🔥",
+     "t": "Faster dissolving",
+     "d": "Sugar dissolves faster in hot water, when you stir, and when the grains are smaller."
+    },
+    {
+     "e": "🧴",
+     "t": "Solution",
+     "d": "Water with something dissolved in it is a solution. It is clear (see-through), though it may be coloured."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s7-1",
+     "q": "When sugar disappears in water, we say it has…",
+     "o": [
+      "Dissolved",
+      "Melted",
+      "Frozen",
+      "Evaporated"
+     ],
+     "a": 0,
+     "w": "Sugar breaks into tiny pieces that spread through the water.",
+     "t": "Dissolving",
+     "l": 1
+    },
+    {
+     "id": "s7-2",
+     "q": "Which of these does NOT dissolve in water?",
+     "o": [
+      "Sand",
+      "Salt",
+      "Sugar",
+      "Instant coffee powder"
+     ],
+     "a": 0,
+     "w": "Sand is insoluble: it sinks to the bottom.",
+     "t": "Insoluble",
+     "l": 1
+    },
+    {
+     "id": "s7-3",
+     "q": "Which makes sugar dissolve faster?",
+     "o": [
+      "Using hot water and stirring",
+      "Using ice-cold water",
+      "Not stirring",
+      "Using bigger sugar lumps"
+     ],
+     "a": 0,
+     "w": "Heat and stirring help the sugar break up and spread faster.",
+     "t": "Faster dissolving",
+     "l": 2
+    },
+    {
+     "id": "s7-4",
+     "q": "How do we know sugar is still in the water after it dissolves?",
+     "o": [
+      "The water tastes sweet",
+      "The water turns black",
+      "The cup gets heavier... and smells",
+      "We can see the grains"
+     ],
+     "a": 0,
+     "w": "The sweetness proves the sugar is still there.",
+     "t": "Still there!",
+     "l": 2
+    },
+    {
+     "id": "s7-5",
+     "type": "tf",
+     "q": "Melting and dissolving are the same thing.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Melting needs heat (ice → water). Dissolving is a solid spreading into a liquid.",
+     "t": "Dissolving",
+     "l": 1
+    },
+    {
+     "id": "s7-6",
+     "q": "Salt water is an example of a…",
+     "o": [
+      "Solution",
+      "Gas",
+      "Solid",
+      "Magnet"
+     ],
+     "a": 0,
+     "w": "Salt dissolved in water makes a solution.",
+     "t": "Solution",
+     "l": 2
+    },
+    {
+     "id": "s7-7",
+     "q": "Which will dissolve fastest in warm water?",
+     "o": [
+      "Fine sugar powder",
+      "A large sugar cube",
+      "A rock candy lump",
+      "They all take the same time"
+     ],
+     "a": 0,
+     "w": "Smaller pieces have more surface touching the water, so they dissolve faster.",
+     "t": "Faster dissolving",
+     "l": 3
+    },
+    {
+     "id": "s7-8",
+     "q": "Chalk powder in water makes the water cloudy and settles at the bottom. Chalk is…",
+     "o": [
+      "Insoluble",
+      "Soluble",
+      "A gas",
+      "A liquid"
+     ],
+     "a": 0,
+     "w": "Chalk does not dissolve, so it stays as tiny bits you can see.",
+     "t": "Insoluble",
+     "l": 2
+    },
+    {
+     "id": "s7-9",
+     "q": "Ravi tests if stirring speeds up dissolving. What should he keep the same?",
+     "o": [
+      "Amount of water, temperature and amount of sugar",
+      "Whether he stirs",
+      "Nothing at all",
+      "The time he waits only"
+     ],
+     "a": 0,
+     "w": "Only stirring changes. Everything else stays the same.",
+     "t": "Fair test",
+     "l": 3
+    },
+    {
+     "id": "s7-10",
+     "q": "Making Milo with hot water dissolves the powder…",
+     "o": [
+      "Faster than with cold water",
+      "Slower than with cold water",
+      "Not at all",
+      "Only if you add ice"
+     ],
+     "a": 0,
+     "w": "Hot water dissolves powders more quickly.",
+     "t": "Dissolving",
+     "l": 2
+    },
+    {
+     "id": "s7-11",
+     "q": "A solution of sugar and water is…",
+     "o": [
+      "Clear (see-through)",
+      "Full of floating lumps",
+      "Solid",
+      "Magnetic"
+     ],
+     "a": 0,
+     "w": "When something fully dissolves, the solution is see-through.",
+     "t": "Solution",
+     "l": 1
+    },
+    {
+     "id": "s7-12",
+     "type": "num",
+     "q": "100 g of water + 10 g of salt fully dissolved. What is the mass of the salt water?",
+     "a": "110",
+     "w": "Nothing disappears: 100 g + 10 g = 110 g.",
+     "t": "Dissolving",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "n": 8,
+   "unit": "su2",
+   "title": "Filtering",
+   "emoji": "☕",
+   "mission": "Use filters to clean muddy water and catch sand.",
+   "cards": [
+    {
+     "e": "☕",
+     "t": "What is filtering?",
+     "d": "Filtering separates an insoluble solid from a liquid. The liquid passes through tiny holes in filter paper; the solid gets stuck."
+    },
+    {
+     "e": "🧻",
+     "t": "Filter paper",
+     "d": "Filter paper has holes too small to see. Sand and mud are caught, but water goes through."
+    },
+    {
+     "e": "🫖",
+     "t": "Everyday filters",
+     "d": "A tea strainer, a coffee filter and a water filter jug all use filtering."
+    },
+    {
+     "e": "⚠️",
+     "t": "Can't filter salt",
+     "d": "Salt dissolved in water passes straight through filter paper, because its bits are far too tiny."
+    },
+    {
+     "e": "☀️",
+     "t": "Evaporation",
+     "d": "To get the salt back, leave salty water in a warm place. The water evaporates and salt crystals are left."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s8-1",
+     "q": "Filtering is used to separate…",
+     "o": [
+      "Sand from water",
+      "Salt from water",
+      "Sugar from water",
+      "Two liquids"
+     ],
+     "a": 0,
+     "w": "Sand is insoluble, so filter paper catches it.",
+     "t": "What is filtering?",
+     "l": 1
+    },
+    {
+     "id": "s8-2",
+     "q": "Which is an everyday filter?",
+     "o": [
+      "A tea strainer",
+      "A spoon",
+      "A ruler",
+      "A magnet"
+     ],
+     "a": 0,
+     "w": "A tea strainer catches tea leaves and lets the tea through.",
+     "t": "Everyday filters",
+     "l": 1
+    },
+    {
+     "id": "s8-3",
+     "q": "Why can't salt be separated from salty water by filtering?",
+     "o": [
+      "Dissolved salt pieces are tiny and pass through the paper",
+      "Salt is too heavy",
+      "Salt is magnetic",
+      "Filter paper melts"
+     ],
+     "a": 0,
+     "w": "Dissolved salt passes straight through with the water.",
+     "t": "Can't filter salt",
+     "l": 2
+    },
+    {
+     "id": "s8-4",
+     "q": "How can you get salt back from salt water?",
+     "o": [
+      "Leave it to evaporate in a warm place",
+      "Use a magnet",
+      "Use a sieve",
+      "Freeze it"
+     ],
+     "a": 0,
+     "w": "The water evaporates into the air and salt crystals remain.",
+     "t": "Evaporation",
+     "l": 2
+    },
+    {
+     "id": "s8-5",
+     "q": "After filtering muddy water, what is left on the filter paper?",
+     "o": [
+      "Mud",
+      "Clean water",
+      "Salt",
+      "Nothing"
+     ],
+     "a": 0,
+     "w": "The solid mud is caught; cleaner water drips through.",
+     "t": "Filter paper",
+     "l": 2
+    },
+    {
+     "id": "s8-6",
+     "type": "tf",
+     "q": "Filtering can make muddy water look clearer.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "It removes bits of soil and sand.",
+     "t": "What is filtering?",
+     "l": 1
+    },
+    {
+     "id": "s8-7",
+     "type": "order",
+     "q": "Put the steps in order to get clean salt from a mix of sand and salt.",
+     "o": [
+      "Add water and stir to dissolve the salt",
+      "Filter to catch the sand",
+      "Leave the salty water to evaporate",
+      "Collect the salt crystals"
+     ],
+     "w": "Dissolve, filter, evaporate. A classic science method!",
+     "t": "Evaporation",
+     "l": 3
+    },
+    {
+     "id": "s8-8",
+     "q": "Filtered pond water looks clear. Is it safe to drink?",
+     "o": [
+      "No, it may still have germs too small to see",
+      "Yes, always",
+      "Yes, if it is cold",
+      "Only on hot days"
+     ],
+     "a": 0,
+     "w": "Filtering removes bits you can see, not all germs. Drinking water must be treated.",
+     "t": "Safety",
+     "l": 3
+    },
+    {
+     "id": "s8-9",
+     "q": "Singapore cleans used water into NEWater using…",
+     "o": [
+      "Very fine filters and treatment",
+      "Magnets",
+      "A kitchen sieve",
+      "Sunlight only"
+     ],
+     "a": 0,
+     "w": "NEWater uses advanced filters (membranes) and UV light to make water ultra-clean.",
+     "t": "Everyday filters",
+     "l": 2
+    },
+    {
+     "id": "s8-10",
+     "q": "Best way to separate rice grains from water after washing rice?",
+     "o": [
+      "A sieve or colander",
+      "Filter paper and evaporation",
+      "A magnet",
+      "Freezing"
+     ],
+     "a": 0,
+     "w": "Rice grains are big, so a sieve or colander is enough.",
+     "t": "Choose the method",
+     "l": 2
+    },
+    {
+     "id": "s8-11",
+     "q": "Filter paper has holes that are…",
+     "o": [
+      "Very tiny",
+      "As big as coins",
+      "Square and huge",
+      "Not there"
+     ],
+     "a": 0,
+     "w": "The holes are too small for us to see.",
+     "t": "Filter paper",
+     "l": 1
+    },
+    {
+     "id": "s8-12",
+     "q": "Chalk + water mixture: filter or evaporate to get the chalk back quickly?",
+     "o": [
+      "Filter",
+      "Evaporate only",
+      "Use a magnet",
+      "Sieve with big holes"
+     ],
+     "a": 0,
+     "w": "Chalk is insoluble, so filtering catches it straight away.",
+     "t": "Choose the method",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "n": 9,
+   "unit": "su2",
+   "title": "Separating materials from rocks",
+   "emoji": "⛏️",
+   "mission": "See how useful materials like salt and metals are taken out of rocks.",
+   "cards": [
+    {
+     "e": "🪨",
+     "t": "Rocks are mixtures",
+     "d": "Many rocks are mixtures of different materials. Rock salt is salt mixed with sand and bits of rock."
+    },
+    {
+     "e": "🧂",
+     "t": "Getting salt from rock salt",
+     "d": "Crush the rock salt, add water to dissolve the salt, filter out the sand, then evaporate the water."
+    },
+    {
+     "e": "⛏️",
+     "t": "Metals from rocks",
+     "d": "Iron, copper and gold come from rocks called ores. People separate the metal from the rest of the rock."
+    },
+    {
+     "e": "🌊",
+     "t": "Salt from the sea",
+     "d": "In hot countries, sea water is left in shallow pans. The sun evaporates the water, leaving sea salt."
+    },
+    {
+     "e": "🥇",
+     "t": "Panning for gold",
+     "d": "Gold is heavy. Miners swirl gravel and water in a pan so light bits wash away and gold stays at the bottom."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s9-1",
+     "q": "Rock salt is a mixture of…",
+     "o": [
+      "Salt, sand and bits of rock",
+      "Sugar and water",
+      "Gold and silver",
+      "Iron and air"
+     ],
+     "a": 0,
+     "w": "Rock salt is dug from the ground and is mixed with other material.",
+     "t": "Rocks are mixtures",
+     "l": 1
+    },
+    {
+     "id": "s9-2",
+     "q": "First step to get pure salt from rock salt?",
+     "o": [
+      "Crush it and dissolve it in water",
+      "Freeze it",
+      "Use a magnet",
+      "Burn it"
+     ],
+     "a": 0,
+     "w": "Dissolving the salt lets you separate it from the insoluble sand.",
+     "t": "Getting salt from rock salt",
+     "l": 2
+    },
+    {
+     "id": "s9-3",
+     "q": "How do people get salt from sea water in salt pans?",
+     "o": [
+      "The sun evaporates the water",
+      "They use magnets",
+      "They sieve the sea",
+      "They freeze the sea"
+     ],
+     "a": 0,
+     "w": "The water evaporates and salt is left.",
+     "t": "Salt from the sea",
+     "l": 2
+    },
+    {
+     "id": "s9-4",
+     "q": "A rock that metal is taken out of is called an…",
+     "o": [
+      "Ore",
+      "Egg",
+      "Island",
+      "Orbit"
+     ],
+     "a": 0,
+     "w": "Ores are rocks containing useful metals.",
+     "t": "Metals from rocks",
+     "l": 2
+    },
+    {
+     "id": "s9-5",
+     "q": "Why does gold stay in the pan while sand washes away?",
+     "o": [
+      "Gold is much heavier",
+      "Gold is magnetic",
+      "Gold floats",
+      "Gold dissolves"
+     ],
+     "a": 0,
+     "w": "Heavy gold sinks; lighter sand is washed out by the water.",
+     "t": "Panning for gold",
+     "l": 3
+    },
+    {
+     "id": "s9-6",
+     "type": "order",
+     "q": "Put the steps in order to get clean salt from rock salt.",
+     "o": [
+      "Crush the rock salt",
+      "Stir it in warm water",
+      "Filter out sand and grit",
+      "Evaporate the water",
+      "Collect salt crystals"
+     ],
+     "w": "Crush → dissolve → filter → evaporate → collect.",
+     "t": "Getting salt from rock salt",
+     "l": 3
+    },
+    {
+     "id": "s9-7",
+     "type": "tf",
+     "q": "Some rocks contain metals like iron and copper.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "These rocks are called ores.",
+     "t": "Rocks are mixtures",
+     "l": 1
+    },
+    {
+     "id": "s9-8",
+     "q": "Iron ore crushed into powder could have the iron bits pulled out using…",
+     "o": [
+      "A magnet",
+      "A tea strainer",
+      "Filter paper",
+      "A thermometer"
+     ],
+     "a": 0,
+     "w": "Iron is magnetic, so magnets help separate it.",
+     "t": "Choose the method",
+     "l": 2
+    },
+    {
+     "id": "s9-9",
+     "q": "Salt pans work best in places that are…",
+     "o": [
+      "Hot and sunny",
+      "Snowy",
+      "Always dark",
+      "Underwater"
+     ],
+     "a": 0,
+     "w": "Heat speeds up evaporation.",
+     "t": "Salt from the sea",
+     "l": 2
+    },
+    {
+     "id": "s9-10",
+     "q": "Which job uses science to find useful materials in rocks?",
+     "o": [
+      "Geologist",
+      "Baker",
+      "Pilot",
+      "Florist"
+     ],
+     "a": 0,
+     "w": "Geologists study rocks and find where useful materials are.",
+     "t": "Scientists",
+     "l": 3
+    },
+    {
+     "id": "s9-11",
+     "q": "When water evaporates, it turns into…",
+     "o": [
+      "Water vapour (a gas)",
+      "Ice",
+      "Sand",
+      "Salt"
+     ],
+     "a": 0,
+     "w": "Evaporation changes liquid water into a gas.",
+     "t": "Evaporation",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "unit": "su3",
+   "title": "Shadows",
+   "emoji": "👤",
+   "mission": "Find out how shadows are made.",
+   "cards": [
+    {
+     "e": "🔦",
+     "t": "Light travels straight",
+     "d": "Light comes from a light source, like the Sun or a torch, and travels in straight lines."
+    },
+    {
+     "e": "👤",
+     "t": "Making a shadow",
+     "d": "When an object blocks light, a dark area forms behind it. That dark area is a shadow."
+    },
+    {
+     "e": "🧱",
+     "t": "Opaque objects",
+     "d": "Objects that light cannot pass through are opaque, like wood, metal and your body. They make dark shadows."
+    },
+    {
+     "e": "🌞",
+     "t": "Light sources",
+     "d": "Light sources make their own light: the Sun, a lamp, a candle. The Moon is NOT a light source: it reflects sunlight."
+    },
+    {
+     "e": "🖐️",
+     "t": "Shadow shapes",
+     "d": "A shadow has the outline shape of the object, but no colours or details."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s10-1",
+     "q": "A shadow forms when…",
+     "o": [
+      "An object blocks light",
+      "Light passes through glass",
+      "It is completely dark",
+      "We close our eyes"
+     ],
+     "a": 0,
+     "w": "Blocked light leaves a dark shape behind the object.",
+     "t": "Making a shadow",
+     "l": 1
+    },
+    {
+     "id": "s10-2",
+     "q": "Which of these is a light source?",
+     "o": [
+      "The Sun",
+      "The Moon",
+      "A mirror",
+      "A book"
+     ],
+     "a": 0,
+     "w": "The Sun makes its own light. The Moon only reflects sunlight.",
+     "t": "Light sources",
+     "l": 1
+    },
+    {
+     "id": "s10-3",
+     "q": "Light travels in…",
+     "o": [
+      "Straight lines",
+      "Circles",
+      "Zig-zags",
+      "Spirals"
+     ],
+     "a": 0,
+     "w": "Because light goes straight, it can't bend around objects, which is why shadows form.",
+     "t": "Light travels straight",
+     "l": 2
+    },
+    {
+     "id": "s10-4",
+     "q": "A wooden door is opaque. This means…",
+     "o": [
+      "Light cannot pass through it",
+      "It lets all light through",
+      "It glows",
+      "It is see-through"
+     ],
+     "a": 0,
+     "w": "Opaque materials block light completely.",
+     "t": "Opaque objects",
+     "l": 2
+    },
+    {
+     "id": "s10-5",
+     "q": "Your shadow shows…",
+     "o": [
+      "Your outline shape only",
+      "The colour of your clothes",
+      "Your face details",
+      "What you are thinking"
+     ],
+     "a": 0,
+     "w": "A shadow is just a dark outline.",
+     "t": "Shadow shapes",
+     "l": 2
+    },
+    {
+     "id": "s10-6",
+     "type": "tf",
+     "q": "The Moon makes its own light.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "The Moon reflects light from the Sun.",
+     "t": "Light sources",
+     "l": 1
+    },
+    {
+     "id": "s10-7",
+     "q": "To make a shadow you need…",
+     "o": [
+      "A light source, an opaque object and a surface",
+      "Only a wall",
+      "Only darkness",
+      "Water and a mirror"
+     ],
+     "a": 0,
+     "w": "Light shines, the object blocks it, and the shadow falls on a surface.",
+     "t": "Making a shadow",
+     "l": 3
+    },
+    {
+     "id": "s10-8",
+     "q": "Which is NOT a light source?",
+     "o": [
+      "A shiny spoon",
+      "A candle flame",
+      "A torch",
+      "A lamp"
+     ],
+     "a": 0,
+     "w": "A spoon only reflects light; it doesn't make light.",
+     "t": "Light sources",
+     "l": 2
+    },
+    {
+     "id": "s10-9",
+     "q": "Why can't you see around a corner?",
+     "o": [
+      "Light travels in straight lines",
+      "Corners are dark",
+      "Walls are transparent",
+      "Eyes are round"
+     ],
+     "a": 0,
+     "w": "Light from behind the corner can't bend to reach your eyes.",
+     "t": "Light travels straight",
+     "l": 3
+    },
+    {
+     "id": "s10-10",
+     "q": "In a shadow-puppet show, the puppets are placed…",
+     "o": [
+      "Between the light and the screen",
+      "Behind the screen, away from light",
+      "Inside the lamp",
+      "Far from the light and screen"
+     ],
+     "a": 0,
+     "w": "The puppet must block the light for its shadow to fall on the screen.",
+     "t": "Shadow puppets",
+     "l": 2
+    },
+    {
+     "id": "s10-11",
+     "type": "tf",
+     "q": "You should never look straight at the Sun.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "The Sun's light is so strong it can damage your eyes.",
+     "t": "Safety",
+     "l": 1
+    },
+    {
+     "id": "s10-12",
+     "q": "Which would make the darkest shadow?",
+     "o": [
+      "A metal tray",
+      "A clear plastic bottle",
+      "A glass of water",
+      "A thin tissue"
+     ],
+     "a": 0,
+     "w": "Metal is opaque and blocks all the light.",
+     "t": "Opaque objects",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "unit": "su3",
+   "title": "Changing shadows",
+   "emoji": "🌅",
+   "mission": "Make shadows grow, shrink and move around the clock.",
+   "cards": [
+    {
+     "e": "🔦",
+     "t": "Closer = bigger",
+     "d": "Move an object closer to the torch and its shadow gets bigger. Move it away from the torch and the shadow gets smaller."
+    },
+    {
+     "e": "🌅",
+     "t": "Sun shadows change",
+     "d": "In the morning and evening the Sun is low, so shadows are long. At midday the Sun is high, so shadows are short."
+    },
+    {
+     "e": "🧭",
+     "t": "Shadows move",
+     "d": "As the Sun seems to move across the sky from east to west, shadows move too, pointing the opposite way from the Sun."
+    },
+    {
+     "e": "⏰",
+     "t": "Sundials",
+     "d": "Long ago people used sundials: the shadow of a stick shows the time of day."
+    },
+    {
+     "e": "📏",
+     "t": "Measuring shadows",
+     "d": "Measure a shadow at different times and record it in a table to find a pattern."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s11-1",
+     "q": "You move your hand closer to a torch. The shadow becomes…",
+     "o": [
+      "Bigger",
+      "Smaller",
+      "Coloured",
+      "It disappears"
+     ],
+     "a": 0,
+     "w": "Closer to the light blocks more light, so the shadow is bigger.",
+     "t": "Closer = bigger",
+     "l": 1
+    },
+    {
+     "id": "s11-2",
+     "q": "When is your shadow the shortest?",
+     "o": [
+      "Around midday",
+      "Early morning",
+      "Evening",
+      "At sunset"
+     ],
+     "a": 0,
+     "w": "At midday the Sun is high in the sky, so shadows are short.",
+     "t": "Sun shadows change",
+     "l": 2
+    },
+    {
+     "id": "s11-3",
+     "q": "Why are shadows long in the evening?",
+     "o": [
+      "The Sun is low in the sky",
+      "The Sun is very hot",
+      "There are more clouds",
+      "The ground is wet"
+     ],
+     "a": 0,
+     "w": "Low Sun means light hits objects at a slant, making long shadows.",
+     "t": "Sun shadows change",
+     "l": 2
+    },
+    {
+     "id": "s11-4",
+     "q": "The Sun is in the east in the morning. Your shadow points to the…",
+     "o": [
+      "West",
+      "East",
+      "Sky",
+      "Ground under you only"
+     ],
+     "a": 0,
+     "w": "Shadows point away from the light source.",
+     "t": "Shadows move",
+     "l": 2
+    },
+    {
+     "id": "s11-5",
+     "q": "A sundial uses a shadow to tell the…",
+     "o": [
+      "Time",
+      "Temperature",
+      "Weather",
+      "Date of birth"
+     ],
+     "a": 0,
+     "w": "The shadow moves around the dial as the day goes on.",
+     "t": "Sundials",
+     "l": 1
+    },
+    {
+     "id": "s11-6",
+     "q": "A puppet is 10 cm from the torch, then moved to 40 cm from the torch. The shadow…",
+     "o": [
+      "Gets smaller",
+      "Gets bigger",
+      "Stays the same",
+      "Turns upside down"
+     ],
+     "a": 0,
+     "w": "Further from the light, the shadow shrinks.",
+     "t": "Closer = bigger",
+     "l": 3
+    },
+    {
+     "id": "s11-7",
+     "type": "tf",
+     "q": "Shadows stay in exactly the same place all day.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "They move and change length as the Sun seems to move across the sky.",
+     "t": "Shadows move",
+     "l": 1
+    },
+    {
+     "id": "s11-8",
+     "q": "Shadow of a pole: 9am = 150 cm, 12pm = 20 cm, 3pm = 140 cm. What's the pattern?",
+     "o": [
+      "Long, then short at midday, then long again",
+      "It keeps getting longer",
+      "It keeps getting shorter",
+      "No pattern"
+     ],
+     "a": 0,
+     "w": "Shadows shrink towards midday and grow again in the afternoon.",
+     "t": "Measuring shadows",
+     "l": 3
+    },
+    {
+     "id": "s11-9",
+     "q": "Does the Sun really move across the sky?",
+     "o": [
+      "No, the Earth spins, so the Sun only seems to move",
+      "Yes, it walks",
+      "Yes, the wind blows it",
+      "Only on Mondays"
+     ],
+     "a": 0,
+     "w": "The Earth turns, making the Sun appear to rise and set.",
+     "t": "Sun shadows change",
+     "l": 2
+    },
+    {
+     "id": "s11-10",
+     "q": "Which tool would you use to measure a shadow on the playground?",
+     "o": [
+      "Measuring tape",
+      "Thermometer",
+      "Stopwatch only",
+      "Balance"
+     ],
+     "a": 0,
+     "w": "A tape measure measures length.",
+     "t": "Measuring shadows",
+     "l": 2
+    },
+    {
+     "id": "s11-11",
+     "type": "order",
+     "q": "Put these shadow lengths in order through a sunny day.",
+     "o": [
+      "Long shadow in the morning",
+      "Shorter shadow mid-morning",
+      "Shortest shadow at midday",
+      "Longer shadow in the afternoon",
+      "Long shadow in the evening"
+     ],
+     "w": "Long → short → shortest → longer → long.",
+     "t": "Shadows move",
+     "l": 3
+    },
+    {
+     "id": "s11-12",
+     "q": "Moving a toy away from the torch makes its shadow…",
+     "o": [
+      "Smaller",
+      "Bigger",
+      "Brighter",
+      "Rainbow-coloured"
+     ],
+     "a": 0,
+     "w": "Less light is blocked, so the shadow is smaller.",
+     "t": "Closer = bigger",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "unit": "su3",
+   "title": "Transparent materials",
+   "emoji": "🪟",
+   "mission": "Test which materials let light shine through.",
+   "cards": [
+    {
+     "e": "🪟",
+     "t": "Transparent",
+     "d": "Transparent materials let almost all light through, so you can see clearly through them, like clear glass and clean water."
+    },
+    {
+     "e": "🧱",
+     "t": "Opaque",
+     "d": "Opaque materials let no light through, like wood, card and metal."
+    },
+    {
+     "e": "🌫️",
+     "t": "Translucent (sneak peek)",
+     "d": "Some materials let a little light through but you can't see clearly: they are translucent, like frosted glass."
+    },
+    {
+     "e": "🥽",
+     "t": "Choosing materials",
+     "d": "We use transparent materials where we need to see through: windows, spectacles, aquarium tanks, car windscreens."
+    },
+    {
+     "e": "🔦",
+     "t": "Testing with a torch",
+     "d": "Shine a torch through each material onto a screen. Bright spot = transparent; no light = opaque."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s12-1",
+     "q": "Which material is transparent?",
+     "o": [
+      "Clear glass",
+      "Wood",
+      "Cardboard",
+      "Brick"
+     ],
+     "a": 0,
+     "w": "You can see clearly through clear glass.",
+     "t": "Transparent",
+     "l": 1
+    },
+    {
+     "id": "s12-2",
+     "q": "A material that lets NO light through is…",
+     "o": [
+      "Opaque",
+      "Transparent",
+      "Shiny",
+      "Wet"
+     ],
+     "a": 0,
+     "w": "Opaque materials block all light.",
+     "t": "Opaque",
+     "l": 1
+    },
+    {
+     "id": "s12-3",
+     "q": "Why are windows made of transparent glass?",
+     "o": [
+      "So light comes in and we can see out",
+      "So the room is dark",
+      "Because glass is cheap",
+      "To keep out sound only"
+     ],
+     "a": 0,
+     "w": "Transparent glass lets in daylight and lets us see outside.",
+     "t": "Choosing materials",
+     "l": 2
+    },
+    {
+     "id": "s12-4",
+     "q": "A torch is shone through a material and no light reaches the screen. The material is…",
+     "o": [
+      "Opaque",
+      "Transparent",
+      "Translucent",
+      "Liquid"
+     ],
+     "a": 0,
+     "w": "No light got through, so it is opaque.",
+     "t": "Testing with a torch",
+     "l": 2
+    },
+    {
+     "id": "s12-5",
+     "q": "A transparent object makes…",
+     "o": [
+      "Only a very faint shadow, or none",
+      "A very dark shadow",
+      "A coloured light source",
+      "Loud sound"
+     ],
+     "a": 0,
+     "w": "Most light passes through, so the shadow is very faint.",
+     "t": "Transparent",
+     "l": 2
+    },
+    {
+     "id": "s12-6",
+     "type": "tf",
+     "q": "An aquarium needs to be transparent.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "So we can see the fish inside.",
+     "t": "Choosing materials",
+     "l": 1
+    },
+    {
+     "id": "s12-7",
+     "q": "Which object would be USELESS if it were opaque?",
+     "o": [
+      "Spectacles (glasses)",
+      "A curtain for sleeping",
+      "A lunchbox",
+      "A door"
+     ],
+     "a": 0,
+     "w": "Glasses must be transparent so we can see through them.",
+     "t": "Choosing materials",
+     "l": 3
+    },
+    {
+     "id": "s12-8",
+     "q": "Which list is all transparent?",
+     "o": [
+      "Clear glass, clean water, cling film",
+      "Foil, wood, paper",
+      "Steel, stone, rubber",
+      "Card, cloth, clay"
+     ],
+     "a": 0,
+     "w": "All three let light pass straight through.",
+     "t": "Sorting",
+     "l": 2
+    },
+    {
+     "id": "s12-9",
+     "q": "Bedroom curtains for a good night's sleep should be…",
+     "o": [
+      "Opaque",
+      "Transparent",
+      "Mirrors",
+      "Made of glass"
+     ],
+     "a": 0,
+     "w": "Opaque curtains block streetlight and early sunlight.",
+     "t": "Choosing materials",
+     "l": 3
+    },
+    {
+     "id": "s12-10",
+     "q": "In a fair test of materials with a torch, what must stay the same?",
+     "o": [
+      "The torch and its distance from the material",
+      "The material",
+      "Nothing",
+      "The colour of the screen changes each time"
+     ],
+     "a": 0,
+     "w": "Only the material should change.",
+     "t": "Testing with a torch",
+     "l": 2
+    },
+    {
+     "id": "s12-11",
+     "q": "Which of these is opaque?",
+     "o": [
+      "Aluminium foil",
+      "Clear plastic bottle",
+      "Glass",
+      "Clean water"
+     ],
+     "a": 0,
+     "w": "Foil blocks light completely.",
+     "t": "Opaque",
+     "l": 1
+    },
+    {
+     "id": "s12-12",
+     "q": "Why do car windscreens have to be transparent but car doors don't?",
+     "o": [
+      "The driver must see the road ahead",
+      "Doors are too heavy for glass",
+      "Windscreens keep the engine cool",
+      "Doors face the sky"
+     ],
+     "a": 0,
+     "w": "Safety: the driver needs a clear view.",
+     "t": "Transparent",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "unit": "su3",
+   "title": "Translucent materials",
+   "emoji": "🌫️",
+   "mission": "Discover the materials in between see-through and blocking.",
+   "cards": [
+    {
+     "e": "🌫️",
+     "t": "Translucent",
+     "d": "Translucent materials let SOME light through, but things look blurry. Examples: tissue paper, frosted glass, greaseproof paper."
+    },
+    {
+     "e": "🚿",
+     "t": "Why use them?",
+     "d": "Bathroom windows use frosted glass: light comes in, but people can't see in clearly. That gives privacy."
+    },
+    {
+     "e": "🏮",
+     "t": "Lanterns",
+     "d": "Paper lanterns at Mid-Autumn Festival glow because the paper is translucent."
+    },
+    {
+     "e": "👤",
+     "t": "Shadows compared",
+     "d": "Opaque = dark shadow. Translucent = pale, fuzzy shadow. Transparent = very faint or no shadow."
+    },
+    {
+     "e": "🧪",
+     "t": "Light meter",
+     "d": "A light meter (or a phone app) measures how much light gets through a material. Higher number = more light."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s13-1",
+     "q": "Which material is translucent?",
+     "o": [
+      "Tissue paper",
+      "Clear glass",
+      "Wood",
+      "Steel"
+     ],
+     "a": 0,
+     "w": "Tissue paper lets some light through but you can't see clearly through it.",
+     "t": "Translucent",
+     "l": 1
+    },
+    {
+     "id": "s13-2",
+     "q": "Why do bathrooms often have frosted glass?",
+     "o": [
+      "To let light in but keep privacy",
+      "To keep the room dark",
+      "Because it's magnetic",
+      "To make sound louder"
+     ],
+     "a": 0,
+     "w": "Light comes in, but nobody can see clearly inside.",
+     "t": "Why use them?",
+     "l": 2
+    },
+    {
+     "id": "s13-3",
+     "q": "A translucent object makes a shadow that is…",
+     "o": [
+      "Pale and fuzzy",
+      "Very dark",
+      "Bright and coloured",
+      "Bigger than the object"
+     ],
+     "a": 0,
+     "w": "Some light gets through, so the shadow is lighter.",
+     "t": "Shadows compared",
+     "l": 2
+    },
+    {
+     "id": "s13-4",
+     "q": "A Mid-Autumn paper lantern glows because its paper is…",
+     "o": [
+      "Translucent",
+      "Opaque",
+      "Magnetic",
+      "A light source"
+     ],
+     "a": 0,
+     "w": "Light from inside shines through the thin paper.",
+     "t": "Lanterns",
+     "l": 2
+    },
+    {
+     "id": "s13-5",
+     "type": "order",
+     "q": "Order these from DARKEST shadow to faintest.",
+     "o": [
+      "Cardboard (opaque)",
+      "Greaseproof paper (translucent)",
+      "Clear plastic (transparent)"
+     ],
+     "w": "Opaque blocks all, translucent blocks some, transparent blocks almost none.",
+     "t": "Shadows compared",
+     "l": 3
+    },
+    {
+     "id": "s13-6",
+     "type": "tf",
+     "q": "You can see clearly through a translucent material.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Only some light gets through, so what you see is blurry.",
+     "t": "Translucent",
+     "l": 1
+    },
+    {
+     "id": "s13-7",
+     "q": "A light meter reads: card 0, tissue 40, clear plastic 95. Which is translucent?",
+     "o": [
+      "Tissue",
+      "Card",
+      "Clear plastic",
+      "None"
+     ],
+     "a": 0,
+     "w": "Some, but not all, light passed through tissue.",
+     "t": "Light meter",
+     "l": 3
+    },
+    {
+     "id": "s13-8",
+     "q": "Best material for a lampshade that gives soft light?",
+     "o": [
+      "Translucent fabric",
+      "Metal sheet",
+      "Clear glass",
+      "Thick wood"
+     ],
+     "a": 0,
+     "w": "Translucent materials spread light softly.",
+     "t": "Choosing materials",
+     "l": 2
+    },
+    {
+     "id": "s13-9",
+     "q": "Frosted glass is…",
+     "o": [
+      "Translucent",
+      "Opaque",
+      "Transparent",
+      "A liquid"
+     ],
+     "a": 0,
+     "w": "It is glass with a rough surface that scatters light.",
+     "t": "Sorting",
+     "l": 2
+    },
+    {
+     "id": "s13-10",
+     "q": "Which lets SOME light through?",
+     "o": [
+      "Greaseproof paper",
+      "Wooden block",
+      "Book",
+      "Brick"
+     ],
+     "a": 0,
+     "w": "Greaseproof paper is translucent.",
+     "t": "Translucent",
+     "l": 1
+    },
+    {
+     "id": "s13-11",
+     "q": "Why do scientists repeat a light test three times?",
+     "o": [
+      "To check their results are reliable",
+      "Because they forgot",
+      "To use more batteries",
+      "To make it longer"
+     ],
+     "a": 0,
+     "w": "Repeating tests checks the results are similar each time.",
+     "t": "Scientists",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "unit": "su4",
+   "title": "Human organs",
+   "emoji": "🫀",
+   "mission": "Explore the organs inside your body and what they do.",
+   "cards": [
+    {
+     "e": "🧠",
+     "t": "Brain",
+     "d": "Your brain controls your body. It helps you think, remember, feel and move. It's protected by your skull."
+    },
+    {
+     "e": "🫀",
+     "t": "Heart",
+     "d": "Your heart is a muscle that pumps blood all around your body, day and night."
+    },
+    {
+     "e": "🫁",
+     "t": "Lungs",
+     "d": "Your two lungs take in air when you breathe. Oxygen from the air goes into your blood."
+    },
+    {
+     "e": "🍽️",
+     "t": "Stomach and intestines",
+     "d": "Your stomach mashes food with juices. Your intestines take the goodness (nutrients) into your body."
+    },
+    {
+     "e": "🦴",
+     "t": "Skeleton and skin",
+     "d": "Bones support and protect your organs: the ribs protect the heart and lungs. Skin is your biggest organ and protects you from germs."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s14-1",
+     "q": "Which organ pumps blood around the body?",
+     "o": [
+      "Heart",
+      "Brain",
+      "Lungs",
+      "Stomach"
+     ],
+     "a": 0,
+     "w": "The heart is a strong muscle that pumps blood.",
+     "t": "Heart",
+     "l": 1
+    },
+    {
+     "id": "s14-2",
+     "q": "Which organs do we use to breathe?",
+     "o": [
+      "Lungs",
+      "Kidneys",
+      "Stomach",
+      "Heart"
+     ],
+     "a": 0,
+     "w": "Lungs take in air with oxygen.",
+     "t": "Lungs",
+     "l": 1
+    },
+    {
+     "id": "s14-3",
+     "q": "Which organ controls the whole body?",
+     "o": [
+      "Brain",
+      "Stomach",
+      "Skin",
+      "Lungs"
+     ],
+     "a": 0,
+     "w": "The brain sends messages through nerves to control the body.",
+     "t": "Brain",
+     "l": 1
+    },
+    {
+     "id": "s14-4",
+     "q": "What protects your heart and lungs?",
+     "o": [
+      "The rib cage",
+      "The skull",
+      "The kneecap",
+      "The stomach"
+     ],
+     "a": 0,
+     "w": "Your ribs form a cage around the heart and lungs.",
+     "t": "Skeleton and skin",
+     "l": 2
+    },
+    {
+     "id": "s14-5",
+     "q": "What protects the brain?",
+     "o": [
+      "The skull",
+      "The ribs",
+      "The spine only",
+      "Hair"
+     ],
+     "a": 0,
+     "w": "The hard skull is like a helmet for your brain.",
+     "t": "Brain",
+     "l": 2
+    },
+    {
+     "id": "s14-6",
+     "q": "Where does food go right after you swallow it?",
+     "o": [
+      "Down the food pipe to the stomach",
+      "Into the lungs",
+      "Into the heart",
+      "Into the brain"
+     ],
+     "a": 0,
+     "w": "Food travels down the oesophagus (food pipe) into the stomach.",
+     "t": "Stomach and intestines",
+     "l": 2
+    },
+    {
+     "id": "s14-7",
+     "type": "tf",
+     "q": "Skin is an organ.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Skin is the body's largest organ. It protects us and helps keep our temperature right.",
+     "t": "Skeleton and skin",
+     "l": 1
+    },
+    {
+     "id": "s14-8",
+     "q": "After running, your heart beats faster because…",
+     "o": [
+      "Your muscles need more oxygen from the blood",
+      "Your heart is scared",
+      "You ate too much",
+      "Your bones are growing"
+     ],
+     "a": 0,
+     "w": "Working muscles need more oxygen, so the heart pumps faster.",
+     "t": "Heart",
+     "l": 3
+    },
+    {
+     "id": "s14-9",
+     "q": "Breathing in gives your blood…",
+     "o": [
+      "Oxygen",
+      "Sugar",
+      "Salt",
+      "Water only"
+     ],
+     "a": 0,
+     "w": "Oxygen passes from the lungs into the blood.",
+     "t": "Lungs",
+     "l": 2
+    },
+    {
+     "id": "s14-10",
+     "type": "order",
+     "q": "Put food's journey in order.",
+     "o": [
+      "Mouth",
+      "Food pipe",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+     ],
+     "w": "Mouth → oesophagus → stomach → small intestine → large intestine.",
+     "t": "Stomach and intestines",
+     "l": 3
+    },
+    {
+     "id": "s14-11",
+     "q": "Where can you feel your pulse?",
+     "o": [
+      "On your wrist",
+      "On your hair",
+      "On your fingernail",
+      "On your elbow bone"
+     ],
+     "a": 0,
+     "w": "The pulse is your heart's beat felt in a blood vessel.",
+     "t": "Heart",
+     "l": 2
+    },
+    {
+     "id": "s14-12",
+     "q": "Which helps keep your heart and lungs healthy?",
+     "o": [
+      "Regular exercise",
+      "Smoking",
+      "Sitting all day",
+      "Eating only sweets"
+     ],
+     "a": 0,
+     "w": "Exercise makes the heart and lungs stronger.",
+     "t": "Staying healthy",
+     "l": 3
+    },
+    {
+     "id": "s14-13",
+     "q": "Organs are found…",
+     "o": [
+      "Inside the body, each doing a special job",
+      "Only in plants",
+      "Only in the arms",
+      "Outside the body"
+     ],
+     "a": 0,
+     "w": "Organs are body parts with special jobs.",
+     "t": "Organs",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "unit": "su4",
+   "title": "Animal groups and life cycles",
+   "emoji": "🦋",
+   "mission": "Sort animals into groups and follow their life cycles.",
+   "cards": [
+    {
+     "e": "🐘",
+     "t": "Mammals",
+     "d": "Mammals have hair or fur and feed their babies milk. Most give birth to live young. Humans, cats and whales are mammals."
+    },
+    {
+     "e": "🐦",
+     "t": "Birds",
+     "d": "Birds have feathers, wings and beaks, and lay eggs with hard shells."
+    },
+    {
+     "e": "🐟",
+     "t": "Fish, reptiles, amphibians",
+     "d": "Fish have scales and gills and live in water. Reptiles have dry scaly skin (lizards, snakes). Amphibians like frogs live in water and on land."
+    },
+    {
+     "e": "🦋",
+     "t": "Insects",
+     "d": "Insects have 6 legs and 3 body parts. Many change shape as they grow: egg → caterpillar → pupa → butterfly."
+    },
+    {
+     "e": "🐸",
+     "t": "Life cycles",
+     "d": "Frog: egg (frogspawn) → tadpole → froglet → frog. Every life cycle goes round and round."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s15-1",
+     "q": "Which animal is a mammal?",
+     "o": [
+      "Dog",
+      "Snake",
+      "Eagle",
+      "Goldfish"
+     ],
+     "a": 0,
+     "w": "Dogs have fur and feed their puppies milk.",
+     "t": "Mammals",
+     "l": 1
+    },
+    {
+     "id": "s15-2",
+     "q": "How many legs does an insect have?",
+     "o": [
+      "6",
+      "8",
+      "4",
+      "10"
+     ],
+     "a": 0,
+     "w": "All insects have 6 legs. Spiders have 8, so they are not insects!",
+     "t": "Insects",
+     "l": 1
+    },
+    {
+     "id": "s15-3",
+     "q": "What do ALL birds have?",
+     "o": [
+      "Feathers",
+      "Fur",
+      "Gills",
+      "Six legs"
+     ],
+     "a": 0,
+     "w": "Feathers are special to birds.",
+     "t": "Birds",
+     "l": 2
+    },
+    {
+     "id": "s15-4",
+     "q": "A frog is an…",
+     "o": [
+      "Amphibian",
+      "Insect",
+      "Mammal",
+      "Bird"
+     ],
+     "a": 0,
+     "w": "Amphibians live part of their life in water and part on land.",
+     "t": "Fish, reptiles, amphibians",
+     "l": 2
+    },
+    {
+     "id": "s15-5",
+     "q": "A whale lives in the sea. It is a…",
+     "o": [
+      "Mammal",
+      "Fish",
+      "Reptile",
+      "Amphibian"
+     ],
+     "a": 0,
+     "w": "Whales breathe air and feed their babies milk, so they are mammals.",
+     "t": "Mammals",
+     "l": 2
+    },
+    {
+     "id": "s15-6",
+     "type": "order",
+     "q": "Put the butterfly life cycle in order.",
+     "o": [
+      "Egg",
+      "Caterpillar (larva)",
+      "Pupa (chrysalis)",
+      "Adult butterfly"
+     ],
+     "w": "Egg → caterpillar → pupa → butterfly.",
+     "t": "Life cycles",
+     "l": 3
+    },
+    {
+     "id": "s15-7",
+     "type": "order",
+     "q": "Put the frog life cycle in order.",
+     "o": [
+      "Frogspawn (eggs)",
+      "Tadpole",
+      "Froglet",
+      "Adult frog"
+     ],
+     "w": "Eggs → tadpole → froglet → frog.",
+     "t": "Life cycles",
+     "l": 3
+    },
+    {
+     "id": "s15-8",
+     "type": "tf",
+     "q": "Fish breathe using gills.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Gills take oxygen from the water.",
+     "t": "Fish, reptiles, amphibians",
+     "l": 1
+    },
+    {
+     "id": "s15-9",
+     "q": "A monitor lizard (often seen in Singapore parks) has dry, scaly skin. It is a…",
+     "o": [
+      "Reptile",
+      "Mammal",
+      "Bird",
+      "Amphibian"
+     ],
+     "a": 0,
+     "w": "Reptiles have dry scaly skin and most lay eggs.",
+     "t": "Fish, reptiles, amphibians",
+     "l": 2
+    },
+    {
+     "id": "s15-10",
+     "q": "A spider is NOT an insect because it has…",
+     "o": [
+      "8 legs",
+      "6 legs",
+      "Feathers",
+      "Fur"
+     ],
+     "a": 0,
+     "w": "Spiders have 8 legs and 2 body parts. They are arachnids.",
+     "t": "Insects",
+     "l": 2
+    },
+    {
+     "id": "s15-11",
+     "q": "Which is TRUE of almost all mammals?",
+     "o": [
+      "They give birth to live young and feed them milk",
+      "They all lay eggs",
+      "They all can fly",
+      "They all live in water"
+     ],
+     "a": 0,
+     "w": "Mammal mothers feed their young milk.",
+     "t": "Mammals",
+     "l": 3
+    },
+    {
+     "id": "s15-12",
+     "q": "A tadpole breathes with gills. An adult frog breathes with…",
+     "o": [
+      "Lungs (and skin)",
+      "Gills only",
+      "Feathers",
+      "Leaves"
+     ],
+     "a": 0,
+     "w": "Frogs change a lot: they grow legs and lungs.",
+     "t": "Life cycles",
+     "l": 2
+    },
+    {
+     "id": "s15-13",
+     "q": "A penguin cannot fly. Is it a bird?",
+     "o": [
+      "Yes, it has feathers and lays eggs",
+      "No, it is a fish",
+      "No, it is a mammal",
+      "No, it is an insect"
+     ],
+     "a": 0,
+     "w": "Penguins are birds that swim instead of flying.",
+     "t": "Birds",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "unit": "su4",
+   "title": "Food chains",
+   "emoji": "🔗",
+   "mission": "Follow the energy from the Sun through plants and animals.",
+   "cards": [
+    {
+     "e": "☀️",
+     "t": "It starts with the Sun",
+     "d": "Plants use sunlight to make food. They are called producers."
+    },
+    {
+     "e": "🐛",
+     "t": "Consumers",
+     "d": "Animals cannot make their own food. They eat plants or other animals. They are consumers."
+    },
+    {
+     "e": "🔗",
+     "t": "Food chains",
+     "d": "A food chain shows what eats what. Arrows point from the food to the eater: grass → grasshopper → frog → snake."
+    },
+    {
+     "e": "🦁",
+     "t": "Herbivores, carnivores, omnivores",
+     "d": "Herbivores eat plants (cow). Carnivores eat animals (tiger). Omnivores eat both (human, bear)."
+    },
+    {
+     "e": "🦅",
+     "t": "Predator and prey",
+     "d": "A predator hunts other animals. The animal it hunts is its prey. An eagle is a predator; the mouse is its prey."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s16-1",
+     "q": "Every food chain starts with a…",
+     "o": [
+      "Plant (producer)",
+      "Lion",
+      "Human",
+      "Snake"
+     ],
+     "a": 0,
+     "w": "Plants make food using sunlight, so they come first.",
+     "t": "It starts with the Sun",
+     "l": 1
+    },
+    {
+     "id": "s16-2",
+     "q": "In a food chain, the arrow means…",
+     "o": [
+      "'is eaten by'",
+      "'is bigger than'",
+      "'lives with'",
+      "'is the mother of'"
+     ],
+     "a": 0,
+     "w": "Grass → rabbit means the grass is eaten by the rabbit.",
+     "t": "Food chains",
+     "l": 2
+    },
+    {
+     "id": "s16-3",
+     "q": "An animal that eats only plants is a…",
+     "o": [
+      "Herbivore",
+      "Carnivore",
+      "Predator",
+      "Producer"
+     ],
+     "a": 0,
+     "w": "Herb = plant. Herbivores like cows eat plants.",
+     "t": "Herbivores, carnivores, omnivores",
+     "l": 1
+    },
+    {
+     "id": "s16-4",
+     "q": "Humans eat plants and animals. We are…",
+     "o": [
+      "Omnivores",
+      "Herbivores",
+      "Carnivores",
+      "Producers"
+     ],
+     "a": 0,
+     "w": "Omnivores eat both.",
+     "t": "Herbivores, carnivores, omnivores",
+     "l": 2
+    },
+    {
+     "id": "s16-5",
+     "q": "In 'leaf → caterpillar → bird', which is the predator of the caterpillar?",
+     "o": [
+      "Bird",
+      "Leaf",
+      "Sun",
+      "Caterpillar"
+     ],
+     "a": 0,
+     "w": "The bird hunts and eats the caterpillar.",
+     "t": "Predator and prey",
+     "l": 2
+    },
+    {
+     "id": "s16-6",
+     "type": "order",
+     "q": "Put this food chain in order.",
+     "o": [
+      "Grass",
+      "Grasshopper",
+      "Frog",
+      "Snake"
+     ],
+     "w": "Grass is eaten by the grasshopper, then the frog, then the snake.",
+     "t": "Food chains",
+     "l": 3
+    },
+    {
+     "id": "s16-7",
+     "type": "tf",
+     "q": "Animals can make their own food from sunlight.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Only plants can. Animals must eat (consume) food.",
+     "t": "Consumers",
+     "l": 1
+    },
+    {
+     "id": "s16-8",
+     "q": "In 'algae → small fish → kingfisher', what happens if all the small fish disappear?",
+     "o": [
+      "The kingfishers have less food",
+      "The algae disappear",
+      "Nothing changes",
+      "The Sun stops"
+     ],
+     "a": 0,
+     "w": "Everything in a chain depends on the link before it.",
+     "t": "Food chains",
+     "l": 3
+    },
+    {
+     "id": "s16-9",
+     "q": "A mouse is hunted by an owl. The mouse is the…",
+     "o": [
+      "Prey",
+      "Predator",
+      "Producer",
+      "Plant"
+     ],
+     "a": 0,
+     "w": "Prey are animals hunted for food.",
+     "t": "Predator and prey",
+     "l": 2
+    },
+    {
+     "id": "s16-10",
+     "q": "A tiger is a…",
+     "o": [
+      "Carnivore",
+      "Herbivore",
+      "Producer",
+      "Omnivore that eats grass mainly"
+     ],
+     "a": 0,
+     "w": "Tigers eat meat.",
+     "t": "Herbivores, carnivores, omnivores",
+     "l": 2
+    },
+    {
+     "id": "s16-11",
+     "q": "Where does a lion's energy first come from?",
+     "o": [
+      "The Sun",
+      "The lion's teeth",
+      "Water",
+      "The moon"
+     ],
+     "a": 0,
+     "w": "Sun → grass → zebra → lion. All energy starts with the Sun.",
+     "t": "Consumers",
+     "l": 3
+    },
+    {
+     "id": "s16-12",
+     "q": "Plants are called producers because they…",
+     "o": [
+      "Produce (make) their own food",
+      "Produce noise",
+      "Make animals",
+      "Make rain"
+     ],
+     "a": 0,
+     "w": "They make food from sunlight, air and water.",
+     "t": "It starts with the Sun",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "unit": "su4",
+   "title": "Fossils",
+   "emoji": "🦖",
+   "mission": "Dig into fossils and what they tell us about the past.",
+   "cards": [
+    {
+     "e": "🦴",
+     "t": "What is a fossil?",
+     "d": "A fossil is the remains or trace of a plant or animal that lived a very long time ago, preserved in rock."
+    },
+    {
+     "e": "⏳",
+     "t": "How fossils form",
+     "d": "An animal dies and is buried by mud or sand. Over millions of years the mud becomes rock and the hard parts turn to stone."
+    },
+    {
+     "e": "👣",
+     "t": "Trace fossils",
+     "d": "Footprints, burrows and nests can also become fossils. They show how animals moved and lived."
+    },
+    {
+     "e": "🦕",
+     "t": "Extinct animals",
+     "d": "Dinosaurs are extinct: there are none alive now. We know about them only from fossils."
+    },
+    {
+     "e": "👩‍🔬",
+     "t": "Mary Anning",
+     "d": "Mary Anning (1799–1847) found amazing sea-reptile fossils in England and helped scientists learn about ancient life."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s17-1",
+     "q": "A fossil is…",
+     "o": [
+      "The remains of a living thing from long ago, preserved in rock",
+      "A new type of plant",
+      "A shiny stone from the shop",
+      "A kind of insect"
+     ],
+     "a": 0,
+     "w": "Fossils are clues from the distant past.",
+     "t": "What is a fossil?",
+     "l": 1
+    },
+    {
+     "id": "s17-2",
+     "q": "Which parts of an animal usually become fossils?",
+     "o": [
+      "Hard parts like bones, teeth and shells",
+      "Soft parts like eyes",
+      "Fur and feathers always",
+      "Its colour"
+     ],
+     "a": 0,
+     "w": "Soft parts rot away; hard parts last longer.",
+     "t": "How fossils form",
+     "l": 2
+    },
+    {
+     "id": "s17-3",
+     "type": "order",
+     "q": "Put the steps of fossil formation in order.",
+     "o": [
+      "An animal dies",
+      "It is buried by mud or sand",
+      "Soft parts rot away",
+      "Over millions of years mud becomes rock",
+      "The fossil is found"
+     ],
+     "w": "Die → buried → soft parts rot → rock forms → discovered.",
+     "t": "How fossils form",
+     "l": 3
+    },
+    {
+     "id": "s17-4",
+     "q": "'Extinct' means…",
+     "o": [
+      "There are none of that animal alive anymore",
+      "Very big",
+      "Very fast",
+      "Lives underwater"
+     ],
+     "a": 0,
+     "w": "Dinosaurs are extinct.",
+     "t": "Extinct animals",
+     "l": 2
+    },
+    {
+     "id": "s17-5",
+     "q": "A dinosaur footprint in rock is a…",
+     "o": [
+      "Trace fossil",
+      "Living thing",
+      "Magnet",
+      "Crystal"
+     ],
+     "a": 0,
+     "w": "Trace fossils show activity, like walking.",
+     "t": "Trace fossils",
+     "l": 2
+    },
+    {
+     "id": "s17-6",
+     "type": "tf",
+     "q": "Fossils form in just a few days.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Fossils take thousands to millions of years to form.",
+     "t": "How fossils form",
+     "l": 1
+    },
+    {
+     "id": "s17-7",
+     "q": "Mary Anning was famous for…",
+     "o": [
+      "Finding fossils",
+      "Flying planes",
+      "Inventing the phone",
+      "Writing songs"
+     ],
+     "a": 0,
+     "w": "She found fossils of ancient sea reptiles.",
+     "t": "Mary Anning",
+     "l": 2
+    },
+    {
+     "id": "s17-8",
+     "q": "What can fossils tell scientists?",
+     "o": [
+      "What living things were like long ago and how life has changed",
+      "Tomorrow's weather",
+      "How to make plastic",
+      "The time of day"
+     ],
+     "a": 0,
+     "w": "Fossils show how plants and animals have changed over time.",
+     "t": "Scientists",
+     "l": 3
+    },
+    {
+     "id": "s17-9",
+     "q": "A scientist who studies fossils is a…",
+     "o": [
+      "Palaeontologist",
+      "Dentist",
+      "Astronaut",
+      "Chef"
+     ],
+     "a": 0,
+     "w": "Palaeontologists dig up and study fossils.",
+     "t": "Scientists",
+     "l": 2
+    },
+    {
+     "id": "s17-10",
+     "q": "We know about dinosaurs mostly from…",
+     "o": [
+      "Fossils",
+      "Videos",
+      "Living dinosaurs",
+      "Zoos"
+     ],
+     "a": 0,
+     "w": "No one has seen a living dinosaur; we use fossils.",
+     "t": "Extinct animals",
+     "l": 1
+    },
+    {
+     "id": "s17-11",
+     "q": "Why are fossils usually found in rocks made from layers of mud and sand?",
+     "o": [
+      "Mud and sand bury and protect the remains",
+      "Those rocks are magnetic",
+      "Fossils float to the top",
+      "They are hot"
+     ],
+     "a": 0,
+     "w": "Quick burial protects remains so they can slowly become fossils.",
+     "t": "How fossils form",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "unit": "su5",
+   "title": "Forces and forcemeters",
+   "emoji": "💪",
+   "mission": "Push, pull and measure forces in newtons.",
+   "cards": [
+    {
+     "e": "👐",
+     "t": "Pushes and pulls",
+     "d": "A force is a push or a pull. Forces can make things start moving, stop, speed up, slow down or change direction."
+    },
+    {
+     "e": "🔄",
+     "t": "Changing shape",
+     "d": "Forces can change an object's shape: squeezing dough, stretching a rubber band, squashing a can."
+    },
+    {
+     "e": "⚖️",
+     "t": "Measuring forces",
+     "d": "Forces are measured in newtons (N), named after the scientist Isaac Newton."
+    },
+    {
+     "e": "📏",
+     "t": "Forcemeters",
+     "d": "A forcemeter has a spring and a scale. Pull the hook and read where the pointer stops."
+    },
+    {
+     "e": "➡️",
+     "t": "Arrows",
+     "d": "Scientists draw forces as arrows. The arrow shows the direction; a longer arrow means a bigger force."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s18-1",
+     "q": "A force is a…",
+     "o": [
+      "Push or a pull",
+      "Kind of food",
+      "Colour",
+      "Sound only"
+     ],
+     "a": 0,
+     "w": "Every force is a push or a pull.",
+     "t": "Pushes and pulls",
+     "l": 1
+    },
+    {
+     "id": "s18-2",
+     "q": "Opening a drawer is a…",
+     "o": [
+      "Pull",
+      "Push",
+      "Twist only",
+      "Neither"
+     ],
+     "a": 0,
+     "w": "You pull a drawer towards you.",
+     "t": "Pushes and pulls",
+     "l": 1
+    },
+    {
+     "id": "s18-3",
+     "q": "Forces are measured in…",
+     "o": [
+      "Newtons (N)",
+      "Metres",
+      "Litres",
+      "Grams"
+     ],
+     "a": 0,
+     "w": "The unit of force is the newton, N.",
+     "t": "Measuring forces",
+     "l": 2
+    },
+    {
+     "id": "s18-4",
+     "q": "Which tool measures force?",
+     "o": [
+      "Forcemeter",
+      "Ruler",
+      "Thermometer",
+      "Measuring jug"
+     ],
+     "a": 0,
+     "w": "A forcemeter uses a spring to measure pulls.",
+     "t": "Forcemeters",
+     "l": 2
+    },
+    {
+     "id": "s18-5",
+     "q": "Squeezing play dough shows that forces can…",
+     "o": [
+      "Change an object's shape",
+      "Make light",
+      "Make it magnetic",
+      "Make it colder"
+     ],
+     "a": 0,
+     "w": "The squeeze (push) changes the shape.",
+     "t": "Changing shape",
+     "l": 2
+    },
+    {
+     "id": "s18-6",
+     "type": "tf",
+     "q": "Kicking a football is a push.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Your foot pushes the ball away.",
+     "t": "Pushes and pulls",
+     "l": 1
+    },
+    {
+     "id": "s18-7",
+     "q": "A bag reads 12 N on a forcemeter. A heavier bag would read…",
+     "o": [
+      "More than 12 N",
+      "Less than 12 N",
+      "Exactly 12 N",
+      "0 N"
+     ],
+     "a": 0,
+     "w": "Heavier objects pull down more, so the reading is bigger.",
+     "t": "Forcemeters",
+     "l": 3
+    },
+    {
+     "id": "s18-8",
+     "q": "A longer force arrow means…",
+     "o": [
+      "A bigger force",
+      "A smaller force",
+      "No force",
+      "A faster clock"
+     ],
+     "a": 0,
+     "w": "Arrow length shows how big the force is.",
+     "t": "Arrows",
+     "l": 2
+    },
+    {
+     "id": "s18-9",
+     "q": "Which force makes a moving bicycle slow down when you brake?",
+     "o": [
+      "Friction from the brakes",
+      "Magnetism",
+      "Light",
+      "Sound"
+     ],
+     "a": 0,
+     "w": "Brakes rub on the wheels, creating friction that slows you.",
+     "t": "Pushes and pulls",
+     "l": 3
+    },
+    {
+     "id": "s18-10",
+     "q": "Forces can make a ball change direction, like when you…",
+     "o": [
+      "Hit it with a bat",
+      "Look at it",
+      "Paint it",
+      "Count it"
+     ],
+     "a": 0,
+     "w": "The bat's push changes the ball's direction.",
+     "t": "Pushes and pulls",
+     "l": 2
+    },
+    {
+     "id": "s18-11",
+     "type": "num",
+     "q": "Shoe A needs 4 N to drag, shoe B needs 9 N. How much more force does B need?",
+     "a": "5",
+     "w": "9 − 4 = 5 N.",
+     "t": "Forcemeters",
+     "l": 3
+    },
+    {
+     "id": "s18-12",
+     "q": "The newton is named after…",
+     "o": [
+      "Isaac Newton",
+      "A fruit",
+      "A city",
+      "A planet"
+     ],
+     "a": 0,
+     "w": "Isaac Newton was a famous scientist who studied forces.",
+     "t": "Measuring forces",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "unit": "su5",
+   "title": "Gravity",
+   "emoji": "🍎",
+   "mission": "Discover the invisible force that pulls everything down.",
+   "cards": [
+    {
+     "e": "🍎",
+     "t": "What is gravity?",
+     "d": "Gravity is a pulling force. The Earth's gravity pulls everything towards the centre of the Earth, so things fall down."
+    },
+    {
+     "e": "⚖️",
+     "t": "Weight",
+     "d": "Weight is the force of gravity on an object. It is measured in newtons. Heavier objects have a bigger weight."
+    },
+    {
+     "e": "🌍",
+     "t": "Everywhere on Earth",
+     "d": "People everywhere on Earth are pulled towards its centre, so nobody falls off, even on the other side!"
+    },
+    {
+     "e": "🌙",
+     "t": "Gravity on the Moon",
+     "d": "The Moon's gravity is weaker (about one-sixth). Astronauts there can jump much higher."
+    },
+    {
+     "e": "🍏",
+     "t": "Newton's apple",
+     "d": "The story says Isaac Newton wondered about gravity after seeing an apple fall from a tree."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s19-1",
+     "q": "Gravity pulls things…",
+     "o": [
+      "Towards the centre of the Earth",
+      "Up into the sky",
+      "Sideways",
+      "Nowhere"
+     ],
+     "a": 0,
+     "w": "That's why a dropped ball falls to the ground.",
+     "t": "What is gravity?",
+     "l": 1
+    },
+    {
+     "id": "s19-2",
+     "q": "When you drop a pencil, it falls because of…",
+     "o": [
+      "Gravity",
+      "Friction",
+      "Magnetism",
+      "Light"
+     ],
+     "a": 0,
+     "w": "Gravity pulls it down.",
+     "t": "What is gravity?",
+     "l": 1
+    },
+    {
+     "id": "s19-3",
+     "q": "Weight is measured in…",
+     "o": [
+      "Newtons",
+      "Kilograms only",
+      "Centimetres",
+      "Litres"
+     ],
+     "a": 0,
+     "w": "Weight is a force, so it is measured in newtons.",
+     "t": "Weight",
+     "l": 2
+    },
+    {
+     "id": "s19-4",
+     "q": "On the Moon, an astronaut can jump higher because…",
+     "o": [
+      "The Moon's gravity is weaker",
+      "The Moon is made of cheese",
+      "There is more air",
+      "Astronauts have springs"
+     ],
+     "a": 0,
+     "w": "Weaker gravity pulls less, so jumps go higher.",
+     "t": "Gravity on the Moon",
+     "l": 2
+    },
+    {
+     "id": "s19-5",
+     "q": "Why don't people in Australia fall off the Earth?",
+     "o": [
+      "Gravity pulls everyone towards the Earth's centre",
+      "They hold on to trees",
+      "They wear heavy shoes",
+      "The Earth is flat"
+     ],
+     "a": 0,
+     "w": "'Down' everywhere means towards the Earth's centre.",
+     "t": "Everywhere on Earth",
+     "l": 2
+    },
+    {
+     "id": "s19-6",
+     "type": "tf",
+     "q": "Gravity is a pushing force.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Gravity is a pulling force.",
+     "t": "What is gravity?",
+     "l": 1
+    },
+    {
+     "id": "s19-7",
+     "q": "A bag of rice weighs 50 N on Earth. On the Moon (gravity about one-sixth), it would weigh…",
+     "o": [
+      "Much less",
+      "Much more",
+      "Exactly the same",
+      "Nothing at all"
+     ],
+     "a": 0,
+     "w": "Weaker gravity means less weight. (Its mass, the amount of rice, stays the same.)",
+     "t": "Weight",
+     "l": 3
+    },
+    {
+     "id": "s19-8",
+     "q": "Which scientist is famous for explaining gravity?",
+     "o": [
+      "Isaac Newton",
+      "Mary Anning",
+      "Marie Curie",
+      "Thomas Edison"
+     ],
+     "a": 0,
+     "w": "Newton described how gravity works.",
+     "t": "Newton's apple",
+     "l": 2
+    },
+    {
+     "id": "s19-9",
+     "q": "A ball is thrown up. Which force brings it back down?",
+     "o": [
+      "Gravity",
+      "Air pushing it down only",
+      "Magnetism",
+      "Light"
+     ],
+     "a": 0,
+     "w": "Gravity slows the ball and pulls it back down.",
+     "t": "What is gravity?",
+     "l": 3
+    },
+    {
+     "id": "s19-10",
+     "q": "A forcemeter shows the weight of a bag of apples. The forcemeter is measuring the pull of…",
+     "o": [
+      "Gravity",
+      "Wind",
+      "Friction",
+      "Magnetism"
+     ],
+     "a": 0,
+     "w": "The spring stretches because gravity pulls the apples down.",
+     "t": "Weight",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "unit": "su5",
+   "title": "Friction",
+   "emoji": "🛝",
+   "mission": "Find out why things slow down, and how grip keeps us safe.",
+   "cards": [
+    {
+     "e": "🛝",
+     "t": "What is friction?",
+     "d": "Friction is a force that acts when two surfaces rub. It slows moving things down and pushes against the movement."
+    },
+    {
+     "e": "🧊",
+     "t": "Smooth vs rough",
+     "d": "Smooth surfaces (ice, polished floors) have little friction. Rough surfaces (carpet, sandpaper) have more friction."
+    },
+    {
+     "e": "👟",
+     "t": "Useful friction",
+     "d": "Grip on shoe soles and tyres stops us slipping. Brakes use friction to stop bikes and cars."
+    },
+    {
+     "e": "🛢️",
+     "t": "Reducing friction",
+     "d": "Oil, water and wheels reduce friction. That's why a wet floor is slippery and why oil helps a bicycle chain."
+    },
+    {
+     "e": "🔥",
+     "t": "Friction makes heat",
+     "d": "Rub your hands together quickly and they warm up. Friction turns movement into heat."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s20-1",
+     "q": "Friction is a force that…",
+     "o": [
+      "Slows moving things down",
+      "Makes things glow",
+      "Pulls things to the Moon",
+      "Makes sound only"
+     ],
+     "a": 0,
+     "w": "Friction acts against movement.",
+     "t": "What is friction?",
+     "l": 1
+    },
+    {
+     "id": "s20-2",
+     "q": "Which surface has the MOST friction?",
+     "o": [
+      "Sandpaper",
+      "Ice",
+      "Glass",
+      "Polished tiles"
+     ],
+     "a": 0,
+     "w": "Rough surfaces grip more.",
+     "t": "Smooth vs rough",
+     "l": 1
+    },
+    {
+     "id": "s20-3",
+     "q": "Why do trainers have bumpy soles?",
+     "o": [
+      "To give more grip (friction)",
+      "To look nice only",
+      "To make them heavier",
+      "To make noise"
+     ],
+     "a": 0,
+     "w": "Bumps increase friction so you don't slip.",
+     "t": "Useful friction",
+     "l": 2
+    },
+    {
+     "id": "s20-4",
+     "q": "A wet floor is slippery because water…",
+     "o": [
+      "Reduces friction",
+      "Increases friction",
+      "Is magnetic",
+      "Is a solid"
+     ],
+     "a": 0,
+     "w": "Water makes surfaces smoother so there is less grip.",
+     "t": "Reducing friction",
+     "l": 2
+    },
+    {
+     "id": "s20-5",
+     "q": "Rubbing your hands together makes them warm because of…",
+     "o": [
+      "Friction",
+      "Gravity",
+      "Magnetism",
+      "Light"
+     ],
+     "a": 0,
+     "w": "Friction between your hands produces heat.",
+     "t": "Friction makes heat",
+     "l": 2
+    },
+    {
+     "id": "s20-6",
+     "type": "tf",
+     "q": "Bicycle brakes use friction to stop the bike.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Brake pads rub the wheel and slow it down.",
+     "t": "Useful friction",
+     "l": 1
+    },
+    {
+     "id": "s20-7",
+     "q": "Testing which floor makes a toy car go furthest: what changes?",
+     "o": [
+      "The floor surface",
+      "The car",
+      "The height of the ramp",
+      "The person timing"
+     ],
+     "a": 0,
+     "w": "Change only the surface; keep the car and ramp the same.",
+     "t": "Fair test",
+     "l": 3
+    },
+    {
+     "id": "s20-8",
+     "q": "Toy car distances: carpet 40 cm, wood 120 cm, tiles 150 cm. Which surface had the most friction?",
+     "o": [
+      "Carpet",
+      "Wood",
+      "Tiles",
+      "All the same"
+     ],
+     "a": 0,
+     "w": "Shortest distance = most friction slowing the car.",
+     "t": "Smooth vs rough",
+     "l": 3
+    },
+    {
+     "id": "s20-9",
+     "q": "Why do we put oil on a squeaky bicycle chain?",
+     "o": [
+      "To reduce friction",
+      "To make it sticky",
+      "To change its colour",
+      "To add gravity"
+     ],
+     "a": 0,
+     "w": "Oil lets the parts slide smoothly.",
+     "t": "Reducing friction",
+     "l": 2
+    },
+    {
+     "id": "s20-10",
+     "q": "Why is it dangerous to run on a wet pool deck?",
+     "o": [
+      "Less friction means you can slip",
+      "More friction makes you stop",
+      "Water is magnetic",
+      "Gravity is weaker there"
+     ],
+     "a": 0,
+     "w": "Wet surfaces have little friction.",
+     "t": "Useful friction",
+     "l": 2
+    },
+    {
+     "id": "s20-11",
+     "q": "A parachute slows a falling person because of…",
+     "o": [
+      "Air resistance (a kind of friction)",
+      "Magnetism",
+      "Light",
+      "Extra gravity"
+     ],
+     "a": 0,
+     "w": "Air pushes up against the large parachute.",
+     "t": "Air resistance",
+     "l": 3
+    },
+    {
+     "id": "s20-12",
+     "q": "An ice-skater glides easily because ice is…",
+     "o": [
+      "Smooth and slippery",
+      "Rough",
+      "Sticky",
+      "Magnetic"
+     ],
+     "a": 0,
+     "w": "Ice has very little friction.",
+     "t": "Smooth vs rough",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "unit": "su5",
+   "title": "Amazing magnets",
+   "emoji": "🧲",
+   "mission": "Investigate how magnets attract and repel.",
+   "cards": [
+    {
+     "e": "🧲",
+     "t": "Poles",
+     "d": "Every magnet has a north pole (N) and a south pole (S). The force is strongest at the poles."
+    },
+    {
+     "e": "🤝",
+     "t": "Attract",
+     "d": "Opposite poles attract (pull together): N and S stick."
+    },
+    {
+     "e": "🙅",
+     "t": "Repel",
+     "d": "Like poles repel (push apart): N and N, or S and S, push away from each other."
+    },
+    {
+     "e": "🪄",
+     "t": "Through things",
+     "d": "Magnetic force can work through paper, plastic, water and even your hand, without touching!"
+    },
+    {
+     "e": "🧭",
+     "t": "Compass",
+     "d": "A compass needle is a tiny magnet. It always points north–south, which helps people find their way."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s21-1",
+     "q": "The two ends of a magnet are called…",
+     "o": [
+      "Poles",
+      "Corners",
+      "Edges",
+      "Tips"
+     ],
+     "a": 0,
+     "w": "Every magnet has a north pole and a south pole.",
+     "t": "Poles",
+     "l": 1
+    },
+    {
+     "id": "s21-2",
+     "q": "North pole + south pole will…",
+     "o": [
+      "Attract",
+      "Repel",
+      "Do nothing",
+      "Melt"
+     ],
+     "a": 0,
+     "w": "Opposite poles attract.",
+     "t": "Attract",
+     "l": 2
+    },
+    {
+     "id": "s21-3",
+     "q": "North pole + north pole will…",
+     "o": [
+      "Repel",
+      "Attract",
+      "Stick forever",
+      "Glow"
+     ],
+     "a": 0,
+     "w": "Like poles repel.",
+     "t": "Repel",
+     "l": 2
+    },
+    {
+     "id": "s21-4",
+     "q": "Can a magnet pick up a paper clip through a sheet of paper?",
+     "o": [
+      "Yes, magnetic force passes through paper",
+      "No, never",
+      "Only if wet",
+      "Only at night"
+     ],
+     "a": 0,
+     "w": "Magnetism works through many non-magnetic materials.",
+     "t": "Through things",
+     "l": 2
+    },
+    {
+     "id": "s21-5",
+     "q": "A compass needle points…",
+     "o": [
+      "North–south",
+      "Up to the sky",
+      "To the nearest shop",
+      "In a different direction every time"
+     ],
+     "a": 0,
+     "w": "The needle is a magnet lined up with the Earth's magnetism.",
+     "t": "Compass",
+     "l": 1
+    },
+    {
+     "id": "s21-6",
+     "type": "tf",
+     "q": "The pull of a magnet is strongest at its poles.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Try it: more paper clips hang off the ends than the middle.",
+     "t": "Poles",
+     "l": 1
+    },
+    {
+     "id": "s21-7",
+     "q": "Two ring magnets on a pencil float apart, one above the other. The facing poles must be…",
+     "o": [
+      "The same (like poles)",
+      "Opposite",
+      "Not magnetic",
+      "Touching"
+     ],
+     "a": 0,
+     "w": "Like poles repel, pushing the top magnet up.",
+     "t": "Repel",
+     "l": 3
+    },
+    {
+     "id": "s21-8",
+     "q": "Magnet A holds 12 paper clips in a chain, magnet B holds 5. Which is stronger?",
+     "o": [
+      "Magnet A",
+      "Magnet B",
+      "Both equal",
+      "Can't tell"
+     ],
+     "a": 0,
+     "w": "More clips held means a stronger magnet.",
+     "t": "Testing strength",
+     "l": 3
+    },
+    {
+     "id": "s21-9",
+     "q": "Where are magnets used at home?",
+     "o": [
+      "Fridge door seals and fridge magnets",
+      "Inside a banana",
+      "In wooden chairs",
+      "In glass cups"
+     ],
+     "a": 0,
+     "w": "Fridge doors close tightly using magnetic strips.",
+     "t": "Uses",
+     "l": 2
+    },
+    {
+     "id": "s21-10",
+     "q": "Who uses a compass?",
+     "o": [
+      "Sailors and hikers finding their way",
+      "Bakers",
+      "Hairdressers",
+      "Swimmers to stay dry"
+     ],
+     "a": 0,
+     "w": "A compass shows direction.",
+     "t": "Compass",
+     "l": 2
+    },
+    {
+     "id": "s21-11",
+     "q": "You bring the S pole of a magnet near a magnet's N pole and they snap together. Then you turn one around. What happens now?",
+     "o": [
+      "They push apart",
+      "They stick harder",
+      "Nothing ever",
+      "They melt"
+     ],
+     "a": 0,
+     "w": "Turning one around makes the facing poles the same, so they repel.",
+     "t": "Attract",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "unit": "su5",
+   "title": "Magnetic materials",
+   "emoji": "🔩",
+   "mission": "Test which materials magnets attract, and which they ignore.",
+   "cards": [
+    {
+     "e": "🔩",
+     "t": "Magnetic metals",
+     "d": "Magnets attract iron, steel, nickel and cobalt. Iron and steel are the common ones."
+    },
+    {
+     "e": "🥫",
+     "t": "Not all metals!",
+     "d": "Aluminium (drink cans, foil), copper, gold, silver and brass are NOT magnetic."
+    },
+    {
+     "e": "🪵",
+     "t": "Non-metals",
+     "d": "Wood, plastic, glass, paper, rubber and fabric are never attracted to magnets."
+    },
+    {
+     "e": "♻️",
+     "t": "Recycling",
+     "d": "Recycling plants use big magnets to separate steel cans from aluminium cans."
+    },
+    {
+     "e": "🧪",
+     "t": "Predict, then test",
+     "d": "Scientists predict first, then test each object with a magnet and record the results in a table."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s22-1",
+     "q": "Which material is magnetic?",
+     "o": [
+      "Iron",
+      "Wood",
+      "Plastic",
+      "Glass"
+     ],
+     "a": 0,
+     "w": "Iron is attracted to magnets.",
+     "t": "Magnetic metals",
+     "l": 1
+    },
+    {
+     "id": "s22-2",
+     "q": "An aluminium drink can is…",
+     "o": [
+      "Not magnetic",
+      "Magnetic",
+      "A magnet itself",
+      "Made of iron"
+     ],
+     "a": 0,
+     "w": "Aluminium is a metal, but it is not magnetic.",
+     "t": "Not all metals!",
+     "l": 2
+    },
+    {
+     "id": "s22-3",
+     "q": "'All metals are magnetic.' This is…",
+     "o": [
+      "False: only some metals, like iron and steel, are",
+      "True",
+      "True only for gold",
+      "True for copper only"
+     ],
+     "a": 0,
+     "w": "Copper, aluminium, gold and silver are not magnetic.",
+     "t": "Not all metals!",
+     "l": 2
+    },
+    {
+     "id": "s22-4",
+     "type": "tf",
+     "q": "A plastic ruler is attracted to a magnet.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Plastic is not a magnetic material.",
+     "t": "Non-metals",
+     "l": 1
+    },
+    {
+     "id": "s22-5",
+     "q": "How do recycling centres separate steel cans from aluminium cans?",
+     "o": [
+      "Using a big magnet",
+      "By colour",
+      "By smell",
+      "Using water"
+     ],
+     "a": 0,
+     "w": "The magnet pulls out the steel cans.",
+     "t": "Recycling",
+     "l": 2
+    },
+    {
+     "id": "s22-6",
+     "q": "Which group would ALL be attracted to a magnet?",
+     "o": [
+      "Steel spoon, iron nail, steel paper clip",
+      "Copper coin, gold ring, foil",
+      "Rubber, wood, glass",
+      "Iron nail, plastic cup, paper"
+     ],
+     "a": 0,
+     "w": "Steel and iron are magnetic materials.",
+     "t": "Predict, then test",
+     "l": 3
+    },
+    {
+     "id": "s22-7",
+     "q": "A steel paper clip is attracted because steel contains…",
+     "o": [
+      "Iron",
+      "Copper",
+      "Sugar",
+      "Water"
+     ],
+     "a": 0,
+     "w": "Steel is made mostly from iron.",
+     "t": "Magnetic metals",
+     "l": 2
+    },
+    {
+     "id": "s22-8",
+     "q": "Sam predicts a 'silver-coloured' key will stick to a magnet. It doesn't. What could the key be made of?",
+     "o": [
+      "Aluminium or brass with a silver colour",
+      "Iron",
+      "Steel",
+      "Nickel"
+     ],
+     "a": 0,
+     "w": "Colour doesn't tell us. Only testing shows if a metal is magnetic.",
+     "t": "Predict, then test",
+     "l": 3
+    },
+    {
+     "id": "s22-9",
+     "q": "Which is NOT attracted to a magnet?",
+     "o": [
+      "A wooden pencil",
+      "An iron nail",
+      "A steel pin",
+      "A nickel washer"
+     ],
+     "a": 0,
+     "w": "Wood is non-magnetic.",
+     "t": "Non-metals",
+     "l": 1
+    },
+    {
+     "id": "s22-10",
+     "q": "Nickel and cobalt are…",
+     "o": [
+      "Magnetic metals",
+      "Types of wood",
+      "Gases",
+      "Not metals"
+     ],
+     "a": 0,
+     "w": "Along with iron, they are magnetic.",
+     "t": "Magnetic metals",
+     "l": 2
+    },
+    {
+     "id": "s22-11",
+     "q": "A magnet is used to pick up spilled pins from a sewing box. Why does it work?",
+     "o": [
+      "Steel pins are magnetic",
+      "Pins are plastic",
+      "Magnets attract everything",
+      "The box is magnetic"
+     ],
+     "a": 0,
+     "w": "Steel pins are attracted to the magnet.",
+     "t": "Uses",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "unit": "su6",
+   "title": "The shape of the Earth, Sun and Moon",
+   "emoji": "🌍",
+   "mission": "Discover the shapes and sizes of our neighbours in space.",
+   "cards": [
+    {
+     "e": "🌍",
+     "t": "Earth is a sphere",
+     "d": "The Earth is shaped like a ball: a sphere. Photos from space prove it."
+    },
+    {
+     "e": "☀️",
+     "t": "The Sun",
+     "d": "The Sun is a star: a huge, very hot ball of glowing gas. It is much, much bigger than the Earth but looks small because it is so far away."
+    },
+    {
+     "e": "🌙",
+     "t": "The Moon",
+     "d": "The Moon is a sphere of rock, smaller than the Earth. It orbits (travels around) the Earth."
+    },
+    {
+     "e": "⛵",
+     "t": "Clues from long ago",
+     "d": "Long ago, sailors saw ships disappear hull-first over the horizon. This clue showed the Earth is curved."
+    },
+    {
+     "e": "🔭",
+     "t": "Changing ideas",
+     "d": "Some people once believed the Earth was flat. Scientists' ideas change when they find new evidence."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s23-1",
+     "q": "What shape is the Earth?",
+     "o": [
+      "A sphere (ball)",
+      "Flat like a plate",
+      "A cube",
+      "A cone"
+     ],
+     "a": 0,
+     "w": "The Earth is a sphere.",
+     "t": "Earth is a sphere",
+     "l": 1
+    },
+    {
+     "id": "s23-2",
+     "q": "The Sun is a…",
+     "o": [
+      "Star",
+      "Planet",
+      "Moon",
+      "Comet"
+     ],
+     "a": 0,
+     "w": "The Sun is our nearest star.",
+     "t": "The Sun",
+     "l": 1
+    },
+    {
+     "id": "s23-3",
+     "q": "The Sun looks small in the sky because…",
+     "o": [
+      "It is very far away",
+      "It is tiny",
+      "It is behind clouds",
+      "It is cold"
+     ],
+     "a": 0,
+     "w": "The Sun is huge, about 109 times wider than the Earth, but very far away.",
+     "t": "The Sun",
+     "l": 2
+    },
+    {
+     "id": "s23-4",
+     "q": "The Moon orbits…",
+     "o": [
+      "The Earth",
+      "The Sun only",
+      "Mars",
+      "Nothing"
+     ],
+     "a": 0,
+     "w": "The Moon travels around the Earth.",
+     "t": "The Moon",
+     "l": 2
+    },
+    {
+     "id": "s23-5",
+     "type": "order",
+     "q": "Put these in order of size, smallest first.",
+     "o": [
+      "Moon",
+      "Earth",
+      "Sun"
+     ],
+     "w": "The Moon is smallest, the Sun is by far the biggest.",
+     "t": "Sizes",
+     "l": 2
+    },
+    {
+     "id": "s23-6",
+     "type": "tf",
+     "q": "The Moon is made of rock.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "The Moon is a rocky sphere covered with craters.",
+     "t": "The Moon",
+     "l": 1
+    },
+    {
+     "id": "s23-7",
+     "q": "A ship sailing away disappears from the bottom up. This shows…",
+     "o": [
+      "The Earth's surface is curved",
+      "The sea is deep",
+      "The ship is sinking",
+      "The Sun is setting"
+     ],
+     "a": 0,
+     "w": "On a curved Earth, the lower part goes out of sight first.",
+     "t": "Clues from long ago",
+     "l": 3
+    },
+    {
+     "id": "s23-8",
+     "q": "Why did people change their idea that the Earth was flat?",
+     "o": [
+      "New evidence like ship sightings and photos from space",
+      "Someone shouted louder",
+      "The Earth changed shape",
+      "They got bored"
+     ],
+     "a": 0,
+     "w": "Science ideas change when evidence shows something new.",
+     "t": "Changing ideas",
+     "l": 3
+    },
+    {
+     "id": "s23-9",
+     "q": "Which best shows the Earth's real shape?",
+     "o": [
+      "A globe",
+      "A flat map",
+      "A plate",
+      "A box"
+     ],
+     "a": 0,
+     "w": "A globe is a sphere like the Earth.",
+     "t": "Earth is a sphere",
+     "l": 2
+    },
+    {
+     "id": "s23-10",
+     "q": "The Sun gives the Earth…",
+     "o": [
+      "Light and heat",
+      "Rain only",
+      "Rocks",
+      "Moonlight"
+     ],
+     "a": 0,
+     "w": "Without the Sun, Earth would be dark and frozen.",
+     "t": "The Sun",
+     "l": 1
+    },
+    {
+     "id": "s23-11",
+     "q": "The Moon shines in the night sky because…",
+     "o": [
+      "It reflects sunlight",
+      "It makes its own light",
+      "It is on fire",
+      "Streetlights shine on it"
+     ],
+     "a": 0,
+     "w": "The Moon is like a mirror for sunlight.",
+     "t": "The Moon",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "unit": "su6",
+   "title": "The Moon",
+   "emoji": "🌕",
+   "mission": "Explore the Moon's surface and how it moves around the Earth.",
+   "cards": [
+    {
+     "e": "🌑",
+     "t": "Craters",
+     "d": "The Moon's surface has dust, rocks and craters made by space rocks crashing into it."
+    },
+    {
+     "e": "🔁",
+     "t": "Orbit",
+     "d": "The Moon orbits the Earth about once every 28 days (roughly a month)."
+    },
+    {
+     "e": "🌗",
+     "t": "Spinning slowly",
+     "d": "The Moon spins at just the right speed so the same side always faces the Earth."
+    },
+    {
+     "e": "👨‍🚀",
+     "t": "Visiting the Moon",
+     "d": "In 1969, astronaut Neil Armstrong became the first person to walk on the Moon."
+    },
+    {
+     "e": "🏜️",
+     "t": "No air",
+     "d": "The Moon has no air and no liquid water. Astronauts must wear spacesuits to breathe."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s24-1",
+     "q": "The holes on the Moon's surface are called…",
+     "o": [
+      "Craters",
+      "Rivers",
+      "Oceans",
+      "Caves"
+     ],
+     "a": 0,
+     "w": "Craters were made by space rocks hitting the Moon.",
+     "t": "Craters",
+     "l": 1
+    },
+    {
+     "id": "s24-2",
+     "q": "How long does the Moon take to orbit the Earth?",
+     "o": [
+      "About 28 days",
+      "1 day",
+      "1 year",
+      "1 hour"
+     ],
+     "a": 0,
+     "w": "About four weeks, close to a month.",
+     "t": "Orbit",
+     "l": 2
+    },
+    {
+     "id": "s24-3",
+     "q": "Why do astronauts wear spacesuits on the Moon?",
+     "o": [
+      "There is no air to breathe",
+      "It is raining",
+      "To look smart",
+      "Because of mosquitoes"
+     ],
+     "a": 0,
+     "w": "There is no air on the Moon.",
+     "t": "No air",
+     "l": 2
+    },
+    {
+     "id": "s24-4",
+     "q": "Who was the first person to walk on the Moon?",
+     "o": [
+      "Neil Armstrong",
+      "Isaac Newton",
+      "Mary Anning",
+      "Marco Polo"
+     ],
+     "a": 0,
+     "w": "Neil Armstrong walked on the Moon in 1969.",
+     "t": "Visiting the Moon",
+     "l": 2
+    },
+    {
+     "id": "s24-5",
+     "type": "tf",
+     "q": "There are rivers of water on the Moon's surface.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "The Moon has no liquid water flowing on its surface.",
+     "t": "No air",
+     "l": 1
+    },
+    {
+     "id": "s24-6",
+     "q": "Why do we always see the same side of the Moon?",
+     "o": [
+      "It spins once for every orbit, so the same side faces Earth",
+      "It doesn't move at all",
+      "The other side is invisible",
+      "Earth blocks it"
+     ],
+     "a": 0,
+     "w": "Its spin and orbit take the same time.",
+     "t": "Spinning slowly",
+     "l": 3
+    },
+    {
+     "id": "s24-7",
+     "q": "About how many times does the Moon orbit the Earth in a year?",
+     "o": [
+      "About 13",
+      "About 365",
+      "About 2",
+      "About 100"
+     ],
+     "a": 0,
+     "w": "365 ÷ 28 is about 13.",
+     "t": "Orbit",
+     "l": 3
+    },
+    {
+     "id": "s24-8",
+     "q": "What made most of the Moon's craters?",
+     "o": [
+      "Space rocks crashing into it",
+      "Rain",
+      "Rivers",
+      "Moon animals digging"
+     ],
+     "a": 0,
+     "w": "Meteorites hit the Moon and left craters.",
+     "t": "Craters",
+     "l": 2
+    },
+    {
+     "id": "s24-9",
+     "q": "The Moon travels around the…",
+     "o": [
+      "Earth",
+      "Moon",
+      "Stars",
+      "Clouds"
+     ],
+     "a": 0,
+     "w": "That path is called an orbit.",
+     "t": "Orbit",
+     "l": 1
+    },
+    {
+     "id": "s24-10",
+     "q": "Footprints left on the Moon in 1969 are still there because…",
+     "o": [
+      "There is no wind or rain to wash them away",
+      "They are painted",
+      "Someone guards them",
+      "They are made of metal"
+     ],
+     "a": 0,
+     "w": "With no air, there's no weather to erase them.",
+     "t": "No air",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "unit": "su6",
+   "title": "The phases of the Moon",
+   "emoji": "🌓",
+   "mission": "Find out why the Moon seems to change shape each month.",
+   "cards": [
+    {
+     "e": "🌒",
+     "t": "Phases",
+     "d": "The Moon seems to change shape over a month. These shapes are called phases."
+    },
+    {
+     "e": "☀️",
+     "t": "Why phases happen",
+     "d": "The Sun always lights half the Moon. As the Moon orbits the Earth, we see different amounts of its lit half."
+    },
+    {
+     "e": "🌑",
+     "t": "New moon to full moon",
+     "d": "New moon (dark) → crescent → first quarter (half) → gibbous → full moon (whole circle), then back again."
+    },
+    {
+     "e": "📅",
+     "t": "A monthly pattern",
+     "d": "A full cycle from new moon to new moon takes about 29½ days."
+    },
+    {
+     "e": "🏮",
+     "t": "Festivals",
+     "d": "Many festivals follow the Moon: Mid-Autumn Festival is on a full moon, and Hari Raya Puasa starts when the new crescent moon is seen."
+    }
+   ],
+   "questions": [
+    {
+     "id": "s25-1",
+     "q": "The changing shapes of the Moon are called…",
+     "o": [
+      "Phases",
+      "Craters",
+      "Orbits",
+      "Eclipses"
+     ],
+     "a": 0,
+     "w": "Each shape is a phase.",
+     "t": "Phases",
+     "l": 1
+    },
+    {
+     "id": "s25-2",
+     "q": "The Moon seems to change shape because…",
+     "o": [
+      "We see different amounts of its sunlit half as it orbits",
+      "It is being eaten",
+      "Clouds cover parts of it",
+      "It shrinks and grows"
+     ],
+     "a": 0,
+     "w": "The Moon itself doesn't change; our view of its lit side does.",
+     "t": "Why phases happen",
+     "l": 2
+    },
+    {
+     "id": "s25-3",
+     "q": "When we see the whole round face lit up, it is a…",
+     "o": [
+      "Full moon",
+      "New moon",
+      "Crescent moon",
+      "Half moon"
+     ],
+     "a": 0,
+     "w": "A full moon is a whole bright circle.",
+     "t": "New moon to full moon",
+     "l": 2
+    },
+    {
+     "id": "s25-4",
+     "q": "A thin curved sliver of Moon is called a…",
+     "o": [
+      "Crescent",
+      "Full moon",
+      "Gibbous",
+      "Sphere"
+     ],
+     "a": 0,
+     "w": "Crescents look like a curved slice.",
+     "t": "New moon to full moon",
+     "l": 2
+    },
+    {
+     "id": "s25-5",
+     "type": "order",
+     "q": "Put the phases in order, starting from new moon.",
+     "o": [
+      "New moon",
+      "Waxing crescent",
+      "First quarter",
+      "Waxing gibbous",
+      "Full moon"
+     ],
+     "w": "The lit part grows ('waxes') from new to full.",
+     "t": "New moon to full moon",
+     "l": 3
+    },
+    {
+     "id": "s25-6",
+     "type": "tf",
+     "q": "The Moon's phases repeat about every month.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "About every 29½ days.",
+     "t": "A monthly pattern",
+     "l": 1
+    },
+    {
+     "id": "s25-7",
+     "q": "During a new moon, the Moon looks…",
+     "o": [
+      "Dark: we can hardly see it",
+      "Completely bright",
+      "Half lit",
+      "Red"
+     ],
+     "a": 0,
+     "w": "The lit side faces away from us.",
+     "t": "New moon to full moon",
+     "l": 2
+    },
+    {
+     "id": "s25-8",
+     "q": "How much of the Moon is lit by the Sun at any time?",
+     "o": [
+      "Always half",
+      "None",
+      "All of it",
+      "A different amount every day"
+     ],
+     "a": 0,
+     "w": "The Sun always lights half; we just see more or less of that half.",
+     "t": "Why phases happen",
+     "l": 3
+    },
+    {
+     "id": "s25-9",
+     "q": "Mid-Autumn Festival (mooncakes and lanterns) is held on a…",
+     "o": [
+      "Full moon",
+      "New moon",
+      "Rainy day",
+      "Crescent moon"
+     ],
+     "a": 0,
+     "w": "It is celebrated on the 15th day of the 8th lunar month, a full moon.",
+     "t": "Festivals",
+     "l": 2
+    },
+    {
+     "id": "s25-10",
+     "type": "num",
+     "q": "Today is a full moon. About how many days until the next full moon?",
+     "a": "29",
+     "w": "A full cycle is about 29½ days, so about 29 or 30 days.",
+     "t": "A monthly pattern",
+     "l": 3
+    },
+    {
+     "id": "s25-11",
+     "type": "tf",
+     "q": "The Moon makes its own light.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "It reflects sunlight.",
+     "t": "Why phases happen",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

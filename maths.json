@@ -1,0 +1,3159 @@
+{
+ "subject": "maths",
+ "book": "Cambridge Primary Mathematics Learner's Book 3 (2nd edition)",
+ "units": [
+  {
+   "id": "mu1",
+   "num": 1,
+   "name": "Term 1 · Numbers, data and shapes",
+   "power": "Number Ninja",
+   "color": "#E23744",
+   "icon": "🔢"
+  },
+  {
+   "id": "mu2",
+   "num": 2,
+   "name": "Term 2 · Fractions, time and calculating",
+   "power": "Calculation Captain",
+   "color": "#2F5BEA",
+   "icon": "➗"
+  },
+  {
+   "id": "mu3",
+   "num": 3,
+   "name": "Term 3 · Measures, angles, chance and patterns",
+   "power": "Pattern Master",
+   "color": "#17955A",
+   "icon": "📐"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "n": 1,
+   "unit": "mu1",
+   "title": "Numbers to 1000",
+   "emoji": "💯",
+   "mission": "Master hundreds, tens and ones; compare, order, estimate and round.",
+   "cards": [
+    {
+     "e": "🧱",
+     "t": "Hundreds, tens, ones",
+     "d": "In 327 the 3 means 3 hundreds (300), the 2 means 2 tens (20) and the 7 means 7 ones. 327 = 300 + 20 + 7."
+    },
+    {
+     "e": "⚖️",
+     "t": "Comparing",
+     "d": "Use < (less than) and > (more than). Compare hundreds first, then tens, then ones: 452 > 425."
+    },
+    {
+     "e": "🔄",
+     "t": "Counting in steps",
+     "d": "Count on or back in 1s, 10s and 100s: 385, 395, 405… or 640, 540, 440…"
+    },
+    {
+     "e": "🎯",
+     "t": "Rounding to 10",
+     "d": "Look at the ones digit: 0–4 round down, 5–9 round up. 74 → 70, 75 → 80."
+    },
+    {
+     "e": "💯",
+     "t": "Rounding to 100",
+     "d": "Look at the tens digit: 0–4 round down, 5–9 round up. 349 → 300, 350 → 400."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m1-1",
+     "q": "What is the value of the 4 in 742?",
+     "o": [
+      "40",
+      "4",
+      "400",
+      "742"
+     ],
+     "a": 0,
+     "w": "The 4 is in the tens place, so it is worth 40.",
+     "t": "Place value",
+     "l": 1
+    },
+    {
+     "id": "m1-2",
+     "type": "num",
+     "q": "Write 5 hundreds, 0 tens and 8 ones as a number.",
+     "a": "508",
+     "w": "500 + 0 + 8 = 508. The 0 holds the tens place.",
+     "t": "Place value",
+     "l": 1
+    },
+    {
+     "id": "m1-3",
+     "q": "Which number is 'six hundred and thirty-one'?",
+     "o": [
+      "631",
+      "613",
+      "6031",
+      "361"
+     ],
+     "a": 0,
+     "w": "Six hundred = 600, thirty-one = 31, so 631.",
+     "t": "Number words",
+     "l": 1
+    },
+    {
+     "id": "m1-4",
+     "type": "num",
+     "q": "296 = 200 + __ + 6. What is missing?",
+     "a": "90",
+     "w": "The 9 is in the tens place: 90.",
+     "t": "Place value",
+     "l": 2
+    },
+    {
+     "id": "m1-5",
+     "q": "Which is greater: 518 or 581?",
+     "o": [
+      "581",
+      "518",
+      "They are equal",
+      "Can't tell"
+     ],
+     "a": 0,
+     "w": "Same hundreds; compare tens: 8 tens > 1 ten.",
+     "t": "Comparing",
+     "l": 2
+    },
+    {
+     "id": "m1-6",
+     "type": "order",
+     "q": "Put these in order, smallest first.",
+     "o": [
+      "209",
+      "290",
+      "902",
+      "920"
+     ],
+     "w": "Compare hundreds first, then tens.",
+     "t": "Ordering",
+     "l": 2
+    },
+    {
+     "id": "m1-7",
+     "type": "num",
+     "q": "What is 10 more than 395?",
+     "a": "405",
+     "w": "395 + 10 = 405. The tens go over 9, so the hundreds go up.",
+     "t": "Counting in steps",
+     "l": 1
+    },
+    {
+     "id": "m1-8",
+     "type": "num",
+     "q": "What is 100 less than 1000?",
+     "a": "900",
+     "w": "1000 − 100 = 900.",
+     "t": "Counting in steps",
+     "l": 2
+    },
+    {
+     "id": "m1-9",
+     "type": "num",
+     "q": "Round 67 to the nearest 10.",
+     "a": "70",
+     "w": "The ones digit is 7 (5 or more), so round up to 70.",
+     "t": "Rounding to 10",
+     "l": 2
+    },
+    {
+     "id": "m1-10",
+     "type": "num",
+     "q": "Round 349 to the nearest 100.",
+     "a": "300",
+     "w": "The tens digit is 4, so round down to 300.",
+     "t": "Rounding to 100",
+     "l": 2
+    },
+    {
+     "id": "m1-11",
+     "type": "num",
+     "q": "Round 850 to the nearest 100.",
+     "a": "900",
+     "w": "The tens digit is 5, so we round up.",
+     "t": "Rounding to 100",
+     "l": 3
+    },
+    {
+     "id": "m1-12",
+     "q": "About how many people? 'There are 198 people at the hawker centre.' The best estimate is…",
+     "o": [
+      "About 200",
+      "About 100",
+      "About 1000",
+      "About 20"
+     ],
+     "a": 0,
+     "w": "198 rounds to 200.",
+     "t": "Estimating",
+     "l": 2
+    },
+    {
+     "id": "m1-13",
+     "q": "Which sign makes this true? 607 __ 670",
+     "o": [
+      "<",
+      ">",
+      "="
+     ],
+     "a": 0,
+     "w": "607 has 0 tens, 670 has 7 tens, so 607 < 670.",
+     "t": "Comparing",
+     "l": 3
+    },
+    {
+     "id": "m1-14",
+     "type": "num",
+     "q": "Using the digits 3, 8 and 1 once each, what is the LARGEST number you can make?",
+     "a": "831",
+     "w": "Put the biggest digit in the hundreds place: 831.",
+     "t": "Place value",
+     "l": 3
+    },
+    {
+     "id": "m1-15",
+     "type": "num",
+     "q": "A number line goes from 400 to 500. Which number is exactly halfway?",
+     "a": "450",
+     "w": "Halfway between 400 and 500 is 450.",
+     "t": "Number line",
+     "l": 3
+    },
+    {
+     "id": "m1-16",
+     "type": "num",
+     "q": "Count back in 100s: 870, 770, 670, __",
+     "a": "570",
+     "w": "Each step takes away 100.",
+     "t": "Counting in steps",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "n": 2,
+   "unit": "mu1",
+   "title": "Statistics: tally charts and frequency tables",
+   "emoji": "📋",
+   "mission": "Collect data with tally marks and read frequency tables.",
+   "cards": [
+    {
+     "e": "✏️",
+     "t": "Tally marks",
+     "d": "Make one stroke for each item. Every fifth stroke goes across the other four, making a “gate” of 5. This makes counting easy."
+    },
+    {
+     "e": "📋",
+     "t": "Frequency table",
+     "d": "A frequency table shows how many times each thing happens. Frequency means 'how many'."
+    },
+    {
+     "e": "❓",
+     "t": "Asking questions",
+     "d": "Data helps answer questions like 'What is our class's favourite fruit?'"
+    },
+    {
+     "e": "🔎",
+     "t": "Reading data",
+     "d": "Find the most popular (largest frequency) and least popular (smallest frequency). Find differences by subtracting."
+    },
+    {
+     "e": "➕",
+     "t": "Totals",
+     "d": "Add all the frequencies to find how many were counted altogether."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m2-1",
+     "type": "num",
+     "q": "A tally shows 2 full gates and 3 single marks. What number is that?",
+     "a": "13",
+     "w": "Each gate is 5: 5 + 5 + 3 = 13.",
+     "t": "Tally marks",
+     "l": 1
+    },
+    {
+     "id": "m2-2",
+     "type": "num",
+     "q": "How many tally marks are in one complete gate (bundle)?",
+     "a": "5",
+     "w": "Four strokes and one across make 5.",
+     "t": "Tally marks",
+     "l": 1
+    },
+    {
+     "id": "m2-3",
+     "q": "Frequency means…",
+     "o": [
+      "How many times something happens",
+      "How fast something is",
+      "How heavy something is",
+      "The colour of a chart"
+     ],
+     "a": 0,
+     "w": "Frequency is a count.",
+     "t": "Frequency table",
+     "l": 2
+    },
+    {
+     "id": "m2-4",
+     "q": "Favourite fruit: mango 9, durian 4, banana 7, apple 5. Which is most popular?",
+     "o": [
+      "Mango",
+      "Durian",
+      "Banana",
+      "Apple"
+     ],
+     "a": 0,
+     "w": "Mango has the biggest frequency, 9.",
+     "t": "Reading data",
+     "l": 2
+    },
+    {
+     "id": "m2-5",
+     "type": "num",
+     "q": "Using the same data, how many more children chose mango than durian?",
+     "a": "5",
+     "w": "9 − 4 = 5.",
+     "t": "Reading data",
+     "l": 2
+    },
+    {
+     "id": "m2-6",
+     "type": "num",
+     "q": "Using the same data (9, 4, 7, 5), how many children were asked altogether?",
+     "a": "25",
+     "w": "9 + 4 + 7 + 5 = 25.",
+     "t": "Totals",
+     "l": 2
+    },
+    {
+     "id": "m2-7",
+     "q": "Which tally shows 17?",
+     "o": [
+      "3 gates and 2 marks",
+      "2 gates and 4 marks",
+      "3 gates and 3 marks",
+      "1 gate and 7 marks"
+     ],
+     "a": 0,
+     "w": "Three 5s make 15, plus 2 more = 17.",
+     "t": "Tally marks",
+     "l": 3
+    },
+    {
+     "id": "m2-8",
+     "type": "tf",
+     "q": "Tally marks are grouped in fives to make counting quicker.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "You can count 5, 10, 15… instead of one by one.",
+     "t": "Tally marks",
+     "l": 1
+    },
+    {
+     "id": "m2-9",
+     "q": "Pets: cats 6, dogs 6, fish 3. Which statement is true?",
+     "o": [
+      "Cats and dogs are equally popular",
+      "Fish are most popular",
+      "Dogs are least popular",
+      "There are 12 pets"
+     ],
+     "a": 0,
+     "w": "Cats and dogs both have 6. (Total is 15.)",
+     "t": "Reading data",
+     "l": 3
+    },
+    {
+     "id": "m2-10",
+     "q": "Which question can be answered with a tally chart?",
+     "o": [
+      "What is the most common way our class travels to school?",
+      "How tall is the Merlion?",
+      "What will the weather be next year?",
+      "What is 5 × 5?"
+     ],
+     "a": 0,
+     "w": "Count each way of travel with tallies.",
+     "t": "Asking questions",
+     "l": 2
+    },
+    {
+     "id": "m2-11",
+     "type": "num",
+     "q": "MRT 8, bus 11, car 5, walk 6. How many children did NOT come by bus?",
+     "a": "19",
+     "w": "8 + 5 + 6 = 19 (or 30 − 11).",
+     "t": "Reading data",
+     "l": 3
+    },
+    {
+     "id": "m2-12",
+     "q": "How would you show 8 with tallies?",
+     "o": [
+      "1 gate and 3 marks",
+      "8 marks in a row with no gate",
+      "2 gates",
+      "1 gate and 4 marks"
+     ],
+     "a": 0,
+     "w": "One gate of 5, then 3 more.",
+     "t": "Tally marks",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "n": 3,
+   "unit": "mu1",
+   "title": "Addition, subtraction and money",
+   "emoji": "💵",
+   "mission": "Add and subtract 2- and 3-digit numbers, and work with dollars and cents.",
+   "cards": [
+    {
+     "e": "➕",
+     "t": "Adding",
+     "d": "Add ones, then tens, then hundreds. 243 + 125 = 368. Partition to make it easy: 243 + 100 + 20 + 5."
+    },
+    {
+     "e": "➖",
+     "t": "Subtracting",
+     "d": "Counting on is handy for subtraction: 302 − 298: count on from 298 to 302 = 4."
+    },
+    {
+     "e": "🔁",
+     "t": "Inverse",
+     "d": "Addition and subtraction undo each other. If 45 + 30 = 75, then 75 − 30 = 45. Use the inverse to check."
+    },
+    {
+     "e": "💵",
+     "t": "Money",
+     "d": "Singapore money: 100 cents = $1. $2.45 means 2 dollars and 45 cents."
+    },
+    {
+     "e": "🧾",
+     "t": "Change",
+     "d": "Change = money given − cost. Pay $5 for something costing $3.60: count on 40c to $4, then $1 to $5. Change = $1.40."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m3-1",
+     "type": "num",
+     "q": "243 + 125 = ?",
+     "a": "368",
+     "w": "Hundreds 200+100=300, tens 40+20=60, ones 3+5=8.",
+     "t": "Adding",
+     "l": 1
+    },
+    {
+     "id": "m3-2",
+     "type": "num",
+     "q": "68 − 25 = ?",
+     "a": "43",
+     "w": "Tens: 60−20=40; ones: 8−5=3.",
+     "t": "Subtracting",
+     "l": 1
+    },
+    {
+     "id": "m3-3",
+     "type": "num",
+     "q": "456 + 30 = ?",
+     "a": "486",
+     "w": "Only the tens change: 5 tens + 3 tens = 8 tens.",
+     "t": "Adding",
+     "l": 2
+    },
+    {
+     "id": "m3-4",
+     "type": "num",
+     "q": "Use counting on: 503 − 497 = ?",
+     "a": "6",
+     "w": "From 497 to 500 is 3, to 503 is 3 more: 6.",
+     "t": "Subtracting",
+     "l": 2
+    },
+    {
+     "id": "m3-5",
+     "type": "num",
+     "q": "If 128 + 47 = 175, what is 175 − 47?",
+     "a": "128",
+     "w": "Subtraction undoes addition.",
+     "t": "Inverse",
+     "l": 2
+    },
+    {
+     "id": "m3-6",
+     "type": "num",
+     "q": "How many cents make one dollar?",
+     "a": "100",
+     "w": "$1 = 100 cents.",
+     "t": "Money",
+     "l": 1
+    },
+    {
+     "id": "m3-7",
+     "type": "num",
+     "q": "$3.25 is the same as how many cents?",
+     "a": "325",
+     "w": "3 dollars = 300 cents, plus 25 cents.",
+     "t": "Money",
+     "l": 2
+    },
+    {
+     "id": "m3-8",
+     "type": "num",
+     "q": "You pay $5 for a drink costing $1.80. How much change in cents?",
+     "a": "320",
+     "w": "$5.00 − $1.80 = $3.20 = 320 cents.",
+     "t": "Change",
+     "l": 2
+    },
+    {
+     "id": "m3-9",
+     "type": "num",
+     "q": "Chicken rice $4.50 and a drink $1.20. Total in cents?",
+     "a": "570",
+     "w": "$4.50 + $1.20 = $5.70 = 570 cents.",
+     "t": "Money",
+     "l": 3
+    },
+    {
+     "id": "m3-10",
+     "type": "num",
+     "q": "What is 99 + 46? (Hint: add 100, take away 1.)",
+     "a": "145",
+     "w": "46 + 100 = 146, then − 1 = 145.",
+     "t": "Adding",
+     "l": 2
+    },
+    {
+     "id": "m3-11",
+     "type": "num",
+     "q": "A library had 350 books. 125 were borrowed. How many are left?",
+     "a": "225",
+     "w": "350 − 125 = 225.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m3-12",
+     "q": "Estimate first: 398 + 205 is about…",
+     "o": [
+      "600",
+      "500",
+      "700",
+      "200"
+     ],
+     "a": 0,
+     "w": "400 + 200 = 600.",
+     "t": "Estimating",
+     "l": 3
+    },
+    {
+     "id": "m3-13",
+     "q": "Which coin is worth the most?",
+     "o": [
+      "$1",
+      "50¢",
+      "20¢",
+      "10¢"
+     ],
+     "a": 0,
+     "w": "$1 is 100 cents.",
+     "t": "Money",
+     "l": 1
+    },
+    {
+     "id": "m3-14",
+     "type": "num",
+     "q": "Mei has 47 stickers. Ravi has 28 more than Mei. How many does Ravi have?",
+     "a": "75",
+     "w": "47 + 28 = 75.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m3-15",
+     "type": "num",
+     "q": "__ + 36 = 90. What is the missing number?",
+     "a": "54",
+     "w": "90 − 36 = 54.",
+     "t": "Inverse",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "n": 4,
+   "unit": "mu1",
+   "title": "3D shapes",
+   "emoji": "🧊",
+   "mission": "Name 3D shapes and count their faces, edges and vertices.",
+   "cards": [
+    {
+     "e": "🧊",
+     "t": "Faces, edges, vertices",
+     "d": "A face is a flat (or curved) surface. An edge is where two faces meet. A vertex is a corner where edges meet."
+    },
+    {
+     "e": "📦",
+     "t": "Cube and cuboid",
+     "d": "A cube has 6 square faces, 12 edges, 8 vertices. A cuboid has 6 rectangular faces (some may be square), 12 edges, 8 vertices."
+    },
+    {
+     "e": "⛺",
+     "t": "Prisms",
+     "d": "A prism has the same shape all the way through. A triangular prism has 2 triangle faces and 3 rectangles."
+    },
+    {
+     "e": "🔺",
+     "t": "Pyramids",
+     "d": "A pyramid has a base and triangle faces meeting at a point. A square-based pyramid has 5 faces, 8 edges and 5 vertices."
+    },
+    {
+     "e": "⚽",
+     "t": "Curved shapes",
+     "d": "A sphere is a ball. A cylinder (tin) has 2 circle faces. A cone (ice-cream cone) has 1 circle face and a point."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m4-1",
+     "type": "num",
+     "q": "How many faces does a cube have?",
+     "a": "6",
+     "w": "Top, bottom, front, back, left, right.",
+     "t": "Cube and cuboid",
+     "l": 1
+    },
+    {
+     "id": "m4-2",
+     "type": "num",
+     "q": "How many edges does a cube have?",
+     "a": "12",
+     "w": "4 on top, 4 on the bottom and 4 going up.",
+     "t": "Cube and cuboid",
+     "l": 2
+    },
+    {
+     "id": "m4-3",
+     "type": "num",
+     "q": "How many vertices does a cuboid have?",
+     "a": "8",
+     "w": "4 corners on top and 4 on the bottom.",
+     "t": "Cube and cuboid",
+     "l": 2
+    },
+    {
+     "id": "m4-4",
+     "q": "A football is the shape of a…",
+     "o": [
+      "Sphere",
+      "Cube",
+      "Cylinder",
+      "Cone"
+     ],
+     "a": 0,
+     "w": "A sphere is perfectly round.",
+     "t": "Curved shapes",
+     "l": 1
+    },
+    {
+     "id": "m4-5",
+     "q": "A tin of beans is a…",
+     "o": [
+      "Cylinder",
+      "Cone",
+      "Pyramid",
+      "Cube"
+     ],
+     "a": 0,
+     "w": "A cylinder has two circle faces and a curved surface.",
+     "t": "Curved shapes",
+     "l": 1
+    },
+    {
+     "id": "m4-6",
+     "type": "num",
+     "q": "How many faces does a square-based pyramid have?",
+     "a": "5",
+     "w": "1 square base + 4 triangles = 5.",
+     "t": "Pyramids",
+     "l": 2
+    },
+    {
+     "id": "m4-7",
+     "type": "num",
+     "q": "How many vertices does a square-based pyramid have?",
+     "a": "5",
+     "w": "4 at the base and 1 at the top.",
+     "t": "Pyramids",
+     "l": 3
+    },
+    {
+     "id": "m4-8",
+     "type": "num",
+     "q": "A triangular prism has how many triangle faces?",
+     "a": "2",
+     "w": "One at each end. The other 3 faces are rectangles.",
+     "t": "Prisms",
+     "l": 2
+    },
+    {
+     "id": "m4-9",
+     "q": "Which shape has exactly one vertex (point) and a circular face?",
+     "o": [
+      "Cone",
+      "Cylinder",
+      "Sphere",
+      "Cube"
+     ],
+     "a": 0,
+     "w": "Like an ice-cream cone.",
+     "t": "Curved shapes",
+     "l": 2
+    },
+    {
+     "id": "m4-10",
+     "q": "A vertex is…",
+     "o": [
+      "A corner where edges meet",
+      "A flat surface",
+      "A straight line",
+      "The inside of a shape"
+     ],
+     "a": 0,
+     "w": "Vertices are corners.",
+     "t": "Faces, edges, vertices",
+     "l": 1
+    },
+    {
+     "id": "m4-11",
+     "type": "num",
+     "q": "How many edges does a triangular prism have?",
+     "a": "9",
+     "w": "3 on each triangle end (6) plus 3 joining them.",
+     "t": "Prisms",
+     "l": 3
+    },
+    {
+     "id": "m4-12",
+     "q": "A cube is a special cuboid with all faces…",
+     "o": [
+      "Square",
+      "Triangle",
+      "Circle",
+      "Hexagon"
+     ],
+     "a": 0,
+     "w": "All 6 faces of a cube are identical squares.",
+     "t": "Cube and cuboid",
+     "l": 2
+    },
+    {
+     "id": "m4-13",
+     "q": "Which shape will roll AND stack neatly?",
+     "o": [
+      "Cylinder",
+      "Sphere",
+      "Cube",
+      "Pyramid"
+     ],
+     "a": 0,
+     "w": "A cylinder rolls on its curved side and stacks on its flat faces.",
+     "t": "Curved shapes",
+     "l": 3
+    },
+    {
+     "id": "m4-14",
+     "type": "tf",
+     "q": "A sphere has no edges.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "A sphere has one curved surface and no edges or vertices.",
+     "t": "Curved shapes",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "n": 5,
+   "unit": "mu1",
+   "title": "Multiplication and division",
+   "emoji": "✖️",
+   "mission": "Connect the 2×, 4× and 8× tables, and the 3×, 6× and 9× tables.",
+   "cards": [
+    {
+     "e": "🔢",
+     "t": "Equal groups",
+     "d": "3 × 4 means 3 groups of 4 = 12. Multiplication is repeated addition."
+    },
+    {
+     "e": "🔁",
+     "t": "Any order",
+     "d": "3 × 4 = 4 × 3. Multiplication can be done in any order (it is commutative)."
+    },
+    {
+     "e": "➗",
+     "t": "Division",
+     "d": "12 ÷ 3 = 4 means sharing 12 into 3 equal groups, or finding how many 3s are in 12. Division undoes multiplication."
+    },
+    {
+     "e": "2️⃣",
+     "t": "Double, double, double",
+     "d": "4× is double 2×; 8× is double 4×. 3 × 8: double 3 = 6, double 6 = 12, double 12 = 24."
+    },
+    {
+     "e": "3️⃣",
+     "t": "The 3, 6, 9 family",
+     "d": "6× is double 3×. 9× is 3 lots of 3×. 9 × 7 = 63; digits of 9× answers add to 9 (6 + 3 = 9)."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m5-1",
+     "type": "num",
+     "q": "4 × 5 = ?",
+     "a": "20",
+     "w": "4 groups of 5 = 20.",
+     "t": "Tables",
+     "l": 1
+    },
+    {
+     "id": "m5-2",
+     "type": "num",
+     "q": "3 × 6 = ?",
+     "a": "18",
+     "w": "3 groups of 6 = 18.",
+     "t": "Tables",
+     "l": 1
+    },
+    {
+     "id": "m5-3",
+     "type": "num",
+     "q": "If 2 × 7 = 14, what is 4 × 7?",
+     "a": "28",
+     "w": "4× is double 2×: double 14 = 28.",
+     "t": "Double, double, double",
+     "l": 2
+    },
+    {
+     "id": "m5-4",
+     "type": "num",
+     "q": "8 × 6 = ?",
+     "a": "48",
+     "w": "Double 6 = 12, double 12 = 24, double 24 = 48.",
+     "t": "Double, double, double",
+     "l": 2
+    },
+    {
+     "id": "m5-5",
+     "type": "num",
+     "q": "If 3 × 8 = 24, what is 6 × 8?",
+     "a": "48",
+     "w": "6× is double 3×.",
+     "t": "The 3, 6, 9 family",
+     "l": 2
+    },
+    {
+     "id": "m5-6",
+     "type": "num",
+     "q": "9 × 4 = ?",
+     "a": "36",
+     "w": "Check: 3 + 6 = 9 ✔.",
+     "t": "The 3, 6, 9 family",
+     "l": 2
+    },
+    {
+     "id": "m5-7",
+     "type": "num",
+     "q": "20 ÷ 4 = ?",
+     "a": "5",
+     "w": "4 × 5 = 20, so 20 ÷ 4 = 5.",
+     "t": "Division",
+     "l": 1
+    },
+    {
+     "id": "m5-8",
+     "type": "num",
+     "q": "48 ÷ 8 = ?",
+     "a": "6",
+     "w": "8 × 6 = 48.",
+     "t": "Division",
+     "l": 2
+    },
+    {
+     "id": "m5-9",
+     "q": "5 × 9 is the same as…",
+     "o": [
+      "9 × 5",
+      "5 + 9",
+      "9 − 5",
+      "5 ÷ 9"
+     ],
+     "a": 0,
+     "w": "Multiplication works in any order.",
+     "t": "Any order",
+     "l": 2
+    },
+    {
+     "id": "m5-10",
+     "type": "num",
+     "q": "Durians are sold in bags of 3. How many durians in 8 bags?",
+     "a": "24",
+     "w": "8 × 3 = 24.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m5-11",
+     "type": "num",
+     "q": "36 children get into teams of 6. How many teams?",
+     "a": "6",
+     "w": "36 ÷ 6 = 6.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m5-12",
+     "type": "num",
+     "q": "17 ÷ 4 = 4 remainder __",
+     "a": "1",
+     "w": "4 × 4 = 16, and 17 − 16 = 1 left over.",
+     "t": "Division",
+     "l": 3
+    },
+    {
+     "id": "m5-13",
+     "type": "tf",
+     "q": "Division and multiplication are inverses (they undo each other).",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "6 × 7 = 42 so 42 ÷ 7 = 6.",
+     "t": "Division",
+     "l": 1
+    },
+    {
+     "id": "m5-14",
+     "q": "Which number is in BOTH the 3× and 4× tables?",
+     "o": [
+      "12",
+      "10",
+      "14",
+      "9"
+     ],
+     "a": 0,
+     "w": "3 × 4 = 12 and 4 × 3 = 12.",
+     "t": "The 3, 6, 9 family",
+     "l": 2
+    },
+    {
+     "id": "m5-15",
+     "q": "Which is NOT a multiple of 8?",
+     "o": [
+      "30",
+      "32",
+      "40",
+      "56"
+     ],
+     "a": 0,
+     "w": "8 × 4 = 32, 8 × 5 = 40, 8 × 7 = 56, but 30 is not.",
+     "t": "Tables",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "n": 6,
+   "unit": "mu1",
+   "title": "Measurement, area and perimeter",
+   "emoji": "📏",
+   "mission": "Measure lengths, walk around shapes for perimeter, and count squares for area.",
+   "cards": [
+    {
+     "e": "📏",
+     "t": "Units of length",
+     "d": "Millimetres (mm), centimetres (cm), metres (m), kilometres (km). 100 cm = 1 m. 1000 m = 1 km. 10 mm = 1 cm."
+    },
+    {
+     "e": "🔲",
+     "t": "Perimeter",
+     "d": "Perimeter is the distance all the way around a shape. Add all the side lengths."
+    },
+    {
+     "e": "🟩",
+     "t": "Area",
+     "d": "Area is the space inside a flat shape. Count the squares that cover it."
+    },
+    {
+     "e": "🎯",
+     "t": "Choose the unit",
+     "d": "Pencil → cm. Classroom → m. Singapore to Johor → km. Ant → mm."
+    },
+    {
+     "e": "📐",
+     "t": "2D shapes",
+     "d": "Triangles have 3 sides, quadrilaterals 4, pentagons 5, hexagons 6, octagons 8."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m6-1",
+     "type": "num",
+     "q": "How many centimetres are in 1 metre?",
+     "a": "100",
+     "w": "1 m = 100 cm.",
+     "t": "Units of length",
+     "l": 1
+    },
+    {
+     "id": "m6-2",
+     "type": "num",
+     "q": "How many metres are in 1 kilometre?",
+     "a": "1000",
+     "w": "1 km = 1000 m.",
+     "t": "Units of length",
+     "l": 2
+    },
+    {
+     "id": "m6-3",
+     "q": "Best unit to measure the length of a pencil?",
+     "o": [
+      "Centimetres",
+      "Kilometres",
+      "Metres",
+      "Litres"
+     ],
+     "a": 0,
+     "w": "Pencils are about 15–18 cm long.",
+     "t": "Choose the unit",
+     "l": 2
+    },
+    {
+     "id": "m6-4",
+     "type": "num",
+     "q": "A rectangle is 5 cm long and 3 cm wide. What is its perimeter in cm?",
+     "a": "16",
+     "w": "5 + 3 + 5 + 3 = 16 cm.",
+     "t": "Perimeter",
+     "l": 2
+    },
+    {
+     "id": "m6-5",
+     "type": "num",
+     "q": "A square has sides of 4 m. Perimeter in m?",
+     "a": "16",
+     "w": "4 sides × 4 m = 16 m.",
+     "t": "Perimeter",
+     "l": 2
+    },
+    {
+     "id": "m6-6",
+     "type": "num",
+     "q": "A rectangle is covered by 3 rows of 4 squares. Area in squares?",
+     "a": "12",
+     "w": "3 × 4 = 12 squares.",
+     "t": "Area",
+     "l": 2
+    },
+    {
+     "id": "m6-7",
+     "q": "Area measures…",
+     "o": [
+      "The space inside a shape",
+      "The distance around a shape",
+      "How heavy a shape is",
+      "How tall a shape is"
+     ],
+     "a": 0,
+     "w": "Perimeter goes around; area is inside.",
+     "t": "Area",
+     "l": 1
+    },
+    {
+     "id": "m6-8",
+     "type": "num",
+     "q": "An equilateral triangle has a perimeter of 24 cm. How long is each side?",
+     "a": "8",
+     "w": "3 equal sides: 24 ÷ 3 = 8 cm.",
+     "t": "Perimeter",
+     "l": 3
+    },
+    {
+     "id": "m6-9",
+     "q": "A shape with 6 straight sides is a…",
+     "o": [
+      "Hexagon",
+      "Pentagon",
+      "Octagon",
+      "Square"
+     ],
+     "a": 0,
+     "w": "Hexa = 6, like a honeycomb cell.",
+     "t": "2D shapes",
+     "l": 2
+    },
+    {
+     "id": "m6-10",
+     "q": "350 cm is the same as…",
+     "o": [
+      "3 m 50 cm",
+      "35 m",
+      "3 m 5 cm",
+      "350 m"
+     ],
+     "a": 0,
+     "w": "300 cm = 3 m, plus 50 cm.",
+     "t": "Units of length",
+     "l": 2
+    },
+    {
+     "id": "m6-11",
+     "type": "num",
+     "q": "Two shapes: A covers 10 squares, B covers 14 squares. How many more squares does B cover?",
+     "a": "4",
+     "w": "14 − 10 = 4.",
+     "t": "Area",
+     "l": 3
+    },
+    {
+     "id": "m6-12",
+     "type": "tf",
+     "q": "The distance from Jurong to Changi is best measured in kilometres.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Long distances are measured in km.",
+     "t": "Choose the unit",
+     "l": 1
+    },
+    {
+     "id": "m6-13",
+     "type": "num",
+     "q": "A rectangle has a perimeter of 20 cm and a length of 6 cm. What is its width?",
+     "a": "4",
+     "w": "6 + 6 = 12; 20 − 12 = 8; 8 ÷ 2 = 4 cm.",
+     "t": "Perimeter",
+     "l": 3
+    },
+    {
+     "id": "m6-14",
+     "type": "num",
+     "q": "How many millimetres are in 1 cm?",
+     "a": "10",
+     "w": "1 cm = 10 mm.",
+     "t": "Units of length",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "n": 7,
+   "unit": "mu2",
+   "title": "Fractions of shapes",
+   "emoji": "🍕",
+   "mission": "Find halves, quarters, thirds and more, and spot equivalent fractions.",
+   "cards": [
+    {
+     "e": "🍕",
+     "t": "Equal parts",
+     "d": "A fraction is part of a whole split into EQUAL parts. Unequal pieces are not fractions."
+    },
+    {
+     "e": "🔢",
+     "t": "Numerator and denominator",
+     "d": "In ¾, the bottom number (denominator 4) says how many equal parts; the top (numerator 3) says how many we take."
+    },
+    {
+     "e": "🧩",
+     "t": "Unit fractions",
+     "d": "A unit fraction has 1 on top: ½, ⅓, ¼, ⅕, ⅒. The bigger the denominator, the smaller the piece."
+    },
+    {
+     "e": "⚖️",
+     "t": "Equivalent fractions",
+     "d": "Some fractions are worth the same: ½ = 2/4 = 4/8. Shade them and compare."
+    },
+    {
+     "e": "🥧",
+     "t": "Whole",
+     "d": "When all parts are taken, you have a whole: 4/4 = 1, 3/3 = 1."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m7-1",
+     "q": "A pizza cut into 4 equal pieces. One piece is…",
+     "o": [
+      "One quarter (¼)",
+      "One half (½)",
+      "One third (⅓)",
+      "One whole"
+     ],
+     "a": 0,
+     "w": "1 of 4 equal parts = ¼.",
+     "t": "Equal parts",
+     "l": 1
+    },
+    {
+     "id": "m7-2",
+     "type": "num",
+     "q": "In the fraction 2/5, the denominator is…",
+     "a": "5",
+     "w": "The bottom number tells how many equal parts.",
+     "t": "Numerator and denominator",
+     "l": 1
+    },
+    {
+     "id": "m7-3",
+     "q": "Which is the biggest piece?",
+     "o": [
+      "½",
+      "¼",
+      "⅛",
+      "⅒"
+     ],
+     "a": 0,
+     "w": "Fewer pieces means each piece is bigger.",
+     "t": "Unit fractions",
+     "l": 2
+    },
+    {
+     "id": "m7-4",
+     "q": "Which is equal to ½?",
+     "o": [
+      "2/4",
+      "1/4",
+      "2/3",
+      "3/4"
+     ],
+     "a": 0,
+     "w": "2 out of 4 equal parts is half.",
+     "t": "Equivalent fractions",
+     "l": 2
+    },
+    {
+     "id": "m7-5",
+     "q": "A cake is cut into 3 pieces of different sizes. Is each piece one third?",
+     "o": [
+      "No, the pieces must be equal",
+      "Yes",
+      "Only the biggest",
+      "Only if it is chocolate"
+     ],
+     "a": 0,
+     "w": "Fractions need equal parts.",
+     "t": "Equal parts",
+     "l": 2
+    },
+    {
+     "id": "m7-6",
+     "q": "A shape has 8 equal parts and 3 are shaded. What fraction is shaded?",
+     "o": [
+      "3/8",
+      "8/3",
+      "5/8",
+      "3/5"
+     ],
+     "a": 0,
+     "w": "3 shaded out of 8 equal parts.",
+     "t": "Numerator and denominator",
+     "l": 2
+    },
+    {
+     "id": "m7-7",
+     "type": "num",
+     "q": "How many quarters make a whole?",
+     "a": "4",
+     "w": "4/4 = 1 whole.",
+     "t": "Whole",
+     "l": 2
+    },
+    {
+     "id": "m7-8",
+     "type": "num",
+     "q": "How many eighths are the same as one half?",
+     "a": "4",
+     "w": "½ = 4/8.",
+     "t": "Equivalent fractions",
+     "l": 3
+    },
+    {
+     "id": "m7-9",
+     "type": "order",
+     "q": "Put in order, smallest first.",
+     "o": [
+      "1/10",
+      "1/5",
+      "1/3",
+      "1/2"
+     ],
+     "w": "Bigger denominator → smaller piece.",
+     "t": "Unit fractions",
+     "l": 3
+    },
+    {
+     "id": "m7-10",
+     "type": "tf",
+     "q": "⅓ means 1 of 3 equal parts.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Thirds split a whole into 3 equal parts.",
+     "t": "Equal parts",
+     "l": 1
+    },
+    {
+     "id": "m7-11",
+     "q": "A shape has 5 equal parts and 2 are shaded. What fraction is NOT shaded?",
+     "o": [
+      "3/5",
+      "2/5",
+      "5/3",
+      "1/5"
+     ],
+     "a": 0,
+     "w": "5 − 2 = 3 parts unshaded.",
+     "t": "Whole",
+     "l": 3
+    },
+    {
+     "id": "m7-12",
+     "q": "2/6 is equal to…",
+     "o": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "1/6"
+     ],
+     "a": 0,
+     "w": "2 out of 6 is the same as 1 out of 3.",
+     "t": "Equivalent fractions",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "n": 8,
+   "unit": "mu2",
+   "title": "Time",
+   "emoji": "⏰",
+   "mission": "Read clocks to 5 minutes, and use days, weeks, months and years.",
+   "cards": [
+    {
+     "e": "🕒",
+     "t": "Clock hands",
+     "d": "The short hand shows the hour. The long hand shows minutes. Each number on the clock is 5 minutes for the long hand."
+    },
+    {
+     "e": "🕧",
+     "t": "Past and to",
+     "d": "Quarter past 3 = 3:15. Half past 3 = 3:30. Quarter to 4 = 3:45."
+    },
+    {
+     "e": "⏱️",
+     "t": "Units of time",
+     "d": "60 seconds = 1 minute. 60 minutes = 1 hour. 24 hours = 1 day. 7 days = 1 week."
+    },
+    {
+     "e": "📅",
+     "t": "Calendar",
+     "d": "12 months = 1 year. A year has 365 days (366 in a leap year). February has 28 days (29 in a leap year)."
+    },
+    {
+     "e": "🌙",
+     "t": "a.m. and p.m.",
+     "d": "a.m. is from midnight to midday; p.m. is from midday to midnight. School starts in the a.m."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m8-1",
+     "type": "num",
+     "q": "How many minutes are in 1 hour?",
+     "a": "60",
+     "w": "1 hour = 60 minutes.",
+     "t": "Units of time",
+     "l": 1
+    },
+    {
+     "id": "m8-2",
+     "type": "num",
+     "q": "How many days are in 1 week?",
+     "a": "7",
+     "w": "Monday to Sunday.",
+     "t": "Units of time",
+     "l": 1
+    },
+    {
+     "id": "m8-3",
+     "q": "Half past 7 written in digits is…",
+     "o": [
+      "7:30",
+      "7:50",
+      "6:30",
+      "7:15"
+     ],
+     "a": 0,
+     "w": "Half an hour = 30 minutes.",
+     "t": "Past and to",
+     "l": 2
+    },
+    {
+     "id": "m8-4",
+     "q": "Quarter to 9 is…",
+     "o": [
+      "8:45",
+      "9:15",
+      "9:45",
+      "8:15"
+     ],
+     "a": 0,
+     "w": "15 minutes before 9:00 is 8:45.",
+     "t": "Past and to",
+     "l": 2
+    },
+    {
+     "id": "m8-5",
+     "type": "num",
+     "q": "The long hand points at 4. How many minutes past the hour?",
+     "a": "20",
+     "w": "Each number is 5 minutes: 4 × 5 = 20.",
+     "t": "Clock hands",
+     "l": 2
+    },
+    {
+     "id": "m8-6",
+     "type": "num",
+     "q": "How many months are in a year?",
+     "a": "12",
+     "w": "January to December.",
+     "t": "Calendar",
+     "l": 2
+    },
+    {
+     "id": "m8-7",
+     "q": "Lunch at 12:30 in the afternoon is…",
+     "o": [
+      "12:30 p.m.",
+      "12:30 a.m.",
+      "0:30 a.m.",
+      "Midnight"
+     ],
+     "a": 0,
+     "w": "After midday is p.m.",
+     "t": "a.m. and p.m.",
+     "l": 2
+    },
+    {
+     "id": "m8-8",
+     "type": "num",
+     "q": "A film starts at 2:15 p.m. and ends at 3:45 p.m. How many minutes long is it?",
+     "a": "90",
+     "w": "2:15 to 3:15 = 60 min, to 3:45 = 30 more: 90 minutes.",
+     "t": "Durations",
+     "l": 3
+    },
+    {
+     "id": "m8-9",
+     "type": "num",
+     "q": "How many days are in a leap year?",
+     "a": "366",
+     "w": "February gets an extra day: 29 days.",
+     "t": "Calendar",
+     "l": 3
+    },
+    {
+     "id": "m8-10",
+     "type": "tf",
+     "q": "There are 24 hours in one day.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Midnight to midnight is 24 hours.",
+     "t": "Units of time",
+     "l": 1
+    },
+    {
+     "id": "m8-11",
+     "q": "Which month comes right after March?",
+     "o": [
+      "April",
+      "May",
+      "February",
+      "June"
+     ],
+     "a": 0,
+     "w": "Jan, Feb, Mar, Apr…",
+     "t": "Calendar",
+     "l": 2
+    },
+    {
+     "id": "m8-12",
+     "q": "School starts at 7:30 a.m. Ravi arrives 25 minutes early. What time does he arrive?",
+     "o": [
+      "7:05 a.m.",
+      "7:55 a.m.",
+      "7:25 a.m.",
+      "8:05 a.m."
+     ],
+     "a": 0,
+     "w": "7:30 − 25 minutes = 7:05.",
+     "t": "Durations",
+     "l": 3
+    },
+    {
+     "id": "m8-13",
+     "type": "num",
+     "q": "How many seconds are in 1 minute?",
+     "a": "60",
+     "w": "1 minute = 60 seconds.",
+     "t": "Units of time",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "n": 9,
+   "unit": "mu2",
+   "title": "More addition and subtraction",
+   "emoji": "🧮",
+   "mission": "Regroup tens, reorder numbers and find complements.",
+   "cards": [
+    {
+     "e": "🔁",
+     "t": "Regrouping",
+     "d": "When ones add up to 10 or more, regroup 10 ones as 1 ten: 47 + 38: 7 + 8 = 15 → 5 ones, carry 1 ten."
+    },
+    {
+     "e": "🔀",
+     "t": "Reordering",
+     "d": "Add in any order to make it easy: 25 + 37 + 75 = (25 + 75) + 37 = 137."
+    },
+    {
+     "e": "🤝",
+     "t": "Complements",
+     "d": "Number bonds to 100: 63 + 37 = 100. Pairs of multiples of 10: 40 + 60 = 100. To 1000: 350 + 650 = 1000."
+    },
+    {
+     "e": "⬇️",
+     "t": "Subtracting with regrouping",
+     "d": "62 − 27: can't do 2 − 7, so exchange 1 ten for 10 ones: 12 − 7 = 5, 5 tens − 2 tens = 3 tens → 35."
+    },
+    {
+     "e": "✅",
+     "t": "Check",
+     "d": "Check subtraction with addition: 35 + 27 = 62 ✔."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m9-1",
+     "type": "num",
+     "q": "47 + 38 = ?",
+     "a": "85",
+     "w": "7 + 8 = 15: write 5, regroup 1 ten. 4 + 3 + 1 = 8 tens.",
+     "t": "Regrouping",
+     "l": 1
+    },
+    {
+     "id": "m9-2",
+     "type": "num",
+     "q": "256 + 137 = ?",
+     "a": "393",
+     "w": "6 + 7 = 13; 5 + 3 + 1 = 9; 2 + 1 = 3.",
+     "t": "Regrouping",
+     "l": 2
+    },
+    {
+     "id": "m9-3",
+     "type": "num",
+     "q": "62 − 27 = ?",
+     "a": "35",
+     "w": "Exchange a ten: 12 − 7 = 5, 5 − 2 = 3.",
+     "t": "Subtracting with regrouping",
+     "l": 2
+    },
+    {
+     "id": "m9-4",
+     "type": "num",
+     "q": "341 − 125 = ?",
+     "a": "216",
+     "w": "11 − 5 = 6; 3 − 2 = 1; 3 − 1 = 2.",
+     "t": "Subtracting with regrouping",
+     "l": 2
+    },
+    {
+     "id": "m9-5",
+     "type": "num",
+     "q": "63 + __ = 100",
+     "a": "37",
+     "w": "63 + 37 = 100.",
+     "t": "Complements",
+     "l": 1
+    },
+    {
+     "id": "m9-6",
+     "type": "num",
+     "q": "450 + __ = 1000",
+     "a": "550",
+     "w": "450 + 550 = 1000.",
+     "t": "Complements",
+     "l": 2
+    },
+    {
+     "id": "m9-7",
+     "q": "Easiest way to add 25 + 48 + 75?",
+     "o": [
+      "(25 + 75) + 48",
+      "(25 + 48) + 75",
+      "Count in ones",
+      "Guess"
+     ],
+     "a": 0,
+     "w": "25 + 75 = 100, then + 48 = 148.",
+     "t": "Reordering",
+     "l": 2
+    },
+    {
+     "id": "m9-8",
+     "type": "num",
+     "q": "36 + 19 + 64 + 1 = ?",
+     "a": "120",
+     "w": "(36 + 64) + (19 + 1) = 100 + 20 = 120.",
+     "t": "Reordering",
+     "l": 3
+    },
+    {
+     "id": "m9-9",
+     "type": "num",
+     "q": "A stall sold 186 curry puffs in the morning and 247 in the afternoon. Total?",
+     "a": "433",
+     "w": "186 + 247 = 433.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m9-10",
+     "type": "num",
+     "q": "A train has 500 seats. 268 are taken. How many are empty?",
+     "a": "232",
+     "w": "500 − 268 = 232.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m9-11",
+     "type": "tf",
+     "q": "You can check 62 − 27 = 35 by working out 35 + 27.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Addition is the inverse of subtraction.",
+     "t": "Check",
+     "l": 1
+    },
+    {
+     "id": "m9-12",
+     "q": "Which pair makes 100?",
+     "o": [
+      "72 and 28",
+      "72 and 38",
+      "60 and 50",
+      "45 and 65"
+     ],
+     "a": 0,
+     "w": "72 + 28 = 100.",
+     "t": "Complements",
+     "l": 2
+    },
+    {
+     "id": "m9-13",
+     "type": "num",
+     "q": "__ − 145 = 300",
+     "a": "445",
+     "w": "Inverse: 300 + 145 = 445.",
+     "t": "Missing numbers",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "n": 10,
+   "unit": "mu2",
+   "title": "Graphs",
+   "emoji": "📊",
+   "mission": "Read and draw pictograms, bar charts, Venn and Carroll diagrams.",
+   "cards": [
+    {
+     "e": "🖼️",
+     "t": "Pictograms",
+     "d": "A pictogram uses pictures. Check the key: if 🍎 = 2 apples, then 🍎🍎🍎 = 6."
+    },
+    {
+     "e": "📊",
+     "t": "Bar charts",
+     "d": "Bars show amounts. Read the top of each bar across to the scale. Scales can go up in 1s, 2s, 5s or 10s."
+    },
+    {
+     "e": "⭕",
+     "t": "Venn diagrams",
+     "d": "Circles sort things. Items in the overlap belong to BOTH groups; outside the circles belong to neither."
+    },
+    {
+     "e": "🔲",
+     "t": "Carroll diagrams",
+     "d": "A table that sorts by two yes/no questions, like 'even / not even' and 'more than 50 / not more than 50'."
+    },
+    {
+     "e": "🔍",
+     "t": "Asking questions",
+     "d": "Use graphs to answer questions: most, least, how many more, total."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m10-1",
+     "type": "num",
+     "q": "Key: ⭐ = 5 children. ⭐⭐⭐⭐ means how many children?",
+     "a": "20",
+     "w": "4 × 5 = 20.",
+     "t": "Pictograms",
+     "l": 2
+    },
+    {
+     "id": "m10-2",
+     "type": "num",
+     "q": "Key: ⭐ = 4 children. How many children does ⭐⭐ and half a star show?",
+     "a": "10",
+     "w": "2 × 4 = 8, half a star = 2, total 10.",
+     "t": "Pictograms",
+     "l": 3
+    },
+    {
+     "id": "m10-3",
+     "type": "num",
+     "q": "On a bar chart, the scale goes up in 2s. A bar stops halfway between 8 and 10. Its value is…",
+     "a": "9",
+     "w": "Halfway between 8 and 10 is 9.",
+     "t": "Bar charts",
+     "l": 2
+    },
+    {
+     "id": "m10-4",
+     "q": "In a Venn diagram, where do items that fit BOTH groups go?",
+     "o": [
+      "In the overlap",
+      "Outside both circles",
+      "In the left circle only",
+      "In the title"
+     ],
+     "a": 0,
+     "w": "The overlap belongs to both circles.",
+     "t": "Venn diagrams",
+     "l": 2
+    },
+    {
+     "id": "m10-5",
+     "q": "Circles: 'multiples of 2' and 'multiples of 5'. Where does 10 go?",
+     "o": [
+      "In the overlap",
+      "Only multiples of 2",
+      "Only multiples of 5",
+      "Outside"
+     ],
+     "a": 0,
+     "w": "10 is a multiple of both 2 and 5.",
+     "t": "Venn diagrams",
+     "l": 2
+    },
+    {
+     "id": "m10-6",
+     "q": "A Carroll diagram has 'even' and 'not even'. Where does 7 go?",
+     "o": [
+      "Not even",
+      "Even",
+      "Both",
+      "Neither"
+     ],
+     "a": 0,
+     "w": "7 is odd (not even).",
+     "t": "Carroll diagrams",
+     "l": 2
+    },
+    {
+     "id": "m10-7",
+     "q": "Circles: 'has 4 legs' and 'can swim'. Where does a frog go?",
+     "o": [
+      "Overlap",
+      "Has 4 legs only",
+      "Can swim only",
+      "Outside both"
+     ],
+     "a": 0,
+     "w": "Frogs have 4 legs and can swim.",
+     "t": "Venn diagrams",
+     "l": 3
+    },
+    {
+     "id": "m10-8",
+     "type": "num",
+     "q": "Bar chart: football 12, badminton 7, swimming 9. How many more chose football than badminton?",
+     "a": "5",
+     "w": "12 − 7 = 5.",
+     "t": "Bar charts",
+     "l": 3
+    },
+    {
+     "id": "m10-9",
+     "type": "tf",
+     "q": "Every pictogram must have a key.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "The key tells you what each picture is worth.",
+     "t": "Pictograms",
+     "l": 1
+    },
+    {
+     "id": "m10-10",
+     "q": "The tallest bar on a bar chart shows the…",
+     "o": [
+      "Most popular / biggest amount",
+      "Least popular",
+      "Middle amount",
+      "Title"
+     ],
+     "a": 0,
+     "w": "Tallest = biggest value.",
+     "t": "Bar charts",
+     "l": 2
+    },
+    {
+     "id": "m10-11",
+     "q": "Circles: 'odd numbers' and 'less than 10'. Where does 12 go?",
+     "o": [
+      "Outside both circles",
+      "Overlap",
+      "Odd only",
+      "Less than 10 only"
+     ],
+     "a": 0,
+     "w": "12 is even and not less than 10, so it fits neither.",
+     "t": "Venn diagrams",
+     "l": 3
+    },
+    {
+     "id": "m10-12",
+     "q": "Carroll diagram rows: 'red' / 'not red'; columns: 'fruit' / 'not fruit'. A strawberry goes in…",
+     "o": [
+      "Red and fruit",
+      "Not red and fruit",
+      "Red and not fruit",
+      "Not red and not fruit"
+     ],
+     "a": 0,
+     "w": "A strawberry is red and a fruit.",
+     "t": "Carroll diagrams",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "n": 11,
+   "unit": "mu2",
+   "title": "More multiplication and division",
+   "emoji": "🔢",
+   "mission": "Multiply by 10, use arrays, and solve trickier division.",
+   "cards": [
+    {
+     "e": "🔟",
+     "t": "Times 10",
+     "d": "Multiplying by 10 moves digits one place to the left: 23 × 10 = 230."
+    },
+    {
+     "e": "▦",
+     "t": "Arrays",
+     "d": "An array is rows and columns. 3 rows of 5 = 3 × 5 = 15 = 5 × 3."
+    },
+    {
+     "e": "🧩",
+     "t": "Partition to multiply",
+     "d": "14 × 3 = (10 × 3) + (4 × 3) = 30 + 12 = 42."
+    },
+    {
+     "e": "🍬",
+     "t": "Remainders",
+     "d": "25 sweets shared by 4: each gets 6, with 1 left over. 25 ÷ 4 = 6 r 1."
+    },
+    {
+     "e": "🔁",
+     "t": "Fact families",
+     "d": "From 6 × 7 = 42 we also know 7 × 6 = 42, 42 ÷ 7 = 6 and 42 ÷ 6 = 7."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m11-1",
+     "type": "num",
+     "q": "23 × 10 = ?",
+     "a": "230",
+     "w": "Each digit moves one place left.",
+     "t": "Times 10",
+     "l": 1
+    },
+    {
+     "id": "m11-2",
+     "type": "num",
+     "q": "450 ÷ 10 = ?",
+     "a": "45",
+     "w": "Dividing by 10 moves digits one place right.",
+     "t": "Times 10",
+     "l": 2
+    },
+    {
+     "id": "m11-3",
+     "type": "num",
+     "q": "An array has 4 rows of 6. How many altogether?",
+     "a": "24",
+     "w": "4 × 6 = 24.",
+     "t": "Arrays",
+     "l": 2
+    },
+    {
+     "id": "m11-4",
+     "type": "num",
+     "q": "14 × 3 = ?",
+     "a": "42",
+     "w": "10 × 3 = 30, 4 × 3 = 12, 30 + 12 = 42.",
+     "t": "Partition to multiply",
+     "l": 2
+    },
+    {
+     "id": "m11-5",
+     "type": "num",
+     "q": "23 × 4 = ?",
+     "a": "92",
+     "w": "20 × 4 = 80, 3 × 4 = 12, 80 + 12 = 92.",
+     "t": "Partition to multiply",
+     "l": 3
+    },
+    {
+     "id": "m11-6",
+     "type": "num",
+     "q": "25 ÷ 4 = 6 remainder __",
+     "a": "1",
+     "w": "4 × 6 = 24, 25 − 24 = 1.",
+     "t": "Remainders",
+     "l": 2
+    },
+    {
+     "id": "m11-7",
+     "type": "num",
+     "q": "A boat holds 6 people. How many boats are needed for 27 people?",
+     "a": "5",
+     "w": "27 ÷ 6 = 4 r 3, so the extra 3 need one more boat: 5.",
+     "t": "Remainders",
+     "l": 3
+    },
+    {
+     "id": "m11-8",
+     "type": "num",
+     "q": "If 8 × 7 = 56, then 56 ÷ 8 = ?",
+     "a": "7",
+     "w": "Same fact family.",
+     "t": "Fact families",
+     "l": 2
+    },
+    {
+     "id": "m11-9",
+     "type": "num",
+     "q": "A pack has 5 kaya buns. How many buns are in 12 packs?",
+     "a": "60",
+     "w": "12 × 5 = 60.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m11-10",
+     "type": "tf",
+     "q": "3 rows of 5 is the same total as 5 rows of 3.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Both make 15.",
+     "t": "Arrays",
+     "l": 1
+    },
+    {
+     "id": "m11-11",
+     "type": "num",
+     "q": "50 stickers are shared equally among 8 friends. How many are left over?",
+     "a": "2",
+     "w": "8 × 6 = 48, 50 − 48 = 2.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m11-12",
+     "q": "Which is 10 times bigger than 37?",
+     "o": [
+      "370",
+      "47",
+      "3700",
+      "307"
+     ],
+     "a": 0,
+     "w": "37 × 10 = 370.",
+     "t": "Times 10",
+     "l": 2
+    },
+    {
+     "id": "m11-13",
+     "type": "num",
+     "q": "__ × 9 = 72",
+     "a": "8",
+     "w": "9 × 8 = 72.",
+     "t": "Missing numbers",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "n": 12,
+   "unit": "mu2",
+   "title": "More fractions",
+   "emoji": "🥧",
+   "mission": "Find fractions of numbers, compare them and add simple fractions.",
+   "cards": [
+    {
+     "e": "🍬",
+     "t": "Fraction of a number",
+     "d": "½ of 12: share 12 into 2 equal groups = 6. ¼ of 20 = 20 ÷ 4 = 5."
+    },
+    {
+     "e": "🔢",
+     "t": "Non-unit fractions",
+     "d": "¾ of 12: first find ¼ (12 ÷ 4 = 3), then take 3 of them: 3 × 3 = 9."
+    },
+    {
+     "e": "⚖️",
+     "t": "Comparing",
+     "d": "Same denominator? Compare the tops: 3/8 > 2/8. Same numerator? Bigger denominator is smaller: ⅓ > ⅕."
+    },
+    {
+     "e": "➕",
+     "t": "Adding fractions",
+     "d": "Same denominator: add the tops, keep the bottom: 2/5 + 1/5 = 3/5."
+    },
+    {
+     "e": "➖",
+     "t": "Subtracting fractions",
+     "d": "7/10 − 3/10 = 4/10. The bottom number stays the same."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m12-1",
+     "type": "num",
+     "q": "What is ½ of 18?",
+     "a": "9",
+     "w": "18 ÷ 2 = 9.",
+     "t": "Fraction of a number",
+     "l": 1
+    },
+    {
+     "id": "m12-2",
+     "type": "num",
+     "q": "What is ¼ of 20?",
+     "a": "5",
+     "w": "20 ÷ 4 = 5.",
+     "t": "Fraction of a number",
+     "l": 2
+    },
+    {
+     "id": "m12-3",
+     "type": "num",
+     "q": "What is ⅓ of 15?",
+     "a": "5",
+     "w": "15 ÷ 3 = 5.",
+     "t": "Fraction of a number",
+     "l": 2
+    },
+    {
+     "id": "m12-4",
+     "type": "num",
+     "q": "What is ¾ of 12?",
+     "a": "9",
+     "w": "¼ of 12 = 3, so ¾ = 3 × 3 = 9.",
+     "t": "Non-unit fractions",
+     "l": 3
+    },
+    {
+     "id": "m12-5",
+     "type": "num",
+     "q": "What is 2/5 of 20?",
+     "a": "8",
+     "w": "⅕ of 20 = 4, so 2/5 = 8.",
+     "t": "Non-unit fractions",
+     "l": 3
+    },
+    {
+     "id": "m12-6",
+     "q": "Which is bigger: 3/8 or 5/8?",
+     "o": [
+      "5/8",
+      "3/8",
+      "They are equal"
+     ],
+     "a": 0,
+     "w": "Same size pieces; 5 pieces > 3 pieces.",
+     "t": "Comparing",
+     "l": 2
+    },
+    {
+     "id": "m12-7",
+     "q": "Which is bigger: ⅓ or ⅙?",
+     "o": [
+      "⅓",
+      "⅙",
+      "They are equal"
+     ],
+     "a": 0,
+     "w": "Thirds are bigger pieces than sixths.",
+     "t": "Comparing",
+     "l": 2
+    },
+    {
+     "id": "m12-8",
+     "q": "2/5 + 1/5 = ?",
+     "o": [
+      "3/5",
+      "3/10",
+      "2/5",
+      "1/5"
+     ],
+     "a": 0,
+     "w": "Add the tops, keep the bottom.",
+     "t": "Adding fractions",
+     "l": 2
+    },
+    {
+     "id": "m12-9",
+     "q": "7/10 − 3/10 = ?",
+     "o": [
+      "4/10",
+      "4/0",
+      "10/10",
+      "3/10"
+     ],
+     "a": 0,
+     "w": "7 − 3 = 4 tenths.",
+     "t": "Subtracting fractions",
+     "l": 2
+    },
+    {
+     "id": "m12-10",
+     "q": "¼ + ¼ + ¼ + ¼ = ?",
+     "o": [
+      "1 whole",
+      "4/16",
+      "1/16",
+      "2/4"
+     ],
+     "a": 0,
+     "w": "4 quarters make 1 whole.",
+     "t": "Adding fractions",
+     "l": 3
+    },
+    {
+     "id": "m12-11",
+     "type": "num",
+     "q": "Aisha had 24 marbles and gave ½ away. How many does she have left?",
+     "a": "12",
+     "w": "Half of 24 is 12, so 12 are left.",
+     "t": "Word problems",
+     "l": 3
+    },
+    {
+     "id": "m12-12",
+     "type": "tf",
+     "q": "½ is bigger than ¼.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Halves are bigger pieces than quarters.",
+     "t": "Comparing",
+     "l": 1
+    },
+    {
+     "id": "m12-13",
+     "type": "order",
+     "q": "Put in order, smallest first.",
+     "o": [
+      "1/8",
+      "3/8",
+      "5/8",
+      "7/8"
+     ],
+     "w": "Same denominator: compare numerators.",
+     "t": "Ordering",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "n": 13,
+   "unit": "mu3",
+   "title": "Measure: mass, capacity and temperature",
+   "emoji": "⚖️",
+   "mission": "Weigh, pour and read thermometers like a scientist.",
+   "cards": [
+    {
+     "e": "⚖️",
+     "t": "Mass",
+     "d": "Mass is how heavy something is. 1000 grams (g) = 1 kilogram (kg). A bag of sugar is 1 kg."
+    },
+    {
+     "e": "🥛",
+     "t": "Capacity",
+     "d": "Capacity is how much a container holds. 1000 millilitres (ml) = 1 litre (l). A big bottle of water is 1.5 l."
+    },
+    {
+     "e": "🌡️",
+     "t": "Temperature",
+     "d": "Temperature is how hot or cold something is, measured in degrees Celsius (°C). Water freezes at 0 °C and boils at 100 °C."
+    },
+    {
+     "e": "📏",
+     "t": "Reading scales",
+     "d": "Find what each small mark is worth: if 0 to 100 has 10 marks, each mark is 10."
+    },
+    {
+     "e": "🇸🇬",
+     "t": "Singapore weather",
+     "d": "Singapore is usually 25–33 °C all year: hot and humid!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "m13-1",
+     "type": "num",
+     "q": "How many grams are in 1 kilogram?",
+     "a": "1000",
+     "w": "1 kg = 1000 g.",
+     "t": "Mass",
+     "l": 1
+    },
+    {
+     "id": "m13-2",
+     "type": "num",
+     "q": "How many millilitres are in 1 litre?",
+     "a": "1000",
+     "w": "1 l = 1000 ml.",
+     "t": "Capacity",
+     "l": 1
+    },
+    {
+     "id": "m13-3",
+     "q": "Which unit would you use to weigh a strawberry?",
+     "o": [
+      "Grams",
+      "Kilograms",
+      "Litres",
+      "Metres"
+     ],
+     "a": 0,
+     "w": "A strawberry is light: a few grams.",
+     "t": "Mass",
+     "l": 2
+    },
+    {
+     "id": "m13-4",
+     "q": "Which holds about 250 ml?",
+     "o": [
+      "A cup",
+      "A bathtub",
+      "A swimming pool",
+      "A spoon"
+     ],
+     "a": 0,
+     "w": "A cup holds about a quarter of a litre.",
+     "t": "Capacity",
+     "l": 2
+    },
+    {
+     "id": "m13-5",
+     "q": "Water freezes at…",
+     "o": [
+      "0 °C",
+      "100 °C",
+      "37 °C",
+      "10 °C"
+     ],
+     "a": 0,
+     "w": "Ice forms at 0 °C.",
+     "t": "Temperature",
+     "l": 2
+    },
+    {
+     "id": "m13-6",
+     "q": "A healthy body temperature is about…",
+     "o": [
+      "37 °C",
+      "0 °C",
+      "100 °C",
+      "60 °C"
+     ],
+     "a": 0,
+     "w": "Normal body temperature is about 37 °C.",
+     "t": "Temperature",
+     "l": 2
+    },
+    {
+     "id": "m13-7",
+     "type": "num",
+     "q": "2 kg 500 g = __ g",
+     "a": "2500",
+     "w": "2000 g + 500 g.",
+     "t": "Mass",
+     "l": 2
+    },
+    {
+     "id": "m13-8",
+     "type": "num",
+     "q": "A jug has 1 litre of juice. 4 cups of 200 ml are poured. How many ml are left?",
+     "a": "200",
+     "w": "4 × 200 = 800; 1000 − 800 = 200 ml.",
+     "t": "Capacity",
+     "l": 3
+    },
+    {
+     "id": "m13-9",
+     "type": "num",
+     "q": "A scale goes 0, 100, 200… with 4 small marks between each 100 (making 5 spaces). Each space is worth…",
+     "a": "20",
+     "w": "100 ÷ 5 = 20.",
+     "t": "Reading scales",
+     "l": 3
+    },
+    {
+     "id": "m13-10",
+     "type": "num",
+     "q": "In the morning it was 26 °C. By afternoon it was 32 °C. How many degrees warmer?",
+     "a": "6",
+     "w": "32 − 26 = 6 °C.",
+     "t": "Temperature",
+     "l": 2
+    },
+    {
+     "id": "m13-11",
+     "type": "tf",
+     "q": "A kilogram of feathers has the same mass as a kilogram of rice.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "1 kg is 1 kg! The feathers just take up more space.",
+     "t": "Mass",
+     "l": 1
+    },
+    {
+     "id": "m13-12",
+     "type": "num",
+     "q": "Three apples weigh 150 g each. Total mass in g?",
+     "a": "450",
+     "w": "3 × 150 = 450 g.",
+     "t": "Mass",
+     "l": 3
+    },
+    {
+     "id": "m13-13",
+     "q": "Which is the best temperature for an ice-cream freezer?",
+     "o": [
+      "−18 °C",
+      "30 °C",
+      "100 °C",
+      "37 °C"
+     ],
+     "a": 0,
+     "w": "Freezers are well below 0 °C.",
+     "t": "Temperature",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m14",
+   "n": 14,
+   "unit": "mu3",
+   "title": "Time (2): timetables",
+   "emoji": "🚌",
+   "mission": "Read timetables and work out how long journeys take.",
+   "cards": [
+    {
+     "e": "🕐",
+     "t": "Durations",
+     "d": "Count on from the start time to the end time. Jump to the next hour first, then add the rest."
+    },
+    {
+     "e": "🚌",
+     "t": "Timetables",
+     "d": "A timetable lists times, like bus departures. Read across a row for one journey, down a column for one stop."
+    },
+    {
+     "e": "📆",
+     "t": "Calendars",
+     "d": "Use a calendar to find dates and count days or weeks between events."
+    },
+    {
+     "e": "⏲️",
+     "t": "Minutes and hours",
+     "d": "90 minutes = 1 hour 30 minutes. 1¼ hours = 75 minutes."
+    },
+    {
+     "e": "🗓️",
+     "t": "Days in months",
+     "d": "30 days: April, June, September, November. 31: the rest except February (28 or 29)."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m14-1",
+     "type": "num",
+     "q": "From 9:40 a.m. to 10:15 a.m. is how many minutes?",
+     "a": "35",
+     "w": "9:40 → 10:00 = 20, then 15 more = 35.",
+     "t": "Durations",
+     "l": 2
+    },
+    {
+     "id": "m14-2",
+     "q": "90 minutes is the same as…",
+     "o": [
+      "1 hour 30 minutes",
+      "1 hour 90 minutes",
+      "9 hours",
+      "1 hour 10 minutes"
+     ],
+     "a": 0,
+     "w": "60 + 30 = 90.",
+     "t": "Minutes and hours",
+     "l": 2
+    },
+    {
+     "id": "m14-3",
+     "type": "num",
+     "q": "How many minutes are in 2 hours?",
+     "a": "120",
+     "w": "2 × 60 = 120.",
+     "t": "Minutes and hours",
+     "l": 2
+    },
+    {
+     "id": "m14-4",
+     "q": "Bus 174 leaves at 8:05, 8:20, 8:35… How often does it come?",
+     "o": [
+      "Every 15 minutes",
+      "Every 5 minutes",
+      "Every hour",
+      "Every 20 minutes"
+     ],
+     "a": 0,
+     "w": "8:05 → 8:20 is 15 minutes.",
+     "t": "Timetables",
+     "l": 3
+    },
+    {
+     "id": "m14-5",
+     "type": "num",
+     "q": "A bus leaves at 3:50 p.m. and arrives at 4:25 p.m. How many minutes is the journey?",
+     "a": "35",
+     "w": "3:50 → 4:00 = 10, then 25 more = 35.",
+     "t": "Timetables",
+     "l": 3
+    },
+    {
+     "id": "m14-6",
+     "type": "num",
+     "q": "How many days are in June?",
+     "a": "30",
+     "w": "30 days has September, April, June and November.",
+     "t": "Days in months",
+     "l": 2
+    },
+    {
+     "id": "m14-7",
+     "q": "Today is Monday 3 March. What day is 10 March?",
+     "o": [
+      "Monday",
+      "Tuesday",
+      "Sunday",
+      "Friday"
+     ],
+     "a": 0,
+     "w": "7 days later is the same weekday.",
+     "t": "Calendars",
+     "l": 2
+    },
+    {
+     "id": "m14-8",
+     "q": "Swimming starts at 4:30 p.m. and lasts 1 hour 15 minutes. When does it finish?",
+     "o": [
+      "5:45 p.m.",
+      "5:30 p.m.",
+      "6:15 p.m.",
+      "5:15 p.m."
+     ],
+     "a": 0,
+     "w": "4:30 + 1 h = 5:30, + 15 min = 5:45.",
+     "t": "Durations",
+     "l": 3
+    },
+    {
+     "id": "m14-9",
+     "type": "tf",
+     "q": "December has 31 days.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Only April, June, September and November have 30; February has 28 or 29.",
+     "t": "Days in months",
+     "l": 1
+    },
+    {
+     "id": "m14-10",
+     "type": "num",
+     "q": "How many days in 3 weeks?",
+     "a": "21",
+     "w": "3 × 7 = 21.",
+     "t": "Calendars",
+     "l": 3
+    },
+    {
+     "id": "m14-11",
+     "type": "num",
+     "q": "A cartoon is 25 minutes long. You watch 2 episodes. How many minutes is that?",
+     "a": "50",
+     "w": "25 + 25 = 50.",
+     "t": "Durations",
+     "l": 2
+    },
+    {
+     "id": "m14-12",
+     "q": "Train A leaves at 10:10 and takes 40 minutes. Train B leaves at 10:20 and takes 25 minutes. Which arrives first?",
+     "o": [
+      "Train B",
+      "Train A",
+      "Same time"
+     ],
+     "a": 0,
+     "w": "A arrives 10:50; B arrives 10:45.",
+     "t": "Timetables",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "m15",
+   "n": 15,
+   "unit": "mu3",
+   "title": "Angles and movement",
+   "emoji": "🧭",
+   "mission": "Turn, find right angles and give directions.",
+   "cards": [
+    {
+     "e": "📐",
+     "t": "Right angles",
+     "d": "A right angle is a quarter turn, like the corner of a book. It is shown with a small square."
+    },
+    {
+     "e": "🔄",
+     "t": "Turns",
+     "d": "Quarter turn = 1 right angle. Half turn = 2 right angles. Three-quarter turn = 3. Full turn = 4."
+    },
+    {
+     "e": "🕐",
+     "t": "Clockwise",
+     "d": "Clockwise turns go the same way as clock hands. Anticlockwise goes the other way."
+    },
+    {
+     "e": "🧭",
+     "t": "Compass directions",
+     "d": "North, East, South, West: 'Never Eat Soggy Weetbix' (going clockwise). Then NE, SE, SW, NW between them."
+    },
+    {
+     "e": "🗺️",
+     "t": "Moving on a grid",
+     "d": "Give directions with steps and turns: '3 squares forward, quarter turn right, 2 squares forward'."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m15-1",
+     "q": "A right angle is a…",
+     "o": [
+      "Quarter turn",
+      "Half turn",
+      "Full turn",
+      "Three-quarter turn"
+     ],
+     "a": 0,
+     "w": "4 right angles make a full turn.",
+     "t": "Right angles",
+     "l": 1
+    },
+    {
+     "id": "m15-2",
+     "type": "num",
+     "q": "How many right angles are in a half turn?",
+     "a": "2",
+     "w": "2 quarter turns = 1 half turn.",
+     "t": "Turns",
+     "l": 2
+    },
+    {
+     "id": "m15-3",
+     "type": "num",
+     "q": "How many right angles in a full turn?",
+     "a": "4",
+     "w": "4 quarter turns = a full circle.",
+     "t": "Turns",
+     "l": 2
+    },
+    {
+     "id": "m15-4",
+     "q": "Facing North, you make a quarter turn clockwise. Which way do you face now?",
+     "o": [
+      "East",
+      "West",
+      "South",
+      "North"
+     ],
+     "a": 0,
+     "w": "N → E is a quarter turn clockwise.",
+     "t": "Compass directions",
+     "l": 2
+    },
+    {
+     "id": "m15-5",
+     "q": "Facing East, you make a half turn. Which way do you face?",
+     "o": [
+      "West",
+      "North",
+      "South",
+      "East"
+     ],
+     "a": 0,
+     "w": "A half turn faces the opposite direction.",
+     "t": "Compass directions",
+     "l": 2
+    },
+    {
+     "id": "m15-6",
+     "q": "Facing South, you make a quarter turn anticlockwise. Which way do you face?",
+     "o": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "a": 0,
+     "w": "Anticlockwise from South goes to East.",
+     "t": "Compass directions",
+     "l": 3
+    },
+    {
+     "id": "m15-7",
+     "q": "Which has a right angle?",
+     "o": [
+      "The corner of a book",
+      "The tip of a pizza slice",
+      "A circle",
+      "A curved banana"
+     ],
+     "a": 0,
+     "w": "Book corners are square corners.",
+     "t": "Right angles",
+     "l": 2
+    },
+    {
+     "id": "m15-8",
+     "type": "tf",
+     "q": "Clockwise means turning the same way as clock hands.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "12 → 3 → 6 → 9.",
+     "t": "Clockwise",
+     "l": 1
+    },
+    {
+     "id": "m15-9",
+     "q": "Which direction is exactly between North and East?",
+     "o": [
+      "North-east",
+      "South-east",
+      "North-west",
+      "South-west"
+     ],
+     "a": 0,
+     "w": "NE lies halfway between N and E.",
+     "t": "Compass directions",
+     "l": 3
+    },
+    {
+     "id": "m15-10",
+     "q": "The minute hand moves from 12 to 6. What turn is that?",
+     "o": [
+      "Half turn",
+      "Quarter turn",
+      "Full turn",
+      "Three-quarter turn"
+     ],
+     "a": 0,
+     "w": "12 to 6 is halfway round.",
+     "t": "Clock turns",
+     "l": 3
+    },
+    {
+     "id": "m15-11",
+     "q": "An angle smaller than a right angle is called…",
+     "o": [
+      "Acute",
+      "Obtuse",
+      "Straight",
+      "Round"
+     ],
+     "a": 0,
+     "w": "Acute angles are less than a right angle.",
+     "t": "Angles",
+     "l": 2
+    },
+    {
+     "id": "m15-12",
+     "q": "Start at (2,1) facing up. Move 3 squares up. Where are you?",
+     "o": [
+      "(2,4)",
+      "(5,1)",
+      "(2,3)",
+      "(3,4)"
+     ],
+     "a": 0,
+     "w": "Moving up changes the second number: 1 + 3 = 4.",
+     "t": "Moving on a grid",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "m16",
+   "n": 16,
+   "unit": "mu3",
+   "title": "Chance",
+   "emoji": "🎲",
+   "mission": "Use the language of chance: certain, likely, unlikely, impossible.",
+   "cards": [
+    {
+     "e": "🎲",
+     "t": "Chance words",
+     "d": "Impossible – unlikely – even chance – likely – certain. Chance is how likely something is to happen."
+    },
+    {
+     "e": "☀️",
+     "t": "Certain",
+     "d": "Certain means it will definitely happen: the Sun will rise tomorrow."
+    },
+    {
+     "e": "🐘",
+     "t": "Impossible",
+     "d": "Impossible means it can never happen: rolling a 7 on a normal 1–6 dice."
+    },
+    {
+     "e": "🪙",
+     "t": "Even chance",
+     "d": "Tossing a coin gives an even chance of heads or tails (1 out of 2)."
+    },
+    {
+     "e": "🔁",
+     "t": "Experiments",
+     "d": "Do an experiment lots of times and record the results in a tally chart to see what is likely."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m16-1",
+     "q": "Rolling a 7 on a normal 1–6 dice is…",
+     "o": [
+      "Impossible",
+      "Certain",
+      "Likely",
+      "Even chance"
+     ],
+     "a": 0,
+     "w": "There is no 7 on the dice.",
+     "t": "Chance words",
+     "l": 1
+    },
+    {
+     "id": "m16-2",
+     "q": "Tomorrow will come after today. This is…",
+     "o": [
+      "Certain",
+      "Impossible",
+      "Unlikely",
+      "Even chance"
+     ],
+     "a": 0,
+     "w": "That always happens.",
+     "t": "Certain",
+     "l": 1
+    },
+    {
+     "id": "m16-3",
+     "q": "Tossing a coin and getting heads is…",
+     "o": [
+      "Even chance",
+      "Certain",
+      "Impossible",
+      "Very unlikely"
+     ],
+     "a": 0,
+     "w": "Heads or tails: 1 out of 2.",
+     "t": "Even chance",
+     "l": 2
+    },
+    {
+     "id": "m16-4",
+     "q": "It will rain at least once in Singapore next month. This is…",
+     "o": [
+      "Likely",
+      "Impossible",
+      "Unlikely",
+      "Certain to never happen"
+     ],
+     "a": 0,
+     "w": "Singapore has rain in most months.",
+     "t": "Chance words",
+     "l": 2
+    },
+    {
+     "id": "m16-5",
+     "q": "A bag has 9 red balls and 1 blue ball. Picking red without looking is…",
+     "o": [
+      "Likely",
+      "Unlikely",
+      "Impossible",
+      "Even chance"
+     ],
+     "a": 0,
+     "w": "There are many more reds.",
+     "t": "Chance words",
+     "l": 2
+    },
+    {
+     "id": "m16-6",
+     "q": "Same bag (9 red, 1 blue). Picking blue is…",
+     "o": [
+      "Unlikely",
+      "Likely",
+      "Certain",
+      "Impossible"
+     ],
+     "a": 0,
+     "w": "Only 1 out of 10 is blue.",
+     "t": "Chance words",
+     "l": 3
+    },
+    {
+     "id": "m16-7",
+     "q": "A bag has only green cubes. Picking a green cube is…",
+     "o": [
+      "Certain",
+      "Even chance",
+      "Unlikely",
+      "Impossible"
+     ],
+     "a": 0,
+     "w": "Every cube is green.",
+     "t": "Chance words",
+     "l": 3
+    },
+    {
+     "id": "m16-8",
+     "q": "A spinner has 4 equal parts: 2 red, 2 yellow. Landing on red is…",
+     "o": [
+      "Even chance",
+      "Certain",
+      "Impossible",
+      "Very likely"
+     ],
+     "a": 0,
+     "w": "Half red, half yellow.",
+     "t": "Spinners",
+     "l": 2
+    },
+    {
+     "id": "m16-9",
+     "type": "tf",
+     "q": "Snow falling in Singapore tomorrow is very unlikely.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Singapore is hot all year round.",
+     "t": "Chance words",
+     "l": 1
+    },
+    {
+     "id": "m16-10",
+     "q": "A dice is rolled 60 times. About how many times might you expect a 6?",
+     "o": [
+      "About 10",
+      "About 60",
+      "About 1",
+      "About 30"
+     ],
+     "a": 0,
+     "w": "6 is 1 of 6 numbers: 60 ÷ 6 = 10.",
+     "t": "Experiments",
+     "l": 3
+    },
+    {
+     "id": "m16-11",
+     "type": "order",
+     "q": "Put in order from least likely to most likely.",
+     "o": [
+      "Impossible",
+      "Unlikely",
+      "Even chance",
+      "Likely",
+      "Certain"
+     ],
+     "w": "That's the chance scale.",
+     "t": "Chance words",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "m17",
+   "n": 17,
+   "unit": "mu3",
+   "title": "Pattern and symmetry",
+   "emoji": "🦋",
+   "mission": "Find lines of symmetry and continue patterns.",
+   "cards": [
+    {
+     "e": "🦋",
+     "t": "Line of symmetry",
+     "d": "A shape is symmetrical if one half is a mirror image of the other. The fold line is the line of symmetry."
+    },
+    {
+     "e": "🔢",
+     "t": "How many lines?",
+     "d": "A square has 4 lines of symmetry, a rectangle 2, an equilateral triangle 3, a circle has infinitely many!"
+    },
+    {
+     "e": "🔁",
+     "t": "Repeating patterns",
+     "d": "A repeating pattern repeats a unit: 🔴🔵🔵 🔴🔵🔵…"
+    },
+    {
+     "e": "📈",
+     "t": "Number patterns",
+     "d": "Find the rule: 4, 8, 12, 16… (add 4). 50, 45, 40… (subtract 5)."
+    },
+    {
+     "e": "🔤",
+     "t": "Symmetry around us",
+     "d": "Letters like A, H, M, T have a vertical line of symmetry. Many flags and butterflies are symmetrical."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m17-1",
+     "type": "num",
+     "q": "How many lines of symmetry does a square have?",
+     "a": "4",
+     "w": "Two straight through the middle and two diagonals.",
+     "t": "How many lines?",
+     "l": 1
+    },
+    {
+     "id": "m17-2",
+     "type": "num",
+     "q": "How many lines of symmetry does a rectangle (not a square) have?",
+     "a": "2",
+     "w": "Across and down the middle; diagonals don't work.",
+     "t": "How many lines?",
+     "l": 2
+    },
+    {
+     "id": "m17-3",
+     "type": "num",
+     "q": "How many lines of symmetry does an equilateral triangle have?",
+     "a": "3",
+     "w": "One from each corner to the middle of the opposite side.",
+     "t": "How many lines?",
+     "l": 2
+    },
+    {
+     "id": "m17-4",
+     "q": "Which letter has a vertical line of symmetry?",
+     "o": [
+      "A",
+      "F",
+      "R",
+      "G"
+     ],
+     "a": 0,
+     "w": "A's left and right halves match.",
+     "t": "Symmetry around us",
+     "l": 2
+    },
+    {
+     "id": "m17-5",
+     "type": "num",
+     "q": "What comes next? 4, 8, 12, 16, __",
+     "a": "20",
+     "w": "The rule is add 4.",
+     "t": "Number patterns",
+     "l": 2
+    },
+    {
+     "id": "m17-6",
+     "type": "num",
+     "q": "What comes next? 50, 45, 40, 35, __",
+     "a": "30",
+     "w": "The rule is subtract 5.",
+     "t": "Number patterns",
+     "l": 2
+    },
+    {
+     "id": "m17-7",
+     "type": "num",
+     "q": "What comes next? 3, 6, 12, 24, __",
+     "a": "48",
+     "w": "The rule is double.",
+     "t": "Number patterns",
+     "l": 3
+    },
+    {
+     "id": "m17-8",
+     "q": "Pattern: 🔴🔵🔵🔴🔵🔵… What is the 9th shape?",
+     "o": [
+      "🔵",
+      "🔴"
+     ],
+     "a": 0,
+     "w": "The unit is 3 long. 9th = 3rd in the unit = 🔵.",
+     "t": "Repeating patterns",
+     "l": 3
+    },
+    {
+     "id": "m17-9",
+     "type": "tf",
+     "q": "A butterfly's wings are usually symmetrical.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Each wing is a mirror image of the other.",
+     "t": "Line of symmetry",
+     "l": 1
+    },
+    {
+     "id": "m17-10",
+     "type": "num",
+     "q": "Find the missing number: 125, 150, __, 200",
+     "a": "175",
+     "w": "The rule is add 25.",
+     "t": "Number patterns",
+     "l": 3
+    },
+    {
+     "id": "m17-11",
+     "q": "If you fold a shape along its line of symmetry, the two halves…",
+     "o": [
+      "Match exactly",
+      "Are different colours",
+      "Make a circle",
+      "Disappear"
+     ],
+     "a": 0,
+     "w": "Mirror halves fit on top of each other.",
+     "t": "Line of symmetry",
+     "l": 2
+    },
+    {
+     "id": "m17-12",
+     "q": "Which word has a horizontal line of symmetry through every letter?",
+     "o": [
+      "BOX",
+      "CAT",
+      "DOG",
+      "SUN"
+     ],
+     "a": 0,
+     "w": "B, O and X are symmetrical top-to-bottom.",
+     "t": "Symmetry around us",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2091 @@
+{
+ "subject": "english",
+ "book": "Cambridge Primary English Learner's Book 3 (2nd edition)",
+ "units": [
+  {
+   "id": "eu1",
+   "num": 1,
+   "name": "Term 1 · Stories, instructions and poems",
+   "power": "Word Wizard",
+   "color": "#E23744",
+   "icon": "📚"
+  },
+  {
+   "id": "eu2",
+   "num": 2,
+   "name": "Term 2 · Myths, letters and plays",
+   "power": "Story Spinner",
+   "color": "#2F5BEA",
+   "icon": "🐉"
+  },
+  {
+   "id": "eu3",
+   "num": 3,
+   "name": "Term 3 · Adventures, facts and funny poems",
+   "power": "Pen Champion",
+   "color": "#17955A",
+   "icon": "🖋️"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "e1",
+   "n": 1,
+   "unit": "eu1",
+   "title": "Story writing with Roald Dahl",
+   "emoji": "🍫",
+   "mission": "Meet Roald Dahl's characters and learn nouns, adjectives, verbs and speech marks.",
+   "cards": [
+    {
+     "e": "🍫",
+     "t": "Roald Dahl",
+     "d": "Roald Dahl wrote Matilda, Danny the Champion of the World, Charlie and the Chocolate Factory and The Enormous Crocodile. His characters are funny, brave or wonderfully nasty!"
+    },
+    {
+     "e": "🏷️",
+     "t": "Nouns",
+     "d": "A noun names a person, place or thing: girl, factory, crocodile. Proper nouns name a particular one and start with a capital: Matilda, Singapore."
+    },
+    {
+     "e": "🎨",
+     "t": "Adjectives",
+     "d": "Adjectives describe nouns: an enormous, greedy crocodile. They help readers picture the setting and characters."
+    },
+    {
+     "e": "🏃",
+     "t": "Verbs",
+     "d": "A verb is a doing or being word: run, snap, is. Choose powerful verbs: 'crept' is better than 'went'."
+    },
+    {
+     "e": "💬",
+     "t": "Speech marks",
+     "d": "Spoken words go inside speech marks: “I'm hungry,” said the crocodile. Start a new line for a new speaker."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e1-1",
+     "q": "Who wrote Matilda and The Enormous Crocodile?",
+     "o": [
+      "Roald Dahl",
+      "Enid Blyton",
+      "Julia Donaldson",
+      "Dr Seuss"
+     ],
+     "a": 0,
+     "w": "Roald Dahl wrote both.",
+     "t": "Roald Dahl",
+     "l": 1
+    },
+    {
+     "id": "e1-2",
+     "q": "In Charlie and the Chocolate Factory, who owns the factory?",
+     "o": [
+      "Willy Wonka",
+      "Charlie Bucket",
+      "Miss Honey",
+      "Danny"
+     ],
+     "a": 0,
+     "w": "Willy Wonka owns the amazing chocolate factory.",
+     "t": "Roald Dahl",
+     "l": 1
+    },
+    {
+     "id": "e1-3",
+     "q": "Matilda loves to…",
+     "o": [
+      "Read books",
+      "Eat crocodiles",
+      "Make chocolate",
+      "Fly planes"
+     ],
+     "a": 0,
+     "w": "Matilda is a brilliant girl who reads lots of books.",
+     "t": "Roald Dahl",
+     "l": 2
+    },
+    {
+     "id": "e1-4",
+     "q": "The Enormous Crocodile wants to eat…",
+     "o": [
+      "Children",
+      "Chocolate",
+      "Grass",
+      "Fish only"
+     ],
+     "a": 0,
+     "w": "He has 'secret plans and clever tricks' to catch children, but the other animals stop him.",
+     "t": "Roald Dahl",
+     "l": 2
+    },
+    {
+     "id": "e1-5",
+     "q": "Which word is a noun?",
+     "o": [
+      "Factory",
+      "Quickly",
+      "Green",
+      "Jump"
+     ],
+     "a": 0,
+     "w": "A factory is a thing (a place).",
+     "t": "Nouns",
+     "l": 1
+    },
+    {
+     "id": "e1-6",
+     "q": "Which word is a proper noun?",
+     "o": [
+      "Matilda",
+      "girl",
+      "book",
+      "school"
+     ],
+     "a": 0,
+     "w": "Proper nouns name a particular person or place and start with a capital letter.",
+     "t": "Nouns",
+     "l": 2
+    },
+    {
+     "id": "e1-7",
+     "q": "Find the adjective: 'The greedy crocodile smiled.'",
+     "o": [
+      "greedy",
+      "crocodile",
+      "smiled",
+      "The"
+     ],
+     "a": 0,
+     "w": "'Greedy' describes the crocodile.",
+     "t": "Adjectives",
+     "l": 1
+    },
+    {
+     "id": "e1-8",
+     "q": "Find the verb: 'Charlie opened the golden wrapper.'",
+     "o": [
+      "opened",
+      "Charlie",
+      "golden",
+      "wrapper"
+     ],
+     "a": 0,
+     "w": "'Opened' is the action.",
+     "t": "Verbs",
+     "l": 2
+    },
+    {
+     "id": "e1-9",
+     "q": "Which verb is the most powerful for a sneaky character?",
+     "o": [
+      "crept",
+      "went",
+      "moved",
+      "got"
+     ],
+     "a": 0,
+     "w": "'Crept' shows the character moved slowly and quietly.",
+     "t": "Verbs",
+     "l": 2
+    },
+    {
+     "id": "e1-10",
+     "q": "Which sentence is punctuated correctly?",
+     "o": [
+      "“Where is my book?” asked Matilda.",
+      "Where is my book? “asked Matilda.”",
+      "“Where is my book? asked Matilda.”",
+      "Where “is my book” asked Matilda?"
+     ],
+     "a": 0,
+     "w": "Only the spoken words go inside the speech marks, with the question mark inside too.",
+     "t": "Speech marks",
+     "l": 2
+    },
+    {
+     "id": "e1-11",
+     "q": "When a new character starts speaking, you should…",
+     "o": [
+      "Start a new line",
+      "Use no punctuation",
+      "Write in capitals",
+      "Draw a picture"
+     ],
+     "a": 0,
+     "w": "A new line for each new speaker makes dialogue clear.",
+     "t": "Speech marks",
+     "l": 3
+    },
+    {
+     "id": "e1-12",
+     "q": "Which describes a SETTING, not a character?",
+     "o": [
+      "The dark, gloomy forest",
+      "The kind, gentle teacher",
+      "The cheeky, clever boy",
+      "The huge, grumpy giant"
+     ],
+     "a": 0,
+     "w": "A setting is where a story happens.",
+     "t": "Adjectives",
+     "l": 3
+    },
+    {
+     "id": "e1-13",
+     "type": "tf",
+     "q": "'Crocodile' is a verb.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Crocodile is a noun: it names an animal.",
+     "t": "Nouns",
+     "l": 1
+    },
+    {
+     "id": "e1-14",
+     "type": "order",
+     "q": "Put the parts of a story in order.",
+     "o": [
+      "Beginning: meet the characters and setting",
+      "Problem: something goes wrong",
+      "Events: characters try to fix it",
+      "Ending: the problem is solved"
+     ],
+     "w": "Good stories have a beginning, problem, events and ending.",
+     "t": "Story writing",
+     "l": 3
+    },
+    {
+     "id": "e1-15",
+     "q": "Choose the best adjective: 'The ___ chocolate river flowed through the factory.'",
+     "o": [
+      "creamy",
+      "run",
+      "slowly",
+      "factory"
+     ],
+     "a": 0,
+     "w": "'Creamy' is an adjective that describes the river.",
+     "t": "Adjectives",
+     "l": 2
+    },
+    {
+     "id": "e1-16",
+     "q": "A word that describes a character's personality is…",
+     "o": [
+      "brave",
+      "table",
+      "jump",
+      "under"
+     ],
+     "a": 0,
+     "w": "Brave tells us what someone is like.",
+     "t": "Characters",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "n": 2,
+   "unit": "eu1",
+   "title": "Let's have a party!",
+   "emoji": "🎉",
+   "mission": "Read and write invitations, recipes and instructions.",
+   "cards": [
+    {
+     "e": "💌",
+     "t": "Invitations",
+     "d": "An invitation says WHO it's for, WHAT the event is, WHEN (date and time), WHERE and how to reply (RSVP)."
+    },
+    {
+     "e": "🍰",
+     "t": "Recipes",
+     "d": "A recipe has a title, a list of ingredients and equipment, and numbered steps (the method)."
+    },
+    {
+     "e": "❗",
+     "t": "Command verbs",
+     "d": "Instructions start with bossy (command) verbs: Mix, Pour, Cut, Fold, Stick."
+    },
+    {
+     "e": "🔢",
+     "t": "Sequencing words",
+     "d": "First, Next, Then, After that, Finally help readers follow the order."
+    },
+    {
+     "e": "✍️",
+     "t": "Adding -ing and -ed",
+     "d": "Most verbs just add -ing/-ed: jump → jumping, jumped. Drop the e: bake → baking. Double the last letter after a short vowel: hop → hopping, hopped."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e2-1",
+     "q": "What must an invitation include?",
+     "o": [
+      "When and where the event is",
+      "A long story",
+      "A maths puzzle",
+      "A map of the world"
+     ],
+     "a": 0,
+     "w": "Guests need to know the date, time and place.",
+     "t": "Invitations",
+     "l": 1
+    },
+    {
+     "id": "e2-2",
+     "q": "RSVP on an invitation means…",
+     "o": [
+      "Please reply",
+      "Bring a present",
+      "Wear red",
+      "Come early"
+     ],
+     "a": 0,
+     "w": "It comes from French: 'Répondez s'il vous plaît' – please reply.",
+     "t": "Invitations",
+     "l": 2
+    },
+    {
+     "id": "e2-3",
+     "q": "Which word is a command verb?",
+     "o": [
+      "Stir",
+      "Happy",
+      "Cake",
+      "Slowly"
+     ],
+     "a": 0,
+     "w": "'Stir the mixture' tells you what to do.",
+     "t": "Command verbs",
+     "l": 1
+    },
+    {
+     "id": "e2-4",
+     "q": "The list of food you need for a recipe is called the…",
+     "o": [
+      "Ingredients",
+      "Method",
+      "Title",
+      "Index"
+     ],
+     "a": 0,
+     "w": "Ingredients are the foods you need.",
+     "t": "Recipes",
+     "l": 2
+    },
+    {
+     "id": "e2-5",
+     "q": "The numbered steps in a recipe are called the…",
+     "o": [
+      "Method",
+      "Ingredients",
+      "Glossary",
+      "Contents"
+     ],
+     "a": 0,
+     "w": "The method tells you what to do in order.",
+     "t": "Recipes",
+     "l": 2
+    },
+    {
+     "id": "e2-6",
+     "q": "Which word shows the LAST step?",
+     "o": [
+      "Finally",
+      "First",
+      "Next",
+      "Then"
+     ],
+     "a": 0,
+     "w": "'Finally' means at the end.",
+     "t": "Sequencing words",
+     "l": 2
+    },
+    {
+     "id": "e2-7",
+     "type": "order",
+     "q": "Put the instructions for a fruit cup in order.",
+     "o": [
+      "First, wash the fruit.",
+      "Next, cut it into small pieces.",
+      "Then, put the pieces in a cup.",
+      "Finally, enjoy your snack!"
+     ],
+     "w": "Sequencing words show the order.",
+     "t": "Sequencing words",
+     "l": 3
+    },
+    {
+     "id": "e2-8",
+     "q": "bake + ing = ?",
+     "o": [
+      "baking",
+      "bakeing",
+      "bakking",
+      "bakeng"
+     ],
+     "a": 0,
+     "w": "Drop the e, then add -ing.",
+     "t": "Adding -ing and -ed",
+     "l": 2
+    },
+    {
+     "id": "e2-9",
+     "q": "hop + ed = ?",
+     "o": [
+      "hopped",
+      "hoped",
+      "hopd",
+      "hopeed"
+     ],
+     "a": 0,
+     "w": "Short vowel before one consonant: double it. (Hoped comes from hope!)",
+     "t": "Adding -ing and -ed",
+     "l": 2
+    },
+    {
+     "id": "e2-10",
+     "q": "Which is spelled correctly?",
+     "o": [
+      "swimming",
+      "swiming",
+      "swimeing",
+      "swimmming"
+     ],
+     "a": 0,
+     "w": "swim → double the m → swimming.",
+     "t": "Adding -ing and -ed",
+     "l": 3
+    },
+    {
+     "id": "e2-11",
+     "type": "tf",
+     "q": "Instructions usually start with a command verb.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Mix, cut, fold, place… they tell the reader what to do.",
+     "t": "Command verbs",
+     "l": 1
+    },
+    {
+     "id": "e2-12",
+     "q": "Why do instructions often have numbers or bullet points?",
+     "o": [
+      "To make the steps easy to follow",
+      "To look pretty only",
+      "To make them longer",
+      "To confuse readers"
+     ],
+     "a": 0,
+     "w": "Numbers show the order clearly.",
+     "t": "Instructions",
+     "l": 2
+    },
+    {
+     "id": "e2-13",
+     "q": "Which detail is MISSING? 'Come to Mei's birthday party at 12 Jurong Road. RSVP by Friday.'",
+     "o": [
+      "The date and time",
+      "The place",
+      "Whose party it is",
+      "How to reply"
+     ],
+     "a": 0,
+     "w": "We don't know when the party is!",
+     "t": "Invitations",
+     "l": 3
+    },
+    {
+     "id": "e2-14",
+     "q": "In a party game, 'Take turns to…' starts with which kind of verb?",
+     "o": [
+      "A command verb",
+      "An adjective",
+      "A noun",
+      "A pronoun"
+     ],
+     "a": 0,
+     "w": "'Take' tells the players what to do.",
+     "t": "Party games",
+     "l": 2
+    },
+    {
+     "id": "e2-15",
+     "q": "Which item is equipment, not an ingredient?",
+     "o": [
+      "A mixing bowl",
+      "Flour",
+      "Eggs",
+      "Sugar"
+     ],
+     "a": 0,
+     "w": "A bowl is a tool you use.",
+     "t": "Recipes",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "n": 3,
+   "unit": "eu1",
+   "title": "Poems from around the world",
+   "emoji": "🌍",
+   "mission": "Enjoy poems from different cultures, with onomatopoeia, syllables and haiku.",
+   "cards": [
+    {
+     "e": "🌍",
+     "t": "Poems from many places",
+     "d": "Poems in this unit come from the Caribbean, Japan, China and Africa: a poinciana tree, a hurricane, a thunder dragon, animal songs and cat haiku."
+    },
+    {
+     "e": "💥",
+     "t": "Onomatopoeia",
+     "d": "Words that sound like their meaning: crash, boom, sizzle, hiss, splash. Great for storm poems!"
+    },
+    {
+     "e": "👏",
+     "t": "Syllables",
+     "d": "Clap the beats in a word: but-ter-fly has 3 syllables. Cat has 1."
+    },
+    {
+     "e": "🌸",
+     "t": "Haiku",
+     "d": "A haiku is a Japanese poem with 3 lines: 5 syllables, then 7, then 5. It often describes nature or a moment."
+    },
+    {
+     "e": "🏷️",
+     "t": "Noun phrases",
+     "d": "A noun phrase is a group of words around a noun: 'the bright red poinciana flowers'."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e3-1",
+     "q": "Which word is onomatopoeia?",
+     "o": [
+      "Boom",
+      "Tree",
+      "Happy",
+      "Under"
+     ],
+     "a": 0,
+     "w": "'Boom' sounds like the noise it describes.",
+     "t": "Onomatopoeia",
+     "l": 1
+    },
+    {
+     "id": "e3-2",
+     "q": "Which onomatopoeia fits a storm poem best?",
+     "o": [
+      "Crash",
+      "Whisper",
+      "Tick",
+      "Meow"
+     ],
+     "a": 0,
+     "w": "Thunder crashes!",
+     "t": "Onomatopoeia",
+     "l": 2
+    },
+    {
+     "id": "e3-3",
+     "type": "num",
+     "q": "How many syllables in 'butterfly'?",
+     "a": "3",
+     "w": "but-ter-fly.",
+     "t": "Syllables",
+     "l": 1
+    },
+    {
+     "id": "e3-4",
+     "type": "num",
+     "q": "How many syllables in 'hurricane'?",
+     "a": "3",
+     "w": "hur-ri-cane.",
+     "t": "Syllables",
+     "l": 2
+    },
+    {
+     "id": "e3-5",
+     "type": "num",
+     "q": "A haiku has how many lines?",
+     "a": "3",
+     "w": "Three short lines.",
+     "t": "Haiku",
+     "l": 2
+    },
+    {
+     "id": "e3-6",
+     "q": "What is the syllable pattern of a haiku?",
+     "o": [
+      "5, 7, 5",
+      "7, 5, 7",
+      "3, 3, 3",
+      "10, 10, 10"
+     ],
+     "a": 0,
+     "w": "5 syllables, then 7, then 5.",
+     "t": "Haiku",
+     "l": 3
+    },
+    {
+     "id": "e3-7",
+     "q": "Haiku poems come from…",
+     "o": [
+      "Japan",
+      "India",
+      "Brazil",
+      "Egypt"
+     ],
+     "a": 0,
+     "w": "Haiku is a Japanese form of poetry.",
+     "t": "Haiku",
+     "l": 2
+    },
+    {
+     "id": "e3-8",
+     "q": "Which is an expanded noun phrase?",
+     "o": [
+      "the bright red flowers",
+      "flowers",
+      "ran fast",
+      "very"
+     ],
+     "a": 0,
+     "w": "Adjectives add detail around the noun 'flowers'.",
+     "t": "Noun phrases",
+     "l": 2
+    },
+    {
+     "id": "e3-9",
+     "q": "In some Chinese stories, thunder is imagined as a great…",
+     "o": [
+      "Dragon",
+      "Mouse",
+      "Teapot",
+      "Bicycle"
+     ],
+     "a": 0,
+     "w": "Dragons are powerful in Chinese culture, like thunder.",
+     "t": "Poems from many places",
+     "l": 3
+    },
+    {
+     "id": "e3-10",
+     "type": "tf",
+     "q": "Poems always have to rhyme.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "Many poems, like haiku, don't rhyme at all.",
+     "t": "Poems",
+     "l": 1
+    },
+    {
+     "id": "e3-11",
+     "q": "Which line has exactly 5 syllables?",
+     "o": [
+      "The cat sleeps all day",
+      "The cat sleeps",
+      "A very sleepy cat naps",
+      "Cat"
+     ],
+     "a": 0,
+     "w": "The-cat-sleeps-all-day = 5.",
+     "t": "Syllables",
+     "l": 3
+    },
+    {
+     "id": "e3-12",
+     "q": "Which is correct?",
+     "o": [
+      "The wind was howling.",
+      "The wind was howlling.",
+      "The wind was howleing.",
+      "The wind was howl."
+     ],
+     "a": 0,
+     "w": "howl + ing = howling.",
+     "t": "Verb endings",
+     "l": 2
+    },
+    {
+     "id": "e3-13",
+     "q": "When you perform a poem, you should…",
+     "o": [
+      "Speak clearly and use expression",
+      "Whisper so no one hears",
+      "Read as fast as possible",
+      "Turn your back to the audience"
+     ],
+     "a": 0,
+     "w": "Expression and clear voices bring poems alive.",
+     "t": "Performing poems",
+     "l": 2
+    },
+    {
+     "id": "e3-14",
+     "q": "Which line uses onomatopoeia?",
+     "o": [
+      "The rain went pitter-patter on the roof.",
+      "The rain was very heavy.",
+      "I like the rain.",
+      "Rain falls from clouds."
+     ],
+     "a": 0,
+     "w": "'Pitter-patter' imitates the sound of rain.",
+     "t": "Onomatopoeia",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "n": 4,
+   "unit": "eu2",
+   "title": "Myths and legends",
+   "emoji": "🐉",
+   "mission": "Explore myths and legends like Mulan and Sinbad, with pronouns, suffixes and paragraphs.",
+   "cards": [
+    {
+     "e": "🔥",
+     "t": "Myths",
+     "d": "Myths are very old stories that explain how something came to be, often with gods or magic, like how Bear lost fire."
+    },
+    {
+     "e": "⚔️",
+     "t": "Legends",
+     "d": "Legends are stories about heroes that may be partly true, like Mulan, who bravely took her father's place in the army."
+    },
+    {
+     "e": "🦅",
+     "t": "Sinbad and the Roc",
+     "d": "Sinbad the Sailor met a giant bird called a Roc on one of his adventures across the seas."
+    },
+    {
+     "e": "👤",
+     "t": "Pronouns",
+     "d": "Pronouns replace nouns so we don't repeat them: Mulan → she, Sinbad → he, the birds → they."
+    },
+    {
+     "e": "➕",
+     "t": "Suffixes and paragraphs",
+     "d": "A suffix is added to the end of a word: brave → bravely, care → careful. Start a new paragraph for a new time, place or event."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e4-1",
+     "q": "A myth is…",
+     "o": [
+      "An old story that explains something, often with magic",
+      "A shopping list",
+      "A true news report",
+      "A recipe"
+     ],
+     "a": 0,
+     "w": "Myths explain the world in a magical way.",
+     "t": "Myths",
+     "l": 1
+    },
+    {
+     "id": "e4-2",
+     "q": "Mulan took her father's place in the…",
+     "o": [
+      "Army",
+      "Kitchen",
+      "School",
+      "Circus"
+     ],
+     "a": 0,
+     "w": "She disguised herself to protect her old father.",
+     "t": "Legends",
+     "l": 2
+    },
+    {
+     "id": "e4-3",
+     "q": "How is a legend different from a myth?",
+     "o": [
+      "A legend is about a hero and may be partly true",
+      "Legends are always funny",
+      "Legends have no characters",
+      "Legends are poems only"
+     ],
+     "a": 0,
+     "w": "Legends often grow from real people or events.",
+     "t": "Legends",
+     "l": 2
+    },
+    {
+     "id": "e4-4",
+     "q": "In the Sinbad story, a Roc is a…",
+     "o": [
+      "Giant bird",
+      "Small fish",
+      "Kind of boat",
+      "Magic ring"
+     ],
+     "a": 0,
+     "w": "The Roc is so big it could carry an elephant!",
+     "t": "Sinbad and the Roc",
+     "l": 2
+    },
+    {
+     "id": "e4-5",
+     "q": "Which word is a pronoun?",
+     "o": [
+      "She",
+      "Mulan",
+      "Brave",
+      "Sword"
+     ],
+     "a": 0,
+     "w": "'She' replaces a noun.",
+     "t": "Pronouns",
+     "l": 1
+    },
+    {
+     "id": "e4-6",
+     "q": "Replace the underlined noun: 'Sinbad sailed away. Sinbad was brave.'",
+     "o": [
+      "He",
+      "It",
+      "They",
+      "We"
+     ],
+     "a": 0,
+     "w": "'He was brave' avoids repeating 'Sinbad'.",
+     "t": "Pronouns",
+     "l": 2
+    },
+    {
+     "id": "e4-7",
+     "q": "brave + ly = ?",
+     "o": [
+      "bravely",
+      "bravly",
+      "braveley",
+      "bravelly"
+     ],
+     "a": 0,
+     "w": "Just add -ly.",
+     "t": "Suffixes",
+     "l": 2
+    },
+    {
+     "id": "e4-8",
+     "q": "Which word has a suffix?",
+     "o": [
+      "careful",
+      "care",
+      "cat",
+      "under"
+     ],
+     "a": 0,
+     "w": "-ful is a suffix meaning 'full of'.",
+     "t": "Suffixes",
+     "l": 2
+    },
+    {
+     "id": "e4-9",
+     "q": "happy + ness = ?",
+     "o": [
+      "happiness",
+      "happyness",
+      "happness",
+      "happinness"
+     ],
+     "a": 0,
+     "w": "Change y to i before adding -ness.",
+     "t": "Suffixes",
+     "l": 3
+    },
+    {
+     "id": "e4-10",
+     "q": "When should you start a new paragraph?",
+     "o": [
+      "When the time, place or event changes",
+      "After every word",
+      "Only at the very end",
+      "Never"
+     ],
+     "a": 0,
+     "w": "Paragraphs organise a story into chunks.",
+     "t": "Paragraphs",
+     "l": 2
+    },
+    {
+     "id": "e4-11",
+     "q": "Which joining word fits? 'Mulan was scared ___ she was very brave.'",
+     "o": [
+      "but",
+      "and so",
+      "because then",
+      "or"
+     ],
+     "a": 0,
+     "w": "'But' shows a contrast.",
+     "t": "Multi-clause sentences",
+     "l": 3
+    },
+    {
+     "id": "e4-12",
+     "q": "What is the contraction of 'do not'?",
+     "o": [
+      "don't",
+      "dont",
+      "do'nt",
+      "don't't"
+     ],
+     "a": 0,
+     "w": "The apostrophe replaces the missing 'o'.",
+     "t": "Contractions",
+     "l": 3
+    },
+    {
+     "id": "e4-13",
+     "type": "tf",
+     "q": "Myths have been passed down for many, many years.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "They were told aloud long before they were written down.",
+     "t": "Myths",
+     "l": 1
+    },
+    {
+     "id": "e4-14",
+     "q": "'It's a giant bird!' – what does 'it's' mean?",
+     "o": [
+      "It is",
+      "It has got",
+      "Its own",
+      "It was"
+     ],
+     "a": 0,
+     "w": "It's = it is.",
+     "t": "Contractions",
+     "l": 2
+    },
+    {
+     "id": "e4-15",
+     "q": "Two writers tell the same legend differently. This is called a…",
+     "o": [
+      "Retelling",
+      "Recipe",
+      "Dictionary",
+      "Timetable"
+     ],
+     "a": 0,
+     "w": "Retellings may change details, but the main story stays.",
+     "t": "Retellings",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "n": 5,
+   "unit": "eu2",
+   "title": "Writing to each other",
+   "emoji": "✉️",
+   "mission": "Write emails, postcards and letters, formal and informal.",
+   "cards": [
+    {
+     "e": "✉️",
+     "t": "Parts of a letter",
+     "d": "Address and date at the top, a greeting (Dear…), the body in paragraphs, and a closing (Love from / Yours sincerely) and name."
+    },
+    {
+     "e": "😊",
+     "t": "Informal",
+     "d": "To friends and family: chatty language and contractions: 'Hi Arturo! Guess what? I'm…'"
+    },
+    {
+     "e": "🎩",
+     "t": "Formal",
+     "d": "To people you don't know or for complaints: polite, full words: 'I am writing to inform you…' and 'Yours faithfully'."
+    },
+    {
+     "e": "📧",
+     "t": "Emails and postcards",
+     "d": "Emails need a clear subject line. Postcards are short notes from a trip, with the address on the right."
+    },
+    {
+     "e": "🔁",
+     "t": "Synonyms and homophones",
+     "d": "Synonyms mean the same: happy, glad, joyful. Homophones sound the same but differ: there/their/they're, to/too/two."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e5-1",
+     "q": "A letter usually begins with a greeting like…",
+     "o": [
+      "Dear Aunty Sonia,",
+      "The end.",
+      "Once upon a time",
+      "Ingredients:"
+     ],
+     "a": 0,
+     "w": "'Dear…' is the usual greeting.",
+     "t": "Parts of a letter",
+     "l": 1
+    },
+    {
+     "id": "e5-2",
+     "q": "Which closing suits a formal letter of complaint?",
+     "o": [
+      "Yours faithfully,",
+      "Love and hugs,",
+      "See ya!",
+      "Bye bye!"
+     ],
+     "a": 0,
+     "w": "Formal letters use polite closings.",
+     "t": "Formal",
+     "l": 2
+    },
+    {
+     "id": "e5-3",
+     "q": "Which sentence is informal?",
+     "o": [
+      "Hey! Can't wait to see you!",
+      "I am writing to request information.",
+      "Please find attached the report.",
+      "I would be grateful for a reply."
+     ],
+     "a": 0,
+     "w": "Chatty language and contractions are informal.",
+     "t": "Informal",
+     "l": 2
+    },
+    {
+     "id": "e5-4",
+     "q": "Why does an email need a subject line?",
+     "o": [
+      "So the reader knows what it is about",
+      "To make it longer",
+      "To add a picture",
+      "It doesn't"
+     ],
+     "a": 0,
+     "w": "The subject line is a short summary.",
+     "t": "Emails and postcards",
+     "l": 2
+    },
+    {
+     "id": "e5-5",
+     "q": "Which word is a synonym for 'happy'?",
+     "o": [
+      "glad",
+      "sad",
+      "angry",
+      "tired"
+     ],
+     "a": 0,
+     "w": "Glad means the same as happy.",
+     "t": "Synonyms",
+     "l": 1
+    },
+    {
+     "id": "e5-6",
+     "q": "A synonym for 'sad' is…",
+     "o": [
+      "unhappy",
+      "cheerful",
+      "joyful",
+      "excited"
+     ],
+     "a": 0,
+     "w": "Unhappy means sad.",
+     "t": "Synonyms",
+     "l": 2
+    },
+    {
+     "id": "e5-7",
+     "q": "Choose the right word: 'The children put on ___ shoes.'",
+     "o": [
+      "their",
+      "there",
+      "they're",
+      "the're"
+     ],
+     "a": 0,
+     "w": "'Their' means belonging to them.",
+     "t": "Homophones",
+     "l": 2
+    },
+    {
+     "id": "e5-8",
+     "q": "Choose: 'I have ___ sisters.'",
+     "o": [
+      "two",
+      "to",
+      "too",
+      "tow"
+     ],
+     "a": 0,
+     "w": "'Two' is the number 2.",
+     "t": "Homophones",
+     "l": 2
+    },
+    {
+     "id": "e5-9",
+     "q": "Choose: 'This tea is ___ hot!'",
+     "o": [
+      "too",
+      "two",
+      "to",
+      "toe"
+     ],
+     "a": 0,
+     "w": "'Too' means 'more than enough' (or 'also').",
+     "t": "Homophones",
+     "l": 3
+    },
+    {
+     "id": "e5-10",
+     "q": "Which is punctuated correctly?",
+     "o": [
+      "Dear Mrs Sabella,",
+      "dear mrs sabella",
+      "Dear mrs Sabella.",
+      "Dear, Mrs Sabella"
+     ],
+     "a": 0,
+     "w": "Capital letters for names and a comma after the greeting.",
+     "t": "Punctuation",
+     "l": 2
+    },
+    {
+     "id": "e5-11",
+     "q": "Mrs Sabella writes a letter of complaint. Which sentence fits best?",
+     "o": [
+      "I am disappointed that my parcel arrived broken.",
+      "My parcel's totally smashed, lol!",
+      "Whatever, I don't care.",
+      "Hiya, cool parcel!"
+     ],
+     "a": 0,
+     "w": "Formal letters are polite and clear.",
+     "t": "Formal",
+     "l": 3
+    },
+    {
+     "id": "e5-12",
+     "type": "tf",
+     "q": "A postcard is usually short.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "There's only a little space for the message.",
+     "t": "Emails and postcards",
+     "l": 1
+    },
+    {
+     "id": "e5-13",
+     "q": "Find the preposition: 'The letter is under the mat.'",
+     "o": [
+      "under",
+      "letter",
+      "is",
+      "mat"
+     ],
+     "a": 0,
+     "w": "Prepositions show where something is.",
+     "t": "Prepositions",
+     "l": 3
+    },
+    {
+     "id": "e5-14",
+     "q": "Letters about a trip are usually written in the…",
+     "o": [
+      "Past tense",
+      "Future tense only",
+      "Command form",
+      "Question form only"
+     ],
+     "a": 0,
+     "w": "A recount tells what already happened.",
+     "t": "Recounts",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "n": 6,
+   "unit": "eu2",
+   "title": "Bringing stories alive: playscripts",
+   "emoji": "🎭",
+   "mission": "Read and write playscripts based on 'Four Clever Brothers'.",
+   "cards": [
+    {
+     "e": "🎭",
+     "t": "What is a playscript?",
+     "d": "A playscript is a story written to be acted. It shows the characters' names and what each one says."
+    },
+    {
+     "e": "📜",
+     "t": "Parts of a playscript",
+     "d": "Title, cast list (characters), scene settings, the character's name before each line, and stage directions."
+    },
+    {
+     "e": "🎬",
+     "t": "Stage directions",
+     "d": "Stage directions tell actors what to do and how to speak. They are often in brackets and italics: (sadly, walking away)."
+    },
+    {
+     "e": "🚫",
+     "t": "No speech marks",
+     "d": "Playscripts do not use speech marks. The name and a colon show who speaks: BROTHER 1: Look!"
+    },
+    {
+     "e": "🔤",
+     "t": "Hard c and soft c",
+     "d": "C sounds like k before a, o, u (cat, cot, cup), and like s before e, i, y (city, cell, cycle)."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e6-1",
+     "q": "A playscript is written to be…",
+     "o": [
+      "Acted out",
+      "Eaten",
+      "Posted as a letter",
+      "Sung only"
+     ],
+     "a": 0,
+     "w": "Actors perform playscripts.",
+     "t": "What is a playscript?",
+     "l": 1
+    },
+    {
+     "id": "e6-2",
+     "q": "The list of characters at the start of a play is the…",
+     "o": [
+      "Cast list",
+      "Index",
+      "Recipe",
+      "Glossary"
+     ],
+     "a": 0,
+     "w": "The cast list shows who is in the play.",
+     "t": "Parts of a playscript",
+     "l": 2
+    },
+    {
+     "id": "e6-3",
+     "q": "In a playscript, '(whispering)' is a…",
+     "o": [
+      "Stage direction",
+      "Character",
+      "Title",
+      "Speech mark"
+     ],
+     "a": 0,
+     "w": "It tells the actor how to speak.",
+     "t": "Stage directions",
+     "l": 2
+    },
+    {
+     "id": "e6-4",
+     "q": "Which line is written like a playscript?",
+     "o": [
+      "KING: Who will rescue my daughter?",
+      "“Who will rescue my daughter?” asked the king.",
+      "The king asked who would rescue his daughter.",
+      "King, who will rescue daughter"
+     ],
+     "a": 0,
+     "w": "Name, colon, then the words. No speech marks.",
+     "t": "No speech marks",
+     "l": 2
+    },
+    {
+     "id": "e6-5",
+     "type": "tf",
+     "q": "Playscripts use speech marks for every line.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "The character's name and a colon show who is speaking.",
+     "t": "No speech marks",
+     "l": 1
+    },
+    {
+     "id": "e6-6",
+     "q": "In which word does 'c' sound like 's'?",
+     "o": [
+      "city",
+      "cat",
+      "cup",
+      "cot"
+     ],
+     "a": 0,
+     "w": "C before i makes a soft 's' sound.",
+     "t": "Hard c and soft c",
+     "l": 2
+    },
+    {
+     "id": "e6-7",
+     "q": "In which word does 'c' sound like 'k'?",
+     "o": [
+      "cake",
+      "circle",
+      "cycle",
+      "cell"
+     ],
+     "a": 0,
+     "w": "C before a makes a hard 'k' sound.",
+     "t": "Hard c and soft c",
+     "l": 2
+    },
+    {
+     "id": "e6-8",
+     "type": "num",
+     "q": "How many SOFT c sounds are in 'circus'?",
+     "a": "1",
+     "w": "cir- is soft (before i); -cus is hard (before u).",
+     "t": "Hard c and soft c",
+     "l": 3
+    },
+    {
+     "id": "e6-9",
+     "q": "When turning a story into a playscript, what happens to the narrator's descriptions?",
+     "o": [
+      "They become stage directions or scene settings",
+      "They are shouted by the actors",
+      "They are deleted always",
+      "They become the title"
+     ],
+     "a": 0,
+     "w": "Description turns into directions for the actors.",
+     "t": "Story to play",
+     "l": 3
+    },
+    {
+     "id": "e6-10",
+     "q": "Four Clever Brothers is a…",
+     "o": [
+      "Traditional tale",
+      "Recipe",
+      "Science report",
+      "Poem about fruit"
+     ],
+     "a": 0,
+     "w": "It's a traditional tale about brothers who each learn a special skill.",
+     "t": "Four Clever Brothers",
+     "l": 2
+    },
+    {
+     "id": "e6-11",
+     "q": "Traditional tales usually…",
+     "o": [
+      "Were told aloud for many years and have a lesson",
+      "Are brand new",
+      "Have no characters",
+      "Are true news"
+     ],
+     "a": 0,
+     "w": "They are passed down through generations.",
+     "t": "Traditional tales",
+     "l": 3
+    },
+    {
+     "id": "e6-12",
+     "q": "Why do actors read through a playscript together first?",
+     "o": [
+      "To practise speaking in character",
+      "To eat lunch",
+      "To change the title",
+      "To write a recipe"
+     ],
+     "a": 0,
+     "w": "A read-through helps everyone learn their parts.",
+     "t": "Performing",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "n": 7,
+   "unit": "eu3",
+   "title": "Going on an adventure",
+   "emoji": "🧭",
+   "mission": "Read adventure stories like Dragon Boy and Alfie Small, and use similes and the past tense.",
+   "cards": [
+    {
+     "e": "🗺️",
+     "t": "Adventure stories",
+     "d": "Adventures have exciting journeys, danger, brave characters and cliffhangers that make you want to read on."
+    },
+    {
+     "e": "🦁",
+     "t": "Similes",
+     "d": "A simile compares using 'like' or 'as': as brave as a lion, eyes like stars."
+    },
+    {
+     "e": "⏮️",
+     "t": "Irregular past tense",
+     "d": "Some verbs don't add -ed: run → ran, go → went, see → saw, catch → caught, fly → flew."
+    },
+    {
+     "e": "🚪",
+     "t": "Sentence openers",
+     "d": "Start sentences in different ways: Suddenly, Without warning, Deep in the forest, Slowly…"
+    },
+    {
+     "e": "🔤",
+     "t": "Prefixes",
+     "d": "A prefix goes at the start of a word and changes its meaning: un + happy = unhappy, re + do = redo, dis + agree = disagree."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e7-1",
+     "q": "Which is a simile?",
+     "o": [
+      "As fast as a cheetah",
+      "The cheetah runs",
+      "A fast cheetah",
+      "Cheetahs are cats"
+     ],
+     "a": 0,
+     "w": "It compares using 'as'.",
+     "t": "Similes",
+     "l": 1
+    },
+    {
+     "id": "e7-2",
+     "q": "Complete the simile: 'As cold as…'",
+     "o": [
+      "ice",
+      "fire",
+      "the sun",
+      "soup"
+     ],
+     "a": 0,
+     "w": "Ice is very cold.",
+     "t": "Similes",
+     "l": 2
+    },
+    {
+     "id": "e7-3",
+     "q": "What is the past tense of 'run'?",
+     "o": [
+      "ran",
+      "runned",
+      "runs",
+      "running"
+     ],
+     "a": 0,
+     "w": "Run is irregular: ran.",
+     "t": "Irregular past tense",
+     "l": 2
+    },
+    {
+     "id": "e7-4",
+     "q": "What is the past tense of 'catch'?",
+     "o": [
+      "caught",
+      "catched",
+      "cought",
+      "catching"
+     ],
+     "a": 0,
+     "w": "Catch → caught.",
+     "t": "Irregular past tense",
+     "l": 2
+    },
+    {
+     "id": "e7-5",
+     "q": "'Yesterday the dragon ___ over the mountains.'",
+     "o": [
+      "flew",
+      "flied",
+      "flyed",
+      "flys"
+     ],
+     "a": 0,
+     "w": "Fly → flew.",
+     "t": "Irregular past tense",
+     "l": 2
+    },
+    {
+     "id": "e7-6",
+     "q": "un + kind = ?",
+     "o": [
+      "unkind",
+      "kindun",
+      "unkid",
+      "inkind"
+     ],
+     "a": 0,
+     "w": "'Un-' means 'not'.",
+     "t": "Prefixes",
+     "l": 2
+    },
+    {
+     "id": "e7-7",
+     "q": "Which prefix makes 'agree' mean the opposite?",
+     "o": [
+      "dis",
+      "un",
+      "re",
+      "pre"
+     ],
+     "a": 0,
+     "w": "Disagree means not agree.",
+     "t": "Prefixes",
+     "l": 2
+    },
+    {
+     "id": "e7-8",
+     "q": "What does 're-' mean in 'rebuild'?",
+     "o": [
+      "Again",
+      "Not",
+      "Before",
+      "Under"
+     ],
+     "a": 0,
+     "w": "Rebuild = build again.",
+     "t": "Prefixes",
+     "l": 3
+    },
+    {
+     "id": "e7-9",
+     "q": "Which is the most exciting opener for an adventure?",
+     "o": [
+      "Suddenly,",
+      "And",
+      "The",
+      "Then then"
+     ],
+     "a": 0,
+     "w": "'Suddenly' builds tension.",
+     "t": "Sentence openers",
+     "l": 2
+    },
+    {
+     "id": "e7-10",
+     "q": "A cliffhanger is…",
+     "o": [
+      "An exciting ending that leaves you wondering what happens next",
+      "A rock climber",
+      "A boring ending",
+      "A list of characters"
+     ],
+     "a": 0,
+     "w": "Cliffhangers keep readers hooked.",
+     "t": "Adventure stories",
+     "l": 3
+    },
+    {
+     "id": "e7-11",
+     "type": "tf",
+     "q": "Adventure stories often include danger and brave characters.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "That's what makes them exciting!",
+     "t": "Adventure stories",
+     "l": 1
+    },
+    {
+     "id": "e7-12",
+     "q": "Which is correct?",
+     "o": [
+      "“Run!” shouted Alfie.",
+      "“Run! shouted Alfie.”",
+      "Run!” shouted Alfie.",
+      "“Run” shouted! Alfie."
+     ],
+     "a": 0,
+     "w": "Spoken words and the ! go inside the speech marks.",
+     "t": "Punctuating speech",
+     "l": 2
+    },
+    {
+     "id": "e7-13",
+     "q": "Which sentence shows a character is nervous, without saying 'nervous'?",
+     "o": [
+      "His hands shook and he bit his lip.",
+      "He was nervous.",
+      "He had a blue shirt.",
+      "He lived in a house."
+     ],
+     "a": 0,
+     "w": "Show, don't tell: actions reveal feelings.",
+     "t": "Character portraits",
+     "l": 3
+    },
+    {
+     "id": "e7-14",
+     "q": "A book review should include…",
+     "o": [
+      "Your opinion and reasons",
+      "Only the price",
+      "A recipe",
+      "The author's phone number"
+     ],
+     "a": 0,
+     "w": "Say what you thought and why.",
+     "t": "Book reviews",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "n": 8,
+   "unit": "eu3",
+   "title": "Wonderful world: information texts",
+   "emoji": "🌏",
+   "mission": "Find facts using contents pages and indexes, and spot facts versus opinions.",
+   "cards": [
+    {
+     "e": "📖",
+     "t": "Non-fiction",
+     "d": "Information texts give facts. They have headings, sub-headings, pictures with captions, fact boxes and glossaries."
+    },
+    {
+     "e": "📑",
+     "t": "Contents page",
+     "d": "A contents page is at the front. It lists chapters in page order."
+    },
+    {
+     "e": "🔤",
+     "t": "Index",
+     "d": "An index is at the back. It lists topics in alphabetical order with page numbers."
+    },
+    {
+     "e": "✅",
+     "t": "Fact or opinion?",
+     "d": "A fact can be checked: 'Singapore is an island.' An opinion is what someone thinks: 'Singapore is the best place to live.'"
+    },
+    {
+     "e": "🔗",
+     "t": "Connectives and conditionals",
+     "d": "Connectives join ideas: because, so, although. Conditional sentences use 'if': If it rains, we will stay inside."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e8-1",
+     "q": "Where is the contents page in a book?",
+     "o": [
+      "At the front",
+      "At the back",
+      "In the middle",
+      "On the spine"
+     ],
+     "a": 0,
+     "w": "Contents pages are at the start.",
+     "t": "Contents page",
+     "l": 1
+    },
+    {
+     "id": "e8-2",
+     "q": "An index lists topics in…",
+     "o": [
+      "Alphabetical order",
+      "Page order only",
+      "Order of size",
+      "Random order"
+     ],
+     "a": 0,
+     "w": "A to Z makes finding topics fast.",
+     "t": "Index",
+     "l": 2
+    },
+    {
+     "id": "e8-3",
+     "q": "Where is the index in a book?",
+     "o": [
+      "At the back",
+      "At the front",
+      "On page 1",
+      "On the cover"
+     ],
+     "a": 0,
+     "w": "Indexes are at the end.",
+     "t": "Index",
+     "l": 2
+    },
+    {
+     "id": "e8-4",
+     "q": "'Singapore is an island.' This is a…",
+     "o": [
+      "Fact",
+      "Opinion"
+     ],
+     "a": 0,
+     "w": "It can be checked on a map.",
+     "t": "Fact or opinion?",
+     "l": 1
+    },
+    {
+     "id": "e8-5",
+     "q": "'Durians are the most delicious fruit.' This is a…",
+     "o": [
+      "Opinion",
+      "Fact"
+     ],
+     "a": 0,
+     "w": "Some people love durians; others don't!",
+     "t": "Fact or opinion?",
+     "l": 2
+    },
+    {
+     "id": "e8-6",
+     "q": "Words in a glossary are explained in…",
+     "o": [
+      "Alphabetical order",
+      "Size order",
+      "Colour order",
+      "Any order"
+     ],
+     "a": 0,
+     "w": "A glossary is like a mini dictionary.",
+     "t": "Non-fiction",
+     "l": 2
+    },
+    {
+     "id": "e8-7",
+     "q": "A caption is…",
+     "o": [
+      "Words that explain a picture",
+      "The book's title",
+      "A chapter",
+      "A full stop"
+     ],
+     "a": 0,
+     "w": "Captions sit next to photos and diagrams.",
+     "t": "Non-fiction",
+     "l": 2
+    },
+    {
+     "id": "e8-8",
+     "q": "You want to find 'kangaroos'. In the index, which comes just before it?",
+     "o": [
+      "jellyfish",
+      "lions",
+      "zebras",
+      "monkeys"
+     ],
+     "a": 0,
+     "w": "j comes before k in the alphabet.",
+     "t": "Index",
+     "l": 3
+    },
+    {
+     "id": "e8-9",
+     "q": "Choose the connective: 'We wore hats ___ it was sunny.'",
+     "o": [
+      "because",
+      "but",
+      "or",
+      "although"
+     ],
+     "a": 0,
+     "w": "'Because' gives the reason.",
+     "t": "Connectives",
+     "l": 2
+    },
+    {
+     "id": "e8-10",
+     "q": "Which is a conditional sentence?",
+     "o": [
+      "If it rains, the match will stop.",
+      "It is raining.",
+      "The match stopped.",
+      "Rain is wet."
+     ],
+     "a": 0,
+     "w": "Conditionals use 'if' to show something depends on something else.",
+     "t": "Conditional sentences",
+     "l": 3
+    },
+    {
+     "id": "e8-11",
+     "type": "tf",
+     "q": "Information texts are mostly about made-up characters.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "That's fiction. Information texts give real facts.",
+     "t": "Non-fiction",
+     "l": 1
+    },
+    {
+     "id": "e8-12",
+     "q": "Scanning a page means…",
+     "o": [
+      "Looking quickly for a particular word or fact",
+      "Reading every word slowly",
+      "Drawing a picture",
+      "Reading backwards"
+     ],
+     "a": 0,
+     "w": "Scan to find; read carefully to understand.",
+     "t": "Skimming and scanning",
+     "l": 3
+    },
+    {
+     "id": "e8-13",
+     "q": "Which fact is about Australia?",
+     "o": [
+      "Kangaroos live there.",
+      "It is the best country.",
+      "It is too hot.",
+      "Everyone should go there."
+     ],
+     "a": 0,
+     "w": "The others are opinions.",
+     "t": "Facts",
+     "l": 2
+    },
+    {
+     "id": "e8-14",
+     "q": "In the Caribbean there is a rainy season and a dry season. In Singapore, the wet monsoon months are usually…",
+     "o": [
+      "November to January",
+      "June only",
+      "Never",
+      "Every Tuesday"
+     ],
+     "a": 0,
+     "w": "The North-East Monsoon brings heavy rain from around November.",
+     "t": "Seasons",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "n": 9,
+   "unit": "eu3",
+   "title": "Laughing allowed: funny poems",
+   "emoji": "😂",
+   "mission": "Giggle through limericks, shape poems, puns and calligrams.",
+   "cards": [
+    {
+     "e": "😂",
+     "t": "Limericks",
+     "d": "A limerick is a 5-line funny poem. Lines 1, 2 and 5 rhyme; lines 3 and 4 are short and rhyme with each other (AABBA)."
+    },
+    {
+     "e": "🪁",
+     "t": "Shape poems",
+     "d": "A shape poem is written in the shape of its subject, like a poem about a kite shaped like a kite."
+    },
+    {
+     "e": "🔠",
+     "t": "Calligrams",
+     "d": "In a calligram the letters look like the word's meaning: SHAKY letters for 'shaky', tall letters for 'tall'."
+    },
+    {
+     "e": "😜",
+     "t": "Puns",
+     "d": "A pun is a joke using a word with two meanings: 'Why did the bicycle fall over? It was two tyred.'"
+    },
+    {
+     "e": "🧠",
+     "t": "Mnemonics",
+     "d": "A mnemonic helps you remember: 'Big Elephants Can Always Understand Small Elephants' spells BECAUSE."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e9-1",
+     "type": "num",
+     "q": "How many lines does a limerick have?",
+     "a": "5",
+     "w": "Limericks have five lines.",
+     "t": "Limericks",
+     "l": 1
+    },
+    {
+     "id": "e9-2",
+     "q": "What is the rhyme pattern of a limerick?",
+     "o": [
+      "AABBA",
+      "ABAB",
+      "AAAA",
+      "ABCD"
+     ],
+     "a": 0,
+     "w": "Lines 1, 2, 5 rhyme; lines 3 and 4 rhyme.",
+     "t": "Limericks",
+     "l": 2
+    },
+    {
+     "id": "e9-3",
+     "q": "Limericks are usually…",
+     "o": [
+      "Funny",
+      "Sad",
+      "Scary",
+      "Instructions"
+     ],
+     "a": 0,
+     "w": "Limericks are silly, funny poems.",
+     "t": "Limericks",
+     "l": 2
+    },
+    {
+     "id": "e9-4",
+     "q": "A poem about a kite written in the shape of a kite is a…",
+     "o": [
+      "Shape poem",
+      "Limerick",
+      "Haiku",
+      "Recipe"
+     ],
+     "a": 0,
+     "w": "The words make the picture.",
+     "t": "Shape poems",
+     "l": 2
+    },
+    {
+     "id": "e9-5",
+     "q": "'The bicycle fell over because it was two tyred.' This joke is a…",
+     "o": [
+      "Pun",
+      "Simile",
+      "Haiku",
+      "Recipe"
+     ],
+     "a": 0,
+     "w": "'Two tyred' sounds like 'too tired'.",
+     "t": "Puns",
+     "l": 2
+    },
+    {
+     "id": "e9-6",
+     "q": "'Big Elephants Can Always Understand Small Elephants' helps you spell…",
+     "o": [
+      "because",
+      "beautiful",
+      "elephant",
+      "small"
+     ],
+     "a": 0,
+     "w": "Take the first letters: B-E-C-A-U-S-E.",
+     "t": "Mnemonics",
+     "l": 2
+    },
+    {
+     "id": "e9-7",
+     "q": "In a calligram, the word 'BIG' might be written…",
+     "o": [
+      "In huge letters",
+      "In tiny letters",
+      "Upside down only",
+      "In a list"
+     ],
+     "a": 0,
+     "w": "The look of the letters shows the meaning.",
+     "t": "Calligrams",
+     "l": 3
+    },
+    {
+     "id": "e9-8",
+     "q": "Which word rhymes with 'beard'?",
+     "o": [
+      "feared",
+      "bread",
+      "bird",
+      "bear"
+     ],
+     "a": 0,
+     "w": "Beard and feared share the same ending sound.",
+     "t": "Rhyme",
+     "l": 1
+    },
+    {
+     "id": "e9-9",
+     "q": "Why is this a pun? 'I'm reading a book about glue. I can't put it down!'",
+     "o": [
+      "'Can't put it down' means both 'very exciting' and 'stuck'",
+      "Glue is a fruit",
+      "Books are heavy",
+      "It rhymes"
+     ],
+     "a": 0,
+     "w": "Puns play on double meanings.",
+     "t": "Puns",
+     "l": 3
+    },
+    {
+     "id": "e9-10",
+     "q": "A good poem review says…",
+     "o": [
+      "What you liked and why",
+      "Only the number of lines",
+      "Nothing at all",
+      "The poet's address"
+     ],
+     "a": 0,
+     "w": "Give your opinion with reasons.",
+     "t": "Reviews",
+     "l": 2
+    },
+    {
+     "id": "e9-11",
+     "type": "tf",
+     "q": "Funny poems are fun to perform with expression.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Timing and expression make the jokes land!",
+     "t": "Performing poems",
+     "l": 1
+    },
+    {
+     "id": "e9-12",
+     "q": "Which pair of lines in a limerick are SHORTER?",
+     "o": [
+      "Lines 3 and 4",
+      "Lines 1 and 2",
+      "Lines 1 and 5",
+      "Line 5 only"
+     ],
+     "a": 0,
+     "w": "Lines 3 and 4 are shorter and bouncier.",
+     "t": "Limericks",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
