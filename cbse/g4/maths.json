@@ -1,0 +1,5135 @@
+{
+ "subject": "maths",
+ "book": "Maths Mela (NCERT, Class 4)",
+ "units": [
+  {
+   "id": "mu1",
+   "name": "Shapes and Space",
+   "power": "Shape Shifter",
+   "color": "#E23744",
+   "icon": "🔷"
+  },
+  {
+   "id": "mu2",
+   "name": "Big Numbers",
+   "power": "Number Ninja",
+   "color": "#2F5BEA",
+   "icon": "🔢"
+  },
+  {
+   "id": "mu3",
+   "name": "Fractions and Measuring",
+   "power": "Measure Master",
+   "color": "#17955A",
+   "icon": "📏"
+  },
+  {
+   "id": "mu4",
+   "name": "Add, Multiply, Divide",
+   "power": "Calculator Brain",
+   "color": "#F4A100",
+   "icon": "✖️"
+  },
+  {
+   "id": "mu5",
+   "name": "Time and Data",
+   "power": "Time Keeper",
+   "color": "#7B4CE0",
+   "icon": "⏰"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "n": 1,
+   "unit": "mu1",
+   "title": "Shapes Around Us",
+   "emoji": "🧊",
+   "mission": "Crack the secrets of solids, nets, angles and circles.",
+   "cards": [
+    {
+     "e": "🧊",
+     "t": "Solid shapes",
+     "d": "A dice is a cube, a brick is a cuboid, a ball is a sphere, a tin is a cylinder and an ice-cream cone is a cone."
+    },
+    {
+     "e": "📐",
+     "t": "Faces, edges, corners",
+     "d": "A cube has 6 flat faces, 12 edges and 8 corners. A cuboid has the same numbers! A sphere has 1 curved face and no edges or corners."
+    },
+    {
+     "e": "🔺",
+     "t": "Prisms and pyramids",
+     "d": "A pyramid has one base and triangle faces that meet at a point. A square pyramid has 5 faces. A triangular prism has 2 triangle faces and 3 rectangle faces, so 5 faces."
+    },
+    {
+     "e": "📦",
+     "t": "Nets",
+     "d": "Open a box and flatten it. That flat shape is called a net. Fold the net along its lines and you get the box back!"
+    },
+    {
+     "e": "📏",
+     "t": "Angles",
+     "d": "The corner of a book is a right angle. An angle smaller than a right angle is acute. An angle bigger than a right angle, like a reclining chair, is obtuse."
+    },
+    {
+     "e": "⭕",
+     "t": "Circles and dice",
+     "d": "The diameter of a circle is twice its radius. If the radius is 4 cm, the diameter is 8 cm. On a dice, opposite faces always add up to 7."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m1-1",
+     "q": "How many faces does a cube have?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 1,
+     "w": "A cube has 6 square faces: top, bottom and 4 sides.",
+     "t": "Faces, edges, corners",
+     "l": 1
+    },
+    {
+     "id": "m1-2",
+     "q": "How many edges does a cube have?",
+     "o": [
+      "6",
+      "8",
+      "12",
+      "4"
+     ],
+     "a": 2,
+     "w": "4 edges on top, 4 on the bottom and 4 standing up: 12 edges.",
+     "t": "Faces, edges, corners",
+     "l": 2
+    },
+    {
+     "id": "m1-3",
+     "type": "num",
+     "q": "How many corners does a cuboid (like a brick) have?",
+     "a": "8",
+     "w": "4 corners on top and 4 on the bottom make 8 corners.",
+     "t": "Faces, edges, corners",
+     "l": 1
+    },
+    {
+     "id": "m1-4",
+     "q": "A cricket ball is shaped like a…",
+     "o": [
+      "Cube",
+      "Cone",
+      "Sphere",
+      "Cylinder"
+     ],
+     "a": 2,
+     "w": "A sphere is perfectly round, like a ball.",
+     "t": "Solid shapes",
+     "l": 1
+    },
+    {
+     "id": "m1-5",
+     "q": "Which solid has 1 curved face and 1 flat circular face?",
+     "o": [
+      "Cone",
+      "Cube",
+      "Sphere",
+      "Cuboid"
+     ],
+     "a": 0,
+     "w": "A cone has a round flat base and a curved face that comes to a point.",
+     "t": "Solid shapes",
+     "l": 2
+    },
+    {
+     "id": "m1-6",
+     "q": "How many flat faces does a cylinder have?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "a": 2,
+     "w": "A cylinder has 2 flat circles (top and bottom) and 1 curved face.",
+     "t": "Solid shapes",
+     "l": 2
+    },
+    {
+     "id": "m1-7",
+     "q": "A net is…",
+     "o": [
+      "A fishing tool only",
+      "A flat shape that folds up to make a solid",
+      "A type of angle",
+      "A curved line"
+     ],
+     "a": 1,
+     "w": "Fold a net along its lines and it becomes a box or another solid.",
+     "t": "Nets",
+     "l": 1
+    },
+    {
+     "id": "m1-8",
+     "q": "On a dice, opposite faces always add up to…",
+     "o": [
+      "6",
+      "7",
+      "8",
+      "10"
+     ],
+     "a": 1,
+     "w": "1 is opposite 6, 2 is opposite 5, and 3 is opposite 4. Each pair makes 7.",
+     "t": "Circles and dice",
+     "l": 2
+    },
+    {
+     "id": "m1-9",
+     "type": "num",
+     "q": "On a dice, which number is opposite 2?",
+     "a": "5",
+     "w": "Opposite faces add to 7, and 7 − 2 = 5.",
+     "t": "Circles and dice",
+     "l": 2
+    },
+    {
+     "id": "m1-10",
+     "q": "The corner of your notebook makes a…",
+     "o": [
+      "Right angle",
+      "Acute angle",
+      "Obtuse angle",
+      "Circle"
+     ],
+     "a": 0,
+     "w": "Book corners, doors and windows have right angles, like the letter L.",
+     "t": "Angles",
+     "l": 1
+    },
+    {
+     "id": "m1-11",
+     "q": "An angle smaller than a right angle is called…",
+     "o": [
+      "Obtuse",
+      "Acute",
+      "Straight",
+      "Round"
+     ],
+     "a": 1,
+     "w": "Acute angles are 'sharp' and small, like slightly open scissors.",
+     "t": "Angles",
+     "l": 1
+    },
+    {
+     "id": "m1-12",
+     "q": "A reclining chair leaning back makes an angle bigger than a right angle. It is…",
+     "o": [
+      "Acute",
+      "Obtuse",
+      "Right",
+      "Zero"
+     ],
+     "a": 1,
+     "w": "An angle bigger than a right angle is obtuse.",
+     "t": "Angles",
+     "l": 2
+    },
+    {
+     "id": "m1-13",
+     "type": "num",
+     "q": "How many right angles does a rectangle have?",
+     "a": "4",
+     "w": "All 4 corners of a rectangle are right angles.",
+     "t": "Angles",
+     "l": 1
+    },
+    {
+     "id": "m1-14",
+     "type": "num",
+     "q": "The radius of a circle is 4 cm. What is its diameter in cm?",
+     "a": "8",
+     "w": "The diameter is twice the radius: 4 × 2 = 8 cm.",
+     "t": "Circles and dice",
+     "l": 2
+    },
+    {
+     "id": "m1-15",
+     "q": "Hero challenge: how many faces does a square pyramid have?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "a": 1,
+     "w": "4 triangle faces + 1 square base = 5 faces.",
+     "t": "Prisms and pyramids",
+     "l": 3
+    },
+    {
+     "id": "m1-16",
+     "q": "Hero challenge: how many faces does a triangular prism have?",
+     "o": [
+      "3",
+      "5",
+      "6",
+      "9"
+     ],
+     "a": 1,
+     "w": "2 triangle ends + 3 rectangle sides = 5 faces.",
+     "t": "Prisms and pyramids",
+     "l": 3
+    },
+    {
+     "id": "m1-17",
+     "q": "Which solid rolls easily and has no corners at all?",
+     "o": [
+      "Cube",
+      "Cuboid",
+      "Sphere",
+      "Pyramid"
+     ],
+     "a": 2,
+     "w": "A sphere has no edges or corners, so it rolls in every direction.",
+     "t": "Solid shapes",
+     "l": 1
+    },
+    {
+     "id": "m1-18",
+     "q": "Hero challenge: at most how many right angles can a triangle have?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "w": "A triangle can have only one right angle. Two would leave no room for a third corner!",
+     "t": "Angles",
+     "l": 3
+    },
+    {
+     "id": "m1-19",
+     "q": "How many sides does a pentagon have?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "a": 1,
+     "w": "'Penta' means five. A pentagon has 5 sides and 5 corners.",
+     "t": "Prisms and pyramids",
+     "l": 1
+    },
+    {
+     "id": "m1-x20",
+     "q": "A tin of paint is shaped like a…",
+     "w": "A tin has two flat circles and a curved side, so it is a cylinder.",
+     "t": "Solid shapes",
+     "l": 1,
+     "o": [
+      "Cylinder",
+      "Cone",
+      "Sphere",
+      "Cube"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m1-x21",
+     "q": "A birthday cap is shaped like a…",
+     "w": "A party cap comes to a point like a cone.",
+     "t": "Solid shapes",
+     "l": 1,
+     "o": [
+      "Cone",
+      "Cube",
+      "Cylinder",
+      "Sphere"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m1-x22",
+     "q": "How many corners does a cube have?",
+     "w": "4 on top and 4 at the bottom: 8 corners.",
+     "t": "Faces, edges, corners",
+     "l": 2,
+     "type": "num",
+     "a": "8"
+    },
+    {
+     "id": "m1-x23",
+     "q": "How many faces does a cuboid have?",
+     "w": "Top, bottom, front, back, left and right: 6 faces.",
+     "t": "Faces, edges, corners",
+     "l": 2,
+     "type": "num",
+     "a": "6"
+    },
+    {
+     "id": "m1-x24",
+     "q": "The two hands of a clock at 3 o'clock make a…",
+     "w": "At 3 o'clock the hands make an L shape, which is a right angle.",
+     "t": "Angles",
+     "l": 2,
+     "o": [
+      "Right angle",
+      "Acute angle",
+      "Obtuse angle",
+      "Straight line"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m1-x25",
+     "q": "The distance from the centre of a circle to its edge is the…",
+     "w": "The radius goes from the centre to the edge.",
+     "t": "Circles and dice",
+     "l": 1,
+     "o": [
+      "Radius",
+      "Diameter",
+      "Corner",
+      "Edge"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m1-x26",
+     "q": "Hero challenge: the diameter of a circle is 10 cm. What is its radius in cm?",
+     "w": "The radius is half the diameter: 10 ÷ 2 = 5 cm.",
+     "t": "Circles and dice",
+     "l": 3,
+     "type": "num",
+     "a": "5"
+    },
+    {
+     "id": "m1-x27",
+     "q": "Hero challenge: how many edges does a square pyramid have?",
+     "w": "4 edges around the square base + 4 edges going up to the top = 8.",
+     "t": "Prisms and pyramids",
+     "l": 3,
+     "type": "num",
+     "a": "8"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "n": 2,
+   "unit": "mu1",
+   "title": "Hide and Seek",
+   "emoji": "🙈",
+   "mission": "Master views, grids, steps and maps like a secret agent.",
+   "cards": [
+    {
+     "e": "👀",
+     "t": "Different views",
+     "d": "Things look different from the top, the front and the side. A glass seen from the top looks like a circle, but from the front it looks like a rectangle."
+    },
+    {
+     "e": "🛖",
+     "t": "Blocked views",
+     "d": "In the hide-and-seek game, Rani hides behind a hut. The hut blocks the view, so a friend on the other side can't see her."
+    },
+    {
+     "e": "🚁",
+     "t": "Top view",
+     "d": "Gyan's drone flies above the school. From up there you see the top view of everything, just like a map."
+    },
+    {
+     "e": "🔲",
+     "t": "Grids",
+     "d": "Rows go across from left to right. Columns go up and down. A grid with 3 rows and 4 columns has 3 × 4 = 12 boxes."
+    },
+    {
+     "e": "👣",
+     "t": "Steps on a grid",
+     "d": "Count steps left, right, up and down to reach a place. 2 steps left and 1 step up is 3 steps in all."
+    },
+    {
+     "e": "🗺️",
+     "t": "Maps and routes",
+     "d": "A map shows places from above. To find the shortest route, count the steps on each path and pick the smallest number."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m2-1",
+     "q": "You look at a steel glass from straight above. It looks like a…",
+     "o": [
+      "Circle",
+      "Square",
+      "Triangle",
+      "Star"
+     ],
+     "a": 0,
+     "w": "From the top, the round rim of the glass looks like a circle.",
+     "t": "Different views",
+     "l": 1
+    },
+    {
+     "id": "m2-2",
+     "q": "From the front, a cylinder-shaped tin looks like a…",
+     "o": [
+      "Circle",
+      "Rectangle",
+      "Triangle",
+      "Pentagon"
+     ],
+     "a": 1,
+     "w": "From the side or front, a cylinder looks like a rectangle.",
+     "t": "Different views",
+     "l": 2
+    },
+    {
+     "id": "m2-3",
+     "q": "From straight above, an ice-cream cone (pointy side down) looks like a…",
+     "o": [
+      "Triangle",
+      "Circle",
+      "Square",
+      "Line"
+     ],
+     "a": 1,
+     "w": "From the top you see the round opening, so it looks like a circle.",
+     "t": "Different views",
+     "l": 2
+    },
+    {
+     "id": "m2-4",
+     "q": "From the top, a brick looks like a…",
+     "o": [
+      "Circle",
+      "Rectangle",
+      "Triangle",
+      "Oval"
+     ],
+     "a": 1,
+     "w": "The top face of a brick is a rectangle.",
+     "t": "Different views",
+     "l": 1
+    },
+    {
+     "id": "m2-5",
+     "q": "Rani hides behind a hut. Mini stands on the other side of the hut. Can Mini see Rani?",
+     "o": [
+      "Yes, clearly",
+      "No, the hut blocks the view",
+      "Only at night",
+      "Only with a torch"
+     ],
+     "a": 1,
+     "w": "The hut is in between, so it blocks Mini's view.",
+     "t": "Blocked views",
+     "l": 1
+    },
+    {
+     "id": "m2-6",
+     "q": "A drone flying above the school shows you the…",
+     "o": [
+      "Top view",
+      "Side view",
+      "Back view",
+      "Inside view"
+     ],
+     "a": 0,
+     "w": "From above you see the top view, like a map.",
+     "t": "Top view",
+     "l": 1
+    },
+    {
+     "id": "m2-7",
+     "q": "In a grid, rows go…",
+     "o": [
+      "Up and down",
+      "Across, from left to right",
+      "In circles",
+      "Diagonally"
+     ],
+     "a": 1,
+     "w": "Rows go across like a line of chairs. Columns go up and down like pillars.",
+     "t": "Grids",
+     "l": 1
+    },
+    {
+     "id": "m2-8",
+     "q": "In a grid with 3 rows, which row is in the middle?",
+     "o": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+     ],
+     "a": 1,
+     "w": "Row 1, Row 2, Row 3: Row 2 is in the middle.",
+     "t": "Grids",
+     "l": 1
+    },
+    {
+     "id": "m2-9",
+     "type": "num",
+     "q": "How many boxes are in a grid with 3 rows and 4 columns?",
+     "a": "12",
+     "w": "3 rows × 4 boxes in each row = 12 boxes.",
+     "t": "Grids",
+     "l": 2
+    },
+    {
+     "id": "m2-10",
+     "type": "num",
+     "q": "Mini takes 2 steps left and then 1 step up. How many steps in all?",
+     "a": "3",
+     "w": "2 + 1 = 3 steps.",
+     "t": "Steps on a grid",
+     "l": 1
+    },
+    {
+     "id": "m2-11",
+     "q": "Route A is 4 steps long. Route B is 6 steps long. Which is shorter?",
+     "o": [
+      "Route A",
+      "Route B",
+      "Both are equal",
+      "Can't tell"
+     ],
+     "a": 0,
+     "w": "4 is less than 6, so Route A is shorter.",
+     "t": "Maps and routes",
+     "l": 1
+    },
+    {
+     "id": "m2-12",
+     "q": "You take 3 steps right and then 3 steps left. Where are you now?",
+     "o": [
+      "6 steps away",
+      "Back where you started",
+      "3 steps up",
+      "Lost!"
+     ],
+     "a": 1,
+     "w": "The 3 steps left undo the 3 steps right, so you're back at the start.",
+     "t": "Steps on a grid",
+     "l": 2
+    },
+    {
+     "id": "m2-13",
+     "q": "The orange is 4 steps away and the mango is 5 steps away. Which is closer?",
+     "o": [
+      "The orange",
+      "The mango",
+      "Both the same",
+      "Neither"
+     ],
+     "a": 0,
+     "w": "Fewer steps means closer. 4 is less than 5.",
+     "t": "Steps on a grid",
+     "l": 1
+    },
+    {
+     "id": "m2-14",
+     "q": "Hero challenge: you face the blackboard and turn right two times. Which way do you face now?",
+     "o": [
+      "The blackboard",
+      "The back of the classroom",
+      "The left wall",
+      "The ceiling"
+     ],
+     "a": 1,
+     "w": "Two right turns make a half turn, so you face the opposite way.",
+     "t": "Maps and routes",
+     "l": 3
+    },
+    {
+     "id": "m2-15",
+     "q": "Hero challenge: Route X is 7 steps. Route Y is 3 steps right and then 2 steps up. Which is shorter?",
+     "o": [
+      "Route X",
+      "Route Y",
+      "They are equal",
+      "Can't tell"
+     ],
+     "a": 1,
+     "w": "Route Y is 3 + 2 = 5 steps, which is less than 7.",
+     "t": "Maps and routes",
+     "l": 3
+    },
+    {
+     "id": "m2-16",
+     "q": "Hero challenge: you face North and turn left. Which way do you face now?",
+     "o": [
+      "East",
+      "West",
+      "South",
+      "North"
+     ],
+     "a": 1,
+     "w": "Facing North, your left hand points West. Turning left makes you face West.",
+     "t": "Maps and routes",
+     "l": 3
+    },
+    {
+     "id": "m2-17",
+     "q": "A map of your school helps you to…",
+     "o": [
+      "Find the way to places",
+      "Cook food",
+      "Tell the time",
+      "Measure weight"
+     ],
+     "a": 0,
+     "w": "A map shows where places are, so you can find the way.",
+     "t": "Maps and routes",
+     "l": 1
+    },
+    {
+     "id": "m2-x18",
+     "q": "From the top, a cricket ball looks like a…",
+     "w": "A sphere looks like a circle from every side.",
+     "t": "Different views",
+     "l": 1,
+     "o": [
+      "Circle",
+      "Square",
+      "Triangle",
+      "Rectangle"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m2-x19",
+     "q": "From the top, a dice looks like a…",
+     "w": "Each face of a cube is a square.",
+     "t": "Different views",
+     "l": 2,
+     "o": [
+      "Square",
+      "Circle",
+      "Triangle",
+      "Star"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m2-x20",
+     "q": "In a grid, columns go…",
+     "w": "Columns stand up and down like pillars.",
+     "t": "Grids",
+     "l": 1,
+     "o": [
+      "Up and down",
+      "Across",
+      "In circles",
+      "Diagonally"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m2-x21",
+     "q": "How many boxes are in a grid with 5 rows and 5 columns?",
+     "w": "5 × 5 = 25 boxes.",
+     "t": "Grids",
+     "l": 2,
+     "type": "num",
+     "a": "25"
+    },
+    {
+     "id": "m2-x22",
+     "q": "You take 4 steps up and 3 steps right. How many steps in all?",
+     "w": "4 + 3 = 7 steps.",
+     "t": "Steps on a grid",
+     "l": 2,
+     "type": "num",
+     "a": "7"
+    },
+    {
+     "id": "m2-x23",
+     "q": "On most maps, the top of the map shows which direction?",
+     "w": "Maps usually have North at the top.",
+     "t": "Maps and routes",
+     "l": 2,
+     "o": [
+      "North",
+      "South",
+      "East",
+      "West"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m2-x24",
+     "q": "Hero challenge: you take 5 steps right, then 2 steps left. How far are you from the start?",
+     "w": "5 − 2 = 3 steps to the right.",
+     "t": "Steps on a grid",
+     "l": 3,
+     "o": [
+      "3 steps right",
+      "7 steps right",
+      "2 steps left",
+      "At the start"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m2-x25",
+     "q": "Hero challenge: you face East and turn right. Which way do you face now?",
+     "w": "Facing East, your right hand points South.",
+     "t": "Maps and routes",
+     "l": 3,
+     "o": [
+      "South",
+      "North",
+      "West",
+      "East"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "n": 3,
+   "unit": "mu2",
+   "title": "Pattern Around Us",
+   "emoji": "🔁",
+   "mission": "Spot patterns, groups, and odd and even numbers.",
+   "cards": [
+    {
+     "e": "🔁",
+     "t": "Patterns",
+     "d": "A pattern is something that repeats or grows by a rule. 2, 4, 6, 8 grows by adding 2 each time."
+    },
+    {
+     "e": "🌴",
+     "t": "Equal groups",
+     "d": "Gundappa's coconut trees grow in 9 groups of 9 trees: 9 × 9 = 81 trees. Equal groups make counting fast."
+    },
+    {
+     "e": "✌️",
+     "t": "Even numbers",
+     "d": "Even numbers can be put in pairs with nothing left over. They end in 0, 2, 4, 6 or 8, like 14, 36 and 58."
+    },
+    {
+     "e": "☝️",
+     "t": "Odd numbers",
+     "d": "Odd numbers have one left over when you make pairs. They end in 1, 3, 5, 7 or 9, like 13, 37 and 99."
+    },
+    {
+     "e": "🔀",
+     "t": "Odd and even take turns",
+     "d": "When you count, odd and even numbers take turns: 1 odd, 2 even, 3 odd, 4 even… From 1 to 10 there are 5 even and 5 odd numbers."
+    },
+    {
+     "e": "💰",
+     "t": "Money patterns",
+     "d": "Shirley and Shiv count play money in groups: 4 notes of ₹10 make ₹40. Add ₹5 and ₹1 and you get ₹46."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m3-1",
+     "q": "Is 58 even or odd?",
+     "o": [
+      "Even",
+      "Odd"
+     ],
+     "a": 0,
+     "w": "58 ends in 8, so it is even.",
+     "t": "Even and odd",
+     "l": 1
+    },
+    {
+     "id": "m3-2",
+     "q": "Which of these numbers is odd?",
+     "o": [
+      "24",
+      "37",
+      "50",
+      "68"
+     ],
+     "a": 1,
+     "w": "37 ends in 7, so it is odd.",
+     "t": "Even and odd",
+     "l": 1
+    },
+    {
+     "id": "m3-3",
+     "q": "Even numbers always end in…",
+     "o": [
+      "1, 3, 5, 7 or 9",
+      "0, 2, 4, 6 or 8",
+      "Only 0",
+      "Only 5"
+     ],
+     "a": 1,
+     "w": "Look at the last digit: 0, 2, 4, 6 or 8 means even.",
+     "t": "Even and odd",
+     "l": 1
+    },
+    {
+     "id": "m3-4",
+     "q": "When counting, what comes right after an odd number?",
+     "o": [
+      "Another odd number",
+      "An even number",
+      "Zero",
+      "A fraction"
+     ],
+     "a": 1,
+     "w": "Odd and even numbers take turns: 7 (odd), 8 (even), 9 (odd)…",
+     "t": "Even and odd",
+     "l": 2
+    },
+    {
+     "id": "m3-5",
+     "type": "num",
+     "q": "What comes next? 2, 4, 6, 8, ___",
+     "a": "10",
+     "w": "The rule is add 2. 8 + 2 = 10.",
+     "t": "Number patterns",
+     "l": 1
+    },
+    {
+     "id": "m3-6",
+     "type": "num",
+     "q": "What comes next? 5, 10, 15, 20, ___",
+     "a": "25",
+     "w": "The rule is add 5. 20 + 5 = 25.",
+     "t": "Number patterns",
+     "l": 1
+    },
+    {
+     "id": "m3-7",
+     "q": "What comes next? 3, 6, 9, 12, ___",
+     "o": [
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "a": 2,
+     "w": "The rule is add 3. 12 + 3 = 15.",
+     "t": "Number patterns",
+     "l": 1
+    },
+    {
+     "id": "m3-8",
+     "q": "What comes next? ▲ ● ▲ ● ▲ ___",
+     "o": [
+      "▲",
+      "●",
+      "■",
+      "★"
+     ],
+     "a": 1,
+     "w": "Triangle and circle take turns, so a circle comes next.",
+     "t": "Number patterns",
+     "l": 1
+    },
+    {
+     "id": "m3-9",
+     "type": "num",
+     "q": "Gundappa has 9 groups of coconut trees with 9 trees in each group. How many trees in all?",
+     "a": "81",
+     "w": "9 × 9 = 81 trees.",
+     "t": "Equal groups",
+     "l": 2
+    },
+    {
+     "id": "m3-10",
+     "q": "Use the digits 4 and 7 once each. Which 2-digit number is EVEN?",
+     "o": [
+      "47",
+      "74"
+     ],
+     "a": 1,
+     "w": "74 ends in 4, so it is even. 47 ends in 7, so it is odd.",
+     "t": "Even and odd",
+     "l": 2
+    },
+    {
+     "id": "m3-11",
+     "q": "Hero challenge: 3 + 5 = 8. When you add two odd numbers, the answer is always…",
+     "o": [
+      "Odd",
+      "Even",
+      "Zero",
+      "Sometimes odd, sometimes even"
+     ],
+     "a": 1,
+     "w": "The two left-over ones pair up! 7 + 9 = 16, 1 + 1 = 2: always even.",
+     "t": "Even and odd",
+     "l": 3
+    },
+    {
+     "id": "m3-12",
+     "q": "How many even numbers are there from 1 to 10?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "a": 1,
+     "w": "2, 4, 6, 8 and 10: five even numbers.",
+     "t": "Even and odd",
+     "l": 2
+    },
+    {
+     "id": "m3-13",
+     "type": "num",
+     "q": "₹10 + ₹10 + ₹10 + ₹5 + ₹1 = ₹___",
+     "a": "36",
+     "w": "Three ₹10 notes make ₹30. ₹30 + ₹5 + ₹1 = ₹36.",
+     "t": "Money patterns",
+     "l": 1
+    },
+    {
+     "id": "m3-14",
+     "q": "4 notes of ₹10 and 2 coins of ₹5 make…",
+     "o": [
+      "₹42",
+      "₹45",
+      "₹50",
+      "₹60"
+     ],
+     "a": 2,
+     "w": "4 × ₹10 = ₹40 and 2 × ₹5 = ₹10. ₹40 + ₹10 = ₹50.",
+     "t": "Money patterns",
+     "l": 2
+    },
+    {
+     "id": "m3-15",
+     "q": "Which number is between 7 and 9, and is it odd or even?",
+     "o": [
+      "8, even",
+      "8, odd",
+      "6, even",
+      "10, even"
+     ],
+     "a": 0,
+     "w": "8 sits between 7 and 9. It ends in 8, so it is even.",
+     "t": "Even and odd",
+     "l": 1
+    },
+    {
+     "id": "m3-16",
+     "q": "What comes next? 1, 4, 7, 10, ___",
+     "o": [
+      "11",
+      "12",
+      "13",
+      "14"
+     ],
+     "a": 2,
+     "w": "The rule is add 3. 10 + 3 = 13.",
+     "t": "Number patterns",
+     "l": 2
+    },
+    {
+     "id": "m3-17",
+     "q": "What comes next? 50, 45, 40, 35, ___",
+     "o": [
+      "25",
+      "30",
+      "32",
+      "34"
+     ],
+     "a": 1,
+     "w": "The rule is take away 5. 35 − 5 = 30.",
+     "t": "Number patterns",
+     "l": 2
+    },
+    {
+     "id": "m3-18",
+     "type": "num",
+     "q": "Hero challenge: 100, 90, 80, 70… What is the 6th number in this pattern?",
+     "a": "50",
+     "w": "100 (1st), 90 (2nd), 80 (3rd), 70 (4th), 60 (5th), 50 (6th).",
+     "t": "Number patterns",
+     "l": 3
+    },
+    {
+     "id": "m3-x19",
+     "q": "Is 99 even or odd?",
+     "w": "99 ends in 9, so it is odd.",
+     "t": "Even and odd",
+     "l": 1,
+     "o": [
+      "Odd",
+      "Even"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m3-x20",
+     "q": "What comes next? 10, 20, 30, 40, ___",
+     "w": "The rule is add 10.",
+     "t": "Number patterns",
+     "l": 1,
+     "type": "num",
+     "a": "50"
+    },
+    {
+     "id": "m3-x21",
+     "q": "What comes next? 2, 4, 8, 16, ___",
+     "w": "Each number doubles: 16 × 2 = 32.",
+     "t": "Number patterns",
+     "l": 2,
+     "o": [
+      "32",
+      "18",
+      "20",
+      "24"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m3-x22",
+     "q": "Even + even is always…",
+     "w": "4 + 6 = 10, 2 + 8 = 10: always even.",
+     "t": "Even and odd",
+     "l": 2,
+     "o": [
+      "Even",
+      "Odd",
+      "Zero",
+      "A fraction"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m3-x23",
+     "q": "6 groups of 4 laddoos make how many laddoos?",
+     "w": "6 × 4 = 24.",
+     "t": "Equal groups",
+     "l": 2,
+     "type": "num",
+     "a": "24"
+    },
+    {
+     "id": "m3-x24",
+     "q": "3 notes of ₹20 make…",
+     "w": "20 + 20 + 20 = ₹60.",
+     "t": "Money patterns",
+     "l": 2,
+     "o": [
+      "₹60",
+      "₹23",
+      "₹50",
+      "₹80"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m3-x25",
+     "q": "Hero challenge: odd + even is always…",
+     "w": "3 + 4 = 7, 5 + 2 = 7: always odd.",
+     "t": "Even and odd",
+     "l": 3,
+     "o": [
+      "Odd",
+      "Even",
+      "Zero",
+      "Ten"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m3-x26",
+     "q": "Hero challenge: what comes next? 1, 3, 6, 10, ___",
+     "w": "Add 2, then 3, then 4, then 5: 10 + 5 = 15.",
+     "t": "Number patterns",
+     "l": 3,
+     "o": [
+      "15",
+      "12",
+      "13",
+      "14"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "n": 4,
+   "unit": "mu2",
+   "title": "Thousands Around Us",
+   "emoji": "🔢",
+   "mission": "Become a master of numbers up to 9999.",
+   "cards": [
+    {
+     "e": "💯",
+     "t": "Meet one thousand",
+     "d": "10 ones make 1 ten. 10 tens make 1 hundred. 10 hundreds make 1 thousand (1000). Jaspreet and Gulnaz expect about 1000 people at their langar!"
+    },
+    {
+     "e": "🏠",
+     "t": "Place value",
+     "d": "In 4385: 4 is thousands (4000), 3 is hundreds (300), 8 is tens (80) and 5 is ones (5)."
+    },
+    {
+     "e": "➕",
+     "t": "Expanded form",
+     "d": "3452 = 3000 + 400 + 50 + 2. We read it as three thousand four hundred fifty-two."
+    },
+    {
+     "e": "0️⃣",
+     "t": "Zero holds the place",
+     "d": "7 thousands, 0 hundreds, 2 tens and 4 ones is 7024, not 724! The zero keeps the hundreds place."
+    },
+    {
+     "e": "⚖️",
+     "t": "Comparing",
+     "d": "To compare, start from the left. 3102 > 3012 because 1 hundred is more than 0 hundreds. The sign > means 'greater than' and < means 'less than'."
+    },
+    {
+     "e": "🧮",
+     "t": "Smallest and biggest",
+     "d": "The smallest 4-digit number is 1000. The biggest is 9999. With the digits 2, 3, 4 and 7, the biggest number you can make is 7432."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m4-1",
+     "q": "10 hundreds make…",
+     "o": [
+      "1 ten",
+      "1 hundred",
+      "1 thousand",
+      "10 thousand"
+     ],
+     "a": 2,
+     "w": "10 × 100 = 1000, which is one thousand.",
+     "t": "Place value",
+     "l": 1
+    },
+    {
+     "id": "m4-2",
+     "q": "In 4385, what is the value of the digit 3?",
+     "o": [
+      "3",
+      "30",
+      "300",
+      "3000"
+     ],
+     "a": 2,
+     "w": "3 is in the hundreds place, so it means 300.",
+     "t": "Place value",
+     "l": 1
+    },
+    {
+     "id": "m4-3",
+     "type": "num",
+     "q": "Write the number: 7 thousands, 0 hundreds, 2 tens, 4 ones.",
+     "a": "7024",
+     "w": "7000 + 0 + 20 + 4 = 7024. Don't forget the zero!",
+     "t": "Zero holds the place",
+     "l": 2
+    },
+    {
+     "id": "m4-4",
+     "type": "num",
+     "q": "3000 + 400 + 50 + 2 = ?",
+     "a": "3452",
+     "w": "3 thousands, 4 hundreds, 5 tens and 2 ones make 3452.",
+     "t": "Expanded form",
+     "l": 1
+    },
+    {
+     "id": "m4-5",
+     "q": "What is the expanded form of 4085?",
+     "o": [
+      "4000 + 800 + 5",
+      "400 + 80 + 5",
+      "4000 + 80 + 5",
+      "4000 + 8 + 5"
+     ],
+     "a": 2,
+     "w": "4085 has 4 thousands, 0 hundreds, 8 tens and 5 ones.",
+     "t": "Expanded form",
+     "l": 2
+    },
+    {
+     "id": "m4-6",
+     "q": "Which is greater?",
+     "o": [
+      "3102",
+      "3012"
+     ],
+     "a": 0,
+     "w": "Both have 3 thousands. In the hundreds place, 1 is more than 0, so 3102 is greater.",
+     "t": "Comparing",
+     "l": 2
+    },
+    {
+     "id": "m4-7",
+     "q": "Which sign goes in the blank? 2190 ___ 2910",
+     "o": [
+      "<",
+      ">",
+      "="
+     ],
+     "a": 0,
+     "w": "Both have 2 thousands. In the hundreds place, 1 is less than 9, so 2190 < 2910.",
+     "t": "Comparing",
+     "l": 2
+    },
+    {
+     "id": "m4-8",
+     "type": "num",
+     "q": "1000 − 250 = ?",
+     "a": "750",
+     "w": "1000 − 200 = 800, then 800 − 50 = 750.",
+     "t": "Meet one thousand",
+     "l": 2
+    },
+    {
+     "id": "m4-9",
+     "q": "35 tens is the same as…",
+     "o": [
+      "35",
+      "350",
+      "3500",
+      "305"
+     ],
+     "a": 1,
+     "w": "35 × 10 = 350.",
+     "t": "Place value",
+     "l": 2
+    },
+    {
+     "id": "m4-10",
+     "q": "How do we write 5603 in words?",
+     "o": [
+      "Five thousand six hundred three",
+      "Five hundred sixty-three",
+      "Five thousand sixty-three",
+      "Fifty-six thousand three"
+     ],
+     "a": 0,
+     "w": "5 thousands, 6 hundreds, 0 tens, 3 ones: five thousand six hundred three.",
+     "t": "Expanded form",
+     "l": 2
+    },
+    {
+     "id": "m4-11",
+     "q": "What is the smallest 4-digit number?",
+     "o": [
+      "0001",
+      "999",
+      "1000",
+      "1111"
+     ],
+     "a": 2,
+     "w": "999 has only 3 digits. Add 1 and you get 1000, the smallest 4-digit number.",
+     "t": "Smallest and biggest",
+     "l": 1
+    },
+    {
+     "id": "m4-12",
+     "type": "num",
+     "q": "What is the biggest 4-digit number?",
+     "a": "9999",
+     "w": "Use the biggest digit, 9, in every place: 9999.",
+     "t": "Smallest and biggest",
+     "l": 1
+    },
+    {
+     "id": "m4-13",
+     "q": "Which list is in increasing order (smallest to biggest)?",
+     "o": [
+      "1899, 1099, 1986",
+      "1099, 1899, 1986",
+      "1986, 1899, 1099",
+      "1099, 1986, 1899"
+     ],
+     "a": 1,
+     "w": "Compare the hundreds: 0 < 8 < 9, so 1099, 1899, 1986.",
+     "t": "Comparing",
+     "l": 2
+    },
+    {
+     "id": "m4-14",
+     "q": "What number comes just after 2999?",
+     "o": [
+      "2998",
+      "3000",
+      "2100",
+      "3999"
+     ],
+     "a": 1,
+     "w": "2999 + 1 = 3000.",
+     "t": "Meet one thousand",
+     "l": 1
+    },
+    {
+     "id": "m4-15",
+     "q": "Count by hundreds: 4300, 4400, 4500, ___",
+     "o": [
+      "4501",
+      "4510",
+      "4600",
+      "5500"
+     ],
+     "a": 2,
+     "w": "Each step adds 100. 4500 + 100 = 4600.",
+     "t": "Place value",
+     "l": 1
+    },
+    {
+     "id": "m4-16",
+     "q": "Count back by tens: 5030, 5020, 5010, ___",
+     "o": [
+      "5000",
+      "5009",
+      "4990",
+      "5100"
+     ],
+     "a": 0,
+     "w": "Each step takes away 10. 5010 − 10 = 5000.",
+     "t": "Place value",
+     "l": 2
+    },
+    {
+     "id": "m4-17",
+     "type": "num",
+     "q": "Hero challenge: using 2, 3, 4 and 7 once each, what is the BIGGEST 4-digit number?",
+     "a": "7432",
+     "w": "Put the biggest digit first: 7, then 4, then 3, then 2.",
+     "t": "Smallest and biggest",
+     "l": 3
+    },
+    {
+     "id": "m4-18",
+     "type": "num",
+     "q": "Hero challenge: using 3, 5, 0 and 8 once each, what is the SMALLEST 4-digit number?",
+     "a": "3058",
+     "w": "0 can't go first (that makes a 3-digit number), so start with 3, then 0, 5, 8.",
+     "t": "Smallest and biggest",
+     "l": 3
+    },
+    {
+     "id": "m4-x19",
+     "q": "In 6274, which digit is in the thousands place?",
+     "w": "The leftmost digit of a 4-digit number is the thousands digit.",
+     "t": "Place value",
+     "l": 1,
+     "o": [
+      "6",
+      "2",
+      "7",
+      "4"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m4-x20",
+     "q": "What is the value of 8 in 5826?",
+     "w": "8 is in the hundreds place.",
+     "t": "Place value",
+     "l": 2,
+     "o": [
+      "800",
+      "8",
+      "80",
+      "8000"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m4-x21",
+     "q": "6000 + 0 + 70 + 3 = ?",
+     "w": "6 thousands, 0 hundreds, 7 tens, 3 ones = 6073.",
+     "t": "Expanded form",
+     "l": 2,
+     "type": "num",
+     "a": "6073"
+    },
+    {
+     "id": "m4-x22",
+     "q": "Which is the biggest?",
+     "w": "Compare the hundreds: 5 is the biggest.",
+     "t": "Comparing",
+     "l": 1,
+     "o": [
+      "4501",
+      "4150",
+      "4015",
+      "4105"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m4-x23",
+     "q": "How many hundreds make 3000?",
+     "w": "3000 ÷ 100 = 30 hundreds.",
+     "t": "Meet one thousand",
+     "l": 2,
+     "type": "num",
+     "a": "30"
+    },
+    {
+     "id": "m4-x24",
+     "q": "What is 1 less than 5000?",
+     "w": "5000 − 1 = 4999.",
+     "t": "Place value",
+     "l": 2,
+     "o": [
+      "4999",
+      "4000",
+      "5001",
+      "4900"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m4-x25",
+     "q": "Hero challenge: write 'eight thousand and nine' in numbers.",
+     "w": "8 thousands, 0 hundreds, 0 tens, 9 ones = 8009.",
+     "t": "Expanded form",
+     "l": 3,
+     "type": "num",
+     "a": "8009"
+    },
+    {
+     "id": "m4-x26",
+     "q": "Hero challenge: the smallest 4-digit even number is…",
+     "w": "1000 ends in 0, so it is even, and it is the smallest 4-digit number.",
+     "t": "Smallest and biggest",
+     "l": 3,
+     "o": [
+      "1000",
+      "1001",
+      "1002",
+      "9998"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "n": 5,
+   "unit": "mu3",
+   "title": "Sharing and Measuring",
+   "emoji": "🍕",
+   "mission": "Share fairly with halves, quarters and fractions.",
+   "cards": [
+    {
+     "e": "🫓",
+     "t": "Equal parts",
+     "d": "A fraction is a part of a whole that has been cut into EQUAL parts. If the parts are not equal, they are not halves or quarters."
+    },
+    {
+     "e": "🌗",
+     "t": "Halves and quarters",
+     "d": "Cut a roti into 2 equal parts and each part is one half (1/2). Cut it into 4 equal parts and each part is one quarter (1/4). One half = two quarters."
+    },
+    {
+     "e": "🔢",
+     "t": "Top and bottom",
+     "d": "In 3/5, the bottom number (5) tells how many equal parts the whole is cut into. The top number (3) tells how many parts we take."
+    },
+    {
+     "e": "🍰",
+     "t": "More parts, smaller pieces",
+     "d": "When Sumedha shares dhokla among 6 people, each gets 1/6. With 8 people, each gets 1/8. So 1/6 is bigger than 1/8!"
+    },
+    {
+     "e": "🪔",
+     "t": "Fraction of a group",
+     "d": "1/4 of 8 diyas: share 8 into 4 equal groups and you get 2 in each, so 1/4 of 8 = 2. And 1/4 of 16 barfis = 4."
+    },
+    {
+     "e": "🟰",
+     "t": "Equal fractions",
+     "d": "1/2 = 2/4 = 3/6 = 4/8. Also 1/3 = 2/6. Different-looking fractions can be the same amount!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "m5-1",
+     "q": "A roti is cut into 2 equal parts. Each part is…",
+     "o": [
+      "One half",
+      "One quarter",
+      "One third",
+      "One whole"
+     ],
+     "a": 0,
+     "w": "2 equal parts means each part is one half (1/2).",
+     "t": "Halves and quarters",
+     "l": 1
+    },
+    {
+     "id": "m5-2",
+     "q": "A roti is cut into 4 equal parts. Each part is…",
+     "o": [
+      "One half",
+      "One quarter (1/4)",
+      "One third",
+      "Two wholes"
+     ],
+     "a": 1,
+     "w": "4 equal parts means each part is one quarter (1/4).",
+     "t": "Halves and quarters",
+     "l": 1
+    },
+    {
+     "id": "m5-3",
+     "type": "num",
+     "q": "One half is the same as how many quarters?",
+     "a": "2",
+     "w": "1/2 = 2/4. Two quarters make one half.",
+     "t": "Halves and quarters",
+     "l": 1
+    },
+    {
+     "id": "m5-4",
+     "q": "In the fraction 3/5, what does the bottom number 5 tell us?",
+     "o": [
+      "How many parts we took",
+      "How many equal parts the whole is cut into",
+      "The weight of the cake",
+      "Nothing"
+     ],
+     "a": 1,
+     "w": "The bottom number (denominator) is the number of equal parts in the whole.",
+     "t": "Top and bottom",
+     "l": 2
+    },
+    {
+     "id": "m5-5",
+     "q": "In the fraction 3/5, what does the top number 3 tell us?",
+     "o": [
+      "How many parts we take",
+      "How many parts in all",
+      "The size of each part",
+      "The colour"
+     ],
+     "a": 0,
+     "w": "The top number (numerator) is how many parts we take.",
+     "t": "Top and bottom",
+     "l": 2
+    },
+    {
+     "id": "m5-6",
+     "q": "Which is bigger?",
+     "o": [
+      "1/3",
+      "1/4"
+     ],
+     "a": 0,
+     "w": "Cutting into 3 parts gives bigger pieces than cutting into 4 parts.",
+     "t": "More parts, smaller pieces",
+     "l": 2
+    },
+    {
+     "id": "m5-7",
+     "q": "Which is bigger?",
+     "o": [
+      "1/6",
+      "1/8"
+     ],
+     "a": 0,
+     "w": "Sharing with 6 people gives each person more than sharing with 8 people.",
+     "t": "More parts, smaller pieces",
+     "l": 2
+    },
+    {
+     "id": "m5-8",
+     "type": "num",
+     "q": "What is 1/4 of 8 diyas?",
+     "a": "2",
+     "w": "Share 8 into 4 equal groups: 8 ÷ 4 = 2.",
+     "t": "Fraction of a group",
+     "l": 1
+    },
+    {
+     "id": "m5-9",
+     "type": "num",
+     "q": "What is 1/4 of 16 barfis?",
+     "a": "4",
+     "w": "16 ÷ 4 = 4 barfis.",
+     "t": "Fraction of a group",
+     "l": 2
+    },
+    {
+     "id": "m5-10",
+     "type": "num",
+     "q": "12 cookies are shared equally among 3 children. How many does each child get?",
+     "a": "4",
+     "w": "12 ÷ 3 = 4 cookies each.",
+     "t": "Fraction of a group",
+     "l": 1
+    },
+    {
+     "id": "m5-11",
+     "q": "1/2 is equal to…",
+     "o": [
+      "1/4",
+      "2/4",
+      "3/4",
+      "2/3"
+     ],
+     "a": 1,
+     "w": "Cut each half in two and you get 2 quarters: 1/2 = 2/4.",
+     "t": "Equal fractions",
+     "l": 2
+    },
+    {
+     "id": "m5-12",
+     "q": "1/5 + 1/5 = ?",
+     "o": [
+      "2/10",
+      "1/10",
+      "2/5",
+      "1/5"
+     ],
+     "a": 2,
+     "w": "One fifth and one more fifth make two fifths (2/5). The bottom number stays the same.",
+     "t": "Top and bottom",
+     "l": 2
+    },
+    {
+     "id": "m5-13",
+     "type": "num",
+     "q": "Half an hour is how many minutes?",
+     "a": "30",
+     "w": "1 hour = 60 minutes. Half of 60 is 30.",
+     "t": "Halves and quarters",
+     "l": 1
+    },
+    {
+     "id": "m5-14",
+     "q": "A pizza is cut into 8 equal slices. You eat 3 slices. What fraction did you eat?",
+     "o": [
+      "3/8",
+      "8/3",
+      "1/3",
+      "5/8"
+     ],
+     "a": 0,
+     "w": "3 parts out of 8 equal parts = 3/8.",
+     "t": "Top and bottom",
+     "l": 2
+    },
+    {
+     "id": "m5-15",
+     "type": "tf",
+     "q": "If a chapati is torn into one big piece and one small piece, each piece is one half.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "False! Halves must be EQUAL parts.",
+     "t": "Equal parts",
+     "l": 2
+    },
+    {
+     "id": "m5-16",
+     "type": "num",
+     "q": "Hero challenge: how many 1/8 pieces make 1/4?",
+     "a": "2",
+     "w": "Cut a quarter in half and you get two eighths: 1/4 = 2/8.",
+     "t": "Equal fractions",
+     "l": 3
+    },
+    {
+     "id": "m5-17",
+     "q": "Hero challenge: 12 chapatis are shared equally among 4 friends. What fraction of all the chapatis does each friend get?",
+     "o": [
+      "1/3",
+      "1/4",
+      "1/12",
+      "3/4"
+     ],
+     "a": 1,
+     "w": "Each gets 3 out of 12, which is the same as 1 out of 4: 1/4.",
+     "t": "Fraction of a group",
+     "l": 3
+    },
+    {
+     "id": "m5-18",
+     "q": "Hero challenge: which fraction is equal to 1/3?",
+     "o": [
+      "2/3",
+      "2/6",
+      "3/4",
+      "1/6"
+     ],
+     "a": 1,
+     "w": "Cut each third into 2 pieces: 1/3 = 2/6.",
+     "t": "Equal fractions",
+     "l": 3
+    },
+    {
+     "id": "m5-x19",
+     "q": "Half of 10 is…",
+     "w": "10 ÷ 2 = 5.",
+     "t": "Halves and quarters",
+     "l": 1,
+     "type": "num",
+     "a": "5"
+    },
+    {
+     "id": "m5-x20",
+     "q": "What is 1/3 of 9 mangoes?",
+     "w": "9 ÷ 3 = 3 mangoes.",
+     "t": "Fraction of a group",
+     "l": 2,
+     "type": "num",
+     "a": "3"
+    },
+    {
+     "id": "m5-x21",
+     "q": "2/4 is equal to…",
+     "w": "Two quarters make one half.",
+     "t": "Equal fractions",
+     "l": 2,
+     "o": [
+      "1/2",
+      "1/4",
+      "2/2",
+      "4/2"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m5-x22",
+     "q": "Which fraction shows 3 out of 4 equal parts?",
+     "w": "3 parts taken out of 4 equal parts = 3/4.",
+     "t": "Top and bottom",
+     "l": 2,
+     "o": [
+      "3/4",
+      "4/3",
+      "1/3",
+      "3/7"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m5-x23",
+     "q": "How many halves make one whole?",
+     "w": "2 halves = 1 whole.",
+     "t": "Halves and quarters",
+     "l": 1,
+     "type": "num",
+     "a": "2"
+    },
+    {
+     "id": "m5-x24",
+     "q": "Which is the smallest?",
+     "w": "Cutting into 10 parts gives the smallest pieces.",
+     "t": "More parts, smaller pieces",
+     "l": 2,
+     "o": [
+      "1/10",
+      "1/2",
+      "1/4",
+      "1/5"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m5-x25",
+     "q": "Hero challenge: what is 3/4 of 12?",
+     "w": "1/4 of 12 is 3, so 3/4 is 3 × 3 = 9.",
+     "t": "Fraction of a group",
+     "l": 3,
+     "type": "num",
+     "a": "9"
+    },
+    {
+     "id": "m5-x26",
+     "q": "Hero challenge: 2/7 + 3/7 = ?",
+     "w": "Add the tops, keep the bottom: 2 + 3 = 5, so 5/7.",
+     "t": "Top and bottom",
+     "l": 3,
+     "o": [
+      "5/7",
+      "5/14",
+      "6/7",
+      "1/7"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "n": 6,
+   "unit": "mu3",
+   "title": "Measuring Length",
+   "emoji": "📏",
+   "mission": "Measure heights, jumps and boundaries in metres and centimetres.",
+   "cards": [
+    {
+     "e": "📏",
+     "t": "Measuring tools",
+     "d": "We use a scale for small things, a measuring tape for long things, and a stadiometer (height rod) to measure how tall we are."
+    },
+    {
+     "e": "💯",
+     "t": "Metres and centimetres",
+     "d": "1 metre (m) = 100 centimetres (cm). So 2 m = 200 cm and 3 m = 300 cm. 250 cm is 2 m 50 cm."
+    },
+    {
+     "e": "✂️",
+     "t": "Parts of a metre",
+     "d": "Half a metre = 50 cm. A quarter of a metre = 25 cm. Cut a 1 m rope into 4 equal pieces and each piece is 25 cm."
+    },
+    {
+     "e": "🤔",
+     "t": "Estimate first",
+     "d": "To estimate is to make a smart guess before measuring. Your fingernail is about 1 cm wide. A classroom is a few metres long."
+    },
+    {
+     "e": "🔲",
+     "t": "Perimeter",
+     "d": "Perimeter is the total length around a shape. A rectangle 5 cm by 3 cm has perimeter 5 + 3 + 5 + 3 = 16 cm."
+    },
+    {
+     "e": "🐋",
+     "t": "Comparing long things",
+     "d": "A blue whale can be 30 m long and a crocodile 6 m. 30 ÷ 6 = 5, so a whale is as long as 5 crocodiles!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "m6-1",
+     "q": "1 metre = ___ centimetres",
+     "o": [
+      "10",
+      "100",
+      "1000",
+      "50"
+     ],
+     "a": 1,
+     "w": "1 m = 100 cm.",
+     "t": "Metres and centimetres",
+     "l": 1
+    },
+    {
+     "id": "m6-2",
+     "type": "num",
+     "q": "3 m = ___ cm",
+     "a": "300",
+     "w": "3 × 100 = 300 cm.",
+     "t": "Metres and centimetres",
+     "l": 1
+    },
+    {
+     "id": "m6-3",
+     "q": "Half a metre is…",
+     "o": [
+      "25 cm",
+      "50 cm",
+      "100 cm",
+      "5 cm"
+     ],
+     "a": 1,
+     "w": "Half of 100 cm is 50 cm.",
+     "t": "Parts of a metre",
+     "l": 1
+    },
+    {
+     "id": "m6-4",
+     "q": "A quarter of a metre is…",
+     "o": [
+      "25 cm",
+      "40 cm",
+      "50 cm",
+      "75 cm"
+     ],
+     "a": 0,
+     "w": "100 cm ÷ 4 = 25 cm.",
+     "t": "Parts of a metre",
+     "l": 2
+    },
+    {
+     "id": "m6-5",
+     "q": "250 cm is the same as…",
+     "o": [
+      "25 m",
+      "2 m 50 cm",
+      "2 m 5 cm",
+      "250 m"
+     ],
+     "a": 1,
+     "w": "200 cm is 2 m, and 50 cm is left: 2 m 50 cm.",
+     "t": "Metres and centimetres",
+     "l": 2
+    },
+    {
+     "id": "m6-6",
+     "q": "Which unit is best for measuring a pencil?",
+     "o": [
+      "Centimetres",
+      "Metres",
+      "Kilograms",
+      "Litres"
+     ],
+     "a": 0,
+     "w": "A pencil is short, so we use centimetres.",
+     "t": "Measuring tools",
+     "l": 1
+    },
+    {
+     "id": "m6-7",
+     "q": "Which unit is best for measuring the length of your classroom?",
+     "o": [
+      "Centimetres",
+      "Metres",
+      "Grams",
+      "Millilitres"
+     ],
+     "a": 1,
+     "w": "A room is long, so we use metres.",
+     "t": "Measuring tools",
+     "l": 1
+    },
+    {
+     "id": "m6-8",
+     "q": "At the doctor's, which tool measures how tall you are?",
+     "o": [
+      "Stadiometer (height rod)",
+      "Thermometer",
+      "Weighing scale",
+      "Clock"
+     ],
+     "a": 0,
+     "w": "A stadiometer is a tall measuring rod for height.",
+     "t": "Measuring tools",
+     "l": 2
+    },
+    {
+     "id": "m6-9",
+     "q": "Perimeter means…",
+     "o": [
+      "The total length around a shape",
+      "The colour of a shape",
+      "How heavy a shape is",
+      "The inside of a shape"
+     ],
+     "a": 0,
+     "w": "Walk all the way around the boundary: that distance is the perimeter.",
+     "t": "Perimeter",
+     "l": 1
+    },
+    {
+     "id": "m6-10",
+     "type": "num",
+     "q": "A rectangle is 5 cm long and 3 cm wide. What is its perimeter in cm?",
+     "a": "16",
+     "w": "5 + 3 + 5 + 3 = 16 cm.",
+     "t": "Perimeter",
+     "l": 2
+    },
+    {
+     "id": "m6-11",
+     "type": "num",
+     "q": "Each side of a square is 4 cm. What is its perimeter in cm?",
+     "a": "16",
+     "w": "A square has 4 equal sides: 4 + 4 + 4 + 4 = 16 cm.",
+     "t": "Perimeter",
+     "l": 2
+    },
+    {
+     "id": "m6-12",
+     "type": "num",
+     "q": "Hero challenge: Sonu's board is 2 m long. Each sticker is 20 cm long. How many stickers fit along it?",
+     "a": "10",
+     "w": "2 m = 200 cm. 200 ÷ 20 = 10 stickers.",
+     "t": "Metres and centimetres",
+     "l": 3
+    },
+    {
+     "id": "m6-13",
+     "q": "A 1 m rope is cut into 4 equal pieces. How long is each piece?",
+     "o": [
+      "4 cm",
+      "20 cm",
+      "25 cm",
+      "40 cm"
+     ],
+     "a": 2,
+     "w": "100 cm ÷ 4 = 25 cm.",
+     "t": "Parts of a metre",
+     "l": 2
+    },
+    {
+     "id": "m6-14",
+     "q": "Hero challenge: a blue whale is 30 m long and a crocodile is 6 m long. How many crocodiles long is the whale?",
+     "o": [
+      "3",
+      "5",
+      "6",
+      "24"
+     ],
+     "a": 1,
+     "w": "30 ÷ 6 = 5 crocodiles.",
+     "t": "Comparing long things",
+     "l": 3
+    },
+    {
+     "id": "m6-15",
+     "q": "Which is longer?",
+     "o": [
+      "1 m",
+      "90 cm"
+     ],
+     "a": 0,
+     "w": "1 m = 100 cm, and 100 cm is more than 90 cm.",
+     "t": "Metres and centimetres",
+     "l": 1
+    },
+    {
+     "id": "m6-16",
+     "q": "Which is closest to 1 cm?",
+     "o": [
+      "The width of your fingernail",
+      "The length of a bus",
+      "The height of a door",
+      "The length of a classroom"
+     ],
+     "a": 0,
+     "w": "Your fingernail is about 1 cm wide. Use it to estimate!",
+     "t": "Estimate first",
+     "l": 1
+    },
+    {
+     "id": "m6-17",
+     "q": "Aditya jumped 2 m 10 cm and Akshara jumped 1 m 90 cm. Who jumped farther?",
+     "o": [
+      "Aditya",
+      "Akshara",
+      "Both the same"
+     ],
+     "a": 0,
+     "w": "Aditya jumped over 2 metres. Akshara jumped less than 2 metres.",
+     "t": "Comparing long things",
+     "l": 2
+    },
+    {
+     "id": "m6-18",
+     "q": "To estimate a length means to…",
+     "o": [
+      "Make a smart guess before measuring",
+      "Measure exactly with a scale",
+      "Forget about it",
+      "Weigh it"
+     ],
+     "a": 0,
+     "w": "Estimating first, then measuring, helps you get better at guessing sizes.",
+     "t": "Estimate first",
+     "l": 1
+    },
+    {
+     "id": "m6-x19",
+     "q": "5 m = ___ cm",
+     "w": "5 × 100 = 500 cm.",
+     "t": "Metres and centimetres",
+     "l": 1,
+     "type": "num",
+     "a": "500"
+    },
+    {
+     "id": "m6-x20",
+     "q": "150 cm = ?",
+     "w": "100 cm is 1 m, with 50 cm left over.",
+     "t": "Metres and centimetres",
+     "l": 2,
+     "o": [
+      "1 m 50 cm",
+      "15 m",
+      "1 m 5 cm",
+      "150 m"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m6-x21",
+     "q": "A triangle has sides 3 cm, 4 cm and 5 cm. What is its perimeter in cm?",
+     "w": "3 + 4 + 5 = 12 cm.",
+     "t": "Perimeter",
+     "l": 2,
+     "type": "num",
+     "a": "12"
+    },
+    {
+     "id": "m6-x22",
+     "q": "Which tool is best to measure your waist?",
+     "w": "A soft measuring tape bends around the waist.",
+     "t": "Measuring tools",
+     "l": 1,
+     "o": [
+      "Measuring tape",
+      "Ruler of 15 cm",
+      "Thermometer",
+      "Clock"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m6-x23",
+     "q": "Three quarters of a metre is…",
+     "w": "1/4 m = 25 cm, so 3/4 m = 75 cm.",
+     "t": "Parts of a metre",
+     "l": 2,
+     "o": [
+      "75 cm",
+      "25 cm",
+      "50 cm",
+      "34 cm"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m6-x24",
+     "q": "Which is longer: 2 m or 180 cm?",
+     "w": "2 m = 200 cm, which is more than 180 cm.",
+     "t": "Metres and centimetres",
+     "l": 2,
+     "o": [
+      "2 m",
+      "180 cm"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m6-x25",
+     "q": "Hero challenge: a square garden has perimeter 20 m. How long is each side in m?",
+     "w": "A square has 4 equal sides: 20 ÷ 4 = 5 m.",
+     "t": "Perimeter",
+     "l": 3,
+     "type": "num",
+     "a": "5"
+    },
+    {
+     "id": "m6-x26",
+     "q": "Hero challenge: a ribbon is 1 m. You cut off 35 cm. How many cm are left?",
+     "w": "100 − 35 = 65 cm.",
+     "t": "Metres and centimetres",
+     "l": 3,
+     "type": "num",
+     "a": "65"
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "n": 7,
+   "unit": "mu4",
+   "title": "The Cleanest Village",
+   "emoji": "🛒",
+   "mission": "Shop, add, subtract and give change like a pro.",
+   "cards": [
+    {
+     "e": "🛒",
+     "t": "Adding money",
+     "d": "Daisy and Lou shop with Sapan Dada. 2 kg of beans at ₹95 per kg cost ₹95 + ₹95 = ₹190."
+    },
+    {
+     "e": "🪙",
+     "t": "Giving change",
+     "d": "Change (balance) = money paid − cost. Krishna pays ₹50 for oranges costing ₹42, so he gets ₹8 back."
+    },
+    {
+     "e": "➕",
+     "t": "Column addition",
+     "d": "Add ones first, then tens, then hundreds. Carry over when a column makes 10 or more: 485 + 297 = 782."
+    },
+    {
+     "e": "➖",
+     "t": "Column subtraction",
+     "d": "Subtract ones first. If the top digit is too small, borrow from the next column: 500 − 236 = 264."
+    },
+    {
+     "e": "⚡",
+     "t": "Quick tricks",
+     "d": "410 − 12: take away 10 to get 400, then 2 more to get 398. 326 + 25: think 325 + 25 = 350, plus 1 = 351."
+    },
+    {
+     "e": "🧩",
+     "t": "Word clues",
+     "d": "'In all', 'altogether' and 'total' mean add. 'How many left', 'how many more' and 'difference' mean subtract."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m7-1",
+     "type": "num",
+     "q": "₹75 + ₹38 = ₹___",
+     "a": "113",
+     "w": "75 + 38: 70 + 30 = 100, 5 + 8 = 13, so 113.",
+     "t": "Adding money",
+     "l": 1
+    },
+    {
+     "id": "m7-2",
+     "type": "num",
+     "q": "You pay ₹100 for a toy that costs ₹64. How much change do you get?",
+     "a": "36",
+     "w": "100 − 64 = 36. Check: 64 + 36 = 100.",
+     "t": "Giving change",
+     "l": 2
+    },
+    {
+     "id": "m7-3",
+     "type": "num",
+     "q": "485 + 297 = ?",
+     "a": "782",
+     "w": "Ones: 5 + 7 = 12, write 2 carry 1. Tens: 8 + 9 + 1 = 18, write 8 carry 1. Hundreds: 4 + 2 + 1 = 7. Answer 782.",
+     "t": "Column addition",
+     "l": 2
+    },
+    {
+     "id": "m7-4",
+     "type": "num",
+     "q": "500 − 236 = ?",
+     "a": "264",
+     "w": "500 − 200 = 300, 300 − 36 = 264.",
+     "t": "Column subtraction",
+     "l": 2
+    },
+    {
+     "id": "m7-5",
+     "q": "Krishna pays ₹50 for oranges that cost ₹42. How much change does he get?",
+     "o": [
+      "₹8",
+      "₹12",
+      "₹18",
+      "₹92"
+     ],
+     "a": 0,
+     "w": "50 − 42 = 8 rupees.",
+     "t": "Giving change",
+     "l": 1
+    },
+    {
+     "id": "m7-6",
+     "q": "Ram Chacha grew 264 mangoes last year and 527 this year. How many more this year?",
+     "o": [
+      "263",
+      "253",
+      "363",
+      "791"
+     ],
+     "a": 0,
+     "w": "527 − 264 = 263 more mangoes.",
+     "t": "Column subtraction",
+     "l": 2
+    },
+    {
+     "id": "m7-7",
+     "q": "Ranganna made 639 dolls and sold 531. How many are left?",
+     "o": [
+      "108",
+      "118",
+      "1170",
+      "98"
+     ],
+     "a": 0,
+     "w": "639 − 531 = 108 dolls.",
+     "t": "Column subtraction",
+     "l": 2
+    },
+    {
+     "id": "m7-8",
+     "q": "Preeti's school has 423 children. Her cousin's school has 178 more. How many in her cousin's school?",
+     "o": [
+      "245",
+      "591",
+      "601",
+      "611"
+     ],
+     "a": 2,
+     "w": "423 + 178 = 601.",
+     "t": "Column addition",
+     "l": 2
+    },
+    {
+     "id": "m7-9",
+     "type": "num",
+     "q": "Hero challenge: a book has 759 pages. You have read 325. How many pages are left?",
+     "a": "434",
+     "w": "759 − 325 = 434 pages.",
+     "t": "Column subtraction",
+     "l": 3
+    },
+    {
+     "id": "m7-10",
+     "q": "Quick trick: 410 − 12 = ?",
+     "o": [
+      "398",
+      "402",
+      "388",
+      "422"
+     ],
+     "a": 0,
+     "w": "410 − 10 = 400, then 400 − 2 = 398.",
+     "t": "Quick tricks",
+     "l": 2
+    },
+    {
+     "id": "m7-11",
+     "q": "Quick trick: 326 + 25 = ?",
+     "o": [
+      "341",
+      "351",
+      "361",
+      "576"
+     ],
+     "a": 1,
+     "w": "325 + 25 = 350, plus the extra 1 = 351.",
+     "t": "Quick tricks",
+     "l": 2
+    },
+    {
+     "id": "m7-12",
+     "q": "Beans cost ₹95 for 1 kg. How much for 2 kg?",
+     "o": [
+      "₹180",
+      "₹190",
+      "₹195",
+      "₹200"
+     ],
+     "a": 1,
+     "w": "₹95 + ₹95 = ₹190.",
+     "t": "Adding money",
+     "l": 1
+    },
+    {
+     "id": "m7-13",
+     "q": "Estimate first: 298 + 403 is about…",
+     "o": [
+      "500",
+      "600",
+      "700",
+      "800"
+     ],
+     "a": 2,
+     "w": "298 is about 300 and 403 is about 400. 300 + 400 = 700.",
+     "t": "Quick tricks",
+     "l": 2
+    },
+    {
+     "id": "m7-14",
+     "q": "A question asks 'how many are left?' What should you do?",
+     "o": [
+      "Add",
+      "Subtract",
+      "Multiply",
+      "Nothing"
+     ],
+     "a": 1,
+     "w": "'Left' means something was taken away, so subtract.",
+     "t": "Word clues",
+     "l": 1
+    },
+    {
+     "id": "m7-15",
+     "q": "A question asks 'how many altogether?' What should you do?",
+     "o": [
+      "Add",
+      "Subtract",
+      "Divide",
+      "Guess"
+     ],
+     "a": 0,
+     "w": "'Altogether' means put everything together, so add.",
+     "t": "Word clues",
+     "l": 1
+    },
+    {
+     "id": "m7-16",
+     "type": "num",
+     "q": "Hero challenge: a train has 894 passengers. 158 get on and 23 get off. How many are on the train now?",
+     "a": "1029",
+     "w": "894 + 158 = 1052. Then 1052 − 23 = 1029.",
+     "t": "Word clues",
+     "l": 3
+    },
+    {
+     "id": "m7-17",
+     "q": "Daisy and Lou's piggy bank has ₹185. They add ₹125. How much is in it now?",
+     "o": [
+      "₹300",
+      "₹310",
+      "₹210",
+      "₹60"
+     ],
+     "a": 1,
+     "w": "185 + 125 = 310.",
+     "t": "Adding money",
+     "l": 2
+    },
+    {
+     "id": "m7-18",
+     "q": "Oranges cost ₹21 each. 4 friends buy one each. How much do they pay in all?",
+     "o": [
+      "₹25",
+      "₹42",
+      "₹84",
+      "₹80"
+     ],
+     "a": 2,
+     "w": "21 + 21 + 21 + 21 = 84, or 21 × 4 = 84.",
+     "t": "Adding money",
+     "l": 2
+    },
+    {
+     "id": "m7-x19",
+     "q": "₹50 + ₹25 = ₹___",
+     "w": "50 + 25 = 75.",
+     "t": "Adding money",
+     "l": 1,
+     "type": "num",
+     "a": "75"
+    },
+    {
+     "id": "m7-x20",
+     "q": "You pay ₹200 for a book costing ₹145. Your change is…",
+     "w": "200 − 145 = 55.",
+     "t": "Giving change",
+     "l": 2,
+     "o": [
+      "₹55",
+      "₹45",
+      "₹65",
+      "₹155"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m7-x21",
+     "q": "356 + 248 = ?",
+     "w": "6 + 8 = 14 (carry 1), 5 + 4 + 1 = 10 (carry 1), 3 + 2 + 1 = 6: 604.",
+     "t": "Column addition",
+     "l": 2,
+     "type": "num",
+     "a": "604"
+    },
+    {
+     "id": "m7-x22",
+     "q": "700 − 358 = ?",
+     "w": "Check: 342 + 358 = 700.",
+     "t": "Column subtraction",
+     "l": 2,
+     "type": "num",
+     "a": "342"
+    },
+    {
+     "id": "m7-x23",
+     "q": "'How many more' means you should…",
+     "w": "To find how many more, take the smaller from the bigger.",
+     "t": "Word clues",
+     "l": 1,
+     "o": [
+      "Subtract",
+      "Add",
+      "Multiply",
+      "Draw"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m7-x24",
+     "q": "Quick trick: 199 + 45 = ?",
+     "w": "200 + 45 = 245, then take away 1 = 244.",
+     "t": "Quick tricks",
+     "l": 2,
+     "o": [
+      "244",
+      "234",
+      "254",
+      "245"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m7-x25",
+     "q": "Hero challenge: a bus had 48 people. 15 got off and 22 got on. How many are on the bus now?",
+     "w": "48 − 15 = 33, then 33 + 22 = 55.",
+     "t": "Word clues",
+     "l": 3,
+     "type": "num",
+     "a": "55"
+    },
+    {
+     "id": "m7-x26",
+     "q": "Hero challenge: a pen costs ₹35 and a book costs ₹48. You pay ₹100. How much change?",
+     "w": "35 + 48 = 83, and 100 − 83 = 17.",
+     "t": "Giving change",
+     "l": 3,
+     "o": [
+      "₹17",
+      "₹27",
+      "₹83",
+      "₹13"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "n": 8,
+   "unit": "mu3",
+   "title": "Weigh it, Pour it",
+   "emoji": "⚖️",
+   "mission": "Weigh sweets and pour oil with kilograms and litres.",
+   "cards": [
+    {
+     "e": "⚖️",
+     "t": "Kilograms and grams",
+     "d": "1 kilogram (kg) = 1000 grams (g). Half a kilogram is 500 g, and a quarter of a kilogram is 250 g."
+    },
+    {
+     "e": "🍬",
+     "t": "Sharing a kilogram",
+     "d": "Mr Shrinathan packs 1 kg of kaju katli into boxes: 4 boxes of 250 g, or 2 boxes of 500 g, or 10 boxes of 100 g."
+    },
+    {
+     "e": "🪀",
+     "t": "Balance scale",
+     "d": "On a balance, the heavier side goes down. If both sides are level, they weigh the same."
+    },
+    {
+     "e": "🧴",
+     "t": "Litres and millilitres",
+     "d": "1 litre (L) = 1000 millilitres (mL). 1 L of oil fills 2 bottles of 500 mL, 4 of 250 mL, or 10 of 100 mL."
+    },
+    {
+     "e": "🥄",
+     "t": "Tiny amounts",
+     "d": "Medicine is measured in small amounts. A teaspoon holds about 5 mL, and a dosing cup holds 10 mL."
+    },
+    {
+     "e": "🚰",
+     "t": "Save water",
+     "d": "A dripping tap can waste about 200 mL every hour. In a day, that is nearly 5 litres! Always close taps tightly."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m8-1",
+     "q": "1 kilogram = ___ grams",
+     "o": [
+      "10",
+      "100",
+      "1000",
+      "500"
+     ],
+     "a": 2,
+     "w": "1 kg = 1000 g.",
+     "t": "Kilograms and grams",
+     "l": 1
+    },
+    {
+     "id": "m8-2",
+     "q": "Half a kilogram is…",
+     "o": [
+      "250 g",
+      "500 g",
+      "100 g",
+      "50 g"
+     ],
+     "a": 1,
+     "w": "Half of 1000 g is 500 g.",
+     "t": "Kilograms and grams",
+     "l": 1
+    },
+    {
+     "id": "m8-3",
+     "type": "num",
+     "q": "How many 250 g packets make 1 kg?",
+     "a": "4",
+     "w": "250 + 250 + 250 + 250 = 1000 g. So 4 packets.",
+     "t": "Sharing a kilogram",
+     "l": 2
+    },
+    {
+     "id": "m8-4",
+     "q": "1 litre = ___ millilitres",
+     "o": [
+      "10",
+      "100",
+      "1000",
+      "5"
+     ],
+     "a": 2,
+     "w": "1 L = 1000 mL.",
+     "t": "Litres and millilitres",
+     "l": 1
+    },
+    {
+     "id": "m8-5",
+     "type": "num",
+     "q": "How many 100 mL bottles can you fill from 1 litre?",
+     "a": "10",
+     "w": "1000 ÷ 100 = 10 bottles.",
+     "t": "Litres and millilitres",
+     "l": 1
+    },
+    {
+     "id": "m8-6",
+     "q": "How many 250 mL glasses make 750 mL?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "w": "250 + 250 + 250 = 750. So 3 glasses.",
+     "t": "Litres and millilitres",
+     "l": 2
+    },
+    {
+     "id": "m8-7",
+     "q": "An eraser weighs 10 g. How many erasers weigh 50 g?",
+     "o": [
+      "5",
+      "10",
+      "40",
+      "60"
+     ],
+     "a": 0,
+     "w": "50 ÷ 10 = 5 erasers.",
+     "t": "Kilograms and grams",
+     "l": 2
+    },
+    {
+     "id": "m8-8",
+     "q": "Which unit is best to weigh a watermelon?",
+     "o": [
+      "Kilograms",
+      "Millilitres",
+      "Centimetres",
+      "Grams only"
+     ],
+     "a": 0,
+     "w": "A watermelon is heavy, so we use kilograms.",
+     "t": "Kilograms and grams",
+     "l": 1
+    },
+    {
+     "id": "m8-9",
+     "q": "Which unit is best to measure medicine in a spoon?",
+     "o": [
+      "Litres",
+      "Millilitres",
+      "Kilograms",
+      "Metres"
+     ],
+     "a": 1,
+     "w": "A spoon holds a small amount of liquid, so we use millilitres.",
+     "t": "Tiny amounts",
+     "l": 1
+    },
+    {
+     "id": "m8-10",
+     "q": "On a balance scale, the side that goes down is…",
+     "o": [
+      "Lighter",
+      "Heavier",
+      "Empty",
+      "Broken"
+     ],
+     "a": 1,
+     "w": "The heavier side goes down.",
+     "t": "Balance scale",
+     "l": 1
+    },
+    {
+     "id": "m8-11",
+     "q": "A teaspoon holds 5 mL. How many teaspoons fill a 10 mL cup?",
+     "o": [
+      "2",
+      "5",
+      "10",
+      "15"
+     ],
+     "a": 0,
+     "w": "5 + 5 = 10 mL, so 2 teaspoons.",
+     "t": "Tiny amounts",
+     "l": 2
+    },
+    {
+     "id": "m8-12",
+     "type": "num",
+     "q": "Hero challenge: how many 10 mL cups fill a 250 mL glass?",
+     "a": "25",
+     "w": "250 ÷ 10 = 25 cups.",
+     "t": "Tiny amounts",
+     "l": 3
+    },
+    {
+     "id": "m8-13",
+     "q": "Which of these holds about 1 litre?",
+     "o": [
+      "A teaspoon",
+      "A big water bottle",
+      "A swimming pool",
+      "A raindrop"
+     ],
+     "a": 1,
+     "w": "Many water bottles hold 1 litre.",
+     "t": "Litres and millilitres",
+     "l": 1
+    },
+    {
+     "id": "m8-14",
+     "q": "Hero challenge: which is heavier, 1 kg of cotton or 1 kg of iron?",
+     "o": [
+      "Cotton",
+      "Iron",
+      "Both weigh the same"
+     ],
+     "a": 2,
+     "w": "Both are 1 kg! Iron just takes up much less space.",
+     "t": "Balance scale",
+     "l": 3
+    },
+    {
+     "id": "m8-15",
+     "q": "Hero challenge: a tap drips 200 mL every hour. How much water is wasted in 5 hours?",
+     "o": [
+      "500 mL",
+      "1 litre",
+      "2 litres",
+      "205 mL"
+     ],
+     "a": 1,
+     "w": "200 × 5 = 1000 mL, which is 1 litre.",
+     "t": "Save water",
+     "l": 3
+    },
+    {
+     "id": "m8-16",
+     "q": "500 g + 500 g = ?",
+     "o": [
+      "1 kg",
+      "10 kg",
+      "100 g",
+      "5 kg"
+     ],
+     "a": 0,
+     "w": "1000 g = 1 kg.",
+     "t": "Kilograms and grams",
+     "l": 1
+    },
+    {
+     "id": "m8-17",
+     "q": "Mr Krishna pours 1 L of oil into 200 mL bottles. How many bottles?",
+     "o": [
+      "2",
+      "4",
+      "5",
+      "10"
+     ],
+     "a": 2,
+     "w": "1000 ÷ 200 = 5 bottles.",
+     "t": "Litres and millilitres",
+     "l": 2
+    },
+    {
+     "id": "m8-x18",
+     "q": "2 kg = ___ g",
+     "w": "2 × 1000 = 2000 g.",
+     "t": "Kilograms and grams",
+     "l": 1,
+     "type": "num",
+     "a": "2000"
+    },
+    {
+     "id": "m8-x19",
+     "q": "Half a litre = ___ mL",
+     "w": "Half of 1000 mL is 500 mL.",
+     "t": "Litres and millilitres",
+     "l": 2,
+     "type": "num",
+     "a": "500"
+    },
+    {
+     "id": "m8-x20",
+     "q": "Which is heavier?",
+     "w": "1 kg = 1000 g, which is more than 900 g.",
+     "t": "Kilograms and grams",
+     "l": 1,
+     "o": [
+      "1 kg",
+      "900 g"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m8-x21",
+     "q": "How many 500 mL bottles make 2 litres?",
+     "w": "2 L = 2000 mL, and 2000 ÷ 500 = 4.",
+     "t": "Litres and millilitres",
+     "l": 2,
+     "type": "num",
+     "a": "4"
+    },
+    {
+     "id": "m8-x22",
+     "q": "A bag of rice weighs 5 kg. Two such bags weigh…",
+     "w": "5 + 5 = 10 kg.",
+     "t": "Kilograms and grams",
+     "l": 2,
+     "o": [
+      "10 kg",
+      "7 kg",
+      "5 kg",
+      "25 kg"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m8-x23",
+     "q": "Which unit measures milk in a packet?",
+     "w": "Milk is a liquid, so it is measured in mL or L.",
+     "t": "Litres and millilitres",
+     "l": 1,
+     "o": [
+      "Millilitres or litres",
+      "Kilograms",
+      "Metres",
+      "Hours"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m8-x24",
+     "q": "Hero challenge: 750 g + 250 g = ?",
+     "w": "750 + 250 = 1000 g = 1 kg.",
+     "t": "Kilograms and grams",
+     "l": 3,
+     "o": [
+      "1 kg",
+      "1000 kg",
+      "500 g",
+      "10 kg"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m8-x25",
+     "q": "Hero challenge: a bucket holds 10 L. How many 500 mL mugs fill it?",
+     "w": "10 L = 10000 mL, and 10000 ÷ 500 = 20.",
+     "t": "Save water",
+     "l": 3,
+     "type": "num",
+     "a": "20"
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "n": 9,
+   "unit": "mu4",
+   "title": "Equal Groups",
+   "emoji": "🐸",
+   "mission": "Jump with frogs and rabbits to master times and sharing.",
+   "cards": [
+    {
+     "e": "🐸",
+     "t": "Skip counting",
+     "d": "A frog jumps 3 at a time: 3, 6, 9, 12… These are multiples of 3. A rabbit jumps 6 at a time: 6, 12, 18, 24…"
+    },
+    {
+     "e": "🌸",
+     "t": "Equal groups",
+     "d": "Gulaboo has 12 lilies with 3 petals each: 12 × 3 = 36 petals. Multiplying is a fast way to add equal groups."
+    },
+    {
+     "e": "🔄",
+     "t": "Order doesn't matter",
+     "d": "6 × 5 = 5 × 6 = 30. 6 rows of 5 cupcakes is the same as 5 rows of 6!"
+    },
+    {
+     "e": "✌️",
+     "t": "Splitting big numbers",
+     "d": "23 × 8 = 20 × 8 + 3 × 8 = 160 + 24 = 184. Splitting makes big sums easy. And 40 × 6 = 4 tens × 6 = 24 tens = 240."
+    },
+    {
+     "e": "🍪",
+     "t": "Sharing equally",
+     "d": "Dividing is sharing into equal groups. 80 petals with 5 on each flower: 80 ÷ 5 = 16 flowers."
+    },
+    {
+     "e": "🛞",
+     "t": "Remainders",
+     "d": "58 wheels, 3 for each tempo: 19 tempos get wheels and 1 wheel is left over. The leftover is called the remainder."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m9-1",
+     "type": "num",
+     "q": "4 groups of 5 = ?",
+     "a": "20",
+     "w": "5 + 5 + 5 + 5 = 20, or 4 × 5 = 20.",
+     "t": "Equal groups",
+     "l": 1
+    },
+    {
+     "id": "m9-2",
+     "q": "6 × 5 is the same as…",
+     "o": [
+      "6 + 5",
+      "5 × 6",
+      "6 − 5",
+      "65"
+     ],
+     "a": 1,
+     "w": "Changing the order doesn't change the answer: both are 30.",
+     "t": "Order doesn't matter",
+     "l": 1
+    },
+    {
+     "id": "m9-3",
+     "q": "A frog jumps 3 steps at a time, starting at 0. Which number does it land on?",
+     "o": [
+      "10",
+      "12",
+      "14",
+      "16"
+     ],
+     "a": 1,
+     "w": "3, 6, 9, 12: 12 is a multiple of 3.",
+     "t": "Skip counting",
+     "l": 1
+    },
+    {
+     "id": "m9-4",
+     "q": "A rabbit jumps 6 steps at a time. How many jumps to reach 60?",
+     "o": [
+      "6",
+      "10",
+      "12",
+      "54"
+     ],
+     "a": 1,
+     "w": "60 ÷ 6 = 10 jumps.",
+     "t": "Skip counting",
+     "l": 2
+    },
+    {
+     "id": "m9-5",
+     "type": "num",
+     "q": "Gulaboo has 12 lilies. Each has 3 petals. How many petals in all?",
+     "a": "36",
+     "w": "12 × 3 = 36 petals.",
+     "t": "Equal groups",
+     "l": 1
+    },
+    {
+     "id": "m9-6",
+     "q": "There are 80 hibiscus petals, with 5 petals on each flower. How many flowers?",
+     "o": [
+      "15",
+      "16",
+      "18",
+      "75"
+     ],
+     "a": 1,
+     "w": "80 ÷ 5 = 16 flowers.",
+     "t": "Sharing equally",
+     "l": 2
+    },
+    {
+     "id": "m9-7",
+     "q": "Magician Anvi doubles 23 flowers. How many now?",
+     "o": [
+      "25",
+      "43",
+      "46",
+      "230"
+     ],
+     "a": 2,
+     "w": "Double means × 2. 23 × 2 = 46.",
+     "t": "Equal groups",
+     "l": 1
+    },
+    {
+     "id": "m9-8",
+     "q": "Hero challenge: 58 wheels, with 3 wheels on each tempo. How many tempos, and how many wheels are left?",
+     "o": [
+      "19 tempos, 1 left",
+      "18 tempos, 4 left",
+      "20 tempos, 0 left",
+      "19 tempos, 2 left"
+     ],
+     "a": 0,
+     "w": "19 × 3 = 57. 58 − 57 = 1 wheel left over.",
+     "t": "Remainders",
+     "l": 3
+    },
+    {
+     "id": "m9-9",
+     "q": "Hero challenge: 50 shuttlecocks are packed in boxes of 4. How many full boxes, and how many are left?",
+     "o": [
+      "12 boxes, 2 left",
+      "10 boxes, 10 left",
+      "13 boxes, 0 left",
+      "12 boxes, 4 left"
+     ],
+     "a": 0,
+     "w": "12 × 4 = 48. 50 − 48 = 2 left over.",
+     "t": "Remainders",
+     "l": 3
+    },
+    {
+     "id": "m9-10",
+     "type": "num",
+     "q": "75 saplings are planted with 5 in each row. How many rows?",
+     "a": "15",
+     "w": "75 ÷ 5 = 15 rows.",
+     "t": "Sharing equally",
+     "l": 2
+    },
+    {
+     "id": "m9-11",
+     "type": "num",
+     "q": "40 × 6 = ?",
+     "a": "240",
+     "w": "4 tens × 6 = 24 tens = 240.",
+     "t": "Splitting big numbers",
+     "l": 2
+    },
+    {
+     "id": "m9-12",
+     "q": "Hero challenge: 23 × 8 = ?",
+     "o": [
+      "164",
+      "184",
+      "194",
+      "248"
+     ],
+     "a": 1,
+     "w": "20 × 8 = 160 and 3 × 8 = 24. 160 + 24 = 184.",
+     "t": "Splitting big numbers",
+     "l": 3
+    },
+    {
+     "id": "m9-13",
+     "q": "When you share equally, the amount left over is called the…",
+     "o": [
+      "Product",
+      "Remainder",
+      "Total",
+      "Multiple"
+     ],
+     "a": 1,
+     "w": "The leftover after sharing equally is the remainder.",
+     "t": "Remainders",
+     "l": 1
+    },
+    {
+     "id": "m9-14",
+     "q": "Hero challenge: which numbers below 50 are multiples of BOTH 6 and 8?",
+     "o": [
+      "12 and 36",
+      "24 and 48",
+      "16 and 32",
+      "18 and 42"
+     ],
+     "a": 1,
+     "w": "Rabbit (6s) and kangaroo (8s) both land on 24 and 48.",
+     "t": "Skip counting",
+     "l": 3
+    },
+    {
+     "id": "m9-15",
+     "type": "num",
+     "q": "7 × 8 = ?",
+     "a": "56",
+     "w": "7 × 8 = 56. A trick: 5, 6, 7, 8 → 56 = 7 × 8!",
+     "t": "Equal groups",
+     "l": 1
+    },
+    {
+     "id": "m9-16",
+     "q": "A frog jumps 3 at a time. Will it land on 67?",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": 1,
+     "w": "66 is 3 × 22, and the next landing is 69. 67 is not a multiple of 3.",
+     "t": "Skip counting",
+     "l": 2
+    },
+    {
+     "id": "m9-17",
+     "type": "num",
+     "q": "84 ÷ 7 = ?",
+     "a": "12",
+     "w": "7 × 12 = 84, so 84 ÷ 7 = 12.",
+     "t": "Sharing equally",
+     "l": 2
+    },
+    {
+     "id": "m9-18",
+     "q": "9 × 9 = ?",
+     "o": [
+      "18",
+      "72",
+      "81",
+      "99"
+     ],
+     "a": 2,
+     "w": "9 × 9 = 81.",
+     "t": "Equal groups",
+     "l": 1
+    },
+    {
+     "id": "m9-x19",
+     "q": "5 × 6 = ?",
+     "w": "5 × 6 = 30.",
+     "t": "Equal groups",
+     "l": 1,
+     "type": "num",
+     "a": "30"
+    },
+    {
+     "id": "m9-x20",
+     "q": "Skip count by 4: 4, 8, 12, ___",
+     "w": "Add 4 each time.",
+     "t": "Skip counting",
+     "l": 1,
+     "o": [
+      "16",
+      "14",
+      "15",
+      "20"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m9-x21",
+     "q": "36 sweets shared equally among 4 children. Each gets…",
+     "w": "36 ÷ 4 = 9.",
+     "t": "Sharing equally",
+     "l": 2,
+     "type": "num",
+     "a": "9"
+    },
+    {
+     "id": "m9-x22",
+     "q": "17 ÷ 5 = 3 with a remainder of…",
+     "w": "5 × 3 = 15, and 17 − 15 = 2.",
+     "t": "Remainders",
+     "l": 2,
+     "o": [
+      "2",
+      "3",
+      "1",
+      "5"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m9-x23",
+     "q": "8 × 7 = ?",
+     "w": "8 × 7 = 56.",
+     "t": "Equal groups",
+     "l": 2,
+     "type": "num",
+     "a": "56"
+    },
+    {
+     "id": "m9-x24",
+     "q": "30 × 4 = ?",
+     "w": "3 tens × 4 = 12 tens = 120.",
+     "t": "Splitting big numbers",
+     "l": 2,
+     "o": [
+      "120",
+      "34",
+      "12",
+      "1200"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m9-x25",
+     "q": "Hero challenge: 14 × 6 = ?",
+     "w": "10 × 6 = 60 and 4 × 6 = 24. 60 + 24 = 84.",
+     "t": "Splitting big numbers",
+     "l": 3,
+     "type": "num",
+     "a": "84"
+    },
+    {
+     "id": "m9-x26",
+     "q": "Hero challenge: 45 children need 4 per table. How many tables are needed so everyone sits?",
+     "w": "11 tables seat 44, so 1 child needs a 12th table.",
+     "t": "Remainders",
+     "l": 3,
+     "o": [
+      "12",
+      "11",
+      "10",
+      "13"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "n": 10,
+   "unit": "mu2",
+   "title": "Elephants, Tigers and Leopards",
+   "emoji": "🐯",
+   "mission": "Count wild animals with big additions and subtractions.",
+   "cards": [
+    {
+     "e": "🐘",
+     "t": "Adding big numbers",
+     "d": "Line up the ones, tens, hundreds and thousands. Add from the right and carry when needed. 1348 + 759 = 2107."
+    },
+    {
+     "e": "🐯",
+     "t": "Subtracting big numbers",
+     "d": "Subtract from the right and borrow when the top digit is smaller. 8006 − 5567 = 2439."
+    },
+    {
+     "e": "🎯",
+     "t": "Estimating",
+     "d": "Round to the nearest thousand to estimate. 6049 is about 6000 and 3054 is about 3000, so 6049 + 3054 is about 9000."
+    },
+    {
+     "e": "⚡",
+     "t": "Mental tricks",
+     "d": "8787 − 99? Take away 100 to get 8687, then add 1 back: 8688. And 3999 + 290: think 4000 + 290 = 4290, minus 1 = 4289."
+    },
+    {
+     "e": "🎲",
+     "t": "The NIM game",
+     "d": "Two players take turns adding 1 or 2. Whoever reaches 10 wins. If the total is 8 or 9 on your turn, you can win!"
+    },
+    {
+     "e": "🪞",
+     "t": "Reverse and add",
+     "d": "Take a 2-digit number, reverse it and add: 27 + 72 = 99. 19 + 91 = 110. The answers are always multiples of 11!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "m10-1",
+     "type": "num",
+     "q": "444 + 341 = ?",
+     "a": "785",
+     "w": "400 + 300 = 700, 40 + 40 = 80, 4 + 1 = 5. Total 785.",
+     "t": "Adding big numbers",
+     "l": 1
+    },
+    {
+     "id": "m10-2",
+     "q": "Estimate: 6049 + 3054 is about…",
+     "o": [
+      "8000",
+      "9000",
+      "10000",
+      "90000"
+     ],
+     "a": 1,
+     "w": "About 6000 + about 3000 = about 9000. (The exact answer is 9103.)",
+     "t": "Estimating",
+     "l": 2
+    },
+    {
+     "id": "m10-3",
+     "type": "num",
+     "q": "Hero challenge: 8006 − 5567 = ?",
+     "a": "2439",
+     "w": "Borrow across the zeros: 8006 − 5567 = 2439. Check: 2439 + 5567 = 8006.",
+     "t": "Subtracting big numbers",
+     "l": 3
+    },
+    {
+     "id": "m10-4",
+     "q": "Hero challenge: 9018 − 487 = ?",
+     "o": [
+      "8531",
+      "8631",
+      "9531",
+      "8521"
+     ],
+     "a": 0,
+     "w": "9018 − 500 = 8518, then add back 13 = 8531.",
+     "t": "Subtracting big numbers",
+     "l": 3
+    },
+    {
+     "id": "m10-5",
+     "q": "3999 + 290 = ?",
+     "o": [
+      "4289",
+      "4280",
+      "4189",
+      "3289"
+     ],
+     "a": 0,
+     "w": "Think 4000 + 290 = 4290, then take away the 1 extra: 4289.",
+     "t": "Mental tricks",
+     "l": 2
+    },
+    {
+     "id": "m10-6",
+     "q": "Hero challenge: 8787 − 99 = ?",
+     "o": [
+      "8688",
+      "8686",
+      "8698",
+      "8788"
+     ],
+     "a": 0,
+     "w": "8787 − 100 = 8687. We took 1 too many, so add 1 back: 8688.",
+     "t": "Mental tricks",
+     "l": 3
+    },
+    {
+     "id": "m10-7",
+     "type": "num",
+     "q": "Hero challenge: Kaziranga had 8591 visitors in December and 6415 in November. How many more came in December?",
+     "a": "2176",
+     "w": "8591 − 6415 = 2176 more visitors.",
+     "t": "Subtracting big numbers",
+     "l": 3
+    },
+    {
+     "id": "m10-8",
+     "q": "The juice factory made 1348 bottles of one juice and 759 of another. How many in all?",
+     "o": [
+      "2007",
+      "2107",
+      "2117",
+      "1007"
+     ],
+     "a": 1,
+     "w": "1348 + 759 = 2107.",
+     "t": "Adding big numbers",
+     "l": 2
+    },
+    {
+     "id": "m10-9",
+     "q": "Reverse and add: 27 + 72 = ?",
+     "o": [
+      "89",
+      "99",
+      "109",
+      "97"
+     ],
+     "a": 1,
+     "w": "27 + 72 = 99, which is a multiple of 11!",
+     "t": "Reverse and add",
+     "l": 1
+    },
+    {
+     "id": "m10-10",
+     "q": "Round 6049 to the nearest thousand.",
+     "o": [
+      "6000",
+      "7000",
+      "6100",
+      "5000"
+     ],
+     "a": 0,
+     "w": "6049 is much closer to 6000 than to 7000.",
+     "t": "Estimating",
+     "l": 1
+    },
+    {
+     "id": "m10-11",
+     "q": "Round 3754 to the nearest thousand.",
+     "o": [
+      "3000",
+      "4000",
+      "3700",
+      "3800"
+     ],
+     "a": 1,
+     "w": "3754 is past 3500, so it is closer to 4000.",
+     "t": "Estimating",
+     "l": 2
+    },
+    {
+     "id": "m10-12",
+     "q": "Without calculating, which sign fits? 4500 + 100 ___ 4500 + 200",
+     "o": [
+      "<",
+      ">",
+      "="
+     ],
+     "a": 0,
+     "w": "Both start with 4500. Adding 100 gives less than adding 200.",
+     "t": "Estimating",
+     "l": 2
+    },
+    {
+     "id": "m10-13",
+     "q": "NIM game: add 1 or 2 each turn, and the first to reach 10 wins. The total is 8 on your turn. What should you add?",
+     "o": [
+      "1",
+      "2"
+     ],
+     "a": 1,
+     "w": "8 + 2 = 10. You win!",
+     "t": "The NIM game",
+     "l": 2
+    },
+    {
+     "id": "m10-14",
+     "q": "Hero challenge: in the NIM game to 10, which totals on YOUR turn let you win straight away?",
+     "o": [
+      "6 or 7",
+      "8 or 9",
+      "5 only",
+      "Any total"
+     ],
+     "a": 1,
+     "w": "From 8 add 2, from 9 add 1. Either way you reach 10.",
+     "t": "The NIM game",
+     "l": 3
+    },
+    {
+     "id": "m10-15",
+     "type": "num",
+     "q": "One state has 785 tigers and another has 560. How many tigers altogether?",
+     "a": "1345",
+     "w": "785 + 560 = 1345 tigers.",
+     "t": "Adding big numbers",
+     "l": 2
+    },
+    {
+     "id": "m10-16",
+     "q": "2000 + 3000 = ?",
+     "o": [
+      "5000",
+      "50000",
+      "500",
+      "2300"
+     ],
+     "a": 0,
+     "w": "2 thousands + 3 thousands = 5 thousands.",
+     "t": "Adding big numbers",
+     "l": 1
+    },
+    {
+     "id": "m10-17",
+     "q": "Which is the best estimate for 4980 + 2010?",
+     "o": [
+      "6000",
+      "7000",
+      "8000",
+      "70000"
+     ],
+     "a": 1,
+     "w": "About 5000 + about 2000 = about 7000.",
+     "t": "Estimating",
+     "l": 2
+    },
+    {
+     "id": "m10-18",
+     "q": "A town has 6557 buses, 1310 tractors and 2889 taxis. Which does it have the fewest of?",
+     "o": [
+      "Buses",
+      "Tractors",
+      "Taxis"
+     ],
+     "a": 1,
+     "w": "1310 is the smallest of the three numbers.",
+     "t": "Adding big numbers",
+     "l": 1
+    },
+    {
+     "id": "m10-x19",
+     "q": "1000 + 2500 = ?",
+     "w": "1000 + 2500 = 3500.",
+     "t": "Adding big numbers",
+     "l": 1,
+     "type": "num",
+     "a": "3500"
+    },
+    {
+     "id": "m10-x20",
+     "q": "2345 + 1234 = ?",
+     "w": "Add each place: 2+1, 3+2, 4+3, 5+4 = 3579.",
+     "t": "Adding big numbers",
+     "l": 2,
+     "type": "num",
+     "a": "3579"
+    },
+    {
+     "id": "m10-x21",
+     "q": "5000 − 1500 = ?",
+     "w": "5000 − 1000 = 4000, then − 500 = 3500.",
+     "t": "Subtracting big numbers",
+     "l": 2,
+     "o": [
+      "3500",
+      "4500",
+      "2500",
+      "6500"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m10-x22",
+     "q": "Round 4499 to the nearest thousand.",
+     "w": "4499 is less than 4500, so round down to 4000.",
+     "t": "Estimating",
+     "l": 2,
+     "o": [
+      "4000",
+      "5000",
+      "4500",
+      "4400"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m10-x23",
+     "q": "Round 7600 to the nearest thousand.",
+     "w": "7600 is past 7500, so it rounds up to 8000.",
+     "t": "Estimating",
+     "l": 1,
+     "o": [
+      "8000",
+      "7000",
+      "7600",
+      "6000"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m10-x24",
+     "q": "Reverse and add: 34 + 43 = ?",
+     "w": "34 + 43 = 77, which is a multiple of 11!",
+     "t": "Reverse and add",
+     "l": 2,
+     "type": "num",
+     "a": "77"
+    },
+    {
+     "id": "m10-x25",
+     "q": "Hero challenge: 6500 + 999 = ?",
+     "w": "6500 + 1000 = 7500, then − 1 = 7499.",
+     "t": "Mental tricks",
+     "l": 3,
+     "o": [
+      "7499",
+      "7500",
+      "7399",
+      "7599"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m10-x26",
+     "q": "Hero challenge: 4003 − 1678 = ?",
+     "w": "Check: 2325 + 1678 = 4003.",
+     "t": "Subtracting big numbers",
+     "l": 3,
+     "type": "num",
+     "a": "2325"
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "n": 11,
+   "unit": "mu1",
+   "title": "Fun with Symmetry",
+   "emoji": "🦋",
+   "mission": "Fold, mirror and tile your way to symmetry power.",
+   "cards": [
+    {
+     "e": "🦋",
+     "t": "Line of symmetry",
+     "d": "If you fold a shape and the two halves match exactly, the fold is a line of symmetry. A butterfly's wings are symmetrical."
+    },
+    {
+     "e": "🪞",
+     "t": "Mirror images",
+     "d": "Put a mirror on the line of symmetry and you see the whole shape. Your left hand's mirror image looks like a right hand!"
+    },
+    {
+     "e": "🔤",
+     "t": "Symmetry in letters",
+     "d": "A, M and T have a line going straight down. B, C and E have a line going across. H has both! F has none."
+    },
+    {
+     "e": "🔢",
+     "t": "Mirror digits",
+     "d": "The digits 0, 1 and 8 look the same in a mirror. That's why 1881 and 8008 look the same in a mirror!"
+    },
+    {
+     "e": "🟦",
+     "t": "Count the lines",
+     "d": "A square has 4 lines of symmetry, a rectangle has 2, an equilateral triangle has 3, and a circle has endless lines!"
+    },
+    {
+     "e": "🚑",
+     "t": "Tiling and the ambulance",
+     "d": "Tiling covers a floor with no gaps and no overlaps, and squares tile perfectly. AMBULANCE is written backwards so drivers ahead can read it in their mirrors."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m11-1",
+     "q": "A line of symmetry divides a shape into…",
+     "o": [
+      "Two matching halves",
+      "Three parts",
+      "Two different parts",
+      "Many small pieces"
+     ],
+     "a": 0,
+     "w": "Fold on the line and both halves match exactly.",
+     "t": "Line of symmetry",
+     "l": 1
+    },
+    {
+     "id": "m11-2",
+     "q": "How many lines of symmetry does a square have?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "0"
+     ],
+     "a": 2,
+     "w": "Up-down, across, and 2 diagonals: 4 lines.",
+     "t": "Count the lines",
+     "l": 2
+    },
+    {
+     "id": "m11-3",
+     "q": "Hero challenge: how many lines of symmetry does a rectangle (not a square) have?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "0"
+     ],
+     "a": 1,
+     "w": "Only up-down and across. The diagonals don't work for a rectangle!",
+     "t": "Count the lines",
+     "l": 3
+    },
+    {
+     "id": "m11-4",
+     "q": "Hero challenge: how many lines of symmetry does a circle have?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "Endless (as many as you like)"
+     ],
+     "a": 3,
+     "w": "Any line through the centre is a line of symmetry.",
+     "t": "Count the lines",
+     "l": 3
+    },
+    {
+     "id": "m11-5",
+     "q": "Which letter has a line of symmetry going straight down the middle?",
+     "o": [
+      "A",
+      "F",
+      "G",
+      "J"
+     ],
+     "a": 0,
+     "w": "Fold A down the middle and the two sides match.",
+     "t": "Symmetry in letters",
+     "l": 1
+    },
+    {
+     "id": "m11-6",
+     "q": "Which letter has NO line of symmetry?",
+     "o": [
+      "H",
+      "O",
+      "X",
+      "F"
+     ],
+     "a": 3,
+     "w": "F doesn't match when folded any way.",
+     "t": "Symmetry in letters",
+     "l": 2
+    },
+    {
+     "id": "m11-7",
+     "q": "Which digits look the same in a mirror?",
+     "o": [
+      "2, 3, 5",
+      "0, 1, 8",
+      "4, 6, 9",
+      "7, 2, 6"
+     ],
+     "a": 1,
+     "w": "0, 1 and 8 are symmetrical, so their mirror images look the same.",
+     "t": "Mirror digits",
+     "l": 2
+    },
+    {
+     "id": "m11-8",
+     "q": "Why is AMBULANCE written backwards on the front of an ambulance?",
+     "o": [
+      "It's a spelling mistake",
+      "So drivers ahead can read it in their mirrors",
+      "To look cool",
+      "For children only"
+     ],
+     "a": 1,
+     "w": "A mirror flips writing back, so the drivers ahead read 'AMBULANCE' and move aside.",
+     "t": "Tiling and the ambulance",
+     "l": 2
+    },
+    {
+     "id": "m11-9",
+     "q": "Tiling a floor means covering it with tiles with…",
+     "o": [
+      "Big gaps",
+      "No gaps and no overlaps",
+      "Tiles on top of each other",
+      "Only round tiles"
+     ],
+     "a": 1,
+     "w": "Good tiling fits together perfectly: no gaps, no overlaps.",
+     "t": "Tiling and the ambulance",
+     "l": 1
+    },
+    {
+     "id": "m11-10",
+     "q": "A butterfly's wings are…",
+     "o": [
+      "Symmetrical",
+      "Not symmetrical",
+      "Square",
+      "Triangles"
+     ],
+     "a": 0,
+     "w": "The left and right wings match like mirror images.",
+     "t": "Line of symmetry",
+     "l": 1
+    },
+    {
+     "id": "m11-11",
+     "q": "How can you test if a shape is symmetrical?",
+     "o": [
+      "Fold it or use a mirror",
+      "Weigh it",
+      "Measure its colour",
+      "Smell it"
+     ],
+     "a": 0,
+     "w": "If the halves match when folded, or in a mirror, it is symmetrical.",
+     "t": "Mirror images",
+     "l": 1
+    },
+    {
+     "id": "m11-12",
+     "q": "Which letter has a line of symmetry going ACROSS (left to right)?",
+     "o": [
+      "B",
+      "A",
+      "M",
+      "T"
+     ],
+     "a": 0,
+     "w": "The top and bottom of B match when you fold it across.",
+     "t": "Symmetry in letters",
+     "l": 2
+    },
+    {
+     "id": "m11-13",
+     "q": "Hero challenge: how many lines of symmetry does an equilateral triangle (all sides equal) have?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "0"
+     ],
+     "a": 2,
+     "w": "One line from each corner to the middle of the opposite side: 3 lines.",
+     "t": "Count the lines",
+     "l": 3
+    },
+    {
+     "id": "m11-14",
+     "q": "Which shape can tile a floor with no gaps?",
+     "o": [
+      "Circle",
+      "Square",
+      "Oval",
+      "Star"
+     ],
+     "a": 1,
+     "w": "Squares fit together perfectly. Circles always leave gaps.",
+     "t": "Tiling and the ambulance",
+     "l": 1
+    },
+    {
+     "id": "m11-15",
+     "q": "You drop ink on paper, fold it and open it. The ink design is…",
+     "o": [
+      "Symmetrical",
+      "Square",
+      "Invisible",
+      "Smaller"
+     ],
+     "a": 0,
+     "w": "The ink presses onto both sides of the fold, making mirror halves.",
+     "t": "Line of symmetry",
+     "l": 1
+    },
+    {
+     "id": "m11-16",
+     "type": "tf",
+     "q": "The letter H has 2 lines of symmetry.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "True! One going down and one going across.",
+     "t": "Symmetry in letters",
+     "l": 3
+    },
+    {
+     "id": "m11-17",
+     "q": "In a mirror, your left hand looks like a…",
+     "o": [
+      "Left hand",
+      "Right hand",
+      "Foot",
+      "Circle"
+     ],
+     "a": 1,
+     "w": "A mirror flips left and right.",
+     "t": "Mirror images",
+     "l": 2
+    },
+    {
+     "id": "m11-x18",
+     "q": "Which of these is symmetrical?",
+     "w": "A heart's two halves match.",
+     "t": "Line of symmetry",
+     "l": 1,
+     "o": [
+      "A heart shape",
+      "The letter F",
+      "The letter G",
+      "The number 7"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m11-x19",
+     "q": "Which letter has a line of symmetry going down?",
+     "w": "Fold M down the middle and the halves match.",
+     "t": "Symmetry in letters",
+     "l": 2,
+     "o": [
+      "M",
+      "N",
+      "S",
+      "Z"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m11-x20",
+     "q": "How many lines of symmetry does the letter O have (a perfect circle shape)?",
+     "w": "A round O, like a circle, has many lines of symmetry.",
+     "t": "Count the lines",
+     "l": 2,
+     "o": [
+      "Many",
+      "0",
+      "1",
+      "2"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m11-x21",
+     "q": "The number 808 in a mirror looks…",
+     "w": "0 and 8 look the same in a mirror.",
+     "t": "Mirror images",
+     "l": 2,
+     "o": [
+      "The same",
+      "Upside down",
+      "Like 303",
+      "Like 606"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m11-x22",
+     "q": "Which shape leaves gaps when tiling a floor?",
+     "w": "Circles can't fit together without gaps.",
+     "t": "Tiling and the ambulance",
+     "l": 1,
+     "o": [
+      "Circle",
+      "Square",
+      "Rectangle",
+      "Hexagon"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m11-x23",
+     "q": "Which of these is NOT symmetrical?",
+     "w": "A single shoe's left and right halves don't match.",
+     "t": "Line of symmetry",
+     "l": 2,
+     "o": [
+      "A shoe",
+      "A butterfly",
+      "A leaf",
+      "A kite"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m11-x24",
+     "q": "Hero challenge: which word looks the same when folded down the middle of each letter? (each letter has a vertical line)",
+     "w": "T, O, M and A all have vertical lines of symmetry.",
+     "t": "Symmetry in letters",
+     "l": 3,
+     "o": [
+      "TOMATO",
+      "SNAKE",
+      "PIZZA",
+      "FROG"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m11-x25",
+     "q": "Hero challenge: how many lines of symmetry does a regular hexagon have?",
+     "w": "A regular hexagon has 6 lines of symmetry.",
+     "t": "Count the lines",
+     "l": 3,
+     "o": [
+      "6",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "n": 12,
+   "unit": "mu5",
+   "title": "Ticking Clocks and Turning Calendar",
+   "emoji": "⏰",
+   "mission": "Master hours, minutes, days and leap years.",
+   "cards": [
+    {
+     "e": "⏰",
+     "t": "Hours and minutes",
+     "d": "1 hour = 60 minutes. Half an hour = 30 minutes. A quarter of an hour = 15 minutes. A day has 24 hours."
+    },
+    {
+     "e": "🕓",
+     "t": "Reading a clock",
+     "d": "The short hand shows the hour and the long hand shows the minutes. Hour hand on 4 and minute hand on 12 is 4 o'clock. Minute hand on 6 is half past."
+    },
+    {
+     "e": "🌞",
+     "t": "AM and PM",
+     "d": "AM is from midnight to noon, which is morning. PM is from noon to midnight, which is afternoon and night. School starts in the AM!"
+    },
+    {
+     "e": "➕",
+     "t": "Adding time",
+     "d": "Raghav leaves at 8:20 and is back at 8:35: that took 15 minutes. 10:20 plus 25 minutes is 10:45."
+    },
+    {
+     "e": "📅",
+     "t": "Days and weeks",
+     "d": "A week has 7 days. If July 1 is a Monday, then July 8 and July 15 are Mondays too."
+    },
+    {
+     "e": "🐸",
+     "t": "Leap years",
+     "d": "Every 4 years February has 29 days instead of 28. That year has 366 days and is called a leap year: 2020, 2024 and 2028."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m12-1",
+     "q": "1 hour = ___ minutes",
+     "o": [
+      "30",
+      "60",
+      "100",
+      "24"
+     ],
+     "a": 1,
+     "w": "1 hour = 60 minutes.",
+     "t": "Hours and minutes",
+     "l": 1
+    },
+    {
+     "id": "m12-2",
+     "q": "How many hours are in one day?",
+     "o": [
+      "12",
+      "24",
+      "60",
+      "7"
+     ],
+     "a": 1,
+     "w": "A full day and night has 24 hours.",
+     "t": "Hours and minutes",
+     "l": 1
+    },
+    {
+     "id": "m12-3",
+     "type": "num",
+     "q": "Half an hour = ___ minutes",
+     "a": "30",
+     "w": "Half of 60 is 30.",
+     "t": "Hours and minutes",
+     "l": 1
+    },
+    {
+     "id": "m12-4",
+     "type": "num",
+     "q": "A quarter of an hour = ___ minutes",
+     "a": "15",
+     "w": "60 ÷ 4 = 15 minutes.",
+     "t": "Hours and minutes",
+     "l": 2
+    },
+    {
+     "id": "m12-5",
+     "q": "How many days are in a leap year?",
+     "o": [
+      "365",
+      "366",
+      "360",
+      "364"
+     ],
+     "a": 1,
+     "w": "A leap year has one extra day, 29 February: 366 days.",
+     "t": "Leap years",
+     "l": 1
+    },
+    {
+     "id": "m12-6",
+     "q": "How many days were in February 2024?",
+     "o": [
+      "28",
+      "29",
+      "30",
+      "31"
+     ],
+     "a": 1,
+     "w": "2024 is a leap year, so February had 29 days.",
+     "t": "Leap years",
+     "l": 2
+    },
+    {
+     "id": "m12-7",
+     "q": "How many days were in February 2025?",
+     "o": [
+      "28",
+      "29",
+      "30",
+      "31"
+     ],
+     "a": 0,
+     "w": "2025 is not a leap year, so February had 28 days.",
+     "t": "Leap years",
+     "l": 2
+    },
+    {
+     "id": "m12-8",
+     "q": "Today is Saturday. What was the day before yesterday?",
+     "o": [
+      "Thursday",
+      "Friday",
+      "Monday",
+      "Sunday"
+     ],
+     "a": 0,
+     "w": "Yesterday was Friday, so the day before yesterday was Thursday.",
+     "t": "Days and weeks",
+     "l": 2
+    },
+    {
+     "id": "m12-9",
+     "q": "July 1 is a Monday. What date is the next Monday?",
+     "o": [
+      "July 7",
+      "July 8",
+      "July 9",
+      "July 14"
+     ],
+     "a": 1,
+     "w": "A week is 7 days: 1 + 7 = 8. July 8.",
+     "t": "Days and weeks",
+     "l": 2
+    },
+    {
+     "id": "m12-10",
+     "q": "The time is 10:20. What time will it be in 25 minutes?",
+     "o": [
+      "10:35",
+      "10:45",
+      "10:55",
+      "11:45"
+     ],
+     "a": 1,
+     "w": "20 + 25 = 45 minutes, so 10:45.",
+     "t": "Adding time",
+     "l": 2
+    },
+    {
+     "id": "m12-11",
+     "type": "num",
+     "q": "Raghav leaves home at 8:20 and comes back at 8:35. How many minutes was he away?",
+     "a": "15",
+     "w": "35 − 20 = 15 minutes.",
+     "t": "Adding time",
+     "l": 1
+    },
+    {
+     "id": "m12-12",
+     "q": "The hour hand is on 4 and the minute hand is on 12. What time is it?",
+     "o": [
+      "12:20",
+      "4:00",
+      "4:12",
+      "12:04"
+     ],
+     "a": 1,
+     "w": "Minute hand on 12 means 'o'clock'. Hour hand on 4: 4 o'clock.",
+     "t": "Reading a clock",
+     "l": 1
+    },
+    {
+     "id": "m12-13",
+     "q": "When the minute hand points to 6, it is…",
+     "o": [
+      "6 minutes past",
+      "Half past (30 minutes)",
+      "Quarter past",
+      "O'clock"
+     ],
+     "a": 1,
+     "w": "Each number on the clock is 5 minutes. 6 × 5 = 30 minutes, which is half past.",
+     "t": "Reading a clock",
+     "l": 2
+    },
+    {
+     "id": "m12-14",
+     "q": "AM is used for times…",
+     "o": [
+      "From midnight to noon",
+      "From noon to midnight",
+      "Only at night",
+      "Only on Sundays"
+     ],
+     "a": 0,
+     "w": "AM is the morning part of the day. PM is afternoon and night.",
+     "t": "AM and PM",
+     "l": 1
+    },
+    {
+     "id": "m12-15",
+     "q": "Hero challenge: 4:15 PM + 45 minutes = ?",
+     "o": [
+      "4:45 PM",
+      "5:00 PM",
+      "5:15 PM",
+      "4:60 PM"
+     ],
+     "a": 1,
+     "w": "15 + 45 = 60 minutes, which is a full hour, so 5:00 PM.",
+     "t": "Adding time",
+     "l": 3
+    },
+    {
+     "id": "m12-16",
+     "q": "Laali was born in 2014 and Chotu in 2019. Who is older?",
+     "o": [
+      "Laali",
+      "Chotu",
+      "Both the same"
+     ],
+     "a": 0,
+     "w": "Laali was born 5 years earlier, so she is older.",
+     "t": "Days and weeks",
+     "l": 1
+    },
+    {
+     "id": "m12-17",
+     "type": "num",
+     "q": "How many days are in 3 weeks?",
+     "a": "21",
+     "w": "7 × 3 = 21 days.",
+     "t": "Days and weeks",
+     "l": 2
+    },
+    {
+     "id": "m12-18",
+     "q": "What is the next leap year after 2024?",
+     "o": [
+      "2025",
+      "2026",
+      "2028",
+      "2030"
+     ],
+     "a": 2,
+     "w": "Leap years come every 4 years: 2024 + 4 = 2028.",
+     "t": "Leap years",
+     "l": 2
+    },
+    {
+     "id": "m12-19",
+     "q": "Why should we check the expiry date on a biscuit packet?",
+     "o": [
+      "Food after that date may not be safe to eat",
+      "To know the price",
+      "To count the biscuits",
+      "It is a lucky number"
+     ],
+     "a": 0,
+     "w": "After the expiry date, food can go bad.",
+     "t": "Days and weeks",
+     "l": 1
+    },
+    {
+     "id": "m12-x20",
+     "q": "How many minutes are in 2 hours?",
+     "w": "2 × 60 = 120 minutes.",
+     "t": "Hours and minutes",
+     "l": 1,
+     "type": "num",
+     "a": "120"
+    },
+    {
+     "id": "m12-x21",
+     "q": "How many months are in a year?",
+     "w": "January to December: 12 months.",
+     "t": "Days and weeks",
+     "l": 1,
+     "type": "num",
+     "a": "12"
+    },
+    {
+     "id": "m12-x22",
+     "q": "Which month has the fewest days?",
+     "w": "February has 28 days (29 in a leap year).",
+     "t": "Days and weeks",
+     "l": 2,
+     "o": [
+      "February",
+      "January",
+      "July",
+      "December"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m12-x23",
+     "q": "School starts at 8:30 and ends at 2:30. How many hours is that?",
+     "w": "From 8:30 to 2:30 is 6 hours.",
+     "t": "Adding time",
+     "l": 2,
+     "o": [
+      "6 hours",
+      "5 hours",
+      "7 hours",
+      "8 hours"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m12-x24",
+     "q": "The minute hand is on 3. How many minutes past the hour is it?",
+     "w": "Each number is 5 minutes: 3 × 5 = 15.",
+     "t": "Reading a clock",
+     "l": 2,
+     "o": [
+      "15",
+      "3",
+      "30",
+      "45"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m12-x25",
+     "q": "What day comes after Wednesday?",
+     "w": "Monday, Tuesday, Wednesday, Thursday…",
+     "t": "Days and weeks",
+     "l": 1,
+     "o": [
+      "Thursday",
+      "Tuesday",
+      "Friday",
+      "Monday"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m12-x26",
+     "q": "Hero challenge: is 2032 a leap year?",
+     "w": "2024 + 4 = 2028 and 2028 + 4 = 2032: yes!",
+     "t": "Leap years",
+     "l": 3,
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m12-x27",
+     "q": "Hero challenge: a movie starts at 6:45 PM and runs for 1 hour 30 minutes. When does it end?",
+     "w": "6:45 + 1 hour = 7:45, + 30 minutes = 8:15 PM.",
+     "t": "Adding time",
+     "l": 3,
+     "o": [
+      "8:15 PM",
+      "7:15 PM",
+      "8:45 PM",
+      "7:75 PM"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "n": 13,
+   "unit": "mu4",
+   "title": "The Transport Museum",
+   "emoji": "🚂",
+   "mission": "Ride trains and buses with big multiplication and division.",
+   "cards": [
+    {
+     "e": "✂️",
+     "t": "Split to multiply",
+     "d": "15 × 4 = 10 × 4 + 5 × 4 = 40 + 20 = 60. Splitting a number into tens and ones makes big tables easy."
+    },
+    {
+     "e": "✌️",
+     "t": "Doubling trick",
+     "d": "The 14 table is double the 7 table! 3 × 7 = 21, so 3 × 14 = 42. And 6 × 7 = 42, so 6 × 14 = 84."
+    },
+    {
+     "e": "🔟",
+     "t": "Times 10 and 100",
+     "d": "15 × 10 = 150 (15 tens). 100 × 4 = 400. 50 × 60 = 3000, because 5 × 6 = 30 and you add two zeros."
+    },
+    {
+     "e": "🚂",
+     "t": "The Punjab Mail",
+     "d": "In 1912 the Punjab Mail had 6 coaches. Now it has 24 coaches with 72 seats each: 24 × 72 = 1728 passengers!"
+    },
+    {
+     "e": "🛶",
+     "t": "Sharing costs",
+     "d": "A boat at Chilika lake costs ₹1200 for 8 people. Each person pays 1200 ÷ 8 = ₹150."
+    },
+    {
+     "e": "🍌",
+     "t": "Division with remainders",
+     "d": "94 ÷ 11 = 8 remainder 6, because 11 × 8 = 88 and 94 − 88 = 6. And 600 kg of rice fills 60 sacks of 10 kg."
+    }
+   ],
+   "questions": [
+    {
+     "id": "m13-1",
+     "type": "num",
+     "q": "15 × 4 = ? (Tip: 10 × 4 + 5 × 4)",
+     "a": "60",
+     "w": "10 × 4 = 40 and 5 × 4 = 20. 40 + 20 = 60.",
+     "t": "Split to multiply",
+     "l": 1
+    },
+    {
+     "id": "m13-2",
+     "type": "num",
+     "q": "6 × 14 = ? (Tip: double 6 × 7)",
+     "a": "84",
+     "w": "6 × 7 = 42. Double 42 = 84.",
+     "t": "Doubling trick",
+     "l": 2
+    },
+    {
+     "id": "m13-3",
+     "q": "15 × 10 = ?",
+     "o": [
+      "150",
+      "1500",
+      "25",
+      "105"
+     ],
+     "a": 0,
+     "w": "15 tens = 150.",
+     "t": "Times 10 and 100",
+     "l": 1
+    },
+    {
+     "id": "m13-4",
+     "q": "Hero challenge: 24 × 40 = ?",
+     "o": [
+      "96",
+      "860",
+      "960",
+      "9600"
+     ],
+     "a": 2,
+     "w": "20 × 40 = 800 and 4 × 40 = 160. 800 + 160 = 960.",
+     "t": "Split to multiply",
+     "l": 3
+    },
+    {
+     "id": "m13-5",
+     "q": "Hero challenge: 50 × 60 = ?",
+     "o": [
+      "300",
+      "3000",
+      "110",
+      "30000"
+     ],
+     "a": 1,
+     "w": "5 × 6 = 30, then add the two zeros: 3000.",
+     "t": "Times 10 and 100",
+     "l": 3
+    },
+    {
+     "id": "m13-6",
+     "q": "13 × 30 = ?",
+     "o": [
+      "39",
+      "390",
+      "330",
+      "3900"
+     ],
+     "a": 1,
+     "w": "13 × 3 = 39, then add a zero: 390.",
+     "t": "Times 10 and 100",
+     "l": 2
+    },
+    {
+     "id": "m13-7",
+     "type": "num",
+     "q": "A farmer has 600 kg of rice. How many 10 kg sacks can he fill?",
+     "a": "60",
+     "w": "600 ÷ 10 = 60 sacks.",
+     "t": "Division with remainders",
+     "l": 2
+    },
+    {
+     "id": "m13-8",
+     "q": "Hero challenge: the Punjab Mail has 24 coaches with 72 seats each. How many seats in all?",
+     "o": [
+      "1528",
+      "1728",
+      "1628",
+      "96"
+     ],
+     "a": 1,
+     "w": "24 × 72 = 24 × 70 + 24 × 2 = 1680 + 48 = 1728.",
+     "t": "The Punjab Mail",
+     "l": 3
+    },
+    {
+     "id": "m13-9",
+     "type": "num",
+     "q": "42 people go on a bus. 2 people sit on each seat. How many seats are needed?",
+     "a": "21",
+     "w": "42 ÷ 2 = 21 seats.",
+     "t": "Sharing costs",
+     "l": 2
+    },
+    {
+     "id": "m13-10",
+     "q": "Hero challenge: a boat costs ₹1200 for 8 people. How much does each person pay?",
+     "o": [
+      "₹100",
+      "₹150",
+      "₹160",
+      "₹200"
+     ],
+     "a": 1,
+     "w": "1200 ÷ 8 = 150. Check: 150 × 8 = 1200.",
+     "t": "Sharing costs",
+     "l": 3
+    },
+    {
+     "id": "m13-11",
+     "q": "Hero challenge: a ₹750 ticket is paid with ₹5 coins. How many coins?",
+     "o": [
+      "75",
+      "150",
+      "145",
+      "155"
+     ],
+     "a": 1,
+     "w": "750 ÷ 5 = 150 coins. Check: 150 × 5 = 750.",
+     "t": "Sharing costs",
+     "l": 3
+    },
+    {
+     "id": "m13-12",
+     "q": "600 ÷ 100 = ?",
+     "o": [
+      "6",
+      "60",
+      "600",
+      "0"
+     ],
+     "a": 0,
+     "w": "600 is 6 hundreds, so 600 ÷ 100 = 6.",
+     "t": "Times 10 and 100",
+     "l": 1
+    },
+    {
+     "id": "m13-13",
+     "q": "Hero challenge: 94 ÷ 11 = ?",
+     "o": [
+      "8 remainder 6",
+      "9 remainder 5",
+      "8 remainder 4",
+      "7 remainder 17"
+     ],
+     "a": 0,
+     "w": "11 × 8 = 88, and 94 − 88 = 6 left over.",
+     "t": "Division with remainders",
+     "l": 3
+    },
+    {
+     "id": "m13-14",
+     "q": "In 1912 the Punjab Mail had 6 coaches. Now it has 24. How many times as many coaches is that?",
+     "o": [
+      "3 times",
+      "4 times",
+      "6 times",
+      "18 times"
+     ],
+     "a": 1,
+     "w": "6 × 4 = 24, so 4 times as many.",
+     "t": "The Punjab Mail",
+     "l": 2
+    },
+    {
+     "id": "m13-15",
+     "q": "12 × 11 = ?",
+     "o": [
+      "121",
+      "132",
+      "122",
+      "144"
+     ],
+     "a": 1,
+     "w": "12 × 10 = 120, plus 12 more = 132.",
+     "t": "Split to multiply",
+     "l": 2
+    },
+    {
+     "id": "m13-16",
+     "q": "7 × 7 = 49. So 7 × 14 = ?",
+     "o": [
+      "56",
+      "98",
+      "94",
+      "63"
+     ],
+     "a": 1,
+     "w": "14 is double 7, so double 49 = 98.",
+     "t": "Doubling trick",
+     "l": 2
+    },
+    {
+     "id": "m13-17",
+     "q": "100 × 4 = ?",
+     "o": [
+      "40",
+      "400",
+      "104",
+      "4000"
+     ],
+     "a": 1,
+     "w": "4 hundreds = 400.",
+     "t": "Times 10 and 100",
+     "l": 1
+    },
+    {
+     "id": "m13-x18",
+     "q": "23 × 10 = ?",
+     "w": "23 tens = 230.",
+     "t": "Times 10 and 100",
+     "l": 1,
+     "type": "num",
+     "a": "230"
+    },
+    {
+     "id": "m13-x19",
+     "q": "16 × 5 = ?",
+     "w": "10 × 5 = 50 and 6 × 5 = 30. 50 + 30 = 80.",
+     "t": "Split to multiply",
+     "l": 2,
+     "type": "num",
+     "a": "80"
+    },
+    {
+     "id": "m13-x20",
+     "q": "4 × 7 = 28, so 4 × 14 = ?",
+     "w": "Double 28 = 56.",
+     "t": "Doubling trick",
+     "l": 2,
+     "o": [
+      "56",
+      "42",
+      "35",
+      "28"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m13-x21",
+     "q": "50 ÷ 7 = ?",
+     "w": "7 × 7 = 49, and 50 − 49 = 1.",
+     "t": "Division with remainders",
+     "l": 2,
+     "o": [
+      "7 remainder 1",
+      "7 remainder 3",
+      "6 remainder 8",
+      "8 remainder 0"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m13-x22",
+     "q": "7 × 100 = ?",
+     "w": "7 hundreds = 700.",
+     "t": "Times 10 and 100",
+     "l": 1,
+     "o": [
+      "700",
+      "70",
+      "7000",
+      "107"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m13-x23",
+     "q": "A ticket costs ₹45. How much for 3 tickets?",
+     "w": "45 × 3 = 135.",
+     "t": "Sharing costs",
+     "l": 2,
+     "o": [
+      "₹135",
+      "₹125",
+      "₹145",
+      "₹48"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m13-x24",
+     "q": "Hero challenge: 25 × 12 = ?",
+     "w": "25 × 10 = 250 and 25 × 2 = 50. 250 + 50 = 300.",
+     "t": "Split to multiply",
+     "l": 3,
+     "type": "num",
+     "a": "300"
+    },
+    {
+     "id": "m13-x25",
+     "q": "Hero challenge: 200 people, 40 per coach. How many coaches?",
+     "w": "200 ÷ 40 = 5 coaches.",
+     "t": "Division with remainders",
+     "l": 3,
+     "type": "num",
+     "a": "5"
+    }
+   ]
+  },
+  {
+   "id": "m14",
+   "n": 14,
+   "unit": "mu5",
+   "title": "Data Handling",
+   "emoji": "📊",
+   "mission": "Run surveys and read tallies and pictographs.",
+   "cards": [
+    {
+     "e": "📋",
+     "t": "What is data?",
+     "d": "Data is information we collect, like the favourite subject of every child in class. Anjali and Rohan ran a survey to find out."
+    },
+    {
+     "e": "❓",
+     "t": "Ask a clear question",
+     "d": "A good survey question gets one answer from each person: 'Which subject do you like the MOST?'"
+    },
+    {
+     "e": "✏️",
+     "t": "Tally marks",
+     "d": "Draw one line for each answer. Every 5th line goes across the first four to make a bundle of 5. Two bundles and 2 lines = 12."
+    },
+    {
+     "e": "📊",
+     "t": "Tables",
+     "d": "In the survey, 10 chose Maths, 8 Languages, 7 The World Around Us, 11 Physical Education and 9 Arts. That's 45 children in all."
+    },
+    {
+     "e": "🍎",
+     "t": "Pictographs",
+     "d": "A pictograph uses pictures to show numbers. The key tells what one picture stands for. If 🍎 = 2 children, then 🍎🍎🍎🍎 = 8 children."
+    },
+    {
+     "e": "🏆",
+     "t": "Most and least",
+     "d": "Physical Education got the most votes (11). The World Around Us got the least (7). Comparing helps us make decisions!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "m14-1",
+     "q": "Information that we collect, like everyone's favourite fruit, is called…",
+     "o": [
+      "Data",
+      "A map",
+      "A fraction",
+      "A pattern"
+     ],
+     "a": 0,
+     "w": "Collected information is called data.",
+     "t": "What is data?",
+     "l": 1
+    },
+    {
+     "id": "m14-2",
+     "q": "In tally marks, a bundle of four lines with one line across them shows…",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "a": 1,
+     "w": "Four lines plus the line across = 5.",
+     "t": "Tally marks",
+     "l": 1
+    },
+    {
+     "id": "m14-3",
+     "type": "num",
+     "q": "A tally has one bundle of 5 and then 3 more single lines. What number is it?",
+     "a": "8",
+     "w": "5 + 3 = 8.",
+     "t": "Tally marks",
+     "l": 1
+    },
+    {
+     "id": "m14-4",
+     "q": "Survey: Maths 10, Languages 8, World Around Us 7, PE 11, Arts 9. Which subject is liked the MOST?",
+     "o": [
+      "Maths",
+      "PE (Physical Education)",
+      "Arts",
+      "Languages"
+     ],
+     "a": 1,
+     "w": "11 is the biggest number, so PE is the most liked.",
+     "t": "Most and least",
+     "l": 1
+    },
+    {
+     "id": "m14-5",
+     "q": "Survey: Maths 10, Languages 8, World Around Us 7, PE 11, Arts 9. Which subject got the FEWEST votes?",
+     "o": [
+      "The World Around Us",
+      "Languages",
+      "Arts",
+      "Maths"
+     ],
+     "a": 0,
+     "w": "7 is the smallest number.",
+     "t": "Most and least",
+     "l": 1
+    },
+    {
+     "id": "m14-6",
+     "type": "num",
+     "q": "Survey: Maths 10, Languages 8, World Around Us 7, PE 11, Arts 9. How many children chose Maths?",
+     "a": "10",
+     "w": "Read it from the table: Maths = 10.",
+     "t": "Tables",
+     "l": 1
+    },
+    {
+     "id": "m14-7",
+     "type": "num",
+     "q": "Survey: PE got 11 votes and Languages got 8. How many more chose PE?",
+     "a": "3",
+     "w": "11 − 8 = 3 more children.",
+     "t": "Tables",
+     "l": 2
+    },
+    {
+     "id": "m14-8",
+     "type": "num",
+     "q": "Hero challenge: Maths 10, Languages 8, World Around Us 7, PE 11, Arts 9. How many children were asked in all?",
+     "a": "45",
+     "w": "10 + 8 + 7 + 11 + 9 = 45 children.",
+     "t": "Tables",
+     "l": 3
+    },
+    {
+     "id": "m14-9",
+     "q": "Which is the best survey question to find the class's favourite subject?",
+     "o": [
+      "Which subject do you like the MOST?",
+      "Do you like school?",
+      "What is your name?",
+      "Which subjects do you study?"
+     ],
+     "a": 0,
+     "w": "It gets exactly one clear answer from each child.",
+     "t": "Ask a clear question",
+     "l": 2
+    },
+    {
+     "id": "m14-10",
+     "q": "In a pictograph, 🍎 = 2 children. How many children do 🍎🍎🍎🍎 show?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "2"
+     ],
+     "a": 2,
+     "w": "4 apples × 2 children = 8 children.",
+     "t": "Pictographs",
+     "l": 2
+    },
+    {
+     "id": "m14-11",
+     "q": "In a pictograph, ⭐ = 5 votes. How many votes do ⭐⭐⭐ show?",
+     "o": [
+      "3",
+      "8",
+      "15",
+      "53"
+     ],
+     "a": 2,
+     "w": "3 stars × 5 = 15 votes.",
+     "t": "Pictographs",
+     "l": 2
+    },
+    {
+     "id": "m14-12",
+     "q": "At the Bal Mela on Day 2, 12 fruit chaats and 16 sandwiches were sold. Which sold more?",
+     "o": [
+      "Fruit chaats",
+      "Sandwiches",
+      "Both the same"
+     ],
+     "a": 1,
+     "w": "16 is more than 12.",
+     "t": "Most and least",
+     "l": 1
+    },
+    {
+     "id": "m14-13",
+     "type": "num",
+     "q": "Day 2: 12 fruit chaats and 16 sandwiches. How many more sandwiches were sold?",
+     "a": "4",
+     "w": "16 − 12 = 4.",
+     "t": "Tables",
+     "l": 2
+    },
+    {
+     "id": "m14-14",
+     "q": "A pictograph shows numbers using…",
+     "o": [
+      "Pictures or symbols",
+      "Only words",
+      "Clocks",
+      "Coins"
+     ],
+     "a": 0,
+     "w": "'Picto' means picture.",
+     "t": "Pictographs",
+     "l": 1
+    },
+    {
+     "id": "m14-15",
+     "q": "At the school gola stall, yellow was chosen most and blue least. Which flavour should the seller make the most of?",
+     "o": [
+      "Yellow",
+      "Blue",
+      "Neither"
+     ],
+     "a": 0,
+     "w": "Data helps decide! Make more of what people like most.",
+     "t": "Most and least",
+     "l": 2
+    },
+    {
+     "id": "m14-16",
+     "q": "How many full bundles of 5 do you need to show 12 with tally marks?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "12"
+     ],
+     "a": 1,
+     "w": "2 bundles make 10, plus 2 single lines make 12.",
+     "t": "Tally marks",
+     "l": 2
+    },
+    {
+     "id": "m14-17",
+     "type": "tf",
+     "q": "The key of a pictograph tells us what one picture stands for.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Always read the key first!",
+     "t": "Pictographs",
+     "l": 1
+    },
+    {
+     "id": "m14-x18",
+     "q": "Two full bundles of tally marks show…",
+     "w": "Each bundle is 5, so 5 + 5 = 10.",
+     "t": "Tally marks",
+     "l": 1,
+     "type": "num",
+     "a": "10"
+    },
+    {
+     "id": "m14-x19",
+     "q": "Key: 🌟 = 10 children. How many children do 🌟🌟🌟🌟🌟 show?",
+     "w": "5 × 10 = 50.",
+     "t": "Pictographs",
+     "l": 2,
+     "o": [
+      "50",
+      "5",
+      "15",
+      "100"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m14-x20",
+     "q": "Asking everyone in class 'Which is your favourite fruit?' is called a…",
+     "w": "A survey collects answers (data) from many people.",
+     "t": "What is data?",
+     "l": 1,
+     "o": [
+      "Survey",
+      "Song",
+      "Sum",
+      "Story"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m14-x21",
+     "q": "Votes: Mango 12, Banana 7, Apple 9. How many votes in all?",
+     "w": "12 + 7 + 9 = 28.",
+     "t": "Tables",
+     "l": 2,
+     "type": "num",
+     "a": "28"
+    },
+    {
+     "id": "m14-x22",
+     "q": "Votes: Mango 12, Banana 7, Apple 9. Which fruit got the fewest votes?",
+     "w": "7 is the smallest number.",
+     "t": "Most and least",
+     "l": 2,
+     "o": [
+      "Banana",
+      "Mango",
+      "Apple",
+      "All the same"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m14-x23",
+     "q": "How would you show 7 with tally marks?",
+     "w": "5 + 2 = 7.",
+     "t": "Tally marks",
+     "l": 2,
+     "o": [
+      "One bundle of 5 and 2 single lines",
+      "7 bundles",
+      "Two bundles",
+      "One bundle and 7 lines"
+     ],
+     "a": 0
+    },
+    {
+     "id": "m14-x24",
+     "q": "Hero challenge: Votes: Mango 12, Banana 7, Apple 9. How many more votes did Mango get than Apple?",
+     "w": "12 − 9 = 3.",
+     "t": "Tables",
+     "l": 3,
+     "type": "num",
+     "a": "3"
+    },
+    {
+     "id": "m14-x25",
+     "q": "Hero challenge: key 🍎 = 4. How many apples are needed to show 20?",
+     "w": "20 ÷ 4 = 5 pictures.",
+     "t": "Pictographs",
+     "l": 3,
+     "o": [
+      "5",
+      "4",
+      "20",
+      "80"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

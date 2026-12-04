@@ -1,4 +1,4 @@
-<title>Cambridge Hero Academy · Grade 3</title>
+<title>Hero Academy</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@500;700;800;900&family=Noto+Sans+Tamil:wght@500;700;800&family=Permanent+Marker&family=Patrick+Hand&family=Russo+One&family=Exo+2:wght@500;700;800&family=Luckiest+Guy&family=Bungee&family=Fredoka:wght@500;600;700&family=Cinzel+Decorative:wght@700;900&family=Comic+Neue:wght@400;700&display=swap">
@@ -340,6 +340,10 @@ body.out .tabs, body.out #btn-theme, body.out #btn-who, body.out #btn-voice, bod
 .world .tagrow { display: flex; gap: 6px; flex-wrap: wrap; }
 .world .tagrow span { font-size: .8rem; font-weight: 800; padding: 2px 10px; border-radius: 99px; background: var(--panel); border: 2px solid var(--line); }
 .world .picked { position: absolute; top: 10px; right: 10px; background: var(--gold); color: var(--on-gold); border: 2px solid var(--line); border-radius: 99px; padding: 2px 10px; font-size: .8rem; font-weight: 900; }
+.world > * { min-width: 0; }
+.world h3 { overflow-wrap: anywhere; line-height: 1.05; }
+.world[data-theme="magic"] h3 { font-size: 1.12rem; letter-spacing: 0; overflow-wrap: normal; }
+.world .tagrow span { overflow-wrap: anywhere; }
 
 /* ---- Doodle Diary extras ---- */
 html[data-theme="doodle"] .panel { position: relative; box-shadow: 3px 4px 0 rgba(29,43,100,.22); }
@@ -487,13 +491,33 @@ const LEVELS = [
   [0, "Rookie"], [100, "Cadet"], [250, "Sidekick"], [450, "Defender"], [700, "Guardian"],
   [1000, "Hero"], [1400, "Super Hero"], [1900, "Champion"], [2500, "Legend"], [3200, "Ultimate Legend"]
 ];
-const SUBJECTS = [
-  { id: "science", name: "Science", emo: "🔬", book: "Cambridge Primary Science 3", file: "science.json" },
-  { id: "maths", name: "Maths", emo: "🧮", book: "Cambridge Primary Mathematics 3", file: "maths.json" },
-  { id: "english", name: "English", emo: "📖", book: "Cambridge Primary English 3", file: "english.json" },
-  { id: "gp", name: "Global Perspectives", emo: "🌏", book: "Cambridge Global Perspectives 3", file: "gp.json" },
-  { id: "tamil", name: "Tamil", emo: "🌺", book: "தமிழ் · Primary 3 (Singapore)", file: "tamil.json" }
+/* ---------- curricula: each board + grade has its own folder of question banks ----------
+   To add one, put its <subject>.json files in a folder and add an entry here. */
+const CURRICULA = [
+  { id: "cbse-g4", flag: "🇮🇳", country: "India", board: "CBSE", grade: "Class 4", books: "NCERT books", dir: "cbse/g4/", speech: "en-IN",
+    tip: "Questions follow the NCERT Class 4 books chapter by chapter. Ask which chapter the class is on and pick that mission first.",
+    subjects: [
+      { id: "science", name: "Science", emo: "🔬", book: "Our Wondrous World", file: "science.json" },
+      { id: "maths", name: "Maths", emo: "🧮", book: "Maths Mela", file: "maths.json" },
+      { id: "english", name: "English", emo: "📖", book: "Santoor", file: "english.json" },
+      { id: "hindi", name: "Hindi", emo: "🪔", book: "वीणा (Veena)", file: "hindi.json" },
+      { id: "tamil", name: "Tamil", emo: "🌺", book: "முத்தமிழ் (Term 2)", file: "tamil.json" }
+    ] },
+  { id: "cam-g3", flag: "🇸🇬", country: "Singapore", board: "Cambridge Primary", grade: "Grade 3", books: "Cambridge Primary Stage 3 books", dir: "cambridge/g3/", speech: "en-SG",
+    tip: "Questions follow the Cambridge Primary Stage 3 books unit by unit. Ask what unit the class is on and pick that mission first.",
+    subjects: [
+      { id: "science", name: "Science", emo: "🔬", book: "Cambridge Primary Science 3", file: "science.json" },
+      { id: "maths", name: "Maths", emo: "🧮", book: "Cambridge Primary Mathematics 3", file: "maths.json" },
+      { id: "english", name: "English", emo: "📖", book: "Cambridge Primary English 3", file: "english.json" },
+      { id: "gp", name: "Global Perspectives", emo: "🌏", book: "Cambridge Global Perspectives 3", file: "gp.json" },
+      { id: "tamil", name: "Tamil", emo: "🌺", book: "தமிழ் · Primary 3 (Singapore)", file: "tamil.json" }
+    ] }
 ];
+const LEGACY_CUR = "cam-g3"; // progress saved before curricula existed was all Cambridge Grade 3
+const curOf = (id) => CURRICULA.find((c) => c.id === id) || null;
+const curLabel = (c) => c ? c.flag + " " + c.board + " · " + c.grade : "";
+let CUR = null;
+let SUBJECTS = [];
 /* ---------- students known on this device ---------- */
 let student = null; // { id, name, emo, cls, code, mode: "cloud" | "local", token?, pin? (local only) }
 let roster = (() => { try { const r = JSON.parse(localStorage.getItem("ca-roster") || "[]"); return Array.isArray(r) ? r : []; } catch (e) { return []; } })();
@@ -816,7 +840,7 @@ function savePrefs() { try { localStorage.setItem("ca-prefs", JSON.stringify(pre
 
 /* ---------- profile & storage ---------- */
 function blankProfile() {
-  return { name: student ? student.name : "", theme: "", xp: 0, ch: {}, q: {}, streak: { n: 0, last: "" }, badges: [], secs: 0, quizzes: 0, battles: 0, updated: 0 };
+  return { name: student ? student.name : "", theme: "", cur: "", other: {}, xp: 0, ch: {}, q: {}, streak: { n: 0, last: "" }, badges: [], secs: 0, quizzes: 0, battles: 0, updated: 0 };
 }
 let prof = blankProfile();
 let sessions = [];
@@ -829,6 +853,8 @@ function normalise(p) {
   out.ch = Object.assign({}, out.ch); out.q = Object.assign({}, out.q);
   out.streak = Object.assign({ n: 0, last: "" }, out.streak);
   out.badges = Array.isArray(out.badges) ? out.badges.slice() : [];
+  out.other = Object.assign({}, out.other); // progress of the other boards/grades: { curId: { ch, q, badges } }
+  if (!out.cur && out.updated) out.cur = LEGACY_CUR;
   delete out.starsTotal;
   return out;
 }
@@ -915,9 +941,15 @@ const CONTENT = {};   // subject id -> data
 const CHAPTERS = {};  // chapter id -> chapter (with .sid)
 const UNITS = {};     // unit id -> unit (with .sid)
 let QINDEX = {};
-async function loadContent() {
-  const ready = SUBJECTS.filter((s) => s.file);
-  const datas = await Promise.all(ready.map((s) => fetch(s.file).then((r) => r.json())));
+const bankCache = {};
+async function loadCurriculum(id) {
+  const c = curOf(id) || curOf(LEGACY_CUR);
+  if (CUR === c && SCI) return;
+  const ready = c.subjects.filter((x) => x.file);
+  const datas = bankCache[c.id] || (bankCache[c.id] = await Promise.all(ready.map((x) => fetch(c.dir + x.file).then((r) => { if (!r.ok) throw new Error("bank"); return r.json(); }))));
+  for (const o of [CONTENT, CHAPTERS, UNITS]) for (const k of Object.keys(o)) delete o[k];
+  QINDEX = {};
+  CUR = c; SUBJECTS = c.subjects;
   ready.forEach((s, i) => {
     const d = datas[i];
     CONTENT[s.id] = d;
@@ -1039,7 +1071,7 @@ function speak(text, btn) {
     return;
   }
   if (ttsCanRead(lang)) {
-    tts.speak(speakable(text).slice(0, 1990), { language: lang === "en" ? "en-SG" : lang, rate: 0.92, voice: T.voice }).catch((e) => {
+    tts.speak(speakable(text).slice(0, 1990), { language: lang === "en" ? (CUR ? CUR.speech : "en-GB") : lang, rate: 0.92, voice: T.voice }).catch((e) => {
       const code = e && e.code;
       if (code === "not_granted") { ttsBlocked = true; document.querySelectorAll(".speak").forEach((b) => b.hidden = true); }
       // If the Claude voice failed on this language, try the device's own voice instead.
@@ -1055,7 +1087,7 @@ async function browserSpeak(text, btn, lang) {
   const vs = await deviceVoices();
   if (speakingBtn !== (btn || null)) return; // something else started meanwhile
   const v = lang === "en"
-    ? vs.find((x) => /en-(SG|GB)/i.test(x.lang)) || vs.find((x) => /^en/i.test(x.lang))
+    ? vs.find((x) => CUR && new RegExp(CUR.speech, "i").test(x.lang)) || vs.find((x) => /en-(IN|SG|GB)/i.test(x.lang)) || vs.find((x) => /^en/i.test(x.lang))
     : vs.find((x) => /natural|online/i.test(x.name) && new RegExp("^" + lang, "i").test(x.lang)) || vs.find((x) => new RegExp("^" + lang, "i").test(x.lang));
   if (!v && lang !== "en") {
     // Without a voice for this language the browser stays silent (or mumbles in English), so say why instead.
@@ -1157,18 +1189,19 @@ function go(v) {
   $("tab-parent").setAttribute("aria-current", v.name === "parent" ? "page" : "false");
   render(true);
 }
+const NO_BANK_VIEWS = ["login", "wait", "curpick"];
 function render(scroll) {
-  if (!SCI) return;
   if (!student && view.name !== "login") view = { name: "login" };
+  if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
   if (student && prof.theme) applyTheme(prof.theme);
   renderStatus();
-  const fn = { login: Login, wait: Wait, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent }[view.name] || Home;
+  const fn = { login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent }[view.name] || Home;
   app.replaceChildren(fn(view));
   if (scroll) window.scrollTo(0, 0);
 }
 // called when synced data arrives: never rebuild a quiz or lesson mid-play
 function refresh() {
-  if (!SCI) return;
+  if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
   if (view.name === "quiz" || view.name === "learn" || view.name === "wait") { renderStatus(); return; }
   render(false);
 }
@@ -1201,7 +1234,9 @@ function Home() {
     h("div", { style: "min-width:0" },
       bubble,
       h("h1", null, T.pre, h("span", null, student.name)),
-      h("p", { class: "note", style: "margin:4px 0 14px" }, student.cls || " "),
+      h("div", { class: "row", style: "margin:4px 0 14px;gap:8px" },
+        h("span", { class: "note" }, curLabel(CUR)),
+        h("button", { class: "btn ghost", type: "button", style: "padding:3px 10px;font-size:.85rem", onclick: () => go({ name: "curpick" }) }, "📚 Change class")),
       h("div", { class: "row" },
         h("button", { class: "btn primary big", type: "button", onclick: () => go({ name: "brief", ch: m.id }) }, T.go + " Next " + subj(sid).name + " mission"),
         h("button", { class: "btn gold", type: "button", disabled: !canBattle, title: canBattle ? "" : "Play one mission to unlock", onclick: () => startQuiz("battle") }, T.villain.btn),
@@ -1670,19 +1705,19 @@ function Parent(v) {
   if (weak.length) tips.push(`Talk about "${weak[0].topic}" (${subj(weak[0].ch.sid).name} chapter ${chNum(weak[0].ch)}) at dinner. Ask ${student.name} to explain it to you like a teacher. Explaining is the fastest way to learn.`);
   if (notLearned.length) tips.push(`${student.name} has played ${notLearned.length} chapter${notLearned.length > 1 ? "s" : ""} without reading the ${T.cards} first. Reading them before the quiz usually lifts scores.`);
   tips.push("For Maths, keep paper and a pencil next to the laptop. Many questions ask for a typed answer, so working it out on paper helps.");
-  tips.push("Questions follow the Cambridge Primary Stage 3 books unit by unit. Ask what unit the class is on and pick that mission first.");
+  tips.push(CUR.tip);
   tips.push("Ten minutes a day works better than one long session a week. The streak counter rewards daily practice.");
   tips.push(T.villain.name + " battles mix questions from every chapter played so far, focusing on the ones missed. Do one each weekend for revision.");
   tips.push("Many cards suggest a small activity: grow a bean seed, make shadows with a torch, or test which things a magnet picks up. Doing one together makes the idea stick.");
 
   const reset = confirmReset
-    ? h("div", { class: "confirm" }, "Erase all of " + student.name + "'s stars, XP and history? This can't be undone.",
-        h("button", { class: "btn primary", type: "button", onclick: () => { const th = prof.theme; prof = blankProfile(); prof.theme = th; prof.updated = Date.now(); confirmReset = false; persist(); toast("Stars, XP and badges erased"); render(false); } }, "Yes, erase"),
+    ? h("div", { class: "confirm" }, "Erase all of " + student.name + "'s stars, XP and history, in every board and grade? This can't be undone.",
+        h("button", { class: "btn primary", type: "button", onclick: () => { const th = prof.theme, cu = prof.cur; prof = blankProfile(); prof.theme = th; prof.cur = cu; prof.updated = Date.now(); confirmReset = false; persist(); toast("Stars, XP and badges erased"); render(false); } }, "Yes, erase"),
         h("button", { class: "btn", type: "button", onclick: () => { confirmReset = false; render(false); } }, "Cancel"))
     : h("button", { class: "btn ghost", type: "button", onclick: () => { confirmReset = true; render(false); } }, "Reset progress…");
 
   return h("div", { class: "wrap", style: "padding:0" },
-    h("div", { class: "screen-head" }, h("h2", null, "Parent dashboard"), h("span", { class: "kicker" }, student.name + (student.cls ? " · " + student.cls : ""))),
+    h("div", { class: "screen-head" }, h("h2", null, "Parent dashboard"), h("span", { class: "kicker" }, student.name + " · " + curLabel(CUR))),
     h("p", { class: "note", style: "margin:-6px 0 0" }, storeState === "online" ? "Synced online. Log in on a phone with the same class code, name and PIN to check progress. To see another child, use the name button at the top to switch student." : storeState === "local" ? "Saved on this device only (it stays after a restart)." : storeState === "offline" ? "Offline right now: progress is kept on this device and syncs later." : storeState === "relogin" ? "Log in again to sync." : "Syncing…"),
     tiles,
     h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, subj(psid).name + " chapters"), h("span", { class: "kicker" }, CONTENT[psid].book)), h("div", { style: "margin-top:12px" }, subjTabs), h("div", { style: "margin-top:10px" }, table)),
@@ -1699,7 +1734,7 @@ function Parent(v) {
 /* ---------- login & world picker ---------- */
 const AVATARS = ["🦸", "🦸‍♀️", "🧒", "👧", "👦", "🐶", "🐱", "🦊", "🐼", "🦁", "🐯", "🚀", "⚽", "🎨"];
 let loginState = { step: "list", pinFor: null, entered: "", err: "", emo: "🦸", busy: false };
-function resetLogin() { loginState = { step: "list", pinFor: null, entered: "", err: "", emo: "🦸", busy: false }; }
+function resetLogin() { loginState = { step: "list", pinFor: null, entered: "", err: "", emo: "🦸", busy: false, cur: null }; }
 function lastCode() { try { return localStorage.getItem("ca-class") || ""; } catch (e) { return ""; } }
 function rememberCode(c) { try { localStorage.setItem("ca-class", c); } catch (e) {} }
 const ERRS = {
@@ -1729,8 +1764,52 @@ async function login(st) {
   render(true);
   await openStudent();
   if (student !== st) return;
+  if (!prof.cur && st.cur) prof.cur = st.cur; // chosen on the join form
+  if (!prof.cur) { go({ name: "curpick", first: true }); return; }
+  await afterCurriculum(st);
+}
+// Loads the student's books, then shows their world (or the world picker the first time).
+async function afterCurriculum(st) {
+  try { await loadCurriculum(prof.cur); }
+  catch (e) { app.replaceChildren(h("section", { class: "panel" }, h("p", { style: "margin:0;font-weight:800" }, "The question bank didn't load. Check your internet connection and reload the page."))); return; }
+  if (student !== st) return;
   if (prof.theme) { applyTheme(prof.theme); go({ name: "home" }); }
   else go({ name: "themes" });
+}
+// Moves to another board/grade. The old one's stars and answers are tucked away, never deleted.
+async function switchCurriculum(id) {
+  const st = student;
+  if (prof.cur && prof.cur !== id) {
+    prof.other[prof.cur] = { ch: prof.ch, q: prof.q, badges: prof.badges };
+    const back = prof.other[id] || { ch: {}, q: {}, badges: [] };
+    prof.ch = Object.assign({}, back.ch); prof.q = Object.assign({}, back.q); prof.badges = Array.isArray(back.badges) ? back.badges.slice() : [];
+    delete prof.other[id];
+  }
+  prof.cur = id;
+  view = { name: "wait" }; render(true);
+  try { await loadCurriculum(id); }
+  catch (e) { toast("Couldn't load those books. Check the internet and try again."); }
+  persist();
+  if (student !== st) return;
+  toast("Now studying " + curLabel(CUR));
+  go(prof.theme ? { name: "home" } : { name: "themes" });
+}
+function curCards(selected, onPick) {
+  const groups = [];
+  for (const c of CURRICULA) { let g = groups.find((x) => x.key === c.country + c.board); if (!g) groups.push(g = { key: c.country + c.board, c, list: [] }); g.list.push(c); }
+  return h("div", { class: "worlds" }, groups.map((g) => h("div", { class: "world", style: "display:flex;flex-direction:column;align-items:stretch;gap:10px;cursor:default" },
+    h("div", { class: "row", style: "gap:10px" }, h("span", { style: "font-size:2.4rem;line-height:1" }, g.c.flag), h("div", null, h("h3", { style: "font-size:1.5rem" }, g.c.board), h("span", { class: "note" }, g.c.country + " · " + g.c.books))),
+    g.list.map((c) => h("button", { type: "button", class: "btn" + (selected === c.id ? " primary" : ""), "aria-pressed": String(selected === c.id), style: "justify-content:space-between", onclick: (ev) => onPick(c.id, ev) },
+      h("span", null, (selected === c.id ? "✓ " : "") + c.grade), h("span", { class: "note", style: "color:inherit" }, c.subjects.map((x) => x.name).join(" · ")))))));
+}
+function CurPick(v) {
+  const first = v.first || !prof.cur;
+  return h("div", { class: "wrap", style: "padding:0" },
+    h("div", { class: "screen-head" },
+      !first ? h("button", { class: "back", type: "button", onclick: () => go({ name: "home" }) }, "← " + T.hq) : null,
+      h("h2", null, first ? "What do you study, " + student.name + "?" : "Change your class")),
+    h("p", { class: "note", style: "margin:-6px 0 0" }, first ? "Pick your board and grade. You can change it any time." : "Your stars in every board and grade are kept. Switching back brings them all back. XP, streak and badges for practice stay with you."),
+    curCards(prof.cur, (id) => { if (first) { prof.cur = id; persist(); view = { name: "wait" }; render(true); afterCurriculum(student); } else if (id !== prof.cur) switchCurriculum(id); else go({ name: "home" }); }));
 }
 function logout() {
   stopSpeech();
@@ -1794,23 +1873,31 @@ function formPanel(title, kicker, fields, submitLabel, onSubmit) {
   setTimeout(() => { const f = form.querySelector("input"); if (f) f.focus({ preventScroll: true }); }, 0);
   return h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, title), h("span", { class: "kicker" }, kicker)), form);
 }
+function curField() {
+  const L = loginState;
+  const box = h("div", null);
+  const draw = () => box.replaceChildren(h("b", null, "What do you study?"), curCards(L.cur, (id) => { L.cur = id; draw(); }));
+  draw();
+  return box;
+}
 function JoinForm() {
   const code = codeInput(), name = h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: "e.g. Meera" }), pin = pinInput(false), pin2 = pinInput(false);
   return formPanel("Join your class", "Online · plays on any device", [
     field("Class code", code, "Ask the friend or parent who shared this game."),
-    field("Your name", name), avatarPicker(),
+    field("Your name", name), avatarPicker(), curField(),
     field("Make a secret 4-number PIN", pin, "You'll need it to log in on another computer or phone."),
     field("Type the PIN again", pin2)
   ], "✓ Join & start", async (fail) => {
     const c = code.value.trim().toUpperCase(), n = name.value.trim(), p = pin.value.trim();
     if (!c) { fail("Type your class code."); code.focus(); return; }
     if (!n) { fail(ERRS.bad_name); name.focus(); return; }
+    if (!loginState.cur) { fail("Pick what you study: your board and grade."); return; }
     if (!/^\d{4}$/.test(p)) { fail("The PIN must be exactly 4 numbers."); pin.focus(); return; }
     if (p !== pin2.value.trim()) { fail("The two PINs don't match."); pin2.focus(); return; }
     try {
       const r = await rpc("sign_up", { p_code: c, p_name: n, p_emo: loginState.emo, p_pin: p });
       rememberCode(r.cls);
-      login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls + " · Grade 3", mode: "cloud", token: r.token });
+      login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls, mode: "cloud", token: r.token, cur: loginState.cur });
     } catch (e) { fail(errText(e)); }
   });
 }
@@ -1822,7 +1909,7 @@ function SignInForm() {
     try {
       const r = await rpc("log_in", { p_code: c, p_name: n, p_pin: p });
       rememberCode(r.cls);
-      login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls + " · Grade 3", mode: "cloud", token: r.token });
+      login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls, mode: "cloud", token: r.token });
     } catch (e) { fail(errText(e)); }
   });
 }
@@ -1830,14 +1917,15 @@ function LocalForm() {
   const name = h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: "e.g. Meera" }), pin = pinInput(true);
   return formPanel("Play on this device only", "No internet needed", [
     h("p", { class: "note", style: "margin:0" }, "Progress is kept on this computer, even after you close the browser or restart. It won't show up on other devices or on the class leaderboard. Use Parents › Backup to copy it to a file."),
-    field("Your name", name), avatarPicker(), field("PIN (optional)", pin)
+    field("Your name", name), avatarPicker(), curField(), field("PIN (optional)", pin)
   ], "✓ Save & start", async (fail) => {
     const n = name.value.trim(), p = pin.value.trim();
     if (!n) { fail(ERRS.bad_name); name.focus(); return; }
+    if (!loginState.cur) { fail("Pick what you study: your board and grade."); return; }
     if (p && !/^\d{4}$/.test(p)) { fail("The PIN must be exactly 4 numbers, or left empty."); return; }
     if (roster.some((s) => s.mode === "local" && s.name.toLowerCase() === n.toLowerCase())) { fail("There's already a player called " + n + " on this device."); return; }
     const slug = n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "player";
-    const st = { id: "local-" + slug + "-" + Math.random().toString(36).slice(2, 6), name: n, emo: loginState.emo, cls: "Grade 3 · this device", mode: "local" };
+    const st = { id: "local-" + slug + "-" + Math.random().toString(36).slice(2, 6), name: n, emo: loginState.emo, cls: "This device", mode: "local", cur: loginState.cur };
     if (p) st.pin = p;
     login(st);
   });
@@ -1875,7 +1963,7 @@ function Login() {
     h("section", { class: "panel login-head" },
       buddy("happy"),
       h("h1", null, "Who's studying today?"),
-      h("p", { class: "note", style: "margin:0" }, roster.length ? "Tap your name to log in." : "Cambridge Primary Stage 3 · Science, Maths, English, Global Perspectives and Tamil")),
+      h("p", { class: "note", style: "margin:0" }, roster.length ? "Tap your name to log in." : "🇮🇳 CBSE Class 4 and 🇸🇬 Cambridge Primary Grade 3 · pick your own board and grade")),
     roster.length ? h("div", { class: "students" },
       roster.map((st) => h("button", { class: "student", type: "button", onclick: () => tap(st) },
         h("span", { class: "av" }, st.emo || "🙂"), h("b", null, st.name),
@@ -1950,16 +2038,32 @@ function PinPanel() {
       !cloud && student.pin ? h("button", { class: "btn ghost", type: "button", onclick: () => setPin("") }, "Remove PIN") : null,
       h("button", { class: "btn ghost", type: "button", onclick: logout }, "👤 Switch student")));
 }
+// Adds a backup's progress to this student's. Nothing already here is lost: each board/grade in the
+// backup replaces only that board/grade if it has more stars, and XP, streak and totals keep the higher number.
+function mergeBackup(inc, incSessions) {
+  const buckets = (p) => { const b = Object.assign({}, p.other); if (p.cur) b[p.cur] = { ch: p.ch, q: p.q, badges: p.badges }; return b; };
+  const stars = (b) => Object.values((b && b.ch) || {}).reduce((t, x) => t + (x.stars || 0), 0) + Object.keys((b && b.q) || {}).length / 1000;
+  const mine = buckets(prof), theirs = buckets(inc);
+  for (const [id, b] of Object.entries(theirs)) if (!mine[id] || stars(b) > stars(mine[id])) mine[id] = b;
+  const cur = prof.cur || inc.cur;
+  const act = mine[cur] || { ch: {}, q: {}, badges: [] };
+  prof.ch = Object.assign({}, act.ch); prof.q = Object.assign({}, act.q); prof.badges = (act.badges || []).slice();
+  delete mine[cur]; prof.other = mine; prof.cur = cur;
+  for (const k of ["xp", "secs", "quizzes", "battles"]) prof[k] = Math.max(prof[k] || 0, inc[k] || 0);
+  if ((inc.streak && inc.streak.last || "") > (prof.streak.last || "")) prof.streak = Object.assign({}, inc.streak);
+  if (!prof.theme) prof.theme = inc.theme;
+  const seen = new Set(sessions.map((x) => x.ts));
+  sessions = sessions.concat(incSessions.filter((x) => x && !seen.has(x.ts))).sort((a, b) => b.ts - a.ts).slice(0, 120);
+  if (CUR && CUR.id !== cur) loadCurriculum(cur).then(() => render(false), () => {});
+}
 function BackupPanel() {
   const file = h("input", { type: "file", accept: "application/json,.json", style: "display:none" });
   file.addEventListener("change", async () => {
     const f = file.files && file.files[0]; if (!f) return;
     try {
       const d = JSON.parse(await f.text());
-      if (!d || d.app !== "cambridge-academy" || !d.profile) throw new Error("bad");
-      const th = prof.theme;
-      prof = normalise(d.profile); if (!prof.theme) prof.theme = th;
-      sessions = Array.isArray(d.sessions) ? d.sessions.slice(0, 120) : [];
+      if (!d || !["cambridge-academy", "hero-academy"].includes(d.app) || !d.profile) throw new Error("bad");
+      mergeBackup(normalise(d.profile), Array.isArray(d.sessions) ? d.sessions : []);
       persist(); toast("Backup restored for " + student.name); render(false);
     } catch (e) { toast("That file isn't a Cambridge Academy backup."); }
     file.value = "";
@@ -2054,8 +2158,6 @@ document.addEventListener("keydown", (e) => {
 (async () => {
   applyTheme(deviceTheme());
   app.append(h("section", { class: "panel" }, h("p", { style: "margin:0;font-weight:800" }, "Loading…")));
-  try { await loadContent(); }
-  catch (e) { app.replaceChildren(h("section", { class: "panel" }, h("p", { style: "margin:0;font-weight:800" }, "The question bank didn't load. Check your internet connection and reload the page."))); return; }
   syncToggles();
   if (!roster.length) { const r = await idbGet("roster"); if (Array.isArray(r) && r.length) { roster = r; try { localStorage.setItem("ca-roster", JSON.stringify(roster)); } catch (e) {} } }
   let last = null;

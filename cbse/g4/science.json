@@ -1,0 +1,4669 @@
+{
+ "subject": "science",
+ "book": "Our Wondrous World (NCERT EVS, Class 4)",
+ "units": [
+  {
+   "id": 1,
+   "name": "Our Community",
+   "power": "Team Power",
+   "color": "#E63946",
+   "icon": "🤝"
+  },
+  {
+   "id": 2,
+   "name": "Life Around Us",
+   "power": "Nature Sense",
+   "color": "#2A9D5C",
+   "icon": "🌿"
+  },
+  {
+   "id": 3,
+   "name": "Health and Well-being",
+   "power": "Super Strength",
+   "color": "#F4A100",
+   "icon": "💪"
+  },
+  {
+   "id": 4,
+   "name": "Things Around Us",
+   "power": "Gadget Genius",
+   "color": "#3A6FF7",
+   "icon": "⚙️"
+  },
+  {
+   "id": 5,
+   "name": "Our Environment",
+   "power": "Sky Vision",
+   "color": "#7B4CE0",
+   "icon": "🔭"
+  }
+ ],
+ "chapters": [
+  {
+   "id": 1,
+   "unit": 1,
+   "title": "Living Together",
+   "emoji": "🏘️",
+   "mission": "Discover how people in a community help each other.",
+   "cards": [
+    {
+     "e": "🤝",
+     "t": "What is a community?",
+     "d": "A community is a group of people who live in the same place and help each other. Your street, your school and your apartment are all communities."
+    },
+    {
+     "e": "🌳",
+     "t": "Van Mahotsav",
+     "d": "Van Mahotsav is a festival of planting trees. In the story, the whole village comes together to plant trees. Trees give us shade, fresh air and homes for birds."
+    },
+    {
+     "e": "🧹",
+     "t": "Community helpers",
+     "d": "Sanitation workers keep our streets clean. Security guards and police keep us safe. Doctors, nurses and health workers look after us when we are sick."
+    },
+    {
+     "e": "🏞️",
+     "t": "Places we share",
+     "d": "Parks, schools, hospitals, post offices and bus stops are public places. Everyone uses them, so everyone must keep them clean. Use dustbins and never litter."
+    },
+    {
+     "e": "🍲",
+     "t": "Eating together",
+     "d": "A langar is a community meal where everyone sits and eats together, rich or poor. Families also work together to get ready for festivals."
+    },
+    {
+     "e": "♻️",
+     "t": "Caring for nature",
+     "d": "We can plant trees, save water and electricity, avoid plastic bags and make compost from kitchen and garden waste. Compost is natural food for the soil."
+    }
+   ],
+   "questions": [
+    {
+     "id": "1-1",
+     "q": "Van Mahotsav is a festival of…",
+     "o": [
+      "Planting trees",
+      "Flying kites",
+      "Lighting lamps",
+      "Boat races"
+     ],
+     "a": 0,
+     "w": "Van Mahotsav means 'festival of forests'. People plant trees together.",
+     "t": "Van Mahotsav",
+     "l": 1
+    },
+    {
+     "id": "1-2",
+     "q": "Which of these is a public place that we all share?",
+     "o": [
+      "Your bedroom",
+      "A park",
+      "Your school bag",
+      "Your lunch box"
+     ],
+     "a": 1,
+     "w": "A park is used by everyone in the locality, so it is a public place.",
+     "t": "Public places",
+     "l": 1
+    },
+    {
+     "id": "1-3",
+     "q": "Who keeps our streets and roads clean?",
+     "o": [
+      "A pilot",
+      "A tailor",
+      "A sanitation worker",
+      "A goldsmith"
+     ],
+     "a": 2,
+     "w": "Sanitation workers collect garbage and clean our streets. They are important community helpers.",
+     "t": "Community helpers",
+     "l": 1
+    },
+    {
+     "id": "1-4",
+     "type": "tf",
+     "q": "A community is a group of people who live together and help each other.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "That is exactly what a community is: people who live in the same place and help each other.",
+     "t": "Community",
+     "l": 1
+    },
+    {
+     "id": "1-5",
+     "q": "You finish a banana in the park. Where should the peel go?",
+     "o": [
+      "On the grass",
+      "In a dustbin",
+      "Under a bench",
+      "In the pond"
+     ],
+     "a": 1,
+     "w": "Always use a dustbin. Keeping public places clean is everyone's job.",
+     "t": "Public places",
+     "l": 1
+    },
+    {
+     "id": "1-6",
+     "q": "What is a langar?",
+     "o": [
+      "A type of boat",
+      "A musical instrument",
+      "A community meal where everyone eats together",
+      "A ball game"
+     ],
+     "a": 2,
+     "w": "At a langar, everyone sits together and shares the same food. It shows the community caring for each other.",
+     "t": "Eating together",
+     "l": 2
+    },
+    {
+     "id": "1-7",
+     "q": "Compost is made from…",
+     "o": [
+      "Plastic bottles",
+      "Kitchen and garden waste",
+      "Glass pieces",
+      "Iron nails"
+     ],
+     "a": 1,
+     "w": "Vegetable peels, leaves and other kitchen and garden waste rot and turn into compost.",
+     "t": "Caring for nature",
+     "l": 2
+    },
+    {
+     "id": "1-8",
+     "q": "Why is compost better for soil than chemical fertilisers?",
+     "o": [
+      "It is natural and keeps the soil healthy",
+      "It smells nice",
+      "It is made in factories",
+      "It is blue in colour"
+     ],
+     "a": 0,
+     "w": "Compost is natural. It feeds the soil without harming it, so plants and earthworms stay healthy.",
+     "t": "Caring for nature",
+     "l": 2
+    },
+    {
+     "id": "1-9",
+     "q": "Which one is NOT a way to care for our neighbourhood?",
+     "o": [
+      "Planting trees",
+      "Saving water",
+      "Throwing plastic on the road",
+      "Using dustbins"
+     ],
+     "a": 2,
+     "w": "Throwing plastic on the road makes the place dirty and harms animals. The other three help.",
+     "t": "Caring for nature",
+     "l": 1
+    },
+    {
+     "id": "1-10",
+     "q": "Someone in your locality is sick. Who can help them?",
+     "o": [
+      "A health worker or doctor",
+      "A bus conductor",
+      "A painter",
+      "A shopkeeper selling toys"
+     ],
+     "a": 0,
+     "w": "Doctors, nurses and health workers take care of sick people.",
+     "t": "Community helpers",
+     "l": 1
+    },
+    {
+     "id": "1-11",
+     "type": "tf",
+     "q": "Families usually work together when they prepare for a festival.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Cleaning, cooking and decorating are shared, so everyone in the family helps.",
+     "t": "Eating together",
+     "l": 1
+    },
+    {
+     "id": "1-12",
+     "q": "Riddle: I have lots of books but I am not a shop. You borrow, read and return. What am I?",
+     "o": [
+      "A bakery",
+      "A library",
+      "A bank",
+      "A post office"
+     ],
+     "a": 1,
+     "w": "A library lends books. You read them and give them back.",
+     "t": "Public places",
+     "l": 1
+    },
+    {
+     "id": "1-13",
+     "q": "Hero challenge: the park near your home is dirty. What is the BEST first step?",
+     "o": [
+      "Stop going to the park",
+      "Throw more waste there",
+      "Get neighbours together for a cleanliness drive",
+      "Only complain to friends"
+     ],
+     "a": 2,
+     "w": "Real heroes work as a team. A cleanliness drive with neighbours solves the problem for everyone.",
+     "t": "Community",
+     "l": 3
+    },
+    {
+     "id": "1-14",
+     "q": "What does a security guard do?",
+     "o": [
+      "Cooks food",
+      "Keeps people and places safe",
+      "Teaches maths",
+      "Repairs shoes"
+     ],
+     "a": 1,
+     "w": "Security guards watch over buildings and people to keep them safe.",
+     "t": "Community helpers",
+     "l": 1
+    },
+    {
+     "id": "1-15",
+     "q": "Turning off the tap while brushing your teeth helps to…",
+     "o": [
+      "Save water",
+      "Make teeth whiter",
+      "Make the tap shiny",
+      "Clean the sink"
+     ],
+     "a": 0,
+     "w": "A running tap wastes many litres of water. Turning it off saves water.",
+     "t": "Caring for nature",
+     "l": 1
+    },
+    {
+     "id": "1-16",
+     "q": "Which of these is a craft made from nature?",
+     "o": [
+      "Plastic toy",
+      "Steel spoon",
+      "Leaf plate",
+      "Glass bottle"
+     ],
+     "a": 2,
+     "w": "Leaf plates are made from dried leaves. They are natural and break down in the soil.",
+     "t": "Caring for nature",
+     "l": 2
+    },
+    {
+     "id": "1-17",
+     "q": "Why do we need a hospital in our locality?",
+     "o": [
+      "To buy vegetables",
+      "To treat sick and injured people",
+      "To post letters",
+      "To play cricket"
+     ],
+     "a": 1,
+     "w": "Hospitals have doctors and nurses who treat people who are sick or hurt.",
+     "t": "Public places",
+     "l": 1
+    },
+    {
+     "id": "1-18",
+     "q": "What happens if nobody collects garbage for many days?",
+     "o": [
+      "The street smells nice",
+      "The locality gets dirty and people may fall sick",
+      "More trees grow",
+      "Nothing changes"
+     ],
+     "a": 1,
+     "w": "Piled-up garbage attracts flies and mosquitoes, which spread diseases.",
+     "t": "Community helpers",
+     "l": 2
+    },
+    {
+     "id": "1-19",
+     "q": "How do trees help our locality?",
+     "o": [
+      "They make noise",
+      "They give shade, fresh air and homes for birds",
+      "They block the roads",
+      "They make the air smoky"
+     ],
+     "a": 1,
+     "w": "Trees cool the place, clean the air and give birds a home.",
+     "t": "Van Mahotsav",
+     "l": 1
+    },
+    {
+     "id": "1-20",
+     "q": "The word 'occupation' means…",
+     "o": [
+      "A kind of festival",
+      "The work a person does",
+      "A type of house",
+      "A game"
+     ],
+     "a": 1,
+     "w": "A person's occupation is their work. A farmer, a teacher and a doctor all have different occupations.",
+     "t": "Community helpers",
+     "l": 2
+    },
+    {
+     "id": "1-21",
+     "q": "Who all help to run a school?",
+     "o": [
+      "Only teachers",
+      "Only students",
+      "Teachers, students, caretakers and bus drivers",
+      "Only the principal"
+     ],
+     "a": 2,
+     "w": "A school is a community too. Many people work together to run it.",
+     "t": "Community",
+     "l": 2
+    },
+    {
+     "id": "1-22",
+     "type": "order",
+     "q": "Put the steps for planting a tree in the right order.",
+     "o": [
+      "Dig a pit",
+      "Put the sapling in the pit",
+      "Cover the roots with soil",
+      "Water the plant"
+     ],
+     "w": "First dig, then plant, then cover the roots, and finally water. Keep watering it every day.",
+     "t": "Van Mahotsav",
+     "l": 2
+    },
+    {
+     "id": "1-x23",
+     "q": "Who delivers letters to our homes?",
+     "w": "The postman (postal worker) brings letters and parcels to our homes.",
+     "t": "Community helpers",
+     "l": 1,
+     "o": [
+      "Postman",
+      "Doctor",
+      "Farmer",
+      "Pilot"
+     ],
+     "a": 0
+    },
+    {
+     "id": "1-x24",
+     "q": "Which bin should vegetable peels go into?",
+     "w": "Vegetable peels are wet waste and can become compost.",
+     "t": "Caring for nature",
+     "l": 1,
+     "o": [
+      "The wet (green) waste bin",
+      "The dry waste bin",
+      "On the road",
+      "In the drain"
+     ],
+     "a": 0
+    },
+    {
+     "id": "1-x25",
+     "q": "Neighbours help each other during floods by…",
+     "w": "In hard times, a community stands together, like Chennai did during floods.",
+     "t": "Community",
+     "l": 2,
+     "o": [
+      "Sharing food, water and shelter",
+      "Locking their doors",
+      "Laughing at others",
+      "Doing nothing"
+     ],
+     "a": 0
+    },
+    {
+     "id": "1-x26",
+     "q": "Why should we not write or scratch on walls of public buildings?",
+     "w": "Public property belongs to all of us, so we must protect it.",
+     "t": "Public places",
+     "l": 2,
+     "o": [
+      "They belong to everyone and should stay clean",
+      "It is fun",
+      "Walls like it",
+      "It makes them stronger"
+     ],
+     "a": 0
+    },
+    {
+     "id": "1-x27",
+     "q": "In which month is Van Mahotsav usually celebrated?",
+     "w": "Van Mahotsav week is celebrated in the first week of July, when the rains help saplings grow.",
+     "t": "Van Mahotsav",
+     "l": 1,
+     "o": [
+      "July",
+      "December",
+      "March",
+      "October"
+     ],
+     "a": 0
+    },
+    {
+     "id": "1-x28",
+     "q": "Switching off fans and lights when leaving a room helps to…",
+     "w": "Saving electricity saves money and helps the Earth.",
+     "t": "Caring for nature",
+     "l": 2,
+     "o": [
+      "Save electricity",
+      "Waste money",
+      "Make the room hot on purpose",
+      "Break the switch"
+     ],
+     "a": 0
+    },
+    {
+     "id": "1-x29",
+     "q": "Hero challenge: a new child joins your class and sits alone. What should a good community member do?",
+     "w": "Making everyone feel included is what a community does.",
+     "t": "Community",
+     "l": 3,
+     "o": [
+      "Invite the child to play and sit together",
+      "Ignore the child",
+      "Tease the child",
+      "Tell others to stay away"
+     ],
+     "a": 0
+    },
+    {
+     "id": "1-x30",
+     "q": "Who puts out fires in a locality?",
+     "w": "Firefighters rush in fire engines to put out fires and save people.",
+     "t": "Community helpers",
+     "l": 2,
+     "o": [
+      "Firefighters",
+      "Bakers",
+      "Tailors",
+      "Barbers"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "unit": 1,
+   "title": "Exploring Our Neighbourhood",
+   "emoji": "🗺️",
+   "mission": "Explore the post office, the bank, roads and directions.",
+   "cards": [
+    {
+     "e": "📮",
+     "t": "The post office",
+     "d": "We send letters and parcels from the post office. Long ago, letters were the main way to talk to family far away. Today we also use phones."
+    },
+    {
+     "e": "🌉",
+     "t": "Ways to travel",
+     "d": "A flyover is a bridge over a road or railway. A footbridge helps people walk across. A ropeway carries cabins on cables in hilly places. The metro is a fast city train."
+    },
+    {
+     "e": "🏦",
+     "t": "The bank and ATM",
+     "d": "A bank keeps our money safe. A passbook shows our account details. An ATM (Automated Teller Machine) lets us take out cash at any time."
+    },
+    {
+     "e": "🐷",
+     "t": "Saving money",
+     "d": "A piggy bank helps us save. A budget is a plan for how to spend and save money. Buy only what you need!"
+    },
+    {
+     "e": "🧭",
+     "t": "Directions",
+     "d": "There are four main directions: North, South, East and West. The Sun rises in the East. A landmark, like a temple or a big tree, helps us find our way."
+    },
+    {
+     "e": "📰",
+     "t": "True news",
+     "d": "Messages travel fast today, but some are fake. Always check news with a trusted adult or a trusted source before you share it."
+    }
+   ],
+   "questions": [
+    {
+     "id": "2-1",
+     "q": "Where do we go to send a letter or a parcel?",
+     "o": [
+      "Post office",
+      "Hospital",
+      "Police station",
+      "Fire station"
+     ],
+     "a": 0,
+     "w": "The post office collects letters and parcels and delivers them.",
+     "t": "Post office",
+     "l": 1
+    },
+    {
+     "id": "2-2",
+     "q": "A flyover is…",
+     "o": [
+      "A kind of aeroplane",
+      "A bridge over a road or railway",
+      "A bird's nest",
+      "A big kite"
+     ],
+     "a": 1,
+     "w": "Vehicles go over the flyover so traffic below keeps moving.",
+     "t": "Ways to travel",
+     "l": 1
+    },
+    {
+     "id": "2-3",
+     "q": "A ropeway is most useful in…",
+     "o": [
+      "Hilly areas",
+      "Deserts",
+      "Under the sea",
+      "Inside a house"
+     ],
+     "a": 0,
+     "w": "A ropeway carries cabins on strong cables over hills and valleys.",
+     "t": "Ways to travel",
+     "l": 1
+    },
+    {
+     "id": "2-4",
+     "q": "ATM stands for…",
+     "o": [
+      "Any Time Money",
+      "Automated Teller Machine",
+      "All Total Money",
+      "Automatic Ticket Maker"
+     ],
+     "a": 1,
+     "w": "ATM stands for Automated Teller Machine. People often joke that it means 'Any Time Money' because it works all day and night!",
+     "t": "Bank and ATM",
+     "l": 2
+    },
+    {
+     "id": "2-5",
+     "q": "What can we do at an ATM?",
+     "o": [
+      "Buy vegetables",
+      "Post a letter",
+      "Take out cash at any time",
+      "See a doctor"
+     ],
+     "a": 2,
+     "w": "An ATM gives cash from your bank account, even at night.",
+     "t": "Bank and ATM",
+     "l": 1
+    },
+    {
+     "id": "2-6",
+     "q": "A piggy bank helps us to…",
+     "o": [
+      "Feed pigs",
+      "Save money",
+      "Cook food",
+      "Grow plants"
+     ],
+     "a": 1,
+     "w": "We drop coins in a piggy bank and save them for later.",
+     "t": "Saving money",
+     "l": 1
+    },
+    {
+     "id": "2-7",
+     "type": "tf",
+     "q": "A budget is a plan for how to spend and save money.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "A budget helps you decide what to spend and what to save.",
+     "t": "Saving money",
+     "l": 1
+    },
+    {
+     "id": "2-8",
+     "q": "Whose picture is printed on Indian currency notes?",
+     "o": [
+      "Rabindranath Tagore",
+      "Mahatma Gandhi",
+      "APJ Abdul Kalam",
+      "Jawaharlal Nehru"
+     ],
+     "a": 1,
+     "w": "Mahatma Gandhi's portrait is on Indian currency notes.",
+     "t": "Bank and ATM",
+     "l": 1
+    },
+    {
+     "id": "2-9",
+     "q": "Which is the fastest way to send a message today?",
+     "o": [
+      "A letter by post",
+      "A mobile phone",
+      "A pigeon",
+      "Shouting"
+     ],
+     "a": 1,
+     "w": "A phone message reaches in seconds. A letter takes days.",
+     "t": "Post office",
+     "l": 1
+    },
+    {
+     "id": "2-10",
+     "q": "Before sharing a news message, we should…",
+     "o": [
+      "Share it quickly",
+      "Check it from a trusted source",
+      "Add more things to it",
+      "Delete all messages"
+     ],
+     "a": 1,
+     "w": "Some messages are fake news. Check with a trusted adult or source first.",
+     "t": "True news",
+     "l": 2
+    },
+    {
+     "id": "2-11",
+     "q": "Which fast city train often runs underground or on tall pillars?",
+     "o": [
+      "Bullock cart",
+      "Metro train",
+      "Auto rickshaw",
+      "Bicycle"
+     ],
+     "a": 1,
+     "w": "Chennai has a metro too! It runs both underground and on pillars.",
+     "t": "Ways to travel",
+     "l": 1
+    },
+    {
+     "id": "2-12",
+     "q": "A footbridge helps people to…",
+     "o": [
+      "Drive cars faster",
+      "Walk safely across a busy road or river",
+      "Park buses",
+      "Fly kites"
+     ],
+     "a": 1,
+     "w": "On a footbridge, people walk above the traffic and stay safe.",
+     "t": "Ways to travel",
+     "l": 1
+    },
+    {
+     "id": "2-13",
+     "q": "The Sun rises in the…",
+     "o": [
+      "West",
+      "North",
+      "East",
+      "South"
+     ],
+     "a": 2,
+     "w": "The Sun always rises in the East and sets in the West.",
+     "t": "Directions",
+     "l": 1
+    },
+    {
+     "id": "2-14",
+     "q": "Hero challenge: you face North. Which way does your RIGHT hand point?",
+     "o": [
+      "East",
+      "West",
+      "South",
+      "North"
+     ],
+     "a": 0,
+     "w": "Face North: your right hand points East, your left hand points West, and South is behind you.",
+     "t": "Directions",
+     "l": 3
+    },
+    {
+     "id": "2-15",
+     "q": "A landmark is…",
+     "o": [
+      "A mark on your hand",
+      "A well-known place that helps us find the way",
+      "A type of map colour",
+      "A bus ticket"
+     ],
+     "a": 1,
+     "w": "'Turn left at the big temple' uses the temple as a landmark.",
+     "t": "Directions",
+     "l": 2
+    },
+    {
+     "id": "2-16",
+     "q": "Which is a smart way to save money?",
+     "o": [
+      "Buy every toy you see",
+      "Buy only what you need",
+      "Lose coins",
+      "Spend it all on the first day"
+     ],
+     "a": 1,
+     "w": "Buying only what we need leaves money to save.",
+     "t": "Saving money",
+     "l": 1
+    },
+    {
+     "id": "2-17",
+     "q": "Where do people keep their money safely and get a passbook?",
+     "o": [
+      "A bank",
+      "A park",
+      "A library",
+      "A bus stop"
+     ],
+     "a": 0,
+     "w": "A bank keeps money safe and gives a passbook with account details.",
+     "t": "Bank and ATM",
+     "l": 1
+    },
+    {
+     "id": "2-18",
+     "q": "A bank passbook shows…",
+     "o": [
+      "Cartoon stories",
+      "Account details like name and account number",
+      "Train timings",
+      "Recipes"
+     ],
+     "a": 1,
+     "w": "The passbook has your name, address, photo, account number and the bank's IFSC code.",
+     "t": "Bank and ATM",
+     "l": 2
+    },
+    {
+     "id": "2-19",
+     "q": "Who works at a hospital?",
+     "o": [
+      "Doctors and nurses",
+      "Pilots and sailors",
+      "Farmers and fishermen",
+      "Postmen and drivers only"
+     ],
+     "a": 0,
+     "w": "Doctors and nurses treat patients. Many other people help at a hospital too.",
+     "t": "Neighbourhood places",
+     "l": 1
+    },
+    {
+     "id": "2-20",
+     "q": "Long ago, how did people mostly talk to family living far away?",
+     "o": [
+      "Video calls",
+      "Letters by post",
+      "Emails",
+      "Text messages"
+     ],
+     "a": 1,
+     "w": "Before phones were common, people wrote letters. Letters were slow and sometimes got lost.",
+     "t": "Post office",
+     "l": 1
+    },
+    {
+     "id": "2-21",
+     "q": "You have ₹100 for the month and you spend ₹60. How much can you save?",
+     "o": [
+      "₹160",
+      "₹60",
+      "₹40",
+      "₹20"
+     ],
+     "a": 2,
+     "w": "100 − 60 = 40. You can save ₹40!",
+     "t": "Saving money",
+     "l": 2
+    },
+    {
+     "id": "2-22",
+     "q": "Hero challenge: a message says 'School is closed tomorrow!' What should you do?",
+     "o": [
+      "Forward it to everyone",
+      "Check with your teacher or parents first",
+      "Stay home without asking",
+      "Ignore all school messages"
+     ],
+     "a": 1,
+     "w": "Always check with a trusted adult before believing or sharing a message.",
+     "t": "True news",
+     "l": 3
+    },
+    {
+     "id": "2-x23",
+     "q": "Which is the best way to travel to a faraway country quickly?",
+     "w": "Aeroplanes fly fast across long distances.",
+     "t": "Ways to travel",
+     "l": 2,
+     "o": [
+      "Aeroplane",
+      "Bullock cart",
+      "Bicycle",
+      "Walking"
+     ],
+     "a": 0
+    },
+    {
+     "id": "2-x24",
+     "q": "Which of these keeps our money safe and pays a little extra called interest?",
+     "w": "Banks keep money safe and pay interest on savings.",
+     "t": "Bank and ATM",
+     "l": 1,
+     "o": [
+      "A bank",
+      "A shop",
+      "A park",
+      "A post box"
+     ],
+     "a": 0
+    },
+    {
+     "id": "2-x25",
+     "q": "What do we stick on a letter before posting it?",
+     "w": "A stamp shows that we have paid for the letter to be delivered.",
+     "t": "Post office",
+     "l": 2,
+     "o": [
+      "A postage stamp",
+      "A leaf",
+      "A sticker of a cartoon",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "id": "2-x26",
+     "q": "Asha gets ₹10 every day and saves it. How much will she save in a week?",
+     "w": "7 days × ₹10 = ₹70.",
+     "t": "Saving money",
+     "l": 2,
+     "type": "num",
+     "a": "70"
+    },
+    {
+     "id": "2-x27",
+     "q": "Where do we go to buy medicines?",
+     "w": "A chemist sells medicines, usually as the doctor prescribes.",
+     "t": "Neighbourhood places",
+     "l": 1,
+     "o": [
+      "Chemist (medical shop)",
+      "Bakery",
+      "Barber shop",
+      "Bank"
+     ],
+     "a": 0
+    },
+    {
+     "id": "2-x28",
+     "q": "Hero challenge: your school is to the North of your house. Which direction is your house from the school?",
+     "w": "If school is North of home, then home is South of school.",
+     "t": "Directions",
+     "l": 3,
+     "o": [
+      "South",
+      "North",
+      "East",
+      "West"
+     ],
+     "a": 0
+    },
+    {
+     "id": "2-x29",
+     "q": "Which is a trusted source of news?",
+     "w": "Trusted sources check facts before sharing.",
+     "t": "True news",
+     "l": 2,
+     "o": [
+      "An official newspaper or a teacher",
+      "A random forwarded message",
+      "A rumour",
+      "A stranger on the street"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "unit": 2,
+   "title": "Nature Trail",
+   "emoji": "🦜",
+   "mission": "Explore the Pachmarhi forest with Abha Didi.",
+   "cards": [
+    {
+     "e": "🥾",
+     "t": "The forest trip",
+     "d": "A class goes on a nature trail to the forest at Pachmarhi in Madhya Pradesh. Abha Didi, a nature scientist, guides them. A nature scientist studies plants and animals."
+    },
+    {
+     "e": "🕸️",
+     "t": "The web of life",
+     "d": "In the Web of Life game, a ball of yarn connects plants, animals, water and soil. If one part is removed, the web becomes weak. All living things depend on each other."
+    },
+    {
+     "e": "🦅",
+     "t": "Beaks tell a story",
+     "d": "An eagle's sharp, curved beak and claws catch prey. A sunbird's long, thin beak drinks nectar. A sparrow's short, strong beak cracks seeds."
+    },
+    {
+     "e": "🐞",
+     "t": "Insects",
+     "d": "Insects have 6 legs (three pairs) and 2 antennae (one pair). Ants, butterflies, bees and grasshoppers are insects. A spider has 8 legs, so it is NOT an insect."
+    },
+    {
+     "e": "🍃",
+     "t": "Leaves",
+     "d": "Leaves have different shapes, colours and textures. The thin lines on a leaf are called veins. Rubbing a crayon over a leaf shows its vein pattern."
+    },
+    {
+     "e": "🚫",
+     "t": "Forest rules",
+     "d": "In a forest or zoo: do not tease or feed animals, do not damage plants, do not throw garbage and do not carry polythene bags."
+    }
+   ],
+   "questions": [
+    {
+     "id": "3-1",
+     "q": "Where did the children go on their nature trail?",
+     "o": [
+      "Pachmarhi in Madhya Pradesh",
+      "Marina Beach in Chennai",
+      "The Thar Desert",
+      "A shopping mall"
+     ],
+     "a": 0,
+     "w": "The class visited the forest at Pachmarhi, Madhya Pradesh.",
+     "t": "Forest trip",
+     "l": 1
+    },
+    {
+     "id": "3-2",
+     "q": "Who guided the children on the nature trail?",
+     "o": [
+      "A bus driver",
+      "Abha Didi, a nature scientist",
+      "A shopkeeper",
+      "A cricket coach"
+     ],
+     "a": 1,
+     "w": "Abha Didi is a nature scientist who showed them the plants and animals.",
+     "t": "Forest trip",
+     "l": 1
+    },
+    {
+     "id": "3-3",
+     "q": "What does a nature scientist do?",
+     "o": [
+      "Builds roads",
+      "Studies plants and animals",
+      "Sells fruits",
+      "Flies planes"
+     ],
+     "a": 1,
+     "w": "Nature scientists study how plants and animals live, and help protect them.",
+     "t": "Forest trip",
+     "l": 1
+    },
+    {
+     "id": "3-4",
+     "q": "How many legs does an insect have?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     "a": 1,
+     "w": "Insects have 6 legs: three pairs.",
+     "t": "Insects",
+     "l": 1
+    },
+    {
+     "id": "3-5",
+     "q": "How many antennae does an insect have?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "None"
+     ],
+     "a": 1,
+     "w": "Insects have one pair of antennae. That makes 2. They use them to feel and smell.",
+     "t": "Insects",
+     "l": 1
+    },
+    {
+     "id": "3-6",
+     "q": "Which of these is NOT an insect?",
+     "o": [
+      "Ant",
+      "Butterfly",
+      "Spider",
+      "Grasshopper"
+     ],
+     "a": 2,
+     "w": "A spider has 8 legs. Insects have 6, so the spider is not an insect.",
+     "t": "Insects",
+     "l": 2
+    },
+    {
+     "id": "3-7",
+     "q": "A sunbird's long, thin beak helps it to…",
+     "o": [
+      "Crack nuts",
+      "Drink nectar from flowers",
+      "Tear meat",
+      "Dig the soil"
+     ],
+     "a": 1,
+     "w": "The thin beak reaches deep inside flowers to drink sweet nectar.",
+     "t": "Beaks",
+     "l": 1
+    },
+    {
+     "id": "3-8",
+     "q": "An eagle has a sharp, curved beak and strong claws to…",
+     "o": [
+      "Drink nectar",
+      "Catch and tear its prey",
+      "Build sand castles",
+      "Swim fast"
+     ],
+     "a": 1,
+     "w": "Eagles hunt. Their claws grab the prey and the hooked beak tears it.",
+     "t": "Beaks",
+     "l": 1
+    },
+    {
+     "id": "3-9",
+     "q": "A sparrow's short, strong beak is good for…",
+     "o": [
+      "Cracking seeds",
+      "Catching fish",
+      "Drinking nectar",
+      "Digging holes"
+     ],
+     "a": 0,
+     "w": "Sparrows eat seeds and grains, so they need a short, strong beak.",
+     "t": "Beaks",
+     "l": 1
+    },
+    {
+     "id": "3-10",
+     "q": "The thin lines on a leaf are called…",
+     "o": [
+      "Roots",
+      "Veins",
+      "Petals",
+      "Seeds"
+     ],
+     "a": 1,
+     "w": "Veins carry water and food through the leaf.",
+     "t": "Leaves",
+     "l": 1
+    },
+    {
+     "id": "3-11",
+     "type": "tf",
+     "q": "It is fine to tease and feed animals in a forest.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "False! Teasing upsets animals and our food can make them sick.",
+     "t": "Forest rules",
+     "l": 1
+    },
+    {
+     "id": "3-12",
+     "q": "Why should we NOT carry polythene bags into a forest?",
+     "o": [
+      "They are too heavy",
+      "Animals may eat them and get hurt",
+      "They are too colourful",
+      "Trees don't like the noise"
+     ],
+     "a": 1,
+     "w": "Plastic does not rot. Animals can choke on it, and it pollutes the forest.",
+     "t": "Forest rules",
+     "l": 2
+    },
+    {
+     "id": "3-13",
+     "q": "Compared with a common squirrel, the Indian Giant Squirrel is…",
+     "o": [
+      "Smaller and grey",
+      "Bigger and reddish",
+      "Blue with spots",
+      "Exactly the same"
+     ],
+     "a": 1,
+     "w": "The Indian Giant Squirrel is much bigger, reddish-brown and has a big bushy tail.",
+     "t": "Forest animals",
+     "l": 2
+    },
+    {
+     "id": "3-14",
+     "q": "The Web of Life game shows that…",
+     "o": [
+      "Only tigers are important",
+      "All living things depend on each other",
+      "Plants don't need water",
+      "Yarn is useful for knitting"
+     ],
+     "a": 1,
+     "w": "Plants, animals, water and soil are all connected, like threads in a web.",
+     "t": "Web of life",
+     "l": 2
+    },
+    {
+     "id": "3-15",
+     "q": "Hero challenge: if all the deer in a forest disappeared, the tigers would…",
+     "o": [
+      "Get bigger",
+      "Not have enough food",
+      "Start eating grass",
+      "Learn to fly"
+     ],
+     "a": 1,
+     "w": "Tigers eat deer. Remove the deer and the tigers go hungry, so the web of life weakens.",
+     "t": "Web of life",
+     "l": 3
+    },
+    {
+     "id": "3-16",
+     "q": "A turtle's hard shell is mainly for…",
+     "o": [
+      "Protection",
+      "Flying",
+      "Decoration",
+      "Making noise"
+     ],
+     "a": 0,
+     "w": "The hard shell protects the turtle's soft body from enemies.",
+     "t": "Water animals",
+     "l": 1
+    },
+    {
+     "id": "3-17",
+     "q": "A gharial has a long, narrow snout. It helps the gharial to…",
+     "o": [
+      "Catch fish",
+      "Climb trees",
+      "Eat grass",
+      "Smell flowers"
+     ],
+     "a": 0,
+     "w": "Its thin snout snaps sideways quickly in water to catch fish.",
+     "t": "Water animals",
+     "l": 2
+    },
+    {
+     "id": "3-18",
+     "q": "Which animal can live both on land and in water?",
+     "o": [
+      "Fish",
+      "Frog",
+      "Camel",
+      "Eagle"
+     ],
+     "a": 1,
+     "w": "Frogs can jump on land and swim in water.",
+     "t": "Water animals",
+     "l": 1
+    },
+    {
+     "id": "3-19",
+     "q": "Fish use their ___ to swim.",
+     "o": [
+      "Fins",
+      "Legs",
+      "Wings",
+      "Ears"
+     ],
+     "a": 0,
+     "w": "Fins and the tail push the fish through water.",
+     "t": "Water animals",
+     "l": 1
+    },
+    {
+     "id": "3-20",
+     "q": "A hornbill is easy to spot because of its…",
+     "o": [
+      "Tiny legs",
+      "Large curved beak with a horn-like top",
+      "Blue fur",
+      "Short neck"
+     ],
+     "a": 1,
+     "w": "The hornbill has a big curved beak with a 'horn' on top called a casque.",
+     "t": "Beaks",
+     "l": 2
+    },
+    {
+     "id": "3-21",
+     "q": "How does a snake move?",
+     "o": [
+      "It hops",
+      "It slithers on its belly",
+      "It flies",
+      "It walks on four legs"
+     ],
+     "a": 1,
+     "w": "Snakes have no legs. They slither by moving their body in curves.",
+     "t": "Forest animals",
+     "l": 1
+    },
+    {
+     "id": "3-22",
+     "q": "Footprints in the mud near a pond can tell us…",
+     "o": [
+      "What time it is",
+      "Which animals came to drink water",
+      "How deep the pond is",
+      "Who planted the trees"
+     ],
+     "a": 1,
+     "w": "Different animals leave different footprints, like clues in a detective story!",
+     "t": "Forest animals",
+     "l": 2
+    },
+    {
+     "id": "3-23",
+     "q": "When you rub a crayon on paper placed over a leaf, you see the leaf's…",
+     "o": [
+      "Vein pattern",
+      "Roots",
+      "Flowers",
+      "Seeds"
+     ],
+     "a": 0,
+     "w": "This 'leaf autograph' shows the shape and veins of the leaf.",
+     "t": "Leaves",
+     "l": 2
+    },
+    {
+     "id": "3-24",
+     "q": "The gaur (Indian bison) looks like a…",
+     "o": [
+      "Buffalo",
+      "Monkey",
+      "Peacock",
+      "Snake"
+     ],
+     "a": 0,
+     "w": "The gaur looks like a buffalo but is even bigger and stronger.",
+     "t": "Forest animals",
+     "l": 2
+    },
+    {
+     "id": "3-x25",
+     "q": "Which of these is an insect?",
+     "w": "A butterfly has 6 legs and 2 antennae.",
+     "t": "Insects",
+     "l": 1,
+     "o": [
+      "Butterfly",
+      "Spider",
+      "Snake",
+      "Earthworm"
+     ],
+     "a": 0
+    },
+    {
+     "id": "3-x26",
+     "q": "A parrot's strong curved beak helps it to…",
+     "w": "Parrots crack hard nuts and bite fruits with their curved beaks.",
+     "t": "Beaks",
+     "l": 2,
+     "o": [
+      "Crack nuts and eat fruits",
+      "Catch fish",
+      "Drink nectar",
+      "Dig the ground"
+     ],
+     "a": 0
+    },
+    {
+     "id": "3-x27",
+     "q": "Ducks have webbed feet. These help them to…",
+     "w": "Webbed feet push water like paddles.",
+     "t": "Water animals",
+     "l": 2,
+     "o": [
+      "Swim",
+      "Climb trees",
+      "Dig holes",
+      "Fly faster"
+     ],
+     "a": 0
+    },
+    {
+     "id": "3-x28",
+     "q": "Throwing garbage in a forest is…",
+     "w": "Garbage can hurt animals and spoil their homes.",
+     "t": "Forest rules",
+     "l": 1,
+     "o": [
+      "Wrong, because it harms animals and plants",
+      "Good for trees",
+      "Allowed on weekends",
+      "Fun"
+     ],
+     "a": 0
+    },
+    {
+     "id": "3-x29",
+     "q": "Why do leaves look different from each other?",
+     "w": "Every plant has its own kind of leaf.",
+     "t": "Leaves",
+     "l": 2,
+     "o": [
+      "They have different shapes, colours and textures",
+      "They are all the same",
+      "Leaves have no shape",
+      "Only colour changes"
+     ],
+     "a": 0
+    },
+    {
+     "id": "3-x30",
+     "q": "Hero challenge: if all the bees disappeared, many plants would…",
+     "w": "Bees carry pollen from flower to flower so fruits can form.",
+     "t": "Web of life",
+     "l": 3,
+     "o": [
+      "Not get pollinated and make fewer fruits",
+      "Grow faster",
+      "Fly away",
+      "Become insects"
+     ],
+     "a": 0
+    },
+    {
+     "id": "3-x31",
+     "q": "Which animal is called the king of the jungle?",
+     "w": "The lion is often called the king of the jungle.",
+     "t": "Forest animals",
+     "l": 1,
+     "o": [
+      "Lion",
+      "Rabbit",
+      "Squirrel",
+      "Frog"
+     ],
+     "a": 0
+    },
+    {
+     "id": "3-x32",
+     "q": "Pachmarhi is a hill station in which state?",
+     "w": "Pachmarhi is in Madhya Pradesh.",
+     "t": "Forest trip",
+     "l": 2,
+     "o": [
+      "Madhya Pradesh",
+      "Tamil Nadu",
+      "Kerala",
+      "Punjab"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "unit": 2,
+   "title": "Growing Up With Nature",
+   "emoji": "🌺",
+   "mission": "Learn how villages live in harmony with nature.",
+   "cards": [
+    {
+     "e": "🔥",
+     "t": "Flame of the forest",
+     "d": "The Palash tree has bright orange-red flowers. When it blooms, the forest looks like it is on fire, so it is called the 'flame of the forest'."
+    },
+    {
+     "e": "🛖",
+     "t": "Natural houses",
+     "d": "In the story, village houses are made of clay, hay and cow dung. These natural materials keep the house cool in summer."
+    },
+    {
+     "e": "🎨",
+     "t": "Natural colours",
+     "d": "Colours (dyes) can be made from flowers, leaves, beetroot and turmeric. Grandmother paints the walls with rice flour mixed with water. Gond art shows trees, animals and people."
+    },
+    {
+     "e": "🫙",
+     "t": "Storing grain",
+     "d": "Neem leaves are kept in grain pots to keep insects away. In Uttarakhand, a Tumri is a grain container made from a dried bottle gourd."
+    },
+    {
+     "e": "🌿",
+     "t": "Healing plants",
+     "d": "Tulsi helps with cold and cough. Neem keeps insects away, and its twigs were used to clean teeth. Ajwain helps with stomach aches."
+    },
+    {
+     "e": "🐝",
+     "t": "Respecting nature",
+     "d": "The Jenu Kurubas of Karnataka collect honey ('Jenu' means honey) and sing songs to say sorry to the bees. Sacred groves are forest patches protected by villagers."
+    }
+   ],
+   "questions": [
+    {
+     "id": "4-1",
+     "q": "The Palash tree is also called the…",
+     "o": [
+      "King of fruits",
+      "Flame of the forest",
+      "Queen of the night",
+      "Tree of gold"
+     ],
+     "a": 1,
+     "w": "Its bright orange-red flowers make the forest look like it is on fire.",
+     "t": "Palash",
+     "l": 1
+    },
+    {
+     "id": "4-2",
+     "q": "What colour are Palash flowers?",
+     "o": [
+      "White",
+      "Blue",
+      "Bright orange-red",
+      "Purple"
+     ],
+     "a": 2,
+     "w": "Palash flowers are bright orange-red.",
+     "t": "Palash",
+     "l": 1
+    },
+    {
+     "id": "4-3",
+     "q": "In the story, the village houses were made of…",
+     "o": [
+      "Glass and steel",
+      "Clay, hay and cow dung",
+      "Plastic sheets",
+      "Ice blocks"
+     ],
+     "a": 1,
+     "w": "Clay, hay and cow dung are natural materials that keep houses cool.",
+     "t": "Natural houses",
+     "l": 1
+    },
+    {
+     "id": "4-4",
+     "q": "A natural dye can be made from…",
+     "o": [
+      "Flowers, leaves and beetroot",
+      "Plastic and paint",
+      "Stones and sand only",
+      "Petrol"
+     ],
+     "a": 0,
+     "w": "Boiling coloured flowers, leaves or beetroot in water gives natural colour.",
+     "t": "Natural colours",
+     "l": 1
+    },
+    {
+     "id": "4-5",
+     "q": "Why are neem leaves kept inside grain pots?",
+     "o": [
+      "To add taste",
+      "To keep insects away",
+      "To make it smell sweet",
+      "To change the colour"
+     ],
+     "a": 1,
+     "w": "Neem leaves keep insects and pests away, so the grain stays safe.",
+     "t": "Storing grain",
+     "l": 1
+    },
+    {
+     "id": "4-6",
+     "q": "A Tumri from Uttarakhand is a grain container made from…",
+     "o": [
+      "A dried bottle gourd",
+      "A steel box",
+      "A plastic bag",
+      "A glass jar"
+     ],
+     "a": 0,
+     "w": "A dried, hollow bottle gourd (lauki) becomes a natural container.",
+     "t": "Storing grain",
+     "l": 2
+    },
+    {
+     "id": "4-7",
+     "q": "The word 'Jenu' in the name Jenu Kurubas means…",
+     "o": [
+      "Rice",
+      "Honey",
+      "Forest",
+      "Water"
+     ],
+     "a": 1,
+     "w": "Jenu means honey. The Jenu Kurubas of Karnataka are honey collectors.",
+     "t": "Respecting nature",
+     "l": 2
+    },
+    {
+     "id": "4-8",
+     "q": "When they collect honey, the Jenu Kurubas sing songs to…",
+     "o": [
+      "Scare the bees",
+      "Say sorry to the bees",
+      "Call the rain",
+      "Wake up the birds"
+     ],
+     "a": 1,
+     "w": "They say sorry to the bees for taking their honey. That shows respect for nature.",
+     "t": "Respecting nature",
+     "l": 2
+    },
+    {
+     "id": "4-9",
+     "q": "Sacred groves are…",
+     "o": [
+      "Shopping streets",
+      "Forest patches protected by local people",
+      "Swimming pools",
+      "Cricket grounds"
+     ],
+     "a": 1,
+     "w": "Villagers protect these forests, so their trees and animals stay safe.",
+     "t": "Respecting nature",
+     "l": 2
+    },
+    {
+     "id": "4-10",
+     "q": "Tulsi leaves are often used at home for…",
+     "o": [
+      "Cold and cough",
+      "Painting walls",
+      "Making paper",
+      "Washing clothes"
+     ],
+     "a": 0,
+     "w": "Tulsi tea is a home remedy for cold and cough.",
+     "t": "Healing plants",
+     "l": 1
+    },
+    {
+     "id": "4-11",
+     "q": "Long ago, many people cleaned their teeth with twigs of the…",
+     "o": [
+      "Mango tree",
+      "Neem tree",
+      "Coconut tree",
+      "Banana plant"
+     ],
+     "a": 1,
+     "w": "Neem twigs kill germs, so people chewed them to clean their teeth.",
+     "t": "Healing plants",
+     "l": 2
+    },
+    {
+     "id": "4-12",
+     "q": "Gond art paintings usually show…",
+     "o": [
+      "Cars and trains",
+      "Trees, animals, birds and people",
+      "Numbers and letters",
+      "Robots"
+     ],
+     "a": 1,
+     "w": "Gond art uses natural colours and shows life in nature.",
+     "t": "Natural colours",
+     "l": 2
+    },
+    {
+     "id": "4-13",
+     "q": "Grandmother made white paint for the walls using…",
+     "o": [
+      "Rice flour and water",
+      "Milk and sugar",
+      "Salt and oil",
+      "Soap and sand"
+     ],
+     "a": 0,
+     "w": "Rice flour mixed with water makes a natural white paint.",
+     "t": "Natural colours",
+     "l": 2
+    },
+    {
+     "id": "4-14",
+     "q": "On festival day, the village in the story started using electricity from…",
+     "o": [
+      "Coal",
+      "Sunlight (solar energy)",
+      "Candles",
+      "Batteries only"
+     ],
+     "a": 1,
+     "w": "The village became solar-powered. Solar panels turn sunlight into electricity.",
+     "t": "Solar energy",
+     "l": 1
+    },
+    {
+     "id": "4-15",
+     "type": "tf",
+     "q": "Solar energy is clean and does not make smoke.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Sunlight gives energy without smoke or ash.",
+     "t": "Solar energy",
+     "l": 1
+    },
+    {
+     "id": "4-16",
+     "q": "The festival Vat Purnima is linked to which tree?",
+     "o": [
+      "Banyan",
+      "Mango",
+      "Coconut",
+      "Pine"
+     ],
+     "a": 0,
+     "w": "On Vat Purnima, people worship the banyan (vat) tree.",
+     "t": "Festivals and nature",
+     "l": 2
+    },
+    {
+     "id": "4-17",
+     "q": "During Bail Pola, farmers thank which animals for their hard work?",
+     "o": [
+      "Cats",
+      "Bulls and oxen",
+      "Parrots",
+      "Fish"
+     ],
+     "a": 1,
+     "w": "Bulls and oxen help farmers plough fields, so farmers thank them on Bail Pola.",
+     "t": "Festivals and nature",
+     "l": 2
+    },
+    {
+     "id": "4-18",
+     "q": "Which of these is NOT a natural material?",
+     "o": [
+      "Clay",
+      "Bamboo",
+      "Plastic",
+      "Hay"
+     ],
+     "a": 2,
+     "w": "Plastic is made in factories and takes hundreds of years to break down.",
+     "t": "Natural houses",
+     "l": 1
+    },
+    {
+     "id": "4-19",
+     "q": "What happens when people cut down too many trees?",
+     "o": [
+      "Animals and birds lose their homes",
+      "More rain falls everywhere",
+      "The air becomes cleaner",
+      "Nothing happens"
+     ],
+     "a": 0,
+     "w": "Forests are homes for many animals. Cutting too many trees also makes the soil wash away.",
+     "t": "Respecting nature",
+     "l": 2
+    },
+    {
+     "id": "4-20",
+     "q": "A first-aid box should have…",
+     "o": [
+      "Toys and sweets",
+      "Bandages, cotton and antiseptic",
+      "Books and pencils",
+      "Spoons and plates"
+     ],
+     "a": 1,
+     "w": "A first-aid box helps clean and cover small cuts and wounds.",
+     "t": "First aid",
+     "l": 1
+    },
+    {
+     "id": "4-21",
+     "q": "Why is first aid important?",
+     "o": [
+      "It gives quick help before a doctor comes",
+      "It replaces doctors forever",
+      "It is a game",
+      "It makes wounds bigger"
+     ],
+     "a": 0,
+     "w": "First aid stops an injury from getting worse until a doctor can help.",
+     "t": "First aid",
+     "l": 2
+    },
+    {
+     "id": "4-22",
+     "q": "Which of these do we get from nature to make clothes?",
+     "o": [
+      "Cotton",
+      "Plastic",
+      "Glass",
+      "Iron"
+     ],
+     "a": 0,
+     "w": "Cotton grows on cotton plants. Wool, silk and jute also come from nature.",
+     "t": "Gifts of nature",
+     "l": 1
+    },
+    {
+     "id": "4-x23",
+     "q": "Which plant is often kept at home and worshipped, and is good for cold and cough?",
+     "w": "Tulsi (holy basil) leaves are used for cold and cough.",
+     "t": "Healing plants",
+     "l": 1,
+     "o": [
+      "Tulsi",
+      "Cactus",
+      "Rose",
+      "Money plant"
+     ],
+     "a": 0
+    },
+    {
+     "id": "4-x24",
+     "q": "Turmeric can be used to make which natural colour?",
+     "w": "Turmeric (manjal) gives a bright yellow colour.",
+     "t": "Natural colours",
+     "l": 2,
+     "o": [
+      "Yellow",
+      "Blue",
+      "Black",
+      "Green"
+     ],
+     "a": 0
+    },
+    {
+     "id": "4-x25",
+     "q": "Why are bamboo baskets coated with cow dung for storing grain?",
+     "w": "The coating protects stored grain from pests.",
+     "t": "Storing grain",
+     "l": 2,
+     "o": [
+      "To keep insects and pests away",
+      "To make them heavy",
+      "To make them smell nice",
+      "For decoration"
+     ],
+     "a": 0
+    },
+    {
+     "id": "4-x26",
+     "q": "Which of these do we get from nature to build houses?",
+     "w": "Wood, clay and stone all come from nature.",
+     "t": "Gifts of nature",
+     "l": 1,
+     "o": [
+      "Wood, clay and stone",
+      "Plastic only",
+      "Glass only",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "id": "4-x27",
+     "q": "Nag Panchami is a festival linked to which animal?",
+     "w": "On Nag Panchami people worship snakes.",
+     "t": "Festivals and nature",
+     "l": 2,
+     "o": [
+      "Snakes",
+      "Elephants",
+      "Peacocks",
+      "Fish"
+     ],
+     "a": 0
+    },
+    {
+     "id": "4-x28",
+     "q": "Hero challenge: which action best shows 'growing up with nature'?",
+     "w": "Using nature carefully keeps it healthy for the future.",
+     "t": "Respecting nature",
+     "l": 3,
+     "o": [
+      "Planting trees and using natural things wisely",
+      "Cutting all the trees",
+      "Burning plastic",
+      "Wasting water"
+     ],
+     "a": 0
+    },
+    {
+     "id": "4-x29",
+     "q": "Solar panels turn sunlight into…",
+     "w": "Solar panels make electricity from sunlight.",
+     "t": "Solar energy",
+     "l": 1,
+     "o": [
+      "Electricity",
+      "Water",
+      "Food",
+      "Wind"
+     ],
+     "a": 0
+    },
+    {
+     "id": "4-x30",
+     "q": "You get a small cut. What is the first thing to do?",
+     "w": "Clean the cut, then cover it with a bandage.",
+     "t": "First aid",
+     "l": 2,
+     "o": [
+      "Wash it with clean water and cover it",
+      "Put mud on it",
+      "Ignore it forever",
+      "Scratch it"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "unit": 3,
+   "title": "Food for Health",
+   "emoji": "🥗",
+   "mission": "Power up with the six tastes and the food groups.",
+   "cards": [
+    {
+     "e": "👅",
+     "t": "The six tastes",
+     "d": "Our food has six tastes (shad rasa): sweet (jaggery), sour (tamarind), salty (salt), pungent or spicy (green chilli), bitter (neem) and astringent (raw mango). Ugadi Pachadi has all six!"
+    },
+    {
+     "e": "⚡",
+     "t": "Energy-giving foods",
+     "d": "Rice, wheat, potato, banana, millets, ghee and oil give us energy to work and play."
+    },
+    {
+     "e": "💪",
+     "t": "Body-building foods",
+     "d": "Milk, eggs, pulses (dal), nuts, paneer, fish and soybean help our body grow and build strong muscles."
+    },
+    {
+     "e": "🛡️",
+     "t": "Protective foods",
+     "d": "Fruits and vegetables like carrot, spinach, amla, guava, orange and papaya protect us from diseases."
+    },
+    {
+     "e": "🍟",
+     "t": "Junk food",
+     "d": "Chips, soft drinks, burgers and pizza have too much oil, salt and sugar. They are fine once in a while, but not every day."
+    },
+    {
+     "e": "🍳",
+     "t": "Cooking methods",
+     "d": "Idli is steamed, puri is fried, cake and bread are baked, and rice is boiled. Ragi, jowar and bajra are healthy millets. A solar cooker uses sunlight, so it makes no smoke."
+    }
+   ],
+   "questions": [
+    {
+     "id": "5-1",
+     "q": "How many tastes are there in 'shad rasa'?",
+     "o": [
+      "3",
+      "4",
+      "6",
+      "10"
+     ],
+     "a": 2,
+     "w": "Shad means six: sweet, sour, salty, pungent, bitter and astringent.",
+     "t": "Six tastes",
+     "l": 1
+    },
+    {
+     "id": "5-2",
+     "q": "Tamarind (puli) tastes…",
+     "o": [
+      "Sweet",
+      "Sour",
+      "Bitter",
+      "Salty"
+     ],
+     "a": 1,
+     "w": "Tamarind is sour. That's why it is used in sambar and rasam!",
+     "t": "Six tastes",
+     "l": 1
+    },
+    {
+     "id": "5-3",
+     "q": "Neem tastes…",
+     "o": [
+      "Sweet",
+      "Salty",
+      "Bitter",
+      "Sour"
+     ],
+     "a": 2,
+     "w": "Neem is very bitter.",
+     "t": "Six tastes",
+     "l": 1
+    },
+    {
+     "id": "5-4",
+     "q": "Jaggery (vellam) tastes…",
+     "o": [
+      "Sweet",
+      "Bitter",
+      "Pungent",
+      "Sour"
+     ],
+     "a": 0,
+     "w": "Jaggery is sweet. It is made from sugarcane juice.",
+     "t": "Six tastes",
+     "l": 1
+    },
+    {
+     "id": "5-5",
+     "q": "A green chilli tastes…",
+     "o": [
+      "Sweet",
+      "Pungent (spicy)",
+      "Sour",
+      "Salty"
+     ],
+     "a": 1,
+     "w": "Chillies are pungent. They feel hot and spicy in the mouth.",
+     "t": "Six tastes",
+     "l": 1
+    },
+    {
+     "id": "5-6",
+     "q": "Which food is the book's example of an astringent taste?",
+     "o": [
+      "Raw mango",
+      "Sugar",
+      "Salt",
+      "Lemon"
+     ],
+     "a": 0,
+     "w": "Astringent food makes your mouth feel dry and tight, like raw mango.",
+     "t": "Six tastes",
+     "l": 2
+    },
+    {
+     "id": "5-7",
+     "q": "What is special about Ugadi Pachadi?",
+     "o": [
+      "It is very cold",
+      "It has all six tastes",
+      "It is only sweet",
+      "It is a drink made of milk"
+     ],
+     "a": 1,
+     "w": "Ugadi Pachadi mixes all six tastes, a reminder that life has every kind of moment.",
+     "t": "Six tastes",
+     "l": 2
+    },
+    {
+     "id": "5-8",
+     "q": "Rice, wheat and potato are mainly…",
+     "o": [
+      "Energy-giving foods",
+      "Body-building foods",
+      "Protective foods",
+      "Junk foods"
+     ],
+     "a": 0,
+     "w": "They give us energy to run, play and study.",
+     "t": "Food groups",
+     "l": 1
+    },
+    {
+     "id": "5-9",
+     "q": "Milk, eggs, dal and nuts are mainly…",
+     "o": [
+      "Energy-giving foods",
+      "Body-building foods",
+      "Junk foods",
+      "Drinks"
+     ],
+     "a": 1,
+     "w": "Body-building foods help us grow and make our muscles strong.",
+     "t": "Food groups",
+     "l": 1
+    },
+    {
+     "id": "5-10",
+     "q": "Fruits and vegetables are protective foods. They…",
+     "o": [
+      "Protect us from diseases",
+      "Make us sleepy",
+      "Make us taller overnight",
+      "Give no benefit"
+     ],
+     "a": 0,
+     "w": "Fruits and vegetables help our body fight germs and stay healthy.",
+     "t": "Food groups",
+     "l": 1
+    },
+    {
+     "id": "5-11",
+     "q": "Why do we need to eat many kinds of food?",
+     "o": [
+      "Because no single food has all the nutrients",
+      "To make the plate colourful only",
+      "Because one food is boring",
+      "We don't need to"
+     ],
+     "a": 0,
+     "w": "Each food gives different nutrients, so we need a mix to stay healthy.",
+     "t": "Food groups",
+     "l": 2
+    },
+    {
+     "id": "5-12",
+     "q": "Junk food has too much…",
+     "o": [
+      "Water and fibre",
+      "Oil, salt and sugar",
+      "Vitamins",
+      "Vegetables"
+     ],
+     "a": 1,
+     "w": "Too much oil, salt and sugar is bad for our heart, teeth and weight.",
+     "t": "Junk food",
+     "l": 1
+    },
+    {
+     "id": "5-13",
+     "q": "Which one is junk food?",
+     "o": [
+      "Idli",
+      "Banana",
+      "Chips",
+      "Dal"
+     ],
+     "a": 2,
+     "w": "Chips are fried and very salty. The others are healthy foods.",
+     "t": "Junk food",
+     "l": 1
+    },
+    {
+     "id": "5-14",
+     "q": "Idli is cooked by…",
+     "o": [
+      "Frying",
+      "Steaming",
+      "Baking",
+      "Grilling"
+     ],
+     "a": 1,
+     "w": "Idli batter is steamed in an idli cooker.",
+     "t": "Cooking methods",
+     "l": 1
+    },
+    {
+     "id": "5-15",
+     "q": "Puri is cooked by…",
+     "o": [
+      "Steaming",
+      "Boiling",
+      "Frying",
+      "Freezing"
+     ],
+     "a": 2,
+     "w": "Puri is fried in hot oil until it puffs up.",
+     "t": "Cooking methods",
+     "l": 1
+    },
+    {
+     "id": "5-16",
+     "q": "Cake and bread are…",
+     "o": [
+      "Baked",
+      "Boiled",
+      "Steamed",
+      "Eaten raw"
+     ],
+     "a": 0,
+     "w": "Cake and bread are baked in an oven.",
+     "t": "Cooking methods",
+     "l": 1
+    },
+    {
+     "id": "5-17",
+     "q": "Ragi, jowar and bajra are…",
+     "o": [
+      "Millets",
+      "Fruits",
+      "Junk foods",
+      "Spices"
+     ],
+     "a": 0,
+     "w": "Millets are healthy grains. Ragi dosa and ragi kali are great millet dishes!",
+     "t": "Millets",
+     "l": 1
+    },
+    {
+     "id": "5-18",
+     "q": "A solar cooker cooks food using…",
+     "o": [
+      "Gas",
+      "Sunlight",
+      "Firewood",
+      "Coal"
+     ],
+     "a": 1,
+     "w": "A solar cooker traps the Sun's heat, so there is no smoke or ash.",
+     "t": "Cooking methods",
+     "l": 1
+    },
+    {
+     "id": "5-19",
+     "q": "How does drinking water help our body?",
+     "o": [
+      "It helps digest food and remove waste",
+      "It makes us sleepy",
+      "It colours our hair",
+      "It does nothing"
+     ],
+     "a": 0,
+     "w": "Water helps digestion and removes waste as urine and sweat.",
+     "t": "Water",
+     "l": 2
+    },
+    {
+     "id": "5-20",
+     "q": "Watermelon and cucumber have lots of…",
+     "o": [
+      "Oil",
+      "Water",
+      "Sugar syrup",
+      "Salt"
+     ],
+     "a": 1,
+     "w": "They are full of water, which keeps us cool on a hot Chennai day!",
+     "t": "Water",
+     "l": 1
+    },
+    {
+     "id": "5-21",
+     "q": "Before buying a packet of food, we should check its…",
+     "o": [
+      "Expiry date",
+      "Colour of the box",
+      "Number of letters",
+      "Price only"
+     ],
+     "a": 0,
+     "w": "The expiry date tells us until when the food is safe to eat.",
+     "t": "Food labels",
+     "l": 2
+    },
+    {
+     "id": "5-22",
+     "q": "Hero challenge: your friend eats only chips and soft drinks. What is the best advice?",
+     "o": [
+      "Eat more chips",
+      "Eat fruits, vegetables, dal and rice too",
+      "Skip all meals",
+      "Drink only soft drinks"
+     ],
+     "a": 1,
+     "w": "A balanced plate has energy, body-building and protective foods.",
+     "t": "Junk food",
+     "l": 3
+    },
+    {
+     "id": "5-23",
+     "q": "Hero challenge: sambar has which tastes?",
+     "o": [
+      "Only sweet",
+      "Sour, salty and spicy",
+      "Only bitter",
+      "No taste"
+     ],
+     "a": 1,
+     "w": "Tamarind makes it sour, salt makes it salty and chilli makes it spicy.",
+     "t": "Six tastes",
+     "l": 3
+    },
+    {
+     "id": "5-x24",
+     "q": "Which is a protective food?",
+     "w": "Carrots and other vegetables protect us from diseases.",
+     "t": "Food groups",
+     "l": 1,
+     "o": [
+      "Carrot",
+      "Chips",
+      "Sweets",
+      "Soft drink"
+     ],
+     "a": 0
+    },
+    {
+     "id": "5-x25",
+     "q": "Paneer and dal are mainly…",
+     "w": "Paneer and dal have protein that builds the body.",
+     "t": "Food groups",
+     "l": 2,
+     "o": [
+      "Body-building foods",
+      "Junk foods",
+      "Energy-free foods",
+      "Drinks"
+     ],
+     "a": 0
+    },
+    {
+     "id": "5-x26",
+     "q": "Lemon tastes…",
+     "w": "Lemon is sour.",
+     "t": "Six tastes",
+     "l": 1,
+     "o": [
+      "Sour",
+      "Sweet",
+      "Bitter",
+      "Salty"
+     ],
+     "a": 0
+    },
+    {
+     "id": "5-x27",
+     "q": "Popcorn is made by…",
+     "w": "Heat makes corn kernels pop!",
+     "t": "Cooking methods",
+     "l": 2,
+     "o": [
+      "Roasting or heating corn",
+      "Steaming",
+      "Freezing",
+      "Eating raw"
+     ],
+     "a": 0
+    },
+    {
+     "id": "5-x28",
+     "q": "How many glasses of water should a child drink in a day?",
+     "w": "Water keeps our body working well.",
+     "t": "Water",
+     "l": 1,
+     "o": [
+      "About 6 to 8 glasses",
+      "1 glass",
+      "None",
+      "30 glasses"
+     ],
+     "a": 0
+    },
+    {
+     "id": "5-x29",
+     "q": "Ragi is a millet that is rich in…",
+     "w": "Ragi (finger millet) gives calcium for strong bones and teeth.",
+     "t": "Millets",
+     "l": 2,
+     "o": [
+      "Calcium, good for bones",
+      "Plastic",
+      "Sugar only",
+      "Salt only"
+     ],
+     "a": 0
+    },
+    {
+     "id": "5-x30",
+     "q": "Hero challenge: which plate is most balanced?",
+     "w": "It has energy, body-building and protective foods.",
+     "t": "Food groups",
+     "l": 3,
+     "o": [
+      "Rice, dal, vegetable curry and curd",
+      "Only rice",
+      "Only sweets",
+      "Chips and cola"
+     ],
+     "a": 0
+    },
+    {
+     "id": "5-x31",
+     "q": "Eating too much sugar can harm our…",
+     "w": "Too much sugar causes tooth decay.",
+     "t": "Junk food",
+     "l": 2,
+     "o": [
+      "Teeth",
+      "Hair colour",
+      "Eyesight only",
+      "Height"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "unit": 3,
+   "title": "Happy and Healthy Living",
+   "emoji": "😊",
+   "mission": "Learn the secrets of a strong, happy and safe hero.",
+   "cards": [
+    {
+     "e": "🌾",
+     "t": "Journey of a grain",
+     "d": "A farmer sows seeds. Sun, water, soil and earthworms help the crop grow. It is harvested, sent to shops, and cooked at home before it reaches our plate."
+    },
+    {
+     "e": "🙏",
+     "t": "Thank and don't waste",
+     "d": "Many people and nature worked hard to bring us food. Wasting food is not fair to them. Take only what you can eat. Festivals like Pongal, Onam and Lohri thank nature for food."
+    },
+    {
+     "e": "🥜",
+     "t": "Mindful eating",
+     "d": "Mindful eating means eating slowly and noticing each bite. Teeth chew the food, saliva mixes with it in the mouth, and the tongue tastes it and helps us swallow."
+    },
+    {
+     "e": "⚽",
+     "t": "Play and exercise",
+     "d": "Running, cycling, skipping and games like kho-kho and gilli-danda keep us strong. Yoga improves our posture and keeps the body flexible."
+    },
+    {
+     "e": "😴",
+     "t": "Sleep",
+     "d": "Sleep takes away tiredness and helps us focus. Without enough sleep we feel tired, sleepy and grumpy."
+    },
+    {
+     "e": "🛡️",
+     "t": "Safe and unsafe touch",
+     "d": "A safe touch, like a hug from a parent, feels comfortable. A touch that makes you scared or uneasy is unsafe, even from someone you know. Say NO, move away and tell a trusted adult."
+    }
+   ],
+   "questions": [
+    {
+     "id": "6-1",
+     "q": "Who grows the grain we eat?",
+     "o": [
+      "A farmer",
+      "A pilot",
+      "A painter",
+      "A tailor"
+     ],
+     "a": 0,
+     "w": "Farmers sow, water and care for crops until harvest.",
+     "t": "Journey of a grain",
+     "l": 1
+    },
+    {
+     "id": "6-2",
+     "q": "How do earthworms help crops grow?",
+     "o": [
+      "They eat the crops",
+      "They make the soil soft and rich",
+      "They bring rain",
+      "They scare birds"
+     ],
+     "a": 1,
+     "w": "Earthworms dig tunnels that let in air and water, and their waste makes the soil rich.",
+     "t": "Journey of a grain",
+     "l": 2
+    },
+    {
+     "id": "6-3",
+     "type": "order",
+     "q": "Put the journey of a grain in the right order.",
+     "o": [
+      "Farmer sows the seeds",
+      "Crop grows with sun and water",
+      "Crop is harvested",
+      "Grain is sold at a shop",
+      "Food is cooked and eaten"
+     ],
+     "w": "From the field to the shop to your plate, many people help along the way.",
+     "t": "Journey of a grain",
+     "l": 2
+    },
+    {
+     "id": "6-4",
+     "q": "Which of these does NOT help a grain grow?",
+     "o": [
+      "Water",
+      "Sunlight",
+      "Soil",
+      "Fire"
+     ],
+     "a": 3,
+     "w": "Fire would burn the crop. Water, sunlight and soil help it grow.",
+     "t": "Journey of a grain",
+     "l": 1
+    },
+    {
+     "id": "6-5",
+     "q": "Why is wasting food not good?",
+     "o": [
+      "Many people worked hard to bring it to us",
+      "Food is always free",
+      "Plates get dirty",
+      "It is fun to waste"
+     ],
+     "a": 0,
+     "w": "Farmers, shopkeepers and cooks all worked for our food, and many people don't have enough.",
+     "t": "Thank and don't waste",
+     "l": 1
+    },
+    {
+     "id": "6-6",
+     "q": "Mindful eating means…",
+     "o": [
+      "Eating very fast",
+      "Eating slowly and noticing each bite",
+      "Eating while watching TV",
+      "Skipping meals"
+     ],
+     "a": 1,
+     "w": "When we eat slowly and pay attention, we enjoy our food and digest it better.",
+     "t": "Mindful eating",
+     "l": 1
+    },
+    {
+     "id": "6-7",
+     "q": "What do our teeth do?",
+     "o": [
+      "Chew food into small pieces",
+      "Help us see",
+      "Help us hear",
+      "Help us smell"
+     ],
+     "a": 0,
+     "w": "Teeth break food into small pieces so it is easy to swallow.",
+     "t": "Mindful eating",
+     "l": 1
+    },
+    {
+     "id": "6-8",
+     "q": "The tongue helps us to…",
+     "o": [
+      "Taste and swallow food",
+      "Breathe only",
+      "Chew hard nuts",
+      "See colours"
+     ],
+     "a": 0,
+     "w": "The tongue tastes food and pushes it back so we can swallow.",
+     "t": "Mindful eating",
+     "l": 1
+    },
+    {
+     "id": "6-9",
+     "q": "Saliva mixes with our food in the…",
+     "o": [
+      "Mouth",
+      "Nose",
+      "Ears",
+      "Hands"
+     ],
+     "a": 0,
+     "w": "Saliva in the mouth makes food soft and wet, so it is easy to swallow.",
+     "t": "Mindful eating",
+     "l": 2
+    },
+    {
+     "id": "6-10",
+     "q": "You are served more food than you can eat. What should you do?",
+     "o": [
+      "Throw the rest away",
+      "Politely ask for less",
+      "Hide it under the table",
+      "Feed it to the floor"
+     ],
+     "a": 1,
+     "w": "Taking only what you can eat means no food is wasted.",
+     "t": "Thank and don't waste",
+     "l": 1
+    },
+    {
+     "id": "6-11",
+     "q": "Playing outdoors helps us to…",
+     "o": [
+      "Stay strong and happy",
+      "Get weaker",
+      "Feel lonely",
+      "Forget everything"
+     ],
+     "a": 0,
+     "w": "Running and playing make our muscles, heart and mood stronger.",
+     "t": "Play and exercise",
+     "l": 1
+    },
+    {
+     "id": "6-12",
+     "q": "Doing yoga regularly helps us to…",
+     "o": [
+      "Improve posture and stay flexible",
+      "Grow wings",
+      "Stop breathing",
+      "Sleep in class"
+     ],
+     "a": 0,
+     "w": "Yoga stretches and strengthens the body and helps us sit and stand straight.",
+     "t": "Play and exercise",
+     "l": 2
+    },
+    {
+     "id": "6-13",
+     "q": "Why do we need enough sleep?",
+     "o": [
+      "It removes tiredness and helps us focus",
+      "It makes us hungry only",
+      "It is a waste of time",
+      "It makes us taller in one night"
+     ],
+     "a": 0,
+     "w": "Sleep gives the body and brain rest, so we wake up fresh.",
+     "t": "Sleep",
+     "l": 1
+    },
+    {
+     "id": "6-14",
+     "q": "If you do not get enough sleep, you may feel…",
+     "o": [
+      "Fresh and full of energy",
+      "Tired and grumpy",
+      "Like flying",
+      "Nothing at all"
+     ],
+     "a": 1,
+     "w": "Less sleep makes us tired, sleepy and irritable, and it's hard to focus.",
+     "t": "Sleep",
+     "l": 1
+    },
+    {
+     "id": "6-15",
+     "q": "A touch that makes you feel scared or uncomfortable is a…",
+     "o": [
+      "Safe touch",
+      "Unsafe touch",
+      "Funny touch",
+      "Magic touch"
+     ],
+     "a": 1,
+     "w": "Trust your feelings. If a touch feels wrong, it is an unsafe touch.",
+     "t": "Safe and unsafe touch",
+     "l": 1
+    },
+    {
+     "id": "6-16",
+     "q": "If someone gives you an unsafe touch, you should…",
+     "o": [
+      "Keep it a secret",
+      "Say NO, move away and tell a trusted adult",
+      "Feel it is your fault",
+      "Do nothing"
+     ],
+     "a": 1,
+     "w": "It is never your fault. Say NO, get away and tell a parent or teacher. Heroes speak up!",
+     "t": "Safe and unsafe touch",
+     "l": 1
+    },
+    {
+     "id": "6-17",
+     "type": "tf",
+     "q": "An unsafe touch can come even from someone we know.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "True. Any touch that makes you uncomfortable is unsafe, whoever it is from. Always tell a trusted adult.",
+     "t": "Safe and unsafe touch",
+     "l": 2
+    },
+    {
+     "id": "6-18",
+     "q": "Which of these is a harvest festival that thanks nature for food?",
+     "o": [
+      "Onam",
+      "Independence Day",
+      "Children's Day",
+      "Teachers' Day"
+     ],
+     "a": 0,
+     "w": "Onam is Kerala's harvest festival. Pongal, celebrated in Tamil Nadu, is one too!",
+     "t": "Thank and don't waste",
+     "l": 2
+    },
+    {
+     "id": "6-19",
+     "q": "Which is a healthy daily habit?",
+     "o": [
+      "Playing outside and sleeping on time",
+      "Staying up very late every night",
+      "Eating chips for dinner",
+      "Skipping breakfast"
+     ],
+     "a": 0,
+     "w": "Play, good food and good sleep make a happy, healthy hero.",
+     "t": "Play and exercise",
+     "l": 1
+    },
+    {
+     "id": "6-20",
+     "q": "Kho-kho and gilli-danda are…",
+     "o": [
+      "Traditional Indian games",
+      "Types of food",
+      "Musical instruments",
+      "Festivals"
+     ],
+     "a": 0,
+     "w": "These are fun traditional games that keep us active.",
+     "t": "Play and exercise",
+     "l": 1
+    },
+    {
+     "id": "6-21",
+     "q": "A balanced plate has…",
+     "o": [
+      "Only rice",
+      "Food from all the food groups",
+      "Only sweets",
+      "Only fruits"
+     ],
+     "a": 1,
+     "w": "Energy, body-building and protective foods together make a balanced plate.",
+     "t": "Thank and don't waste",
+     "l": 2
+    },
+    {
+     "id": "6-x22",
+     "q": "Which is a good exercise?",
+     "w": "Skipping makes the heart and legs strong.",
+     "t": "Play and exercise",
+     "l": 1,
+     "o": [
+      "Skipping rope",
+      "Watching TV",
+      "Sleeping all day",
+      "Playing video games for hours"
+     ],
+     "a": 0
+    },
+    {
+     "id": "6-x23",
+     "q": "How many hours should a 9-year-old child sleep?",
+     "w": "Children need about 9 to 11 hours of sleep to grow well.",
+     "t": "Sleep",
+     "l": 2,
+     "o": [
+      "About 9 to 11 hours",
+      "2 hours",
+      "4 hours",
+      "20 hours"
+     ],
+     "a": 0
+    },
+    {
+     "id": "6-x24",
+     "q": "Why should we wash our hands before eating?",
+     "w": "Clean hands keep germs away from our food.",
+     "t": "Mindful eating",
+     "l": 1,
+     "o": [
+      "To remove germs",
+      "To make them cold",
+      "To waste water",
+      "No reason"
+     ],
+     "a": 0
+    },
+    {
+     "id": "6-x25",
+     "q": "Who sells grain to our family?",
+     "w": "The shopkeeper sells grain that farmers grew.",
+     "t": "Journey of a grain",
+     "l": 2,
+     "o": [
+      "A shopkeeper",
+      "A doctor",
+      "A pilot",
+      "A postman"
+     ],
+     "a": 0
+    },
+    {
+     "id": "6-x26",
+     "q": "Who is a trusted adult you can tell if something feels wrong?",
+     "w": "Always tell a trusted adult like a parent or teacher.",
+     "t": "Safe and unsafe touch",
+     "l": 2,
+     "o": [
+      "Parent or teacher",
+      "A stranger",
+      "Nobody",
+      "An online friend"
+     ],
+     "a": 0
+    },
+    {
+     "id": "6-x27",
+     "q": "Hero challenge: there is extra food after a family party. What is the best thing to do?",
+     "w": "Sharing extra food means nothing is wasted.",
+     "t": "Thank and don't waste",
+     "l": 3,
+     "o": [
+      "Share it with neighbours or people in need",
+      "Throw it away",
+      "Leave it to spoil",
+      "Feed it to the drain"
+     ],
+     "a": 0
+    },
+    {
+     "id": "6-x28",
+     "q": "Which is a traditional Indian game?",
+     "w": "Kabaddi is a traditional Indian game.",
+     "t": "Play and exercise",
+     "l": 1,
+     "o": [
+      "Kabaddi",
+      "Ice hockey",
+      "Baseball",
+      "Rugby"
+     ],
+     "a": 0
+    },
+    {
+     "id": "6-x29",
+     "q": "Why should we chew food slowly?",
+     "w": "Chewing well makes food easy to digest.",
+     "t": "Mindful eating",
+     "l": 2,
+     "o": [
+      "It helps digestion",
+      "It makes food disappear",
+      "It wastes time",
+      "No reason"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "unit": 4,
+   "title": "How Things Work",
+   "emoji": "🌀",
+   "mission": "Test spinners, floating and sinking like a gadget genius.",
+   "cards": [
+    {
+     "e": "🌀",
+     "t": "Things that spin",
+     "d": "A lattu (top), a coin, a bangle, a ceiling fan and a potter's wheel can spin. A spinning coin starts to shake as it slows down, then falls."
+    },
+    {
+     "e": "🎯",
+     "t": "Balance at the centre",
+     "d": "A cardboard spinner spins best when the toothpick is exactly at the centre. If it is off-centre, the spinner wobbles and falls. A square spinner looks round when it spins fast!"
+    },
+    {
+     "e": "🪵",
+     "t": "Float or sink?",
+     "d": "A leaf, thermocol, cork, wax, an ice cube and an empty bowl float. An iron nail, a stone, a coin and a marble sink."
+    },
+    {
+     "e": "🥄",
+     "t": "Shape matters",
+     "d": "Foil spread flat or shaped like a cup floats. Squeeze the same foil into a tight ball and it sinks! Floating depends on shape, not just weight. That's how huge ships float."
+    },
+    {
+     "e": "⚖️",
+     "t": "Balancing",
+     "d": "On a see-saw, the heavier side goes down. To balance it, add weight to the lighter side or move closer to the centre."
+    },
+    {
+     "e": "🧵",
+     "t": "Charkha",
+     "d": "A charkha is a spinning wheel that twists cotton into thread. Gandhiji used a charkha to spin his own thread."
+    }
+   ],
+   "questions": [
+    {
+     "id": "7-1",
+     "q": "Which of these can spin well?",
+     "o": [
+      "A brick",
+      "A lattu (top)",
+      "A book",
+      "An eraser"
+     ],
+     "a": 1,
+     "w": "A lattu is made to spin on its pointed tip.",
+     "t": "Things that spin",
+     "l": 1
+    },
+    {
+     "id": "7-2",
+     "q": "A cardboard spinner spins best when the toothpick is…",
+     "o": [
+      "At the edge",
+      "Exactly at the centre",
+      "Bent",
+      "Missing"
+     ],
+     "a": 1,
+     "w": "At the centre, the weight is balanced on all sides, so it spins smoothly.",
+     "t": "Balance",
+     "l": 1
+    },
+    {
+     "id": "7-3",
+     "q": "If the toothpick is pushed in away from the centre, the spinner…",
+     "o": [
+      "Spins faster",
+      "Wobbles and falls",
+      "Floats in air",
+      "Changes colour"
+     ],
+     "a": 1,
+     "w": "One side is heavier, so the spinner is unbalanced and wobbles.",
+     "t": "Balance",
+     "l": 1
+    },
+    {
+     "id": "7-4",
+     "q": "What happens to a spinning coin as it slows down?",
+     "o": [
+      "It flies away",
+      "It starts to shake, then falls",
+      "It spins faster",
+      "It becomes hot"
+     ],
+     "a": 1,
+     "w": "As it slows, the coin wobbles and shakes, then falls flat.",
+     "t": "Things that spin",
+     "l": 1
+    },
+    {
+     "id": "7-5",
+     "q": "A square spinner spinning very fast looks like a…",
+     "o": [
+      "Triangle",
+      "Circle",
+      "Star",
+      "Line"
+     ],
+     "a": 1,
+     "w": "It spins too fast for our eyes to see the corners, so it looks round.",
+     "t": "Things that spin",
+     "l": 2
+    },
+    {
+     "id": "7-6",
+     "q": "Which of these floats on water?",
+     "o": [
+      "Iron nail",
+      "Stone",
+      "Leaf",
+      "Coin"
+     ],
+     "a": 2,
+     "w": "A leaf is light and flat, so it floats.",
+     "t": "Float or sink",
+     "l": 1
+    },
+    {
+     "id": "7-7",
+     "q": "What happens to an iron nail in a bucket of water?",
+     "o": [
+      "It floats",
+      "It sinks",
+      "It melts",
+      "It spins"
+     ],
+     "a": 1,
+     "w": "The small iron nail sinks to the bottom.",
+     "t": "Float or sink",
+     "l": 1
+    },
+    {
+     "id": "7-8",
+     "q": "An empty steel katori (bowl) placed gently on water…",
+     "o": [
+      "Sinks quickly",
+      "Floats",
+      "Breaks",
+      "Disappears"
+     ],
+     "a": 1,
+     "w": "Surprise! It is heavier than the nail but floats, because its bowl shape holds air.",
+     "t": "Shape matters",
+     "l": 2
+    },
+    {
+     "id": "7-9",
+     "type": "tf",
+     "q": "All heavy things sink in water.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 1,
+     "w": "False! Huge ships are very heavy but float because of their shape.",
+     "t": "Shape matters",
+     "l": 2
+    },
+    {
+     "id": "7-10",
+     "q": "Aluminium foil squeezed into a tight ball…",
+     "o": [
+      "Floats higher",
+      "Sinks",
+      "Flies",
+      "Turns into water"
+     ],
+     "a": 1,
+     "w": "Spread flat, the foil floats. Squeezed into a ball, it sinks. Shape matters!",
+     "t": "Shape matters",
+     "l": 2
+    },
+    {
+     "id": "7-11",
+     "q": "Hero challenge: the foil test shows that floating depends on…",
+     "o": [
+      "Only colour",
+      "Shape, not just weight",
+      "The time of day",
+      "The name of the object"
+     ],
+     "a": 1,
+     "w": "The same foil floats or sinks depending on its shape.",
+     "t": "Shape matters",
+     "l": 3
+    },
+    {
+     "id": "7-12",
+     "q": "A charkha is used to…",
+     "o": [
+      "Grind spices",
+      "Spin cotton into thread",
+      "Pump water",
+      "Cut vegetables"
+     ],
+     "a": 1,
+     "w": "The charkha's wheel twists cotton fibres into thread.",
+     "t": "Charkha",
+     "l": 1
+    },
+    {
+     "id": "7-13",
+     "q": "Which machine in your house spins?",
+     "o": [
+      "Ceiling fan",
+      "Refrigerator door",
+      "Table",
+      "Chair"
+     ],
+     "a": 0,
+     "w": "A ceiling fan's blades spin to move air.",
+     "t": "Things that spin",
+     "l": 1
+    },
+    {
+     "id": "7-14",
+     "q": "A potter's wheel spins to help make…",
+     "o": [
+      "Clay pots",
+      "Paper boats",
+      "Cotton clothes",
+      "Kites"
+     ],
+     "a": 0,
+     "w": "The potter shapes wet clay into round pots as the wheel spins.",
+     "t": "Things that spin",
+     "l": 1
+    },
+    {
+     "id": "7-15",
+     "q": "Hero challenge: how can you make a sinking object float?",
+     "o": [
+      "Paint it red",
+      "Tie it to something light like a cork, or change its shape",
+      "Say a magic word",
+      "Make the water hotter"
+     ],
+     "a": 1,
+     "w": "Adding something that floats, or changing the shape (like a boat), can make it float.",
+     "t": "Shape matters",
+     "l": 3
+    },
+    {
+     "id": "7-16",
+     "q": "A piece of thermocol in water…",
+     "o": [
+      "Floats",
+      "Sinks",
+      "Dissolves",
+      "Explodes"
+     ],
+     "a": 0,
+     "w": "Thermocol is very light and full of air, so it floats.",
+     "t": "Float or sink",
+     "l": 1
+    },
+    {
+     "id": "7-17",
+     "q": "A glass marble dropped in water…",
+     "o": [
+      "Floats",
+      "Sinks",
+      "Spins on top",
+      "Bounces back"
+     ],
+     "a": 1,
+     "w": "A marble is small and heavy for its size, so it sinks.",
+     "t": "Float or sink",
+     "l": 1
+    },
+    {
+     "id": "7-18",
+     "q": "On a see-saw, which side goes down?",
+     "o": [
+      "The lighter side",
+      "The heavier side",
+      "Both sides",
+      "Neither side"
+     ],
+     "a": 1,
+     "w": "The heavier side always goes down.",
+     "t": "Balance",
+     "l": 1
+    },
+    {
+     "id": "7-19",
+     "q": "One side of a hanging toy tilts down. How can you balance it?",
+     "o": [
+      "Add weight to the other side",
+      "Add more weight to the low side",
+      "Shake it hard",
+      "Turn off the lights"
+     ],
+     "a": 0,
+     "w": "Adding weight to the lighter side, or removing it from the heavy side, makes it balance.",
+     "t": "Balance",
+     "l": 2
+    },
+    {
+     "id": "7-20",
+     "q": "To 'predict' means to…",
+     "o": [
+      "Make a smart guess before testing",
+      "Break something",
+      "Forget the answer",
+      "Copy a friend"
+     ],
+     "a": 0,
+     "w": "Scientists predict first, then test to see if they were right.",
+     "t": "Float or sink",
+     "l": 2
+    },
+    {
+     "id": "7-21",
+     "q": "An ice cube in a glass of water…",
+     "o": [
+      "Floats",
+      "Sinks to the bottom",
+      "Turns into stone",
+      "Spins"
+     ],
+     "a": 0,
+     "w": "Ice floats on water. That's why icebergs float in the sea!",
+     "t": "Float or sink",
+     "l": 1
+    },
+    {
+     "id": "7-x22",
+     "q": "Which of these sinks in water?",
+     "w": "A stone is heavy for its size, so it sinks.",
+     "t": "Float or sink",
+     "l": 1,
+     "o": [
+      "A stone",
+      "A leaf",
+      "A cork",
+      "A dry twig"
+     ],
+     "a": 0
+    },
+    {
+     "id": "7-x23",
+     "q": "A plastic bottle with its lid closed…",
+     "w": "The air inside makes it float.",
+     "t": "Float or sink",
+     "l": 2,
+     "o": [
+      "Floats, because it is full of air",
+      "Sinks quickly",
+      "Melts",
+      "Spins"
+     ],
+     "a": 0
+    },
+    {
+     "id": "7-x24",
+     "q": "Which toy spins on its tip?",
+     "w": "A top spins on its pointed tip.",
+     "t": "Things that spin",
+     "l": 1,
+     "o": [
+      "A top (lattu)",
+      "A ball",
+      "A kite",
+      "A doll"
+     ],
+     "a": 0
+    },
+    {
+     "id": "7-x25",
+     "q": "A tightrope walker holds a long pole to…",
+     "w": "The pole helps the walker stay balanced.",
+     "t": "Balance",
+     "l": 2,
+     "o": [
+      "Keep balance",
+      "Look tall",
+      "Hit people",
+      "Carry food"
+     ],
+     "a": 0
+    },
+    {
+     "id": "7-x26",
+     "q": "Hero challenge: why do huge iron ships float?",
+     "w": "The ship's shape pushes away lots of water and keeps it afloat.",
+     "t": "Shape matters",
+     "l": 3,
+     "o": [
+      "Their hollow shape holds lots of air",
+      "Iron is lighter than water",
+      "They have wings",
+      "Magic"
+     ],
+     "a": 0
+    },
+    {
+     "id": "7-x27",
+     "q": "What happens to a spinning top when it slows down?",
+     "w": "As it slows, it loses balance and falls.",
+     "t": "Things that spin",
+     "l": 2,
+     "o": [
+      "It wobbles and falls",
+      "It spins faster",
+      "It flies",
+      "It changes colour"
+     ],
+     "a": 0
+    },
+    {
+     "id": "7-x28",
+     "q": "A coin dropped in water…",
+     "w": "A coin is small and heavy, so it sinks.",
+     "t": "Float or sink",
+     "l": 1,
+     "o": [
+      "Sinks",
+      "Floats",
+      "Melts",
+      "Spins on top"
+     ],
+     "a": 0
+    },
+    {
+     "id": "7-x29",
+     "q": "Which is NOT needed to test if things float?",
+     "w": "You only need water, the objects and careful observation.",
+     "t": "Float or sink",
+     "l": 2,
+     "o": [
+      "A torch",
+      "A bucket of water",
+      "The objects",
+      "Your eyes to observe"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "unit": 4,
+   "title": "How Things are Made",
+   "emoji": "📄",
+   "mission": "Make recycled paper and master the 5 Rs.",
+   "cards": [
+    {
+     "e": "🌲",
+     "t": "Where paper comes from",
+     "d": "Most paper is made from the wood of trees. So when we waste paper, we waste trees. Long ago in India, people wrote on palm leaves."
+    },
+    {
+     "e": "📰",
+     "t": "Make recycled paper",
+     "d": "Tear old newspaper and soak it overnight with fenugreek (methi) seeds and water. The seeds act as a binder. Mash it into pulp, spread it thin and flat, and let it dry."
+    },
+    {
+     "e": "🌈",
+     "t": "Natural colours",
+     "d": "Turmeric gives yellow, spinach gives green, beetroot gives reddish-purple and henna gives greenish-brown. For a fair test, use the same amount of each."
+    },
+    {
+     "e": "📦",
+     "t": "Types of paper",
+     "d": "Writing paper is for notebooks, newspaper is for news, art paper is for drawing, cardboard is for boxes and tissue paper is for wiping."
+    },
+    {
+     "e": "♻️",
+     "t": "The 5 Rs",
+     "d": "Refuse (say no to plastic straws), Reduce (use less), Reuse (give old books to others), Repurpose (turn an old bottle into a vase) and Recycle (make new paper from old paper)."
+    },
+    {
+     "e": "✏️",
+     "t": "Save paper",
+     "d": "Write on both sides of the page. Use blank pages from old notebooks for rough work. Send waste paper for recycling."
+    }
+   ],
+   "questions": [
+    {
+     "id": "8-1",
+     "q": "Most paper is made from…",
+     "o": [
+      "The wood of trees",
+      "Plastic",
+      "Sand",
+      "Iron"
+     ],
+     "a": 0,
+     "w": "Wood is turned into pulp in paper mills, and the pulp is made into paper.",
+     "t": "Where paper comes from",
+     "l": 1
+    },
+    {
+     "id": "8-2",
+     "q": "To make recycled paper at home, we soak old ___ in water.",
+     "o": [
+      "Newspaper",
+      "Stones",
+      "Plastic bags",
+      "Glass"
+     ],
+     "a": 0,
+     "w": "Old newspaper is torn and soaked to make pulp.",
+     "t": "Recycled paper",
+     "l": 1
+    },
+    {
+     "id": "8-3",
+     "q": "Why are fenugreek (methi) seeds added while making recycled paper?",
+     "o": [
+      "To add smell",
+      "As a binder that holds the paper together",
+      "To make it sweet",
+      "To make it blue"
+     ],
+     "a": 1,
+     "w": "Soaked methi seeds become sticky and hold the paper pulp together.",
+     "t": "Recycled paper",
+     "l": 2
+    },
+    {
+     "id": "8-4",
+     "type": "order",
+     "q": "Put the steps for making recycled paper in order.",
+     "o": [
+      "Tear the newspaper into pieces",
+      "Soak it overnight with methi seeds",
+      "Mash it into pulp",
+      "Spread it thin and flat",
+      "Let it dry"
+     ],
+     "w": "Tear, soak, mash, spread and dry: your own recycled paper!",
+     "t": "Recycled paper",
+     "l": 2
+    },
+    {
+     "id": "8-5",
+     "q": "Turmeric gives paper which colour?",
+     "o": [
+      "Yellow",
+      "Green",
+      "Blue",
+      "Black"
+     ],
+     "a": 0,
+     "w": "Turmeric (manjal) is bright yellow.",
+     "t": "Natural colours",
+     "l": 1
+    },
+    {
+     "id": "8-6",
+     "q": "Spinach gives paper which colour?",
+     "o": [
+      "Red",
+      "Green",
+      "Yellow",
+      "White"
+     ],
+     "a": 1,
+     "w": "Spinach leaves give a green colour.",
+     "t": "Natural colours",
+     "l": 1
+    },
+    {
+     "id": "8-7",
+     "q": "Beetroot gives paper which colour?",
+     "o": [
+      "Reddish-purple",
+      "Green",
+      "Yellow",
+      "Orange"
+     ],
+     "a": 0,
+     "w": "Beetroot juice is reddish-purple.",
+     "t": "Natural colours",
+     "l": 1
+    },
+    {
+     "id": "8-8",
+     "q": "Which type of paper is used to make boxes?",
+     "o": [
+      "Tissue paper",
+      "Cardboard",
+      "Newspaper",
+      "Butter paper"
+     ],
+     "a": 1,
+     "w": "Cardboard is thick and strong, which is perfect for boxes.",
+     "t": "Types of paper",
+     "l": 1
+    },
+    {
+     "id": "8-9",
+     "q": "Tissue paper is mainly used for…",
+     "o": [
+      "Building houses",
+      "Wiping and cleaning",
+      "Making boxes",
+      "Writing exams"
+     ],
+     "a": 1,
+     "w": "Tissue paper is soft and absorbs water, so it is good for wiping.",
+     "t": "Types of paper",
+     "l": 1
+    },
+    {
+     "id": "8-10",
+     "q": "Which one is NOT one of the 5 Rs?",
+     "o": [
+      "Refuse",
+      "Rewind",
+      "Repurpose",
+      "Recycle"
+     ],
+     "a": 1,
+     "w": "The 5 Rs are Refuse, Reduce, Reuse, Repurpose and Recycle.",
+     "t": "5 Rs",
+     "l": 2
+    },
+    {
+     "id": "8-11",
+     "q": "Maya says 'no' to a plastic straw. Which R is this?",
+     "o": [
+      "Refuse",
+      "Recycle",
+      "Repurpose",
+      "Reuse"
+     ],
+     "a": 0,
+     "w": "Saying no to things we don't need is 'Refuse'.",
+     "t": "5 Rs",
+     "l": 2
+    },
+    {
+     "id": "8-12",
+     "q": "Sara gives her old books to younger students. Which R is this?",
+     "o": [
+      "Refuse",
+      "Reuse",
+      "Recycle",
+      "Reduce"
+     ],
+     "a": 1,
+     "w": "The books are used again by someone else, so this is 'Reuse'.",
+     "t": "5 Rs",
+     "l": 2
+    },
+    {
+     "id": "8-13",
+     "q": "Kabir paints an old bottle and makes a flower vase. Which R is this?",
+     "o": [
+      "Repurpose",
+      "Refuse",
+      "Reduce",
+      "Recycle"
+     ],
+     "a": 0,
+     "w": "Using something for a new purpose is 'Repurpose'.",
+     "t": "5 Rs",
+     "l": 2
+    },
+    {
+     "id": "8-14",
+     "q": "Priya stitches a bag from her old clothes. Which R is this?",
+     "o": [
+      "Refuse",
+      "Repurpose",
+      "Reduce",
+      "Recycle"
+     ],
+     "a": 1,
+     "w": "The old clothes get a brand new job as a bag. That's 'Repurpose'.",
+     "t": "5 Rs",
+     "l": 2
+    },
+    {
+     "id": "8-15",
+     "q": "Sending old notebooks to be made into new paper is…",
+     "o": [
+      "Recycle",
+      "Refuse",
+      "Reuse",
+      "Reduce"
+     ],
+     "a": 0,
+     "w": "Turning old material into new material is 'Recycle'.",
+     "t": "5 Rs",
+     "l": 1
+    },
+    {
+     "id": "8-16",
+     "q": "Writing on both sides of a page helps to…",
+     "o": [
+      "Save paper and trees",
+      "Make writing messy",
+      "Waste ink",
+      "Nothing"
+     ],
+     "a": 0,
+     "w": "Using both sides means half the paper, and fewer trees cut.",
+     "t": "Save paper",
+     "l": 1
+    },
+    {
+     "id": "8-17",
+     "type": "tf",
+     "q": "Wasting paper also means wasting trees.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "Paper is made from trees, so saving paper saves trees.",
+     "t": "Save paper",
+     "l": 1
+    },
+    {
+     "id": "8-18",
+     "q": "Which bag is best to carry for shopping?",
+     "o": [
+      "A new plastic bag every time",
+      "A cloth bag you use again and again",
+      "No bag, carry things in your hands",
+      "A paper bag thrown after one use"
+     ],
+     "a": 1,
+     "w": "A cloth bag can be used hundreds of times and saves plastic.",
+     "t": "5 Rs",
+     "l": 1
+    },
+    {
+     "id": "8-19",
+     "q": "Which of these can be made from paper pulp?",
+     "o": [
+      "Paper plates and greeting cards",
+      "Iron rods",
+      "Glass windows",
+      "Rubber tyres"
+     ],
+     "a": 0,
+     "w": "Paper pulp can be shaped into plates, bowls, cards and flowers.",
+     "t": "Recycled paper",
+     "l": 1
+    },
+    {
+     "id": "8-20",
+     "q": "Long ago in India, before paper was common, people wrote on…",
+     "o": [
+      "Palm leaves",
+      "Plastic sheets",
+      "Computers",
+      "Glass"
+     ],
+     "a": 0,
+     "w": "Many old Tamil texts were written on palm leaves (olai chuvadi)!",
+     "t": "Where paper comes from",
+     "l": 2
+    },
+    {
+     "id": "8-21",
+     "q": "Hero challenge: to compare natural colours fairly, you should…",
+     "o": [
+      "Use a different amount each time",
+      "Use the same amount of each ingredient",
+      "Only test one colour",
+      "Guess without testing"
+     ],
+     "a": 1,
+     "w": "A fair test changes only one thing: here, the colouring ingredient.",
+     "t": "Natural colours",
+     "l": 3
+    },
+    {
+     "id": "8-x22",
+     "q": "Using an old jam jar to keep pencils is…",
+     "w": "Using something again for a job is 'Reuse'.",
+     "t": "5 Rs",
+     "l": 1,
+     "o": [
+      "Reuse",
+      "Refuse",
+      "Recycle",
+      "Reduce"
+     ],
+     "a": 0
+    },
+    {
+     "id": "8-x23",
+     "q": "Which saves the most paper?",
+     "w": "Both sides means half the paper used.",
+     "t": "Save paper",
+     "l": 2,
+     "o": [
+      "Using both sides of every page",
+      "Tearing pages for paper balls",
+      "Using a new page for each sum",
+      "Throwing old notebooks away"
+     ],
+     "a": 0
+    },
+    {
+     "id": "8-x24",
+     "q": "Which paper do we read the news in?",
+     "w": "Newspaper tells us daily news.",
+     "t": "Types of paper",
+     "l": 1,
+     "o": [
+      "Newspaper",
+      "Tissue paper",
+      "Sandpaper",
+      "Cardboard"
+     ],
+     "a": 0
+    },
+    {
+     "id": "8-x25",
+     "q": "Henna (mehendi) gives which colour?",
+     "w": "Henna gives a greenish-brown colour.",
+     "t": "Natural colours",
+     "l": 2,
+     "o": [
+      "Greenish-brown",
+      "Bright blue",
+      "White",
+      "Pink"
+     ],
+     "a": 0
+    },
+    {
+     "id": "8-x26",
+     "q": "What is paper pulp?",
+     "w": "Soaked, mashed paper becomes pulp.",
+     "t": "Recycled paper",
+     "l": 2,
+     "o": [
+      "Wet, mashed paper mixture",
+      "A type of fruit",
+      "A tree",
+      "A pen"
+     ],
+     "a": 0
+    },
+    {
+     "id": "8-x27",
+     "q": "Hero challenge: which R is best for the Earth, because the waste never happens at all?",
+     "w": "Saying no to what we don't need stops waste before it starts.",
+     "t": "5 Rs",
+     "l": 3,
+     "o": [
+      "Refuse",
+      "Recycle",
+      "Repurpose",
+      "Reuse"
+     ],
+     "a": 0
+    },
+    {
+     "id": "8-x28",
+     "q": "Cutting too many trees for paper causes…",
+     "w": "Saving paper helps save forests.",
+     "t": "Where paper comes from",
+     "l": 1,
+     "o": [
+      "Loss of forests and animal homes",
+      "More rain only",
+      "Cleaner air",
+      "Nothing"
+     ],
+     "a": 0
+    },
+    {
+     "id": "8-x29",
+     "q": "Turning old tyres into swings in a park is…",
+     "w": "The tyre gets a brand new job.",
+     "t": "5 Rs",
+     "l": 2,
+     "o": [
+      "Repurpose",
+      "Refuse",
+      "Reduce",
+      "Recycle"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "unit": 5,
+   "title": "Different Lands, Different Lives",
+   "emoji": "🏔️",
+   "mission": "Travel to mountains, deserts, coasts and plains.",
+   "cards": [
+    {
+     "e": "🏔️",
+     "t": "Mountains",
+     "d": "In cold mountain places like Sikkim and Shimla, people wear woollen clothes. Houses are made of wood and have sloping roofs so rain and snow slide off. Yaks have thick fur. Pine trees are cone-shaped."
+    },
+    {
+     "e": "🐪",
+     "t": "Deserts",
+     "d": "Deserts like Rajasthan get very little rain. The camel is the 'ship of the desert'. Cactus stores water in its stem. Khejri and babool trees grow there. People wear loose cotton clothes."
+    },
+    {
+     "e": "🌊",
+     "t": "Coasts",
+     "d": "Near the sea, like Puri and Chennai, coconut and palm trees grow well. Many people are fishermen. Keep beaches clean to protect sea animals."
+    },
+    {
+     "e": "🌾",
+     "t": "Plains",
+     "d": "Flat plains like Punjab are great for farming wheat and rice. The Golden Temple is in Amritsar, Punjab."
+    },
+    {
+     "e": "🌀",
+     "t": "Nature's dangers",
+     "d": "Cyclones bring strong winds and heavy rain to coasts, so listen to early warnings and move to safety. In mountains, heavy rain can cause landslides. Trees help hold the soil."
+    },
+    {
+     "e": "🍜",
+     "t": "Food and culture",
+     "d": "Momos and thukpa are popular in Sikkim. Dal-baati-churma comes from Rajasthan. Every land has its own food, clothes, dances and festivals."
+    }
+   ],
+   "questions": [
+    {
+     "id": "9-1",
+     "q": "Which animal is called the 'ship of the desert'?",
+     "o": [
+      "Elephant",
+      "Camel",
+      "Yak",
+      "Horse"
+     ],
+     "a": 1,
+     "w": "Camels walk easily on sand and can go a long time without water.",
+     "t": "Deserts",
+     "l": 1
+    },
+    {
+     "id": "9-2",
+     "q": "How does a cactus survive in the desert?",
+     "o": [
+      "It stores water in its stem",
+      "It drinks from the sea",
+      "It grows under water",
+      "It needs lots of rain"
+     ],
+     "a": 0,
+     "w": "The thick stem stores water, and spines instead of leaves lose less water.",
+     "t": "Deserts",
+     "l": 1
+    },
+    {
+     "id": "9-3",
+     "q": "Why is water scarce in the desert?",
+     "o": [
+      "There is very little rain",
+      "People drink too much",
+      "The sand is wet",
+      "It snows a lot"
+     ],
+     "a": 0,
+     "w": "Deserts get very little rain, and the heat dries up water fast.",
+     "t": "Deserts",
+     "l": 1
+    },
+    {
+     "id": "9-4",
+     "q": "Why do houses in Sikkim have sloping roofs?",
+     "o": [
+      "So rain and snow slide off",
+      "To look tall",
+      "For birds to sit on",
+      "To keep the house hot"
+     ],
+     "a": 0,
+     "w": "A slanted roof lets rain and snow slide down, so they don't pile up.",
+     "t": "Mountains",
+     "l": 1
+    },
+    {
+     "id": "9-5",
+     "q": "Yaks live in…",
+     "o": [
+      "Hot deserts",
+      "Cold mountains",
+      "The sea",
+      "Rainforests"
+     ],
+     "a": 1,
+     "w": "Yaks live high in cold mountains like Sikkim and Ladakh.",
+     "t": "Mountains",
+     "l": 1
+    },
+    {
+     "id": "9-6",
+     "q": "What helps a yak live in the cold?",
+     "o": [
+      "Thin skin",
+      "Thick fur",
+      "Wings",
+      "Fins"
+     ],
+     "a": 1,
+     "w": "Thick, long fur and a layer of fat keep the yak warm.",
+     "t": "Mountains",
+     "l": 1
+    },
+    {
+     "id": "9-7",
+     "q": "Pine trees in the mountains are cone-shaped so that…",
+     "o": [
+      "Snow slides off them",
+      "Birds can't sit",
+      "They look pretty",
+      "They grow fruit"
+     ],
+     "a": 0,
+     "w": "The cone shape and needle-like leaves let snow slide off easily.",
+     "t": "Mountains",
+     "l": 2
+    },
+    {
+     "id": "9-8",
+     "q": "Coconut trees grow very well…",
+     "o": [
+      "Near the sea coast",
+      "On snowy mountains",
+      "In the middle of deserts",
+      "Inside caves"
+     ],
+     "a": 0,
+     "w": "Coconut trees love the sandy soil and warm, humid weather of the coast, just like in Chennai!",
+     "t": "Coasts",
+     "l": 1
+    },
+    {
+     "id": "9-9",
+     "q": "Many people living on the coast work as…",
+     "o": [
+      "Fishermen",
+      "Yak herders",
+      "Camel riders",
+      "Miners in snow"
+     ],
+     "a": 0,
+     "w": "The sea gives fish, so fishing is a common job on the coast.",
+     "t": "Coasts",
+     "l": 1
+    },
+    {
+     "id": "9-10",
+     "q": "Puri in Odisha is famous for its beach, its sand art and the…",
+     "o": [
+      "Golden Temple",
+      "Jagannath Temple",
+      "Taj Mahal",
+      "Red Fort"
+     ],
+     "a": 1,
+     "w": "Puri has the Jagannath Temple and beautiful sand art on its beach.",
+     "t": "Coasts",
+     "l": 2
+    },
+    {
+     "id": "9-11",
+     "q": "A cyclone brings…",
+     "o": [
+      "Very strong winds and heavy rain",
+      "Snowfall in deserts",
+      "Calm, sunny weather",
+      "Earthquakes only"
+     ],
+     "a": 0,
+     "w": "Cyclones form over the sea and hit coasts with strong winds and heavy rain. Chennai faces cyclones too.",
+     "t": "Nature's dangers",
+     "l": 1
+    },
+    {
+     "id": "9-12",
+     "q": "How can people stay safe during a cyclone?",
+     "o": [
+      "Go to the beach to watch",
+      "Listen to early warnings and move to a safe place",
+      "Stand under a tree",
+      "Go fishing"
+     ],
+     "a": 1,
+     "w": "Early warnings on radio, TV and phones give people time to move to safety.",
+     "t": "Nature's dangers",
+     "l": 2
+    },
+    {
+     "id": "9-13",
+     "q": "Landslides happen in mountains when…",
+     "o": [
+      "Heavy rain loosens the soil",
+      "It is very sunny",
+      "Birds fly",
+      "People sing"
+     ],
+     "a": 0,
+     "w": "Rainwater makes the soil heavy and loose, so it slides down the slope.",
+     "t": "Nature's dangers",
+     "l": 2
+    },
+    {
+     "id": "9-14",
+     "q": "Hero challenge: planting trees on hill slopes helps because…",
+     "o": [
+      "Roots hold the soil and prevent landslides",
+      "Trees make it snow",
+      "Trees stop the wind forever",
+      "It doesn't help"
+     ],
+     "a": 0,
+     "w": "Tree roots grip the soil like fingers, so it doesn't wash away.",
+     "t": "Nature's dangers",
+     "l": 3
+    },
+    {
+     "id": "9-15",
+     "q": "The Golden Temple is in…",
+     "o": [
+      "Amritsar",
+      "Jaipur",
+      "Shimla",
+      "Puri"
+     ],
+     "a": 0,
+     "w": "The Golden Temple is in Amritsar, Punjab, on the plains.",
+     "t": "Plains",
+     "l": 2
+    },
+    {
+     "id": "9-16",
+     "q": "People in cold places wear…",
+     "o": [
+      "Woollen clothes",
+      "Thin cotton only",
+      "Swimwear",
+      "Raincoats only"
+     ],
+     "a": 0,
+     "w": "Wool traps body heat and keeps us warm.",
+     "t": "Mountains",
+     "l": 1
+    },
+    {
+     "id": "9-17",
+     "q": "People in hot deserts wear…",
+     "o": [
+      "Thick woollen coats",
+      "Loose cotton clothes that cover the body",
+      "No clothes",
+      "Plastic raincoats"
+     ],
+     "a": 1,
+     "w": "Loose cotton lets air flow and protects the skin from the hot sun.",
+     "t": "Deserts",
+     "l": 2
+    },
+    {
+     "id": "9-18",
+     "q": "Flat plains with rivers are very good for…",
+     "o": [
+      "Farming",
+      "Skiing",
+      "Camel races",
+      "Mountain climbing"
+     ],
+     "a": 0,
+     "w": "Plains have flat, fertile soil and water, which is perfect for growing crops.",
+     "t": "Plains",
+     "l": 1
+    },
+    {
+     "id": "9-19",
+     "q": "Khejri and babool trees are found in the…",
+     "o": [
+      "Desert",
+      "Snowy mountains",
+      "Sea",
+      "Rainforest only"
+     ],
+     "a": 0,
+     "w": "Khejri and babool can live with very little water, so they grow in deserts.",
+     "t": "Deserts",
+     "l": 2
+    },
+    {
+     "id": "9-20",
+     "q": "Momos and thukpa are popular foods in…",
+     "o": [
+      "Rajasthan",
+      "Sikkim",
+      "Punjab",
+      "Goa"
+     ],
+     "a": 1,
+     "w": "These warm foods are loved in cold mountain states like Sikkim.",
+     "t": "Food and culture",
+     "l": 2
+    },
+    {
+     "id": "9-21",
+     "q": "Dal-baati-churma is a famous dish from…",
+     "o": [
+      "Rajasthan",
+      "Kerala",
+      "Sikkim",
+      "Odisha"
+     ],
+     "a": 0,
+     "w": "Dal-baati-churma comes from the desert state of Rajasthan.",
+     "t": "Food and culture",
+     "l": 2
+    },
+    {
+     "id": "9-22",
+     "q": "Why should we keep beaches clean?",
+     "o": [
+      "Waste harms sea animals and birds",
+      "Sand likes plastic",
+      "Waves bring more waste",
+      "It doesn't matter"
+     ],
+     "a": 0,
+     "w": "Turtles and fish can eat plastic and get sick. Clean beaches are safer for everyone.",
+     "t": "Coasts",
+     "l": 1
+    },
+    {
+     "id": "9-23",
+     "q": "Shimla is a…",
+     "o": [
+      "Hill station in the mountains",
+      "Desert town",
+      "Seaside fishing village",
+      "Island"
+     ],
+     "a": 0,
+     "w": "Shimla is in the mountains of Himachal Pradesh and has pine forests.",
+     "t": "Mountains",
+     "l": 1
+    },
+    {
+     "id": "9-24",
+     "q": "Our city, Chennai, is on the…",
+     "o": [
+      "Coast (by the Bay of Bengal)",
+      "Top of a snowy mountain",
+      "Middle of a desert",
+      "Banks of the Ganga"
+     ],
+     "a": 0,
+     "w": "Chennai is a coastal city. Marina Beach is one of the longest city beaches in the world!",
+     "t": "Coasts",
+     "l": 1
+    },
+    {
+     "id": "9-x25",
+     "q": "Which animal is used to carry loads in the snowy mountains?",
+     "w": "Yaks carry loads in the Himalayas.",
+     "t": "Mountains",
+     "l": 1,
+     "o": [
+      "Yak",
+      "Camel",
+      "Crocodile",
+      "Penguin"
+     ],
+     "a": 0
+    },
+    {
+     "id": "9-x26",
+     "q": "Why do desert houses have thick mud walls?",
+     "w": "Thick mud walls block the desert heat.",
+     "t": "Deserts",
+     "l": 2,
+     "o": [
+      "To keep the inside cool",
+      "To keep rain out only",
+      "To look tall",
+      "For decoration"
+     ],
+     "a": 0
+    },
+    {
+     "id": "9-x27",
+     "q": "What do fishermen use to catch fish?",
+     "w": "Fishermen go to sea in boats with nets.",
+     "t": "Coasts",
+     "l": 1,
+     "o": [
+      "Nets and boats",
+      "Kites",
+      "Bicycles",
+      "Umbrellas"
+     ],
+     "a": 0
+    },
+    {
+     "id": "9-x28",
+     "q": "Which crops grow a lot in the plains of Punjab?",
+     "w": "Punjab's plains grow lots of wheat and rice.",
+     "t": "Plains",
+     "l": 2,
+     "o": [
+      "Wheat and rice",
+      "Coconut only",
+      "Cactus",
+      "Tea only"
+     ],
+     "a": 0
+    },
+    {
+     "id": "9-x29",
+     "q": "Marina Beach is in which city?",
+     "w": "Marina Beach is in our own city, Chennai!",
+     "t": "Coasts",
+     "l": 1,
+     "o": [
+      "Chennai",
+      "Delhi",
+      "Jaipur",
+      "Shimla"
+     ],
+     "a": 0
+    },
+    {
+     "id": "9-x30",
+     "q": "Which large Indian desert is in Rajasthan?",
+     "w": "The Thar Desert is in Rajasthan.",
+     "t": "Deserts",
+     "l": 2,
+     "o": [
+      "Thar Desert",
+      "Sahara Desert",
+      "Gobi Desert",
+      "Kutch Lake"
+     ],
+     "a": 0
+    },
+    {
+     "id": "9-x31",
+     "q": "Hero challenge: which item is MOST useful in a cyclone emergency kit?",
+     "w": "When the power goes off, a torch helps you see.",
+     "t": "Nature's dangers",
+     "l": 3,
+     "o": [
+      "A torch with batteries",
+      "A video game",
+      "A football",
+      "A kite"
+     ],
+     "a": 0
+    },
+    {
+     "id": "9-x32",
+     "q": "Which dance comes from Odisha?",
+     "w": "Odissi is the classical dance of Odisha.",
+     "t": "Food and culture",
+     "l": 2,
+     "o": [
+      "Odissi",
+      "Bhangra",
+      "Garba",
+      "Bihu"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "unit": 5,
+   "title": "Our Sky",
+   "emoji": "🌙",
+   "mission": "Study the Sun, Moon, stars and shadows with Sky Vision.",
+   "cards": [
+    {
+     "e": "🌅",
+     "t": "Sunrise and sunset",
+     "d": "The Sun rises in the East and sets in the West. At sunrise the sky is orange and yellow and birds wake up. At sunset, birds return to their nests."
+    },
+    {
+     "e": "🦉",
+     "t": "Day and night",
+     "d": "Birds, cows and squirrels are active in the day. Owls and bats are active at night. Lotus and sunflower open in the morning, and jasmine blooms in the evening."
+    },
+    {
+     "e": "👤",
+     "t": "Shadows",
+     "d": "A shadow forms when an object blocks light. A torch closer to an object makes a bigger shadow."
+    },
+    {
+     "e": "☀️",
+     "t": "Shadows during the day",
+     "d": "Your shadow is long in the morning and evening, and shortest at noon when the Sun is overhead. The shadow always falls on the side away from the Sun."
+    },
+    {
+     "e": "🌗",
+     "t": "Moon phases",
+     "d": "The Moon's shape changes every night in a cycle of about a month (29–30 days). The night with no Moon is Amavasya (new moon). The full Moon night is Purnima."
+    },
+    {
+     "e": "✨",
+     "t": "Stars",
+     "d": "Stars twinkle at night. The Sun is also a star, the closest one to us! Groups of stars form patterns called constellations, like Saptarishi (the Great Bear)."
+    }
+   ],
+   "questions": [
+    {
+     "id": "10-1",
+     "q": "The Sun rises in the…",
+     "o": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "a": 0,
+     "w": "Every morning, the Sun rises in the East.",
+     "t": "Sunrise and sunset",
+     "l": 1
+    },
+    {
+     "id": "10-2",
+     "q": "The Sun sets in the…",
+     "o": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "a": 1,
+     "w": "Every evening, the Sun sets in the West.",
+     "t": "Sunrise and sunset",
+     "l": 1
+    },
+    {
+     "id": "10-3",
+     "q": "Which animal is active at night?",
+     "o": [
+      "Owl",
+      "Cow",
+      "Sparrow",
+      "Squirrel"
+     ],
+     "a": 0,
+     "w": "Owls hunt at night. They have big eyes to see in the dark.",
+     "t": "Day and night",
+     "l": 1
+    },
+    {
+     "id": "10-4",
+     "q": "Bats are mostly active…",
+     "o": [
+      "At noon",
+      "At night",
+      "Only in the morning",
+      "Never"
+     ],
+     "a": 1,
+     "w": "Bats sleep in the day and fly out at night to find food.",
+     "t": "Day and night",
+     "l": 1
+    },
+    {
+     "id": "10-5",
+     "q": "A shadow forms when an object…",
+     "o": [
+      "Blocks light",
+      "Makes noise",
+      "Gets wet",
+      "Moves fast"
+     ],
+     "a": 0,
+     "w": "Light cannot pass through the object, so a dark shape forms behind it.",
+     "t": "Shadows",
+     "l": 1
+    },
+    {
+     "id": "10-6",
+     "q": "Your shadow is the shortest at…",
+     "o": [
+      "Early morning",
+      "Noon",
+      "Evening",
+      "Night"
+     ],
+     "a": 1,
+     "w": "At noon the Sun is almost overhead, so the shadow is very short.",
+     "t": "Shadows",
+     "l": 2
+    },
+    {
+     "id": "10-7",
+     "q": "Hero challenge: in the morning the Sun is in the East. Your shadow points to the…",
+     "o": [
+      "East",
+      "West",
+      "Up",
+      "Down into the ground"
+     ],
+     "a": 1,
+     "w": "A shadow falls away from the light. Sun in the East means the shadow points West.",
+     "t": "Shadows",
+     "l": 3
+    },
+    {
+     "id": "10-8",
+     "q": "If you move a torch closer to a toy, its shadow becomes…",
+     "o": [
+      "Bigger",
+      "Smaller",
+      "Coloured",
+      "Disappears completely"
+     ],
+     "a": 0,
+     "w": "Closer light makes a bigger shadow. Try it tonight with a torch!",
+     "t": "Shadows",
+     "l": 2
+    },
+    {
+     "id": "10-9",
+     "q": "The night when the Moon cannot be seen is called…",
+     "o": [
+      "Purnima",
+      "Amavasya",
+      "Sankranti",
+      "Holi"
+     ],
+     "a": 1,
+     "w": "Amavasya is the new moon night, when the Moon is not visible.",
+     "t": "Moon phases",
+     "l": 1
+    },
+    {
+     "id": "10-10",
+     "q": "The night with a full, round Moon is called…",
+     "o": [
+      "Amavasya",
+      "Purnima",
+      "Ekadashi",
+      "Diwali"
+     ],
+     "a": 1,
+     "w": "Purnima (or Pournami) is the full moon night.",
+     "t": "Moon phases",
+     "l": 1
+    },
+    {
+     "id": "10-11",
+     "q": "The Moon's changing shapes repeat in about…",
+     "o": [
+      "One day",
+      "One week",
+      "One month (29–30 days)",
+      "One year"
+     ],
+     "a": 2,
+     "w": "From new moon to full moon and back takes about 29–30 days.",
+     "t": "Moon phases",
+     "l": 2
+    },
+    {
+     "id": "10-12",
+     "q": "Patterns made by groups of stars are called…",
+     "o": [
+      "Constellations",
+      "Planets",
+      "Clouds",
+      "Comets"
+     ],
+     "a": 0,
+     "w": "People joined stars like dots to make pictures called constellations.",
+     "t": "Stars",
+     "l": 2
+    },
+    {
+     "id": "10-13",
+     "q": "Hero challenge: 'Saptarishi' is the Indian name for which star pattern?",
+     "o": [
+      "The Great Bear (Big Dipper)",
+      "The Sun",
+      "The Moon",
+      "A comet"
+     ],
+     "a": 0,
+     "w": "Saptarishi means 'seven sages': seven bright stars of the Great Bear.",
+     "t": "Stars",
+     "l": 3
+    },
+    {
+     "id": "10-14",
+     "q": "Lotus and sunflower flowers open in the…",
+     "o": [
+      "Morning",
+      "Middle of the night",
+      "Only on Amavasya",
+      "Never"
+     ],
+     "a": 0,
+     "w": "These flowers open with the morning Sun.",
+     "t": "Day and night",
+     "l": 1
+    },
+    {
+     "id": "10-15",
+     "q": "Jasmine (malli) flowers bloom and smell lovely in the…",
+     "o": [
+      "Evening",
+      "Noon",
+      "Early morning only",
+      "Winter only"
+     ],
+     "a": 0,
+     "w": "Jasmine and night queen bloom in the evening and at night.",
+     "t": "Day and night",
+     "l": 2
+    },
+    {
+     "id": "10-16",
+     "q": "At sunset, most birds…",
+     "o": [
+      "Return to their nests",
+      "Start their day",
+      "Go to school",
+      "Swim in the sea"
+     ],
+     "a": 0,
+     "w": "As the sky gets dark, birds fly back home to rest.",
+     "t": "Sunrise and sunset",
+     "l": 1
+    },
+    {
+     "id": "10-17",
+     "q": "Riddle: I follow you in the sunlight, but I disappear in the dark. What am I?",
+     "o": [
+      "Your shadow",
+      "Your friend",
+      "Your shoe",
+      "The wind"
+     ],
+     "a": 0,
+     "w": "Your shadow needs light. With no light, there is no shadow!",
+     "t": "Shadows",
+     "l": 1
+    },
+    {
+     "id": "10-18",
+     "q": "Pongal and Makar Sankranti are festivals linked to the…",
+     "o": [
+      "Sun",
+      "Moon",
+      "Stars",
+      "Rain clouds"
+     ],
+     "a": 0,
+     "w": "Pongal thanks the Sun god (Surya) for the harvest.",
+     "t": "Festivals of the sky",
+     "l": 2
+    },
+    {
+     "id": "10-19",
+     "q": "Diwali is celebrated on which night?",
+     "o": [
+      "Amavasya (new moon)",
+      "Purnima (full moon)",
+      "A night with two Moons",
+      "Any random night"
+     ],
+     "a": 0,
+     "w": "Diwali falls on Amavasya. That's why lamps light up the dark night!",
+     "t": "Festivals of the sky",
+     "l": 3
+    },
+    {
+     "id": "10-20",
+     "q": "Near sunrise, the morning sky is often…",
+     "o": [
+      "Orange and yellow",
+      "Black with stars",
+      "Green",
+      "Purple with spots"
+     ],
+     "a": 0,
+     "w": "At sunrise and sunset, the sky glows orange, yellow and red.",
+     "t": "Sunrise and sunset",
+     "l": 1
+    },
+    {
+     "id": "10-21",
+     "type": "tf",
+     "q": "The Sun is a star.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": 0,
+     "w": "True! The Sun is a star. It looks big and bright because it is the closest star to Earth.",
+     "t": "Stars",
+     "l": 2
+    },
+    {
+     "id": "10-22",
+     "q": "Sunlight is the strongest and hottest around…",
+     "o": [
+      "Noon",
+      "Sunrise",
+      "Midnight",
+      "Sunset"
+     ],
+     "a": 0,
+     "w": "At noon the Sun is high overhead, so its light is strongest.",
+     "t": "Sunrise and sunset",
+     "l": 1
+    },
+    {
+     "id": "10-23",
+     "q": "Why should we never look straight at the Sun?",
+     "o": [
+      "It can hurt our eyes",
+      "It makes us sneeze",
+      "It makes the Sun angry",
+      "It turns the sky dark"
+     ],
+     "a": 0,
+     "w": "The Sun is so bright it can damage our eyes. Never look at it directly!",
+     "t": "Sunrise and sunset",
+     "l": 1
+    },
+    {
+     "id": "10-x24",
+     "q": "At noon, where is the Sun?",
+     "w": "At noon the Sun is high in the sky.",
+     "t": "Sunrise and sunset",
+     "l": 1,
+     "o": [
+      "High overhead",
+      "Just rising",
+      "Setting",
+      "Under the ground"
+     ],
+     "a": 0
+    },
+    {
+     "id": "10-x25",
+     "q": "After a full moon, the Moon gets…",
+     "w": "After Purnima, the Moon shrinks until Amavasya.",
+     "t": "Moon phases",
+     "l": 2,
+     "o": [
+      "Smaller night by night",
+      "Bigger",
+      "Square",
+      "Green"
+     ],
+     "a": 0
+    },
+    {
+     "id": "10-x26",
+     "q": "Stars are best seen…",
+     "w": "Stars shine at night when the sky is dark and clear.",
+     "t": "Stars",
+     "l": 1,
+     "o": [
+      "On a clear, dark night",
+      "At noon",
+      "In a bright room",
+      "On a cloudy day"
+     ],
+     "a": 0
+    },
+    {
+     "id": "10-x27",
+     "q": "Which of these has no shadow at night with no light?",
+     "w": "Shadows need light. No light, no shadows.",
+     "t": "Shadows",
+     "l": 2,
+     "o": [
+      "Everything, because there is no light",
+      "Only trees",
+      "Only people",
+      "Only cars"
+     ],
+     "a": 0
+    },
+    {
+     "id": "10-x28",
+     "q": "Which bird hoots at night?",
+     "w": "Owls hoot at night.",
+     "t": "Day and night",
+     "l": 1,
+     "o": [
+      "Owl",
+      "Crow",
+      "Sparrow",
+      "Parrot"
+     ],
+     "a": 0
+    },
+    {
+     "id": "10-x29",
+     "q": "The Moon shines because…",
+     "w": "The Moon reflects sunlight like a mirror.",
+     "t": "Moon phases",
+     "l": 2,
+     "o": [
+      "It reflects the Sun's light",
+      "It has its own fire",
+      "It is a bulb",
+      "It is a star"
+     ],
+     "a": 0
+    },
+    {
+     "id": "10-x30",
+     "q": "Hero challenge: in the evening the Sun is in the West. Your shadow points…",
+     "w": "Shadows fall away from the Sun, so they point East.",
+     "t": "Shadows",
+     "l": 3,
+     "o": [
+      "East",
+      "West",
+      "North",
+      "Up"
+     ],
+     "a": 0
+    },
+    {
+     "id": "10-x31",
+     "q": "Eid is celebrated after seeing the…",
+     "w": "Eid begins when the new crescent moon is seen.",
+     "t": "Festivals of the sky",
+     "l": 2,
+     "o": [
+      "New crescent moon",
+      "Full sun",
+      "Rainbow",
+      "Comet"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

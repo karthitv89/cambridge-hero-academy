@@ -1,0 +1,4061 @@
+{
+ "subject": "english",
+ "book": "Santoor (NCERT English, Class 4)",
+ "units": [
+  {
+   "id": "eu1",
+   "name": "My Land",
+   "power": "Kind Heart",
+   "color": "#E23744",
+   "icon": "🤝"
+  },
+  {
+   "id": "eu2",
+   "name": "My Beautiful World",
+   "power": "Story Seeker",
+   "color": "#17955A",
+   "icon": "🌍"
+  },
+  {
+   "id": "eu3",
+   "name": "Fun with Games",
+   "power": "Game Changer",
+   "color": "#2F5BEA",
+   "icon": "🏑"
+  },
+  {
+   "id": "eu4",
+   "name": "Up High",
+   "power": "Sky Climber",
+   "color": "#7B4CE0",
+   "icon": "🏔️"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "e1",
+   "n": 1,
+   "unit": "eu1",
+   "title": "Together We Can",
+   "emoji": "🤝",
+   "mission": "Discover teamwork, collective nouns and words for places.",
+   "cards": [
+    {
+     "e": "🤝",
+     "t": "Together we can",
+     "d": "This lesson is about teamwork. When we help a hurt friend, tidy the classroom together, or help an old lady cross the road, we make life better for everyone."
+    },
+    {
+     "e": "🐺",
+     "t": "Collective nouns",
+     "d": "A collective noun names a group: a pack of wolves, a herd of sheep, a swarm of bees, a bunch of keys, a bouquet of flowers."
+    },
+    {
+     "e": "🌳",
+     "t": "More groups",
+     "d": "A bundle of sticks, a grove of trees, a choir of singers. Learning these makes your English sound smart!"
+    },
+    {
+     "e": "🗺️",
+     "t": "Where is it?",
+     "d": "Words like in front of, behind, near and between tell us where things are. 'The bank is behind the school.' 'The park is between the shop and the temple.'"
+    },
+    {
+     "e": "💬",
+     "t": "Kind words",
+     "d": "Teamwork needs kind words: 'Can I help you?', 'Thank you!', 'Let's do it together!'"
+    }
+   ],
+   "questions": [
+    {
+     "id": "e1-1",
+     "q": "What is the big idea of 'Together We Can'?",
+     "o": [
+      "Teamwork and helping each other",
+      "Winning alone",
+      "Buying new toys",
+      "Staying at home"
+     ],
+     "a": 0,
+     "w": "The lesson shows how much we can do when we work together.",
+     "t": "Teamwork",
+     "l": 1
+    },
+    {
+     "id": "e1-2",
+     "q": "A group of wolves is called a…",
+     "o": [
+      "Herd",
+      "Pack",
+      "Swarm",
+      "Bunch"
+     ],
+     "a": 1,
+     "w": "Wolves live and hunt in a pack.",
+     "t": "Collective nouns",
+     "l": 1
+    },
+    {
+     "id": "e1-3",
+     "q": "A group of sheep is called a…",
+     "o": [
+      "Herd",
+      "Pack",
+      "Choir",
+      "Bouquet"
+     ],
+     "a": 0,
+     "w": "Sheep, cows and goats move in a herd.",
+     "t": "Collective nouns",
+     "l": 1
+    },
+    {
+     "id": "e1-4",
+     "q": "A ___ of bees",
+     "o": [
+      "Swarm",
+      "Bundle",
+      "Grove",
+      "Choir"
+     ],
+     "a": 0,
+     "w": "Bees fly together in a swarm.",
+     "t": "Collective nouns",
+     "l": 1
+    },
+    {
+     "id": "e1-5",
+     "q": "A ___ of flowers",
+     "o": [
+      "Pack",
+      "Bouquet",
+      "Herd",
+      "Swarm"
+     ],
+     "a": 1,
+     "w": "Flowers tied together make a bouquet.",
+     "t": "Collective nouns",
+     "l": 2
+    },
+    {
+     "id": "e1-6",
+     "q": "A ___ of keys",
+     "o": [
+      "Bunch",
+      "Grove",
+      "Herd",
+      "Pack"
+     ],
+     "a": 0,
+     "w": "Keys on a ring make a bunch.",
+     "t": "Collective nouns",
+     "l": 1
+    },
+    {
+     "id": "e1-7",
+     "q": "A ___ of trees",
+     "o": [
+      "Swarm",
+      "Grove",
+      "Bunch",
+      "Choir"
+     ],
+     "a": 1,
+     "w": "A small group of trees is a grove.",
+     "t": "Collective nouns",
+     "l": 2
+    },
+    {
+     "id": "e1-8",
+     "q": "A ___ of sticks",
+     "o": [
+      "Bundle",
+      "Pack",
+      "Swarm",
+      "Bouquet"
+     ],
+     "a": 0,
+     "w": "Sticks tied together make a bundle.",
+     "t": "Collective nouns",
+     "l": 2
+    },
+    {
+     "id": "e1-9",
+     "q": "A group of singers is called a…",
+     "o": [
+      "Choir",
+      "Herd",
+      "Grove",
+      "Bundle"
+     ],
+     "a": 0,
+     "w": "People who sing together form a choir.",
+     "t": "Collective nouns",
+     "l": 2
+    },
+    {
+     "id": "e1-10",
+     "q": "The bank is ___ the school, so you can't see it from the road.",
+     "o": [
+      "In front of",
+      "Behind",
+      "On",
+      "Under"
+     ],
+     "a": 1,
+     "w": "Something hidden at the back of another thing is behind it.",
+     "t": "Where is it?",
+     "l": 2
+    },
+    {
+     "id": "e1-11",
+     "q": "The park is ___ the shop and the temple.",
+     "o": [
+      "Between",
+      "Under",
+      "Inside",
+      "Over"
+     ],
+     "a": 0,
+     "w": "'Between' means in the middle of two things.",
+     "t": "Where is it?",
+     "l": 1
+    },
+    {
+     "id": "e1-12",
+     "q": "An old lady wants to cross a busy road. What should a helpful child do?",
+     "o": [
+      "Laugh and walk away",
+      "Hold her hand and help her cross safely",
+      "Run across alone",
+      "Shout at her"
+     ],
+     "a": 1,
+     "w": "Helping others is what teamwork and kindness are all about.",
+     "t": "Teamwork",
+     "l": 1
+    },
+    {
+     "id": "e1-13",
+     "q": "Your friend falls down and hurts her knee. What should you say first?",
+     "o": [
+      "\"Are you okay? Let me help you.\"",
+      "\"That was funny!\"",
+      "\"Get up quickly!\"",
+      "Nothing"
+     ],
+     "a": 0,
+     "w": "Kind words and help come first.",
+     "t": "Kind words",
+     "l": 1
+    },
+    {
+     "id": "e1-14",
+     "q": "Hero challenge: which word in this sentence is a collective noun? 'A flock of birds flew over the river.'",
+     "o": [
+      "Flock",
+      "Birds",
+      "Flew",
+      "River"
+     ],
+     "a": 0,
+     "w": "'Flock' names the whole group of birds.",
+     "t": "Collective nouns",
+     "l": 3
+    },
+    {
+     "id": "e1-15",
+     "q": "Hero challenge: the bus stop is ___ the school gate, just two steps away.",
+     "o": [
+      "Near",
+      "Far from",
+      "Under",
+      "Inside"
+     ],
+     "a": 0,
+     "w": "Two steps away means close, so 'near'.",
+     "t": "Where is it?",
+     "l": 3
+    },
+    {
+     "id": "e1-x16",
+     "q": "A ___ of cows",
+     "w": "Cows move together in a herd.",
+     "t": "Collective nouns",
+     "l": 1,
+     "o": [
+      "Herd",
+      "Swarm",
+      "Bunch",
+      "Choir"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e1-x17",
+     "q": "A ___ of grapes",
+     "w": "Grapes grow in bunches.",
+     "t": "Collective nouns",
+     "l": 2,
+     "o": [
+      "Bunch",
+      "Pack",
+      "Herd",
+      "Grove"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e1-x18",
+     "q": "A ___ of soldiers",
+     "w": "Many soldiers together make an army.",
+     "t": "Collective nouns",
+     "l": 2,
+     "o": [
+      "Army",
+      "Bouquet",
+      "Swarm",
+      "Bunch"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e1-x19",
+     "q": "A ___ of fish",
+     "w": "Fish swim together in a school!",
+     "t": "Collective nouns",
+     "l": 2,
+     "o": [
+      "School",
+      "Herd",
+      "Bunch",
+      "Choir"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e1-x20",
+     "q": "The teacher stands ___ the class, facing the children.",
+     "w": "She faces the class from the front.",
+     "t": "Where is it?",
+     "l": 1,
+     "o": [
+      "In front of",
+      "Behind",
+      "Under",
+      "Inside"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e1-x21",
+     "q": "Which is the polite way to ask for help?",
+     "w": "'Please' and 'could you' make a request polite.",
+     "t": "Kind words",
+     "l": 2,
+     "o": [
+      "\"Could you please help me?\"",
+      "\"Help me now!\"",
+      "\"Do it!\"",
+      "\"Hey, you!\""
+     ],
+     "a": 0
+    },
+    {
+     "id": "e1-x22",
+     "q": "Hero challenge: your class must clean the room in 10 minutes. What works best?",
+     "w": "Sharing jobs finishes work faster. That's teamwork!",
+     "t": "Teamwork",
+     "l": 3,
+     "o": [
+      "Everyone takes one small job",
+      "One child does everything",
+      "Everyone argues",
+      "Nobody helps"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e1-x23",
+     "q": "Hero challenge: which is NOT a correct group name?",
+     "w": "Keys come in a bunch, not a herd.",
+     "t": "Collective nouns",
+     "l": 3,
+     "o": [
+      "A herd of keys",
+      "A bunch of keys",
+      "A pack of wolves",
+      "A swarm of bees"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "n": 2,
+   "unit": "eu1",
+   "title": "The Tinkling Bells",
+   "emoji": "🔔",
+   "mission": "Learn about honesty with Chinna and his tinkling bells.",
+   "cards": [
+    {
+     "e": "🔔",
+     "t": "The story",
+     "d": "Chinna wants to buy tinkling bells. His Dadaji gives him money, but Chinna loses it and feels very sad. His mother Kamala comforts him."
+    },
+    {
+     "e": "🍎",
+     "t": "An honest boy",
+     "d": "At the fruit shop, the fruit seller gives Chinna ten rupees extra by mistake. Chinna gives the money back. That is honesty!"
+    },
+    {
+     "e": "😊",
+     "t": "The reward",
+     "d": "Chinna's mother is proud of his honesty. She takes him to Chacha's shop to buy the bells."
+    },
+    {
+     "e": "📏",
+     "t": "-er and -est",
+     "d": "We add -er to compare two things: tall, taller. We add -est when comparing three or more: tallest. Cold, colder, coldest. Fast, faster, fastest."
+    },
+    {
+     "e": "🔄",
+     "t": "Opposites",
+     "d": "beautiful and ugly, reward and punishment, whispered and shouted, honest and dishonest."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e2-1",
+     "q": "What did Chinna want to buy?",
+     "o": [
+      "Tinkling bells",
+      "A cricket bat",
+      "Sweets",
+      "A kite"
+     ],
+     "a": 0,
+     "w": "Chinna wanted tinkling bells.",
+     "t": "The story",
+     "l": 1
+    },
+    {
+     "id": "e2-2",
+     "q": "Why was Chinna upset?",
+     "o": [
+      "He lost the money Dadaji gave him",
+      "He broke a bell",
+      "His friend shouted at him",
+      "It was raining"
+     ],
+     "a": 0,
+     "w": "He could not find the money his Dadaji had given him.",
+     "t": "The story",
+     "l": 1
+    },
+    {
+     "id": "e2-3",
+     "q": "What is the name of Chinna's mother?",
+     "o": [
+      "Kamala",
+      "Meena",
+      "Lata",
+      "Geeta"
+     ],
+     "a": 0,
+     "w": "Chinna's mother is Kamala.",
+     "t": "The story",
+     "l": 2
+    },
+    {
+     "id": "e2-4",
+     "q": "What mistake did the fruit seller make?",
+     "o": [
+      "He gave Chinna ten rupees extra",
+      "He gave rotten fruit",
+      "He forgot to give fruit",
+      "He shouted"
+     ],
+     "a": 0,
+     "w": "He gave back ten rupees too many.",
+     "t": "An honest boy",
+     "l": 1
+    },
+    {
+     "id": "e2-5",
+     "q": "What did Chinna do with the extra money?",
+     "o": [
+      "Kept it secretly",
+      "Gave it back to the fruit seller",
+      "Bought sweets",
+      "Threw it away"
+     ],
+     "a": 1,
+     "w": "Chinna returned the money. He was honest.",
+     "t": "An honest boy",
+     "l": 1
+    },
+    {
+     "id": "e2-6",
+     "q": "Where did Chinna finally buy the bells?",
+     "o": [
+      "At Chacha's shop",
+      "At the fruit shop",
+      "At school",
+      "At the post office"
+     ],
+     "a": 0,
+     "w": "His mother took him to Chacha's shop.",
+     "t": "The reward",
+     "l": 2
+    },
+    {
+     "id": "e2-7",
+     "q": "Which word best describes Chinna?",
+     "o": [
+      "Honest",
+      "Greedy",
+      "Lazy",
+      "Rude"
+     ],
+     "a": 0,
+     "w": "He returned money that wasn't his. That is honest.",
+     "t": "An honest boy",
+     "l": 1
+    },
+    {
+     "id": "e2-8",
+     "q": "Ravi is tall, but Arjun is ___.",
+     "o": [
+      "tall",
+      "taller",
+      "tallest",
+      "more tall"
+     ],
+     "a": 1,
+     "w": "Comparing two people: add -er, so 'taller'.",
+     "t": "-er and -est",
+     "l": 1
+    },
+    {
+     "id": "e2-9",
+     "q": "December is the ___ month in Delhi.",
+     "o": [
+      "cold",
+      "colder",
+      "coldest",
+      "more cold"
+     ],
+     "a": 2,
+     "w": "Comparing with all other months: add -est, so 'coldest'.",
+     "t": "-er and -est",
+     "l": 2
+    },
+    {
+     "id": "e2-10",
+     "q": "A cheetah is the ___ animal on land.",
+     "o": [
+      "fast",
+      "faster",
+      "fastest",
+      "more fast"
+     ],
+     "a": 2,
+     "w": "Compared with all land animals: 'fastest'.",
+     "t": "-er and -est",
+     "l": 2
+    },
+    {
+     "id": "e2-11",
+     "q": "What is the opposite of 'whispered'?",
+     "o": [
+      "Shouted",
+      "Smiled",
+      "Sang",
+      "Slept"
+     ],
+     "a": 0,
+     "w": "Whisper is very soft. Shout is very loud.",
+     "t": "Opposites",
+     "l": 2
+    },
+    {
+     "id": "e2-12",
+     "q": "What is the opposite of 'reward'?",
+     "o": [
+      "Prize",
+      "Gift",
+      "Punishment",
+      "Praise"
+     ],
+     "a": 2,
+     "w": "A reward is for doing good. A punishment is for doing wrong.",
+     "t": "Opposites",
+     "l": 2
+    },
+    {
+     "id": "e2-13",
+     "q": "What is the opposite of 'beautiful'?",
+     "o": [
+      "Pretty",
+      "Ugly",
+      "Lovely",
+      "Bright"
+     ],
+     "a": 1,
+     "w": "Beautiful and ugly are opposites.",
+     "t": "Opposites",
+     "l": 1
+    },
+    {
+     "id": "e2-14",
+     "q": "Hero challenge: a shopkeeper gives you ₹20 extra by mistake. What would Chinna do?",
+     "o": [
+      "Keep it",
+      "Give it back",
+      "Spend it on chocolate",
+      "Tell no one"
+     ],
+     "a": 1,
+     "w": "Honest heroes return what isn't theirs.",
+     "t": "An honest boy",
+     "l": 3
+    },
+    {
+     "id": "e2-15",
+     "q": "Hero challenge: small, ___, smallest",
+     "o": [
+      "smaler",
+      "smaller",
+      "more small",
+      "smallest"
+     ],
+     "a": 1,
+     "w": "small → smaller → smallest. Double-check the spelling: two l's!",
+     "t": "-er and -est",
+     "l": 3
+    },
+    {
+     "id": "e2-x16",
+     "q": "Who gave Chinna money?",
+     "w": "His grandfather (Dadaji) gave him money.",
+     "t": "The story",
+     "l": 1,
+     "o": [
+      "Dadaji",
+      "The fruit seller",
+      "Chacha",
+      "His teacher"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e2-x17",
+     "q": "An elephant is ___ than a dog.",
+     "w": "Comparing two: add -er. 'big' doubles its g: bigger.",
+     "t": "-er and -est",
+     "l": 2,
+     "o": [
+      "bigger",
+      "big",
+      "biggest",
+      "more big"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e2-x18",
+     "q": "Mount Everest is the ___ mountain in the world.",
+     "w": "Comparing with all mountains: highest.",
+     "t": "-er and -est",
+     "l": 2,
+     "o": [
+      "highest",
+      "higher",
+      "high",
+      "most high"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e2-x19",
+     "q": "What is the opposite of 'honest'?",
+     "w": "Adding 'dis' makes the opposite.",
+     "t": "Opposites",
+     "l": 1,
+     "o": [
+      "Dishonest",
+      "Truthful",
+      "Kind",
+      "Brave"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e2-x20",
+     "q": "What is the opposite of 'give'?",
+     "w": "Give and take are opposites.",
+     "t": "Opposites",
+     "l": 2,
+     "o": [
+      "Take",
+      "Send",
+      "Bring",
+      "Pass"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e2-x21",
+     "q": "How did Chinna's mother feel about his honesty?",
+     "w": "She was pleased that he returned the money.",
+     "t": "An honest boy",
+     "l": 2,
+     "o": [
+      "Proud and happy",
+      "Angry",
+      "Sad",
+      "Scared"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e2-x22",
+     "q": "Hero challenge: happy, happier, ___",
+     "w": "Change y to i, then add -est.",
+     "t": "-er and -est",
+     "l": 3,
+     "o": [
+      "happiest",
+      "happyest",
+      "more happy",
+      "happyer"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e2-x23",
+     "q": "Hero challenge: which word from the story's word list means 'not afraid'?",
+     "w": "Courage means being brave.",
+     "t": "An honest boy",
+     "l": 3,
+     "o": [
+      "Courage",
+      "Calm",
+      "Loyal",
+      "Fair"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "n": 3,
+   "unit": "eu1",
+   "title": "Be Smart, Be Safe",
+   "emoji": "🚦",
+   "mission": "Become a road-safety hero and learn countable nouns.",
+   "cards": [
+    {
+     "e": "🚦",
+     "t": "Crossing the road",
+     "d": "Stop at the edge. Look right, then left, then right again. Cross only when the road is clear, at the zebra crossing."
+    },
+    {
+     "e": "🚶",
+     "t": "Walk safely",
+     "d": "Walk on the footpath. Hold an adult's hand on busy roads. Don't wear headphones while walking, because you need to hear the traffic."
+    },
+    {
+     "e": "🦺",
+     "t": "Be seen",
+     "d": "At night, wear bright or reflective clothes or stickers so drivers can see you."
+    },
+    {
+     "e": "🍌",
+     "t": "Countable nouns",
+     "d": "Countable nouns can be counted: one banana, two bananas; a table, three tables."
+    },
+    {
+     "e": "🥛",
+     "t": "Uncountable nouns",
+     "d": "Uncountable nouns can't be counted one by one: milk, curd, flour, water, sugar, coffee. We say 'some milk', not 'two milks'."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e3-1",
+     "q": "Before crossing the road, you should look…",
+     "o": [
+      "Right, left, then right again",
+      "Only up",
+      "Only left",
+      "At your phone"
+     ],
+     "a": 0,
+     "w": "Stop, look right, left and right again, then cross when it's clear.",
+     "t": "Crossing the road",
+     "l": 1
+    },
+    {
+     "id": "e3-2",
+     "q": "Where is the safest place to cross a road?",
+     "o": [
+      "At the zebra crossing",
+      "Between parked cars",
+      "At a bend",
+      "Anywhere you like"
+     ],
+     "a": 0,
+     "w": "The zebra crossing with black and white stripes is for walkers.",
+     "t": "Crossing the road",
+     "l": 1
+    },
+    {
+     "id": "e3-3",
+     "q": "Where should you walk next to a road?",
+     "o": [
+      "On the footpath",
+      "In the middle of the road",
+      "On the divider",
+      "Behind buses"
+     ],
+     "a": 0,
+     "w": "The footpath keeps walkers away from vehicles.",
+     "t": "Walk safely",
+     "l": 1
+    },
+    {
+     "id": "e3-4",
+     "q": "Why should you NOT wear headphones while walking on the road?",
+     "o": [
+      "You can't hear the traffic",
+      "They are too heavy",
+      "They are too costly",
+      "Music is bad"
+     ],
+     "a": 0,
+     "w": "You need to hear horns and vehicles to stay safe.",
+     "t": "Walk safely",
+     "l": 2
+    },
+    {
+     "id": "e3-5",
+     "q": "At night, what helps drivers see you?",
+     "o": [
+      "Reflective clothes or stickers",
+      "Black clothes",
+      "Closing your eyes",
+      "Walking fast"
+     ],
+     "a": 0,
+     "w": "Reflective things shine when headlights fall on them.",
+     "t": "Be seen",
+     "l": 2
+    },
+    {
+     "id": "e3-6",
+     "q": "People who walk on roads are called…",
+     "o": [
+      "Pedestrians",
+      "Drivers",
+      "Pilots",
+      "Passengers"
+     ],
+     "a": 0,
+     "w": "Pedestrians are people walking.",
+     "t": "Walk safely",
+     "l": 2
+    },
+    {
+     "id": "e3-7",
+     "q": "A red traffic light means…",
+     "o": [
+      "Stop",
+      "Go",
+      "Go faster",
+      "Turn around"
+     ],
+     "a": 0,
+     "w": "Red means stop, yellow means get ready, and green means go.",
+     "t": "Crossing the road",
+     "l": 1
+    },
+    {
+     "id": "e3-8",
+     "q": "Which is a COUNTABLE noun?",
+     "o": [
+      "Banana",
+      "Milk",
+      "Flour",
+      "Water"
+     ],
+     "a": 0,
+     "w": "You can count bananas: one, two, three…",
+     "t": "Countable nouns",
+     "l": 1
+    },
+    {
+     "id": "e3-9",
+     "q": "Which is an UNCOUNTABLE noun?",
+     "o": [
+      "Table",
+      "Apple",
+      "Curd",
+      "Pencil"
+     ],
+     "a": 2,
+     "w": "We can't count curd one by one. We say 'some curd'.",
+     "t": "Uncountable nouns",
+     "l": 2
+    },
+    {
+     "id": "e3-10",
+     "q": "Which is correct?",
+     "o": [
+      "Two milks",
+      "Some milk",
+      "Three milks",
+      "A milks"
+     ],
+     "a": 1,
+     "w": "Milk is uncountable, so we say 'some milk' or 'a glass of milk'.",
+     "t": "Uncountable nouns",
+     "l": 2
+    },
+    {
+     "id": "e3-11",
+     "q": "Which is correct?",
+     "o": [
+      "Three table",
+      "Three tables",
+      "Some table",
+      "A tables"
+     ],
+     "a": 1,
+     "w": "Table is countable: one table, three tables.",
+     "t": "Countable nouns",
+     "l": 1
+    },
+    {
+     "id": "e3-12",
+     "q": "Is 'sugar' countable or uncountable?",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": 1,
+     "w": "We say 'some sugar' or 'a spoon of sugar', so it is uncountable.",
+     "t": "Uncountable nouns",
+     "l": 2
+    },
+    {
+     "id": "e3-13",
+     "q": "Hero challenge: your friend wants to run across the road between moving cars. What do you say?",
+     "o": [
+      "\"Stop! Let's use the zebra crossing.\"",
+      "\"Run faster!\"",
+      "\"Close your eyes!\"",
+      "Nothing"
+     ],
+     "a": 0,
+     "w": "Be smart, be safe, and help friends stay safe too.",
+     "t": "Crossing the road",
+     "l": 3
+    },
+    {
+     "id": "e3-14",
+     "q": "Hero challenge: which list has ONLY uncountable nouns?",
+     "o": [
+      "Milk, flour, coffee",
+      "Banana, milk, chair",
+      "Apple, egg, pen",
+      "Book, water, cat"
+     ],
+     "a": 0,
+     "w": "Milk, flour and coffee can't be counted one by one.",
+     "t": "Uncountable nouns",
+     "l": 3
+    },
+    {
+     "id": "e3-x15",
+     "q": "A green traffic light means…",
+     "w": "Green means go, but still look both ways!",
+     "t": "Crossing the road",
+     "l": 1,
+     "o": [
+      "Go",
+      "Stop",
+      "Wait forever",
+      "Turn back"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e3-x16",
+     "q": "A yellow (amber) traffic light means…",
+     "w": "Yellow warns that the light will turn red.",
+     "t": "Crossing the road",
+     "l": 2,
+     "o": [
+      "Get ready to stop",
+      "Go faster",
+      "Dance",
+      "Park"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e3-x17",
+     "q": "Is it safe to play cricket on a busy road?",
+     "w": "Roads are for vehicles. Play in a park or ground.",
+     "t": "Walk safely",
+     "l": 1,
+     "o": [
+      "No",
+      "Yes"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e3-x18",
+     "q": "Which is countable?",
+     "w": "You can count eggs one by one.",
+     "t": "Countable nouns",
+     "l": 2,
+     "o": [
+      "Eggs",
+      "Rice",
+      "Water",
+      "Milk"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e3-x19",
+     "q": "When you get off a school bus, you should…",
+     "w": "Drivers can't see children close to the bus.",
+     "t": "Walk safely",
+     "l": 2,
+     "o": [
+      "Wait for the bus to leave before crossing",
+      "Run in front of the bus",
+      "Cross behind the bus quickly",
+      "Play near the wheels"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e3-x20",
+     "q": "Hero challenge: which sentence is correct?",
+     "w": "Flour is uncountable, so we say 'some flour'.",
+     "t": "Uncountable nouns",
+     "l": 3,
+     "o": [
+      "I need some flour.",
+      "I need three flours.",
+      "I need a flours.",
+      "I need flours two."
+     ],
+     "a": 0
+    },
+    {
+     "id": "e3-x21",
+     "q": "Hero challenge: why should cyclists wear helmets?",
+     "w": "A helmet protects the head and can save a life.",
+     "t": "Be seen",
+     "l": 3,
+     "o": [
+      "To protect their head if they fall",
+      "To look tall",
+      "To keep hair dry only",
+      "For fun"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "n": 4,
+   "unit": "eu2",
+   "title": "One Thing at a Time",
+   "emoji": "🎯",
+   "mission": "Learn the poem about focus, and find its rhyming words.",
+   "cards": [
+    {
+     "e": "🎯",
+     "t": "The poem's message",
+     "d": "Do one thing at a time and do it well. Work while you work, and play while you play. Focusing helps you finish well and make fewer mistakes."
+    },
+    {
+     "e": "🎵",
+     "t": "Rhyming words",
+     "d": "Words that end with the same sound rhyme. In the poem: play and way, might and right, well and tell."
+    },
+    {
+     "e": "📖",
+     "t": "Word meanings",
+     "d": "Might means strength or power. Useful means helpful. Moments are short periods of time."
+    },
+    {
+     "e": "🏃",
+     "t": "What is happening now?",
+     "d": "To say what is happening right now, use is/are + a verb ending in -ing: 'Two girls are going to school.' 'Ravi is reading.'"
+    },
+    {
+     "e": "⏰",
+     "t": "a.m. and p.m.",
+     "d": "Write your day with times: 'I wake up at 6:30 a.m. I go to bed at 9:00 p.m.' a.m. is before noon and p.m. is after noon."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e4-1",
+     "q": "What is the main message of the poem 'One Thing at a Time'?",
+     "o": [
+      "Focus on one task and do it well",
+      "Do many things at once",
+      "Never play",
+      "Always hurry"
+     ],
+     "a": 0,
+     "w": "Doing one thing at a time helps you do it well.",
+     "t": "The poem's message",
+     "l": 1
+    },
+    {
+     "id": "e4-2",
+     "q": "Which word rhymes with 'play'?",
+     "o": [
+      "Way",
+      "Play-ground",
+      "Plan",
+      "Pull"
+     ],
+     "a": 0,
+     "w": "Play and way both end with the 'ay' sound.",
+     "t": "Rhyming words",
+     "l": 1
+    },
+    {
+     "id": "e4-3",
+     "q": "Which word rhymes with 'might'?",
+     "o": [
+      "Right",
+      "Mint",
+      "Mother",
+      "Make"
+     ],
+     "a": 0,
+     "w": "Might and right end with the same 'ight' sound.",
+     "t": "Rhyming words",
+     "l": 1
+    },
+    {
+     "id": "e4-4",
+     "q": "Which word rhymes with 'well'?",
+     "o": [
+      "Tell",
+      "Wall",
+      "Will",
+      "Wheel"
+     ],
+     "a": 0,
+     "w": "Well and tell both end in 'ell'.",
+     "t": "Rhyming words",
+     "l": 1
+    },
+    {
+     "id": "e4-5",
+     "q": "The word 'might' in the poem means…",
+     "o": [
+      "Strength or power",
+      "Night time",
+      "A small insect",
+      "Maybe"
+     ],
+     "a": 0,
+     "w": "'With all your might' means with all your strength.",
+     "t": "Word meanings",
+     "l": 2
+    },
+    {
+     "id": "e4-6",
+     "q": "'Useful' means…",
+     "o": [
+      "Helpful",
+      "Useless",
+      "Heavy",
+      "Noisy"
+     ],
+     "a": 0,
+     "w": "Something useful is helpful.",
+     "t": "Word meanings",
+     "l": 1
+    },
+    {
+     "id": "e4-7",
+     "q": "'Moments' are…",
+     "o": [
+      "Short periods of time",
+      "Long journeys",
+      "Big buildings",
+      "Mountains"
+     ],
+     "a": 0,
+     "w": "A moment is a very short time.",
+     "t": "Word meanings",
+     "l": 2
+    },
+    {
+     "id": "e4-8",
+     "q": "Why is it good to focus on one thing at a time?",
+     "o": [
+      "We make fewer mistakes and finish well",
+      "We get bored",
+      "It takes forever",
+      "It's not good"
+     ],
+     "a": 0,
+     "w": "Focus helps us use our full ability.",
+     "t": "The poem's message",
+     "l": 2
+    },
+    {
+     "id": "e4-9",
+     "q": "Two girls ___ going to school.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "a": 1,
+     "w": "For two or more people, use 'are': 'They are going.'",
+     "t": "What is happening now?",
+     "l": 1
+    },
+    {
+     "id": "e4-10",
+     "q": "Ravi ___ reading a book right now.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "were"
+     ],
+     "a": 1,
+     "w": "For one person (he/she), use 'is': 'Ravi is reading.'",
+     "t": "What is happening now?",
+     "l": 1
+    },
+    {
+     "id": "e4-11",
+     "q": "I ___ writing my homework now.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "a": 2,
+     "w": "With 'I', use 'am': 'I am writing.'",
+     "t": "What is happening now?",
+     "l": 1
+    },
+    {
+     "id": "e4-12",
+     "q": "You wake up at half past six in the morning. How do you write it?",
+     "o": [
+      "6:30 a.m.",
+      "6:30 p.m.",
+      "30:6 a.m.",
+      "6 p.m."
+     ],
+     "a": 0,
+     "w": "Morning times use a.m.",
+     "t": "a.m. and p.m.",
+     "l": 2
+    },
+    {
+     "id": "e4-13",
+     "q": "Hero challenge: you're doing homework and your friend calls you to play. What would the poem advise?",
+     "o": [
+      "Finish your homework first, then play fully",
+      "Do both at the same time",
+      "Skip homework",
+      "Never play again"
+     ],
+     "a": 0,
+     "w": "Work while you work, play while you play!",
+     "t": "The poem's message",
+     "l": 3
+    },
+    {
+     "id": "e4-14",
+     "q": "Hero challenge: which pair does NOT rhyme?",
+     "o": [
+      "Play – way",
+      "Well – tell",
+      "Might – right",
+      "Work – walk"
+     ],
+     "a": 3,
+     "w": "Work and walk end with different sounds.",
+     "t": "Rhyming words",
+     "l": 3
+    },
+    {
+     "id": "e4-x15",
+     "q": "Which word rhymes with 'cat'?",
+     "w": "Cat and hat end in 'at'.",
+     "t": "Rhyming words",
+     "l": 1,
+     "o": [
+      "Hat",
+      "Cup",
+      "Car",
+      "Cot"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e4-x16",
+     "q": "Which word rhymes with 'sun'?",
+     "w": "Sun and fun end in 'un'.",
+     "t": "Rhyming words",
+     "l": 1,
+     "o": [
+      "Fun",
+      "Sit",
+      "Sad",
+      "Sea"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e4-x17",
+     "q": "Look! The birds ___ flying.",
+     "w": "Birds are many, and it is happening now: 'are flying'.",
+     "t": "What is happening now?",
+     "l": 2,
+     "o": [
+      "are",
+      "is",
+      "am",
+      "was"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e4-x18",
+     "q": "Dinner at 8 o'clock at night is…",
+     "w": "Evening and night times use p.m.",
+     "t": "a.m. and p.m.",
+     "l": 2,
+     "o": [
+      "8:00 p.m.",
+      "8:00 a.m.",
+      "20:00 a.m.",
+      "8 a.m. at night"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e4-x19",
+     "q": "'Work while you work, play while you play' means…",
+     "w": "Focus fully on one thing at a time.",
+     "t": "The poem's message",
+     "l": 2,
+     "o": [
+      "Give full attention to whatever you are doing",
+      "Never play",
+      "Always work",
+      "Play during class"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e4-x20",
+     "q": "Change to 'now': 'She sings.'",
+     "w": "With 'she', use 'is' + -ing.",
+     "t": "What is happening now?",
+     "l": 2,
+     "o": [
+      "She is singing.",
+      "She are singing.",
+      "She am singing.",
+      "She was sang."
+     ],
+     "a": 0
+    },
+    {
+     "id": "e4-x21",
+     "q": "Hero challenge: 'Doing things by halves' means…",
+     "w": "The poem warns against half-done work.",
+     "t": "Word meanings",
+     "l": 3,
+     "o": [
+      "Doing them carelessly or half-done",
+      "Cutting things in two",
+      "Doing two things",
+      "Sharing food"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "n": 5,
+   "unit": "eu2",
+   "title": "The Old Stag",
+   "emoji": "🦌",
+   "mission": "Learn from the kind old stag, and master words that end in -ly.",
+   "cards": [
+    {
+     "e": "🦌",
+     "t": "The kind stag",
+     "d": "An old stag lived on a hillock. He was very kind and greeted all the animals warmly, so everyone loved him."
+    },
+    {
+     "e": "🤒",
+     "t": "The stag falls ill",
+     "d": "The stag became ill and couldn't walk down the hillock. His friends came to visit him every day."
+    },
+    {
+     "e": "🌿",
+     "t": "The grass disappears",
+     "d": "The visitors ate the tender green grass on the hillock until little was left for the stag. The animals realised their mistake and agreed to leave the hillock's grass for him."
+    },
+    {
+     "e": "🏃",
+     "t": "How we do things",
+     "d": "Adverbs tell HOW we do something: quietly, carefully, cheerfully, loudly, badly, fast. 'The stag greeted everyone cheerfully.'"
+    },
+    {
+     "e": "💭",
+     "t": "The lesson",
+     "d": "Caring for friends means thinking about what THEY need, not just what we want."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e5-1",
+     "q": "Where did the old stag live?",
+     "o": [
+      "On a hillock",
+      "In a river",
+      "In a cave by the sea",
+      "In a city"
+     ],
+     "a": 0,
+     "w": "He lived on a small hill called a hillock.",
+     "t": "The kind stag",
+     "l": 1
+    },
+    {
+     "id": "e5-2",
+     "q": "Why was the old stag popular?",
+     "o": [
+      "He was kind and greeted everyone warmly",
+      "He was the strongest",
+      "He was very rich",
+      "He told jokes"
+     ],
+     "a": 0,
+     "w": "His kindness made everyone love him.",
+     "t": "The kind stag",
+     "l": 1
+    },
+    {
+     "id": "e5-3",
+     "q": "Why couldn't the stag go down the hillock?",
+     "o": [
+      "He was ill and found it hard to walk",
+      "He was lazy",
+      "It was raining",
+      "A tiger was there"
+     ],
+     "a": 0,
+     "w": "Being ill made walking difficult.",
+     "t": "The stag falls ill",
+     "l": 1
+    },
+    {
+     "id": "e5-4",
+     "q": "Why did the green grass on the hillock vanish?",
+     "o": [
+      "The visiting animals ate it",
+      "It was burnt",
+      "Farmers cut it",
+      "It never grew"
+     ],
+     "a": 0,
+     "w": "The visitors ate the tender, juicy grass.",
+     "t": "The grass disappears",
+     "l": 2
+    },
+    {
+     "id": "e5-5",
+     "q": "What did the animals do when they understood their mistake?",
+     "o": [
+      "Left the hillock's grass for the stag",
+      "Ate even more",
+      "Fought each other",
+      "Moved the stag"
+     ],
+     "a": 0,
+     "w": "They found food elsewhere so the stag had enough.",
+     "t": "The grass disappears",
+     "l": 2
+    },
+    {
+     "id": "e5-6",
+     "q": "A small hill is called a…",
+     "o": [
+      "Hillock",
+      "Valley",
+      "Mountain range",
+      "Plain"
+     ],
+     "a": 0,
+     "w": "A hillock is a little hill.",
+     "t": "The kind stag",
+     "l": 2
+    },
+    {
+     "id": "e5-7",
+     "q": "Which word is an adverb (tells HOW)?",
+     "o": [
+      "Quietly",
+      "Quiet",
+      "Quiz",
+      "Queen"
+     ],
+     "a": 0,
+     "w": "Quietly tells how something is done.",
+     "t": "How we do things",
+     "l": 1
+    },
+    {
+     "id": "e5-8",
+     "q": "Carry the glass ___ so it doesn't break.",
+     "o": [
+      "carefully",
+      "careful",
+      "care",
+      "carefulness"
+     ],
+     "a": 0,
+     "w": "'Carefully' tells how to carry it.",
+     "t": "How we do things",
+     "l": 2
+    },
+    {
+     "id": "e5-9",
+     "q": "The children sang ___ at the party.",
+     "o": [
+      "cheerfully",
+      "cheerful",
+      "cheer",
+      "cheers"
+     ],
+     "a": 0,
+     "w": "'Cheerfully' tells how they sang.",
+     "t": "How we do things",
+     "l": 2
+    },
+    {
+     "id": "e5-10",
+     "q": "The cheetah ran ___.",
+     "o": [
+      "fast",
+      "fastly",
+      "faster than",
+      "fasted"
+     ],
+     "a": 0,
+     "w": "'Fast' is special: the adverb is also 'fast', not 'fastly'.",
+     "t": "How we do things",
+     "l": 3
+    },
+    {
+     "id": "e5-11",
+     "q": "What is the opposite of 'loudly'?",
+     "o": [
+      "Quietly",
+      "Happily",
+      "Quickly",
+      "Badly"
+     ],
+     "a": 0,
+     "w": "Loudly and quietly are opposites.",
+     "t": "How we do things",
+     "l": 1
+    },
+    {
+     "id": "e5-12",
+     "q": "What is the lesson of the story?",
+     "o": [
+      "Good friends think about what others need",
+      "Always eat first",
+      "Never visit friends",
+      "Grass is not important"
+     ],
+     "a": 0,
+     "w": "True care means thinking about our friend's needs.",
+     "t": "The lesson",
+     "l": 2
+    },
+    {
+     "id": "e5-13",
+     "q": "Hero challenge: your grandmother is ill. Which is the most caring thing to do?",
+     "o": [
+      "Visit, help her, and not eat all her fruit!",
+      "Make noise near her",
+      "Ask for gifts",
+      "Forget about her"
+     ],
+     "a": 0,
+     "w": "Like the stag's friends learned: care means helping, not taking.",
+     "t": "The lesson",
+     "l": 3
+    },
+    {
+     "id": "e5-x14",
+     "q": "What is a stag?",
+     "w": "A stag is a male deer with antlers.",
+     "t": "The kind stag",
+     "l": 1,
+     "o": [
+      "A male deer",
+      "A small bird",
+      "A fish",
+      "A tree"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e5-x15",
+     "q": "The baby slept ___.",
+     "w": "'Peacefully' tells how the baby slept.",
+     "t": "How we do things",
+     "l": 2,
+     "o": [
+      "peacefully",
+      "peaceful",
+      "peace",
+      "peaces"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e5-x16",
+     "q": "She speaks English ___.",
+     "w": "'Well' is the adverb of 'good'.",
+     "t": "How we do things",
+     "l": 2,
+     "o": [
+      "well",
+      "good",
+      "goodly",
+      "best"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e5-x17",
+     "q": "What was the visitors' big mistake?",
+     "w": "They ate the grass the stag needed.",
+     "t": "The grass disappears",
+     "l": 2,
+     "o": [
+      "They ate all the stag's food",
+      "They sang too loudly",
+      "They forgot to visit",
+      "They stole his antlers"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e5-x18",
+     "q": "Which word tells HOW someone ran?",
+     "w": "Adverbs often end in -ly.",
+     "t": "How we do things",
+     "l": 1,
+     "o": [
+      "Quickly",
+      "Quick",
+      "Run",
+      "Road"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e5-x19",
+     "q": "A true friend…",
+     "w": "The story teaches thoughtful friendship.",
+     "t": "The lesson",
+     "l": 2,
+     "o": [
+      "Cares about what you need",
+      "Takes everything",
+      "Never visits",
+      "Only wants gifts"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e5-x20",
+     "q": "Hero challenge: make an adverb from 'happy'.",
+     "w": "Change y to i, then add -ly.",
+     "t": "How we do things",
+     "l": 3,
+     "o": [
+      "happily",
+      "happyly",
+      "happly",
+      "happying"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e5-x21",
+     "q": "Hero challenge: which word best describes the visiting animals at first?",
+     "w": "They didn't mean harm, but they didn't think about the stag's food.",
+     "t": "The kind stag",
+     "l": 3,
+     "o": [
+      "Thoughtless",
+      "Cruel",
+      "Lazy",
+      "Brave"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "n": 6,
+   "unit": "eu2",
+   "title": "Braille",
+   "emoji": "👆",
+   "mission": "Discover how people read with their fingertips.",
+   "cards": [
+    {
+     "e": "👆",
+     "t": "What is Braille?",
+     "d": "Braille is a way of reading and writing using raised dots that you feel with your fingertips. It helps people who cannot see to read."
+    },
+    {
+     "e": "🎲",
+     "t": "The six-dot cell",
+     "d": "Each Braille letter is made in a small cell with places for six dots. Different patterns of raised dots make different letters."
+    },
+    {
+     "e": "👦",
+     "t": "Louis Braille",
+     "d": "Louis Braille lost his sight as a young boy. He improved a system called 'Night Writing', which used too many dots, and made it simpler with fewer dots."
+    },
+    {
+     "e": "🦯",
+     "t": "The white cane",
+     "d": "A white cane helps a person who cannot see to walk safely. It is white so others notice it easily and can offer help."
+    },
+    {
+     "e": "⏳",
+     "t": "Was or were + -ing",
+     "d": "To tell what was happening in the past: 'Tarandeep was feeding the sparrows.' 'The children were sitting quietly.' Use 'was' for one and 'were' for many."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e6-1",
+     "q": "Braille is a way of reading using…",
+     "o": [
+      "Raised dots felt by the fingers",
+      "Colours",
+      "Sounds only",
+      "Pictures"
+     ],
+     "a": 0,
+     "w": "People read Braille by touching the raised dots.",
+     "t": "What is Braille?",
+     "l": 1
+    },
+    {
+     "id": "e6-2",
+     "q": "Braille helps people who…",
+     "o": [
+      "Cannot see",
+      "Cannot hear",
+      "Cannot walk",
+      "Cannot cook"
+     ],
+     "a": 0,
+     "w": "Braille lets people who are blind read and write.",
+     "t": "What is Braille?",
+     "l": 1
+    },
+    {
+     "id": "e6-3",
+     "q": "How many dot places are there in one Braille cell?",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     "a": 1,
+     "w": "Each Braille cell has six dot places.",
+     "t": "The six-dot cell",
+     "l": 1
+    },
+    {
+     "id": "e6-4",
+     "q": "Who created the Braille system?",
+     "o": [
+      "Louis Braille",
+      "Thomas Edison",
+      "Mahatma Gandhi",
+      "Isaac Newton"
+     ],
+     "a": 0,
+     "w": "The system is named after Louis Braille.",
+     "t": "Louis Braille",
+     "l": 1
+    },
+    {
+     "id": "e6-5",
+     "q": "Why was 'Night Writing' not a success?",
+     "o": [
+      "It used too many dots for each symbol",
+      "It was too colourful",
+      "It was only for night",
+      "It was too costly"
+     ],
+     "a": 0,
+     "w": "Too many dots made it slow and hard to read.",
+     "t": "Louis Braille",
+     "l": 2
+    },
+    {
+     "id": "e6-6",
+     "q": "What did Louis Braille do to 'Night Writing'?",
+     "o": [
+      "Made it simpler with fewer dots",
+      "Added more dots",
+      "Added colours",
+      "Stopped it"
+     ],
+     "a": 0,
+     "w": "He simplified it, and that became Braille.",
+     "t": "Louis Braille",
+     "l": 2
+    },
+    {
+     "id": "e6-7",
+     "q": "Why is a blind person's cane white?",
+     "o": [
+      "So others can see it easily and help if needed",
+      "White is cheapest",
+      "It glows at night",
+      "It is made of milk"
+     ],
+     "a": 0,
+     "w": "The white colour tells others the person may need help.",
+     "t": "The white cane",
+     "l": 2
+    },
+    {
+     "id": "e6-8",
+     "q": "Tarandeep ___ feeding the sparrows.",
+     "o": [
+      "was",
+      "were",
+      "are",
+      "am"
+     ],
+     "a": 0,
+     "w": "One person in the past: 'was' + -ing.",
+     "t": "Was or were + -ing",
+     "l": 1
+    },
+    {
+     "id": "e6-9",
+     "q": "The children ___ sitting quietly.",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "am"
+     ],
+     "a": 1,
+     "w": "Many people in the past: 'were' + -ing.",
+     "t": "Was or were + -ing",
+     "l": 1
+    },
+    {
+     "id": "e6-10",
+     "q": "The squirrels ___ running up the tree.",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "has"
+     ],
+     "a": 1,
+     "w": "Squirrels (many) → were running.",
+     "t": "Was or were + -ing",
+     "l": 2
+    },
+    {
+     "id": "e6-11",
+     "q": "Change to the past: 'The girl is clapping.'",
+     "o": [
+      "The girl was clapping.",
+      "The girl were clapping.",
+      "The girl clap.",
+      "The girl is clapped."
+     ],
+     "a": 0,
+     "w": "is → was. 'The girl was clapping.'",
+     "t": "Was or were + -ing",
+     "l": 2
+    },
+    {
+     "id": "e6-12",
+     "q": "During Diwali, which is a safe way to burst crackers?",
+     "o": [
+      "Light from a distance with an adult and keep water nearby",
+      "Hold them in your hand",
+      "Relight a cracker that didn't burst",
+      "Wear loose synthetic clothes"
+     ],
+     "a": 0,
+     "w": "Safety first: keep a distance, have an adult, and keep water ready.",
+     "t": "Staying safe",
+     "l": 2
+    },
+    {
+     "id": "e6-13",
+     "q": "Hero challenge: how do Braille readers tell one letter from another?",
+     "o": [
+      "By the pattern of raised dots",
+      "By the colour",
+      "By the smell",
+      "By the size of the page"
+     ],
+     "a": 0,
+     "w": "Each letter has its own pattern of dots in the six-dot cell.",
+     "t": "The six-dot cell",
+     "l": 3
+    },
+    {
+     "id": "e6-x14",
+     "q": "People read Braille using their…",
+     "w": "Fingertips feel the raised dots.",
+     "t": "What is Braille?",
+     "l": 1,
+     "o": [
+      "Fingertips",
+      "Ears",
+      "Nose",
+      "Toes"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e6-x15",
+     "q": "Louis Braille was from which country?",
+     "w": "Louis Braille was born in France.",
+     "t": "Louis Braille",
+     "l": 2,
+     "o": [
+      "France",
+      "India",
+      "Japan",
+      "Brazil"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e6-x16",
+     "q": "I ___ reading when the phone rang.",
+     "w": "With 'I' in the past: 'was'.",
+     "t": "Was or were + -ing",
+     "l": 2,
+     "o": [
+      "was",
+      "were",
+      "is",
+      "am"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e6-x17",
+     "q": "We ___ playing in the rain yesterday.",
+     "w": "With 'we' in the past: 'were'.",
+     "t": "Was or were + -ing",
+     "l": 2,
+     "o": [
+      "were",
+      "was",
+      "are",
+      "is"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e6-x18",
+     "q": "A white cane helps a blind person to…",
+     "w": "The cane helps them feel the path ahead.",
+     "t": "The white cane",
+     "l": 1,
+     "o": [
+      "Walk safely",
+      "Read books",
+      "Cook food",
+      "Draw pictures"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e6-x19",
+     "q": "Braille dots are…",
+     "w": "Raised dots stand up from the paper.",
+     "t": "What is Braille?",
+     "l": 2,
+     "o": [
+      "Raised so they can be felt",
+      "Painted only",
+      "Invisible",
+      "Very hot"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e6-x20",
+     "q": "Hero challenge: which is correct?",
+     "w": "Dogs (many) in the past: 'were barking'.",
+     "t": "Was or were + -ing",
+     "l": 3,
+     "o": [
+      "The dogs were barking.",
+      "The dogs was barking.",
+      "The dogs is barking yesterday.",
+      "The dogs barking were."
+     ],
+     "a": 0
+    },
+    {
+     "id": "e6-x21",
+     "q": "Hero challenge: Louis Braille's system is used…",
+     "w": "Braille is used worldwide.",
+     "t": "Louis Braille",
+     "l": 3,
+     "o": [
+      "All over the world",
+      "Only in one village",
+      "Only at night",
+      "Only by children"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "n": 7,
+   "unit": "eu3",
+   "title": "Fit Body, Fit Mind, Fit Nation",
+   "emoji": "🏑",
+   "mission": "Meet Active Anant and Graceful Geeta, and play with describing words.",
+   "cards": [
+    {
+     "e": "🏑",
+     "t": "The poem",
+     "d": "This poem is about staying fit. Active boy Anant plays hockey. Graceful girl Geeta learns from her mistakes while skating. Musical Meena loves moving to rhythm."
+    },
+    {
+     "e": "🔤",
+     "t": "Same-sound names",
+     "d": "In the poem, names get describing words that start with the same sound: Active Anant, Graceful Geeta, Musical Meena. Try your own: Amazing Agaran!"
+    },
+    {
+     "e": "🎸",
+     "t": "Music too",
+     "d": "The poem mentions musical instruments like the sitar and the guitar. Music and dance also keep our minds happy and fit."
+    },
+    {
+     "e": "🌹",
+     "t": "Describing words",
+     "d": "Adjectives describe nouns: a happy child, a red rose, a fierce lion, sweet mangoes, a proud winner."
+    },
+    {
+     "e": "🎵",
+     "t": "Rhymes from the poem",
+     "d": "hockey and Rocky, skates and mistakes, guitar and sitar, race and pace, joy and boy."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e7-1",
+     "q": "Which game does Active Anant play?",
+     "o": [
+      "Hockey",
+      "Cricket",
+      "Chess",
+      "Tennis"
+     ],
+     "a": 0,
+     "w": "Anant plays hockey.",
+     "t": "The poem",
+     "l": 1
+    },
+    {
+     "id": "e7-2",
+     "q": "Who learns from her mistakes while skating?",
+     "o": [
+      "Graceful Geeta",
+      "Musical Meena",
+      "Active Anant",
+      "Rahul"
+     ],
+     "a": 0,
+     "w": "Graceful girl Geeta skates and learns from mistakes.",
+     "t": "The poem",
+     "l": 1
+    },
+    {
+     "id": "e7-3",
+     "q": "Which musical instruments are mentioned in the poem?",
+     "o": [
+      "Sitar and guitar",
+      "Drum and flute",
+      "Piano and violin",
+      "Tabla and veena"
+     ],
+     "a": 0,
+     "w": "The poem rhymes sitar with guitar.",
+     "t": "Music too",
+     "l": 2
+    },
+    {
+     "id": "e7-4",
+     "q": "Which word rhymes with 'skates'?",
+     "o": [
+      "Mistakes",
+      "Skating",
+      "Sky",
+      "Socks"
+     ],
+     "a": 0,
+     "w": "Skates and mistakes both end in '-akes'.",
+     "t": "Rhymes from the poem",
+     "l": 1
+    },
+    {
+     "id": "e7-5",
+     "q": "Which word rhymes with 'joy'?",
+     "o": [
+      "Boy",
+      "Jam",
+      "Join",
+      "Jump"
+     ],
+     "a": 0,
+     "w": "Joy and boy end in '-oy'.",
+     "t": "Rhymes from the poem",
+     "l": 1
+    },
+    {
+     "id": "e7-6",
+     "q": "Which word rhymes with 'race'?",
+     "o": [
+      "Pace",
+      "Rice",
+      "Rose",
+      "Run"
+     ],
+     "a": 0,
+     "w": "Race and pace end in '-ace'.",
+     "t": "Rhymes from the poem",
+     "l": 1
+    },
+    {
+     "id": "e7-7",
+     "q": "Which name uses a describing word with the SAME first sound?",
+     "o": [
+      "Vibrant Vikas",
+      "Happy Vikas",
+      "Tall Rahul",
+      "Kind Meena"
+     ],
+     "a": 0,
+     "w": "Vibrant and Vikas both start with 'V'.",
+     "t": "Same-sound names",
+     "l": 2
+    },
+    {
+     "id": "e7-8",
+     "q": "Choose the best same-sound describing word for Rahul.",
+     "o": [
+      "Responsible Rahul",
+      "Brave Rahul",
+      "Kind Rahul",
+      "Smart Rahul"
+     ],
+     "a": 0,
+     "w": "Responsible and Rahul both start with 'R'.",
+     "t": "Same-sound names",
+     "l": 2
+    },
+    {
+     "id": "e7-9",
+     "q": "In 'a fierce lion', which word is the describing word (adjective)?",
+     "o": [
+      "Fierce",
+      "Lion",
+      "A",
+      "None"
+     ],
+     "a": 0,
+     "w": "'Fierce' describes the lion.",
+     "t": "Describing words",
+     "l": 1
+    },
+    {
+     "id": "e7-10",
+     "q": "Which is the best describing word for mangoes?",
+     "o": [
+      "Sweet",
+      "Fierce",
+      "Proud",
+      "Loud"
+     ],
+     "a": 0,
+     "w": "Sweet mangoes, yum!",
+     "t": "Describing words",
+     "l": 1
+    },
+    {
+     "id": "e7-11",
+     "q": "The title says 'Fit Body, Fit Mind, Fit ___'.",
+     "o": [
+      "Nation",
+      "School",
+      "Family",
+      "City"
+     ],
+     "a": 0,
+     "w": "When each of us is fit, the whole nation becomes strong.",
+     "t": "The poem",
+     "l": 1
+    },
+    {
+     "id": "e7-12",
+     "q": "Which word has a double letter?",
+     "o": [
+      "Spoon",
+      "Spin",
+      "Pan",
+      "Cup"
+     ],
+     "a": 0,
+     "w": "Spoon has 'oo'. Butter, cheese and coffee have double letters too!",
+     "t": "Describing words",
+     "l": 2
+    },
+    {
+     "id": "e7-13",
+     "q": "Hero challenge: which is the best same-sound name for you?",
+     "o": [
+      "Amazing Agaran",
+      "Brave Agaran",
+      "Cool Agaran",
+      "Smart Agaran"
+     ],
+     "a": 0,
+     "w": "Amazing and Agaran both start with 'A'. You are amazing!",
+     "t": "Same-sound names",
+     "l": 3
+    },
+    {
+     "id": "e7-x14",
+     "q": "Which word rhymes with 'guitar'?",
+     "w": "Guitar and sitar both end in 'tar'.",
+     "t": "Rhymes from the poem",
+     "l": 1,
+     "o": [
+      "Sitar",
+      "Gate",
+      "Goat",
+      "Gift"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e7-x15",
+     "q": "Which is a describing word (adjective)?",
+     "w": "'Brave' describes a person.",
+     "t": "Describing words",
+     "l": 2,
+     "o": [
+      "Brave",
+      "Run",
+      "Quickly",
+      "Under"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e7-x16",
+     "q": "Choose a same-sound name for Kavya.",
+     "w": "Kind and Kavya both start with 'K'.",
+     "t": "Same-sound names",
+     "l": 2,
+     "o": [
+      "Kind Kavya",
+      "Brave Kavya",
+      "Happy Kavya",
+      "Smart Kavya"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e7-x17",
+     "q": "The poem says being fit helps the body and the…",
+     "w": "Fit body, fit mind!",
+     "t": "The poem",
+     "l": 1,
+     "o": [
+      "Mind",
+      "Shoes",
+      "Books",
+      "Car"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e7-x18",
+     "q": "In 'the proud winner', which word is the adjective?",
+     "w": "'Proud' describes the winner.",
+     "t": "Describing words",
+     "l": 2,
+     "o": [
+      "Proud",
+      "Winner",
+      "The",
+      "None"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e7-x19",
+     "q": "Hero challenge: which pair is a same-sound (alliteration) phrase?",
+     "w": "Super and Sam both start with 'S'.",
+     "t": "Same-sound names",
+     "l": 3,
+     "o": [
+      "Super Sam",
+      "Happy Ravi",
+      "Kind Tom",
+      "Tall Meena"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e7-x20",
+     "q": "Hero challenge: pick the best adjective: 'the ___ lion roared.'",
+     "w": "An adjective describes a noun: fierce lion.",
+     "t": "Describing words",
+     "l": 3,
+     "o": [
+      "fierce",
+      "fiercely",
+      "fierceness",
+      "fiercing"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "n": 8,
+   "unit": "eu3",
+   "title": "The Lagori Champions",
+   "emoji": "🥏",
+   "mission": "Play Lagori with the Sundarpur Tigers and sort out word order.",
+   "cards": [
+    {
+     "e": "🪨",
+     "t": "What is Lagori?",
+     "d": "Lagori is a traditional game played with seven flat stones stacked in a pile, and a ball. In Rajasthan it is called Satoliya. Many call it 'seven stones'."
+    },
+    {
+     "e": "⚾",
+     "t": "How it's played",
+     "d": "One team knocks down the stack with the ball. Then they must rebuild the stack while the other team tries to hit them with the ball."
+    },
+    {
+     "e": "🏃",
+     "t": "The players",
+     "d": "The Sundarpur Tigers play the Green Warriors. Prakash is picked because he is a fast runner. Imran, who knows the game as Satoliya, joins the group in the end."
+    },
+    {
+     "e": "🤝",
+     "t": "A friendly end",
+     "d": "Both captains raise their hands and shake hands. The villagers celebrate. Deepa says Lagori is more exciting than video games!"
+    },
+    {
+     "e": "🔀",
+     "t": "Word order",
+     "d": "English sentences usually go: who + does what + to what. 'Prakash threw the ball.' Not 'The ball threw Prakash'!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "e8-1",
+     "q": "How many flat stones are used in Lagori?",
+     "o": [
+      "Five",
+      "Seven",
+      "Ten",
+      "Three"
+     ],
+     "a": 1,
+     "w": "Lagori uses seven flat stones stacked in a pile.",
+     "t": "What is Lagori?",
+     "l": 1
+    },
+    {
+     "id": "e8-2",
+     "q": "What else do you need to play Lagori?",
+     "o": [
+      "A ball",
+      "A bat",
+      "A net",
+      "A racket"
+     ],
+     "a": 0,
+     "w": "The ball is used to knock the stack and to hit players.",
+     "t": "What is Lagori?",
+     "l": 1
+    },
+    {
+     "id": "e8-3",
+     "q": "What is Lagori called in Rajasthan?",
+     "o": [
+      "Satoliya",
+      "Kabaddi",
+      "Kho-kho",
+      "Gilli-danda"
+     ],
+     "a": 0,
+     "w": "In Rajasthan, Lagori is called Satoliya.",
+     "t": "What is Lagori?",
+     "l": 2
+    },
+    {
+     "id": "e8-4",
+     "q": "Why was Prakash chosen for the team?",
+     "o": [
+      "He is a fast runner",
+      "He is the tallest",
+      "He had the ball",
+      "He was the captain's brother"
+     ],
+     "a": 0,
+     "w": "Speed helps a lot in rebuilding the stack!",
+     "t": "The players",
+     "l": 1
+    },
+    {
+     "id": "e8-5",
+     "q": "Which two teams played the match?",
+     "o": [
+      "Sundarpur Tigers and Green Warriors",
+      "Red Lions and Blue Eagles",
+      "Chennai Kings and Delhi Stars",
+      "School A and School B"
+     ],
+     "a": 0,
+     "w": "The Sundarpur Tigers played the Green Warriors.",
+     "t": "The players",
+     "l": 2
+    },
+    {
+     "id": "e8-6",
+     "q": "After knocking down the stones, what must the team do?",
+     "o": [
+      "Rebuild the stack while dodging the ball",
+      "Run home",
+      "Sit down",
+      "Count to 100"
+     ],
+     "a": 0,
+     "w": "They rebuild the pile while the other team tries to hit them.",
+     "t": "How it's played",
+     "l": 2
+    },
+    {
+     "id": "e8-7",
+     "q": "What does 'dodge' mean?",
+     "o": [
+      "Move quickly to avoid something",
+      "Throw hard",
+      "Fall down",
+      "Shout loudly"
+     ],
+     "a": 0,
+     "w": "You dodge a ball by moving out of its way.",
+     "t": "How it's played",
+     "l": 2
+    },
+    {
+     "id": "e8-8",
+     "q": "How did the match end?",
+     "o": [
+      "Captains shook hands and villagers celebrated",
+      "Everyone fought",
+      "It was cancelled",
+      "Nobody came"
+     ],
+     "a": 0,
+     "w": "It ended in friendship and celebration.",
+     "t": "A friendly end",
+     "l": 1
+    },
+    {
+     "id": "e8-9",
+     "q": "Deepa says Lagori is more exciting than…",
+     "o": [
+      "Video games",
+      "School",
+      "Cricket",
+      "Swimming"
+     ],
+     "a": 0,
+     "w": "Outdoor games can be more fun than screens!",
+     "t": "A friendly end",
+     "l": 2
+    },
+    {
+     "id": "e8-10",
+     "q": "Choose the sentence in the correct order.",
+     "o": [
+      "Prakash threw the ball.",
+      "Threw Prakash the ball.",
+      "The ball Prakash threw.",
+      "Ball the threw Prakash."
+     ],
+     "a": 0,
+     "w": "Who (Prakash) + did what (threw) + what (the ball).",
+     "t": "Word order",
+     "l": 1
+    },
+    {
+     "id": "e8-11",
+     "q": "Unscramble the word: T-E-W-A-S",
+     "o": [
+      "Sweat",
+      "Waste",
+      "Waits",
+      "Seats"
+     ],
+     "a": 0,
+     "w": "Ravi ran in covered in sweat!",
+     "t": "Word order",
+     "l": 3
+    },
+    {
+     "id": "e8-12",
+     "q": "Choose the sentence in the correct order.",
+     "o": [
+      "The villagers cheered loudly.",
+      "Loudly the cheered villagers.",
+      "Cheered villagers the loudly.",
+      "The loudly villagers cheered."
+     ],
+     "a": 0,
+     "w": "Who (the villagers) + did what (cheered) + how (loudly).",
+     "t": "Word order",
+     "l": 2
+    },
+    {
+     "id": "e8-13",
+     "q": "Hero challenge: which word means working together as a group?",
+     "o": [
+      "Teamwork",
+      "Homework",
+      "Network",
+      "Fireworks"
+     ],
+     "a": 0,
+     "w": "Lagori is won with teamwork!",
+     "t": "A friendly end",
+     "l": 3
+    },
+    {
+     "id": "e8-x14",
+     "q": "Lagori is a…",
+     "w": "Lagori is played outdoors with stones and a ball.",
+     "t": "What is Lagori?",
+     "l": 1,
+     "o": [
+      "Traditional outdoor game",
+      "Video game",
+      "Board game",
+      "Song"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e8-x15",
+     "q": "In Lagori, the stones are…",
+     "w": "Seven flat stones are stacked on top of each other.",
+     "t": "How it's played",
+     "l": 2,
+     "o": [
+      "Stacked in a pile",
+      "Thrown in a river",
+      "Painted",
+      "Buried"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e8-x16",
+     "q": "Choose the correct sentence.",
+     "w": "Who + did what + what.",
+     "t": "Word order",
+     "l": 2,
+     "o": [
+      "Imran joined the team.",
+      "Joined the team Imran.",
+      "The team Imran joined.",
+      "Imran the team joined."
+     ],
+     "a": 0
+    },
+    {
+     "id": "e8-x17",
+     "q": "After the match, the captains…",
+     "w": "Good players respect each other.",
+     "t": "A friendly end",
+     "l": 1,
+     "o": [
+      "Shook hands",
+      "Fought",
+      "Cried",
+      "Went home angry"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e8-x18",
+     "q": "Unscramble: B-L-A-L",
+     "w": "B-A-L-L spells ball.",
+     "t": "Word order",
+     "l": 2,
+     "o": [
+      "Ball",
+      "Bell",
+      "Bull",
+      "Bowl"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e8-x19",
+     "q": "What does 'stack' mean?",
+     "w": "A stack is a neat pile.",
+     "t": "How it's played",
+     "l": 2,
+     "o": [
+      "To pile things one on top of another",
+      "To break",
+      "To run",
+      "To hide"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e8-x20",
+     "q": "Hero challenge: choose the correct question.",
+     "w": "Questions start with the question word, then the verb.",
+     "t": "Word order",
+     "l": 3,
+     "o": [
+      "Where is the ball?",
+      "Where the ball is?",
+      "Ball where is the?",
+      "Is where the ball?"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e8-x21",
+     "q": "Hero challenge: being a good sport means…",
+     "w": "Good sports play fair and respect everyone.",
+     "t": "A friendly end",
+     "l": 3,
+     "o": [
+      "Playing fairly and respecting the other team",
+      "Always winning",
+      "Shouting at others",
+      "Cheating to win"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "n": 9,
+   "unit": "eu3",
+   "title": "Hekko",
+   "emoji": "🐯",
+   "mission": "Learn Nagaland's tiger game, homophones and past-tense verbs.",
+   "cards": [
+    {
+     "e": "🐯",
+     "t": "What is Hekko?",
+     "d": "Hekko is a traditional game from Nagaland. 'Hek' means challenge and 'ko' means tiger, so Hekko means 'challenging the tiger'."
+    },
+    {
+     "e": "⭕",
+     "t": "How it's played",
+     "d": "Two teams of 11 players play. One team tries to catch the other team's players inside a circle. A player who is caught says 'Joko' to show they give up."
+    },
+    {
+     "e": "🎭",
+     "t": "Nagaland",
+     "d": "Nagaland is a state in North-East India. It is famous for the Hornbill Festival, held every December."
+    },
+    {
+     "e": "👂",
+     "t": "Homophones",
+     "d": "Homophones sound the same but mean different things: their and there, two and too, right and write, threw and through."
+    },
+    {
+     "e": "⏮️",
+     "t": "Past with -ed",
+     "d": "Many verbs add -ed for the past: visit becomes visited, jump becomes jumped, watch becomes watched, enjoy becomes enjoyed."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e9-1",
+     "q": "Hekko is a traditional game from which state?",
+     "o": [
+      "Nagaland",
+      "Tamil Nadu",
+      "Punjab",
+      "Goa"
+     ],
+     "a": 0,
+     "w": "Hekko comes from Nagaland in North-East India.",
+     "t": "What is Hekko?",
+     "l": 1
+    },
+    {
+     "id": "e9-2",
+     "q": "What does 'Hekko' mean?",
+     "o": [
+      "Challenging the tiger",
+      "Running fast",
+      "Catching fish",
+      "Climbing trees"
+     ],
+     "a": 0,
+     "w": "'Hek' means challenge and 'ko' means tiger.",
+     "t": "What is Hekko?",
+     "l": 1
+    },
+    {
+     "id": "e9-3",
+     "q": "How many players are there in each team?",
+     "o": [
+      "5",
+      "7",
+      "11",
+      "20"
+     ],
+     "a": 2,
+     "w": "Each team has 11 players.",
+     "t": "How it's played",
+     "l": 2
+    },
+    {
+     "id": "e9-4",
+     "q": "Why does a caught player say 'Joko'?",
+     "o": [
+      "To show they give up (surrender)",
+      "To call for water",
+      "To start the game",
+      "To sing a song"
+     ],
+     "a": 0,
+     "w": "'Joko' means the player accepts they have been caught.",
+     "t": "How it's played",
+     "l": 2
+    },
+    {
+     "id": "e9-5",
+     "q": "To 'surrender' means to…",
+     "o": [
+      "Give up",
+      "Win",
+      "Run away",
+      "Jump high"
+     ],
+     "a": 0,
+     "w": "Surrender means to give up.",
+     "t": "How it's played",
+     "l": 2
+    },
+    {
+     "id": "e9-6",
+     "q": "Choose the right word: 'The children left ___ bags in the classroom.'",
+     "o": [
+      "their",
+      "there",
+      "they're"
+     ],
+     "a": 0,
+     "w": "'Their' means belonging to them.",
+     "t": "Homophones",
+     "l": 2
+    },
+    {
+     "id": "e9-7",
+     "q": "Choose the right word: 'Put the box over ___.'",
+     "o": [
+      "their",
+      "there"
+     ],
+     "a": 1,
+     "w": "'There' is a place.",
+     "t": "Homophones",
+     "l": 2
+    },
+    {
+     "id": "e9-8",
+     "q": "Choose the right word: 'I have ___ pencils.'",
+     "o": [
+      "to",
+      "too",
+      "two"
+     ],
+     "a": 2,
+     "w": "'Two' is the number 2.",
+     "t": "Homophones",
+     "l": 1
+    },
+    {
+     "id": "e9-9",
+     "q": "Choose the right word: 'Please ___ your name on the page.'",
+     "o": [
+      "right",
+      "write"
+     ],
+     "a": 1,
+     "w": "'Write' is what we do with a pencil.",
+     "t": "Homophones",
+     "l": 1
+    },
+    {
+     "id": "e9-10",
+     "q": "Choose the right word: 'He ___ the ball to me.'",
+     "o": [
+      "threw",
+      "through"
+     ],
+     "a": 0,
+     "w": "'Threw' is the past of 'throw'.",
+     "t": "Homophones",
+     "l": 2
+    },
+    {
+     "id": "e9-11",
+     "q": "What is the past form of 'jump'?",
+     "o": [
+      "Jumped",
+      "Jumping",
+      "Jumps",
+      "Jumpt"
+     ],
+     "a": 0,
+     "w": "jump + ed = jumped.",
+     "t": "Past with -ed",
+     "l": 1
+    },
+    {
+     "id": "e9-12",
+     "q": "Yesterday we ___ the zoo.",
+     "o": [
+      "visit",
+      "visited",
+      "visiting",
+      "visits"
+     ],
+     "a": 1,
+     "w": "'Yesterday' means past, so 'visited'.",
+     "t": "Past with -ed",
+     "l": 1
+    },
+    {
+     "id": "e9-13",
+     "q": "Nagaland's famous festival held every December is the…",
+     "o": [
+      "Hornbill Festival",
+      "Pongal",
+      "Onam",
+      "Baisakhi"
+     ],
+     "a": 0,
+     "w": "The Hornbill Festival celebrates Naga culture.",
+     "t": "Nagaland",
+     "l": 2
+    },
+    {
+     "id": "e9-14",
+     "q": "Hero challenge: which pair are NOT homophones?",
+     "o": [
+      "Their – there",
+      "Right – write",
+      "Two – too",
+      "Tiger – tired"
+     ],
+     "a": 3,
+     "w": "Tiger and tired sound different. The others sound the same.",
+     "t": "Homophones",
+     "l": 3
+    },
+    {
+     "id": "e9-x15",
+     "q": "Choose: 'I can ___ the birds singing.'",
+     "w": "'Hear' is with your ears.",
+     "t": "Homophones",
+     "l": 1,
+     "o": [
+      "hear",
+      "here"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e9-x16",
+     "q": "Choose: 'Come ___, please.'",
+     "w": "'Here' is a place.",
+     "t": "Homophones",
+     "l": 1,
+     "o": [
+      "here",
+      "hear"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e9-x17",
+     "q": "Choose: 'I ate ___ much cake!'",
+     "w": "'Too' means more than enough.",
+     "t": "Homophones",
+     "l": 2,
+     "o": [
+      "too",
+      "two",
+      "to"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e9-x18",
+     "q": "What is the past form of 'watch'?",
+     "w": "watch + ed = watched.",
+     "t": "Past with -ed",
+     "l": 2,
+     "o": [
+      "Watched",
+      "Watching",
+      "Watches",
+      "Watcht"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e9-x19",
+     "q": "Last week we ___ a new game.",
+     "w": "'Last week' means past, so 'played'.",
+     "t": "Past with -ed",
+     "l": 2,
+     "o": [
+      "played",
+      "play",
+      "playing",
+      "plays"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e9-x20",
+     "q": "Nagaland is in which part of India?",
+     "w": "Nagaland is one of the North-Eastern states.",
+     "t": "What is Hekko?",
+     "l": 1,
+     "o": [
+      "North-East",
+      "South",
+      "West",
+      "Centre"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e9-x21",
+     "q": "Hero challenge: choose: 'The ___ is blowing hard.'",
+     "w": "Wind is moving air.",
+     "t": "Homophones",
+     "l": 3,
+     "o": [
+      "wind",
+      "wined",
+      "wynd",
+      "whined"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e9-x22",
+     "q": "Hero challenge: which verb does NOT just add -ed in the past?",
+     "w": "go → went. It's an irregular verb!",
+     "t": "Past with -ed",
+     "l": 3,
+     "o": [
+      "Go",
+      "Jump",
+      "Walk",
+      "Play"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "n": 10,
+   "unit": "eu4",
+   "title": "The Swing",
+   "emoji": "🎠",
+   "mission": "Swing high with the poem and spot nouns, verbs and prepositions.",
+   "cards": [
+    {
+     "e": "🎠",
+     "t": "The poem",
+     "d": "A child loves going up in a swing. The poet says it is the 'pleasantest thing' a child can do!"
+    },
+    {
+     "e": "🌄",
+     "t": "What the poet sees",
+     "d": "From high on the swing, the poet sees over the wall: rivers, trees, cattle and the countryside."
+    },
+    {
+     "e": "📖",
+     "t": "Word meaning",
+     "d": "'Pleasantest' means most enjoyable. 'Up in the air so blue' means swinging high towards the blue sky."
+    },
+    {
+     "e": "🏷️",
+     "t": "Nouns and verbs",
+     "d": "Nouns are names of people, places and things: swing, tree, river. Verbs are action words: go, see, fly, swing."
+    },
+    {
+     "e": "📍",
+     "t": "Prepositions",
+     "d": "Prepositions tell position: on, under, above, behind, between, beside, in front of. 'The cat is under the table.'"
+    }
+   ],
+   "questions": [
+    {
+     "id": "e10-1",
+     "q": "What does the child in the poem love to do?",
+     "o": [
+      "Go up in a swing",
+      "Climb trees",
+      "Swim",
+      "Ride a bicycle"
+     ],
+     "a": 0,
+     "w": "The whole poem is about the joy of swinging.",
+     "t": "The poem",
+     "l": 1
+    },
+    {
+     "id": "e10-2",
+     "q": "What does the poet see over the wall from the swing?",
+     "o": [
+      "Rivers, trees, cattle and the countryside",
+      "Tall buildings",
+      "The sea and ships",
+      "A busy market"
+     ],
+     "a": 0,
+     "w": "Swinging high, the poet sees the countryside.",
+     "t": "What the poet sees",
+     "l": 1
+    },
+    {
+     "id": "e10-3",
+     "q": "'Pleasantest' means…",
+     "o": [
+      "Most enjoyable",
+      "Most boring",
+      "Most difficult",
+      "Most scary"
+     ],
+     "a": 0,
+     "w": "The poet calls swinging the pleasantest thing, meaning most enjoyable.",
+     "t": "Word meaning",
+     "l": 2
+    },
+    {
+     "id": "e10-4",
+     "q": "Why does the poet say 'up in the air so blue'?",
+     "o": [
+      "Swinging high feels like going into the blue sky",
+      "The swing is painted blue",
+      "The poet is sad",
+      "It is night"
+     ],
+     "a": 0,
+     "w": "High up, all you see is the blue sky!",
+     "t": "Word meaning",
+     "l": 2
+    },
+    {
+     "id": "e10-5",
+     "q": "Does the poet enjoy swinging?",
+     "o": [
+      "Yes, very much",
+      "No, not at all",
+      "Only sometimes",
+      "The poet is scared"
+     ],
+     "a": 0,
+     "w": "The poet thinks it's the pleasantest thing a child can do!",
+     "t": "The poem",
+     "l": 1
+    },
+    {
+     "id": "e10-6",
+     "q": "Which word is a NOUN?",
+     "o": [
+      "River",
+      "Swing high",
+      "Fly",
+      "Quickly"
+     ],
+     "a": 0,
+     "w": "A river is a thing, so it's a noun.",
+     "t": "Nouns and verbs",
+     "l": 1
+    },
+    {
+     "id": "e10-7",
+     "q": "Which word is a VERB (action word)?",
+     "o": [
+      "Jump",
+      "Tree",
+      "Blue",
+      "Wall"
+     ],
+     "a": 0,
+     "w": "Jump is an action.",
+     "t": "Nouns and verbs",
+     "l": 1
+    },
+    {
+     "id": "e10-8",
+     "q": "In 'The cows graze in the field', which word is the verb?",
+     "o": [
+      "Graze",
+      "Cows",
+      "Field",
+      "The"
+     ],
+     "a": 0,
+     "w": "'Graze' is what the cows do.",
+     "t": "Nouns and verbs",
+     "l": 2
+    },
+    {
+     "id": "e10-9",
+     "q": "The cat is hiding ___ the table (below it).",
+     "o": [
+      "under",
+      "on",
+      "above",
+      "beside"
+     ],
+     "a": 0,
+     "w": "'Under' means below something.",
+     "t": "Prepositions",
+     "l": 1
+    },
+    {
+     "id": "e10-10",
+     "q": "The kite is flying ___ the trees.",
+     "o": [
+      "above",
+      "under",
+      "inside",
+      "between"
+     ],
+     "a": 0,
+     "w": "High over the trees means 'above'.",
+     "t": "Prepositions",
+     "l": 1
+    },
+    {
+     "id": "e10-11",
+     "q": "Meena sits ___ me, right by my side.",
+     "o": [
+      "beside",
+      "under",
+      "above",
+      "behind"
+     ],
+     "a": 0,
+     "w": "'Beside' means next to.",
+     "t": "Prepositions",
+     "l": 2
+    },
+    {
+     "id": "e10-12",
+     "q": "The book is ___ the table (lying on top).",
+     "o": [
+      "on",
+      "under",
+      "between",
+      "behind"
+     ],
+     "a": 0,
+     "w": "On top means 'on'.",
+     "t": "Prepositions",
+     "l": 1
+    },
+    {
+     "id": "e10-13",
+     "q": "Hero challenge: in 'Children swing in the park', which words are NOUNS?",
+     "o": [
+      "Children and park",
+      "Swing and in",
+      "In and the",
+      "Children and swing"
+     ],
+     "a": 0,
+     "w": "Children (people) and park (place) are nouns. Here 'swing' is the action, a verb!",
+     "t": "Nouns and verbs",
+     "l": 3
+    },
+    {
+     "id": "e10-x14",
+     "q": "The bird is ___ the cage (inside it).",
+     "w": "Inside means 'in'.",
+     "t": "Prepositions",
+     "l": 1,
+     "o": [
+      "in",
+      "on",
+      "under",
+      "over"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e10-x15",
+     "q": "Which is a noun?",
+     "w": "A garden is a place.",
+     "t": "Nouns and verbs",
+     "l": 1,
+     "o": [
+      "Garden",
+      "Swim",
+      "Fly",
+      "Sing"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e10-x16",
+     "q": "In 'Asha writes a letter', the verb is…",
+     "w": "'Writes' is the action.",
+     "t": "Nouns and verbs",
+     "l": 2,
+     "o": [
+      "writes",
+      "Asha",
+      "letter",
+      "a"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e10-x17",
+     "q": "The dog is sitting ___ the door (at the back).",
+     "w": "At the back means 'behind'.",
+     "t": "Prepositions",
+     "l": 2,
+     "o": [
+      "behind",
+      "on",
+      "above",
+      "in"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e10-x18",
+     "q": "In the poem, the poet goes up in the swing into the…",
+     "w": "Swinging high feels like flying in the blue sky.",
+     "t": "The poem",
+     "l": 2,
+     "o": [
+      "Air so blue",
+      "Water",
+      "Ground",
+      "Cave"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e10-x19",
+     "q": "From the swing, the poet sees cattle. Cattle are…",
+     "w": "Cattle means cows and buffaloes.",
+     "t": "What the poet sees",
+     "l": 2,
+     "o": [
+      "Cows and buffaloes",
+      "Cats",
+      "Birds",
+      "Fish"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e10-x20",
+     "q": "Hero challenge: in 'The children laughed loudly', which word is the verb?",
+     "w": "'Laughed' is the action.",
+     "t": "Nouns and verbs",
+     "l": 3,
+     "o": [
+      "laughed",
+      "children",
+      "loudly",
+      "The"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e10-x21",
+     "q": "Hero challenge: the moon is ___ the clouds (higher than them).",
+     "w": "Higher than means 'above'.",
+     "t": "Prepositions",
+     "l": 3,
+     "o": [
+      "above",
+      "under",
+      "inside",
+      "behind"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "n": 11,
+   "unit": "eu4",
+   "title": "A Journey to the Magical Mountains",
+   "emoji": "🏔️",
+   "mission": "Trek with Minam and her grandfather, and join sentences with and, but, because.",
+   "cards": [
+    {
+     "e": "👧",
+     "t": "Minam and Grandfather",
+     "d": "Minam is a young girl who loves her grandfather's stories about the mountains. Her grandfather was once a Sherpa, a mountain guide."
+    },
+    {
+     "e": "🎒",
+     "t": "Packing for the trip",
+     "d": "One sunny morning they set off to see the Himalayas. They pack rotis with achaar, two water bottles and apples."
+    },
+    {
+     "e": "⛄",
+     "t": "Snow!",
+     "d": "They have lunch by a small river and watch the fish. Minam sees snow for the first time and builds a snowman with Grandfather. She promises to take care of the mountains."
+    },
+    {
+     "e": "⛰️",
+     "t": "Land words",
+     "d": "The top of a mountain is the summit. Low land between hills is a valley. Flat land is a plain. High flat land is a plateau. The side of a hill is a slope."
+    },
+    {
+     "e": "🔗",
+     "t": "Joining words",
+     "d": "and joins ideas, but shows a difference, or gives a choice, and because gives a reason. 'I was cold because it was snowing.'"
+    }
+   ],
+   "questions": [
+    {
+     "id": "e11-1",
+     "q": "Who is Minam?",
+     "o": [
+      "A young girl who loves her grandfather's mountain stories",
+      "A mountain goat",
+      "A teacher",
+      "A shopkeeper"
+     ],
+     "a": 0,
+     "w": "Minam is a young girl.",
+     "t": "Minam and Grandfather",
+     "l": 1
+    },
+    {
+     "id": "e11-2",
+     "q": "What was Minam's grandfather once?",
+     "o": [
+      "A Sherpa (mountain guide)",
+      "A pilot",
+      "A cook",
+      "A king"
+     ],
+     "a": 0,
+     "w": "Sherpas guide people in the Himalayan mountains.",
+     "t": "Minam and Grandfather",
+     "l": 2
+    },
+    {
+     "id": "e11-3",
+     "q": "What did they pack to eat?",
+     "o": [
+      "Rotis with achaar and apples",
+      "Pizza and chips",
+      "Idli and sambar",
+      "Cake and juice"
+     ],
+     "a": 0,
+     "w": "They packed rotis with achaar, apples and two water bottles.",
+     "t": "Packing for the trip",
+     "l": 1
+    },
+    {
+     "id": "e11-4",
+     "q": "Where did they stop for lunch?",
+     "o": [
+      "Near a small river",
+      "In a restaurant",
+      "On a train",
+      "At school"
+     ],
+     "a": 0,
+     "w": "They ate by a small river and watched fish.",
+     "t": "Snow!",
+     "l": 1
+    },
+    {
+     "id": "e11-5",
+     "q": "What did Minam see for the first time?",
+     "o": [
+      "Snow",
+      "The sea",
+      "A camel",
+      "A train"
+     ],
+     "a": 0,
+     "w": "She saw snow and built a snowman!",
+     "t": "Snow!",
+     "l": 1
+    },
+    {
+     "id": "e11-6",
+     "q": "What did Minam promise at the end?",
+     "o": [
+      "To take care of the mountains",
+      "To never return",
+      "To build a house there",
+      "To cut trees"
+     ],
+     "a": 0,
+     "w": "She promised to care for the mountains and share their magic.",
+     "t": "Snow!",
+     "l": 2
+    },
+    {
+     "id": "e11-7",
+     "q": "The very top of a mountain is called the…",
+     "o": [
+      "Summit",
+      "Valley",
+      "Foot",
+      "Plain"
+     ],
+     "a": 0,
+     "w": "Climbers try to reach the summit.",
+     "t": "Land words",
+     "l": 2
+    },
+    {
+     "id": "e11-8",
+     "q": "Low land between hills or mountains is a…",
+     "o": [
+      "Valley",
+      "Summit",
+      "Plateau",
+      "Peak"
+     ],
+     "a": 0,
+     "w": "A valley lies between hills.",
+     "t": "Land words",
+     "l": 2
+    },
+    {
+     "id": "e11-9",
+     "q": "The bottom of a mountain is called its…",
+     "o": [
+      "Foot",
+      "Head",
+      "Summit",
+      "Arm"
+     ],
+     "a": 0,
+     "w": "We start climbing from the foot of the mountain.",
+     "t": "Land words",
+     "l": 2
+    },
+    {
+     "id": "e11-10",
+     "q": "I wore a sweater ___ it was cold.",
+     "o": [
+      "because",
+      "but",
+      "or",
+      "and"
+     ],
+     "a": 0,
+     "w": "'Because' gives the reason.",
+     "t": "Joining words",
+     "l": 1
+    },
+    {
+     "id": "e11-11",
+     "q": "Minam was tired, ___ she kept walking.",
+     "o": [
+      "but",
+      "because",
+      "or",
+      "so"
+     ],
+     "a": 0,
+     "w": "'But' shows something unexpected.",
+     "t": "Joining words",
+     "l": 2
+    },
+    {
+     "id": "e11-12",
+     "q": "Would you like tea ___ milk?",
+     "o": [
+      "or",
+      "but",
+      "because",
+      "and"
+     ],
+     "a": 0,
+     "w": "'Or' gives a choice.",
+     "t": "Joining words",
+     "l": 1
+    },
+    {
+     "id": "e11-13",
+     "q": "In 'the mouth of the river', what does 'mouth' mean?",
+     "o": [
+      "Where the river meets the sea",
+      "A river's teeth",
+      "The river's start in the hills",
+      "A bridge"
+     ],
+     "a": 0,
+     "w": "A river's mouth is where it flows into the sea.",
+     "t": "Land words",
+     "l": 3
+    },
+    {
+     "id": "e11-14",
+     "q": "Hero challenge: 'the eye of a needle' is…",
+     "o": [
+      "The small hole for the thread",
+      "The sharp point",
+      "A real eye",
+      "The colour"
+     ],
+     "a": 0,
+     "w": "We pass thread through the eye of a needle.",
+     "t": "Land words",
+     "l": 3
+    },
+    {
+     "id": "e11-x15",
+     "q": "What did Minam build in the snow?",
+     "w": "She built a snowman with Grandfather.",
+     "t": "Snow!",
+     "l": 1,
+     "o": [
+      "A snowman",
+      "A sandcastle",
+      "A tent",
+      "A boat"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e11-x16",
+     "q": "High, flat land is called a…",
+     "w": "A plateau is a flat land high up.",
+     "t": "Land words",
+     "l": 2,
+     "o": [
+      "Plateau",
+      "Valley",
+      "River",
+      "Summit"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e11-x17",
+     "q": "The side of a hill that goes up or down is a…",
+     "w": "Slopes go up and down.",
+     "t": "Land words",
+     "l": 2,
+     "o": [
+      "Slope",
+      "Summit",
+      "Plain",
+      "Valley"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e11-x18",
+     "q": "I like apples ___ I like mangoes too.",
+     "w": "'And' adds one idea to another.",
+     "t": "Joining words",
+     "l": 2,
+     "o": [
+      "and",
+      "but",
+      "or",
+      "because"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e11-x19",
+     "q": "What did Grandfather love telling Minam?",
+     "w": "He told her stories about the mountains.",
+     "t": "Minam and Grandfather",
+     "l": 1,
+     "o": [
+      "Stories about the mountains",
+      "Jokes about cars",
+      "Maths sums",
+      "Cooking recipes"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e11-x20",
+     "q": "The Himalayas are a…",
+     "w": "A mountain range is a long line of mountains.",
+     "t": "Land words",
+     "l": 2,
+     "o": [
+      "Mountain range",
+      "Desert",
+      "River",
+      "Lake"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e11-x21",
+     "q": "Hero challenge: I stayed home ___ I was sick.",
+     "w": "'Because' gives the reason.",
+     "t": "Joining words",
+     "l": 3,
+     "o": [
+      "because",
+      "but",
+      "or",
+      "and"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e11-x22",
+     "q": "Hero challenge: 'the heart of the city' means…",
+     "w": "'Heart' here means the middle or centre.",
+     "t": "Land words",
+     "l": 3,
+     "o": [
+      "The centre of the city",
+      "A hospital",
+      "A red building",
+      "A park"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "n": 12,
+   "unit": "eu4",
+   "title": "Maheshwar",
+   "emoji": "🏰",
+   "mission": "Visit Queen Ahilya Bai's fort on the Narmada, and learn a, an and the.",
+   "cards": [
+    {
+     "e": "👑",
+     "t": "Queen Ahilya Bai",
+     "d": "Ahilya Bai was the queen of Maheshwar in Madhya Pradesh. She was loved for her kindness and wisdom. She built temples, schools, wells and a fort."
+    },
+    {
+     "e": "🏰",
+     "t": "The fort",
+     "d": "Maheshwar Fort stands on a hill by the River Narmada. It has temples, balconies and a statue of Ahilya Bai in front of the palace."
+    },
+    {
+     "e": "🧵",
+     "t": "Maheshwari sarees",
+     "d": "Maheshwar is famous for its handwoven Maheshwari sarees, made with silk and cotton. Some have borders that can be worn on either side!"
+    },
+    {
+     "e": "🔤",
+     "t": "a, an, the",
+     "d": "Use 'a' before consonant sounds (a pear), 'an' before vowel sounds (an olive, an apple), and 'the' for something already known or special (the sun, the Narmada)."
+    },
+    {
+     "e": "😀",
+     "t": "Similar words",
+     "d": "Some words mean almost the same: happy, joyful and cheerful; brave, bold and fearless; big, large and huge; small, tiny and little."
+    }
+   ],
+   "questions": [
+    {
+     "id": "e12-1",
+     "q": "Who was Ahilya Bai?",
+     "o": [
+      "Queen of Maheshwar",
+      "A famous singer",
+      "A cricket player",
+      "A scientist"
+     ],
+     "a": 0,
+     "w": "She was the wise and kind queen of Maheshwar.",
+     "t": "Queen Ahilya Bai",
+     "l": 1
+    },
+    {
+     "id": "e12-2",
+     "q": "Maheshwar is in which state?",
+     "o": [
+      "Madhya Pradesh",
+      "Kerala",
+      "Tamil Nadu",
+      "Assam"
+     ],
+     "a": 0,
+     "w": "Maheshwar is in Madhya Pradesh.",
+     "t": "Queen Ahilya Bai",
+     "l": 2
+    },
+    {
+     "id": "e12-3",
+     "q": "Maheshwar Fort is on the bank of which river?",
+     "o": [
+      "Narmada",
+      "Kaveri",
+      "Ganga",
+      "Brahmaputra"
+     ],
+     "a": 0,
+     "w": "The fort overlooks the River Narmada.",
+     "t": "The fort",
+     "l": 2
+    },
+    {
+     "id": "e12-4",
+     "q": "What did Ahilya Bai build for her people?",
+     "o": [
+      "Temples, schools, wells and a fort",
+      "Shopping malls",
+      "Airports",
+      "Cinema halls"
+     ],
+     "a": 0,
+     "w": "She built many things that helped people.",
+     "t": "Queen Ahilya Bai",
+     "l": 1
+    },
+    {
+     "id": "e12-5",
+     "q": "Why was Ahilya Bai loved?",
+     "o": [
+      "For her kindness and wisdom",
+      "For her jewels",
+      "For being strict",
+      "For her fast horse"
+     ],
+     "a": 0,
+     "w": "Kindness and wisdom made her a great queen.",
+     "t": "Queen Ahilya Bai",
+     "l": 1
+    },
+    {
+     "id": "e12-6",
+     "q": "Maheshwar is famous for which handwoven clothes?",
+     "o": [
+      "Maheshwari sarees",
+      "Woollen jackets",
+      "Leather shoes",
+      "Plastic raincoats"
+     ],
+     "a": 0,
+     "w": "Maheshwari sarees are woven by hand.",
+     "t": "Maheshwari sarees",
+     "l": 2
+    },
+    {
+     "id": "e12-7",
+     "q": "I ate ___ apple.",
+     "o": [
+      "a",
+      "an",
+      "the"
+     ],
+     "a": 1,
+     "w": "Apple starts with a vowel sound, so 'an apple'.",
+     "t": "a, an, the",
+     "l": 1
+    },
+    {
+     "id": "e12-8",
+     "q": "She bought ___ pear.",
+     "o": [
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "w": "Pear starts with a consonant sound, so 'a pear'.",
+     "t": "a, an, the",
+     "l": 1
+    },
+    {
+     "id": "e12-9",
+     "q": "___ sun rises in the east.",
+     "o": [
+      "A",
+      "An",
+      "The"
+     ],
+     "a": 2,
+     "w": "There is only one sun, so we say 'the sun'.",
+     "t": "a, an, the",
+     "l": 2
+    },
+    {
+     "id": "e12-10",
+     "q": "Hero challenge: I waited for ___ hour.",
+     "o": [
+      "a",
+      "an"
+     ],
+     "a": 1,
+     "w": "'Hour' starts with a silent h, so it begins with a vowel sound: 'an hour'.",
+     "t": "a, an, the",
+     "l": 3
+    },
+    {
+     "id": "e12-11",
+     "q": "Which word means almost the same as 'happy'?",
+     "o": [
+      "Joyful",
+      "Sad",
+      "Angry",
+      "Tired"
+     ],
+     "a": 0,
+     "w": "Happy, joyful and cheerful are similar.",
+     "t": "Similar words",
+     "l": 1
+    },
+    {
+     "id": "e12-12",
+     "q": "Which word means almost the same as 'brave'?",
+     "o": [
+      "Fearless",
+      "Scared",
+      "Lazy",
+      "Shy"
+     ],
+     "a": 0,
+     "w": "Brave, bold and fearless are similar.",
+     "t": "Similar words",
+     "l": 1
+    },
+    {
+     "id": "e12-13",
+     "q": "Which word means almost the same as 'huge'?",
+     "o": [
+      "Large",
+      "Tiny",
+      "Little",
+      "Thin"
+     ],
+     "a": 0,
+     "w": "Big, large and huge are similar.",
+     "t": "Similar words",
+     "l": 1
+    },
+    {
+     "id": "e12-14",
+     "q": "Hero challenge: which word has a SILENT 'g'?",
+     "o": [
+      "Design",
+      "Garden",
+      "Green",
+      "Bag"
+     ],
+     "a": 0,
+     "w": "In 'design', the g is silent: de-zine.",
+     "t": "Similar words",
+     "l": 3
+    },
+    {
+     "id": "e12-x15",
+     "q": "I saw ___ elephant.",
+     "w": "Elephant starts with a vowel sound: an.",
+     "t": "a, an, the",
+     "l": 1,
+     "o": [
+      "an",
+      "a"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e12-x16",
+     "q": "She has ___ umbrella.",
+     "w": "Umbrella starts with a vowel sound: an.",
+     "t": "a, an, the",
+     "l": 1,
+     "o": [
+      "an",
+      "a"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e12-x17",
+     "q": "He ate ___ banana.",
+     "w": "Banana starts with a consonant sound: a.",
+     "t": "a, an, the",
+     "l": 2,
+     "o": [
+      "a",
+      "an"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e12-x18",
+     "q": "Which word means almost the same as 'small'?",
+     "w": "Small, tiny and little are similar.",
+     "t": "Similar words",
+     "l": 2,
+     "o": [
+      "Tiny",
+      "Huge",
+      "Big",
+      "Large"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e12-x19",
+     "q": "A queen who rules kindly and wisely is…",
+     "w": "Kind rulers are loved.",
+     "t": "Queen Ahilya Bai",
+     "l": 2,
+     "o": [
+      "Loved by her people",
+      "Feared by everyone",
+      "Forgotten",
+      "Lazy"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e12-x20",
+     "q": "A fort is…",
+     "w": "Forts protected cities and people.",
+     "t": "The fort",
+     "l": 1,
+     "o": [
+      "A strong building with walls for protection",
+      "A small hut",
+      "A garden",
+      "A boat"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e12-x21",
+     "q": "Hero challenge: ___ honest boy returned the purse.",
+     "w": "Honest has a silent h, so it begins with a vowel sound: an.",
+     "t": "a, an, the",
+     "l": 3,
+     "o": [
+      "An",
+      "A"
+     ],
+     "a": 0
+    },
+    {
+     "id": "e12-x22",
+     "q": "Hero challenge: which word does NOT mean 'happy'?",
+     "w": "Gloomy means sad.",
+     "t": "Similar words",
+     "l": 3,
+     "o": [
+      "Gloomy",
+      "Cheerful",
+      "Joyful",
+      "Glad"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

@@ -5,7 +5,7 @@
 //   answer = string -> typed answer
 //   answer = {order: [...]} -> put in order
 const fs = require("fs"), path = require("path");
-const here = __dirname, out = path.join(here, "..");
+const here = __dirname, out = path.join(here, "..", "cambridge", "g3"); // Cambridge Primary Grade 3 bank
 const only = process.argv[2];
 let total = 0;
 for (const f of fs.readdirSync(here).filter((x) => x.endsWith(".src.js"))) {
