@@ -141,5 +141,5 @@ test("more time needs the parent PIN; the limit is set only on the (PIN-locked) 
   assert.match(APP, /view\.next\.name === "more-time"\) \{[\s\S]{0,200}prof\.breakOff = dayKey\(Date\.now\(\)\)/);
   const setters = [...APP.matchAll(/prof\.limit = /g)].length;
   assert.equal(setters, 1, "one place sets the limit");
-  assert.ok(APP.indexOf("prof.limit = ") > APP.indexOf("function ScreenTimePanel"), "and it is the Parents page panel");
+  assert.ok(APP.indexOf("prof.limit = m") > APP.indexOf("function ScreenTimePanel"), "and it is the Parents page panel");
 });
