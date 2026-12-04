@@ -537,11 +537,14 @@ function keepInRoster(st) {
 const idbOpen = (() => {
   let p = null;
   return () => p || (p = new Promise((res) => {
+    // Some browsers (private windows, locked storage) never answer: never let that block the app.
+    const t = setTimeout(() => res(null), 2000);
     try {
       const r = indexedDB.open("cambridge-academy", 1);
       r.onupgradeneeded = () => r.result.createObjectStore("kv");
-      r.onsuccess = () => res(r.result); r.onerror = () => res(null);
-    } catch (e) { res(null); }
+      r.onsuccess = () => { clearTimeout(t); res(r.result); };
+      r.onerror = r.onblocked = () => { clearTimeout(t); res(null); };
+    } catch (e) { clearTimeout(t); res(null); }
   }));
 })();
 async function idbPut(k, v) {
@@ -551,6 +554,7 @@ async function idbPut(k, v) {
 async function idbGet(k) {
   const d = await idbOpen(); if (!d) return null;
   return new Promise((res) => {
+    setTimeout(() => res(null), 2000); // never wait forever for the backup copy
     try { const r = d.transaction("kv").objectStore("kv").get(k); r.onsuccess = () => res(r.result == null ? null : r.result); r.onerror = () => res(null); }
     catch (e) { res(null); }
   });

@@ -87,3 +87,11 @@ test("progress is saved on log out, restart and closing the tab", () => {
   assert.match(APP, /keepalive: true/, "the last online save survives the page closing");
   assert.match(HTML, /id="btn-who"[^>]*title="Log out/, "a visible Log out button in the header");
 });
+
+test("start-up never hangs on device storage (IndexedDB has a time limit)", () => {
+  const open = APP.slice(APP.indexOf("const idbOpen"), APP.indexOf("async function idbPut"));
+  assert.match(open, /setTimeout\(\(\) => res\(null\), \d+\)/, "opening IndexedDB gives up after a while");
+  assert.match(open, /onblocked/, "a blocked open does not hang");
+  const get = APP.slice(APP.indexOf("async function idbGet"), APP.indexOf("async function idbGet") + 400);
+  assert.match(get, /setTimeout\(\(\) => res\(null\), \d+\)/, "reading gives up after a while");
+});

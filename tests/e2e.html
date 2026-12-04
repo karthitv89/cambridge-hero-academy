@@ -69,6 +69,7 @@ let saved = null;
 const TEST_NAME = "E2E Tester " + Math.random().toString(36).slice(2, 6).toUpperCase();
 function idb(op, key, value) {
   return new Promise((res) => {
+    setTimeout(() => res(null), 2000); // some browsers never answer
     const r = indexedDB.open("cambridge-academy", 1);
     r.onupgradeneeded = () => r.result.createObjectStore("kv");
     r.onerror = () => res(null);
