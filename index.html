@@ -1697,7 +1697,9 @@ function Result(v) {
       h("button", { class: "btn primary big", type: "button", onclick: () => startQuiz(v.mode, v.ch) }, battle ? T.villain.again : "🔁 Play again"),
       battle ? null : h("button", { class: "btn blue", type: "button", onclick: () => go({ name: "learn", ch: v.ch, i: 0, t0: Date.now() }) }, "📚 " + T.cards),
       h("button", { class: "btn", type: "button", onclick: () => go(battle ? { name: "home" } : { name: "map", sid: chap(v.ch).sid }) }, battle ? T.hq : "All missions")),
-    speakBtn(() => title + " " + line));
+    speakBtn(() => title + " " + line),
+    h("button", { class: "btn ghost", type: "button", style: "padding:4px 12px;font-size:.9rem", onclick: () => shareOut("My Hero Academy score", resultShareText({
+      battle, score: v.score, total: v.total, stars: v.stars, villain: T.villain.name, title: battle ? "" : chap(v.ch).title, badges: v.fresh.map((b) => b.name) })) }, "📤 Share my score"));
   const review = v.missed.length ? h("section", { class: "panel" },
     h("div", { class: "section-title" }, h("h2", null, T.review), h("span", { class: "kicker" }, "Learn these and you'll get them next time")),
     h("div", { class: "review", style: "margin-top:12px" }, v.missed.map((a) => {
@@ -1807,7 +1809,9 @@ function Parent(v) {
       h("div", { class: "tile" }, h("span", null, "Quizzes"), h("b", null, wk.quizzes)),
       h("div", { class: "tile" }, h("span", null, "Strongest subject"), h("b", null, wk.strong ? subj(wk.strong.sid).emo + " " + subj(wk.strong.sid).name + " · " + wk.strong.acc + "%" : "—")),
       h("div", { class: "tile" }, h("span", null, "Needs practice"), h("b", null, wk.weak ? wk.weak.c.title + " · " + wk.weak.acc + "%" : "—"))),
-    wk.weak ? h("div", { class: "row", style: "margin-top:10px" }, practiseBtn(wk.weak.c)) : null);
+    h("div", { class: "row", style: "margin-top:10px" },
+      wk.weak ? practiseBtn(wk.weak.c) : null,
+      h("button", { class: "btn ghost", type: "button", onclick: () => shareOut(student.name + "'s week", weekShareText(student.name, wk, wk.strong ? subj(wk.strong.sid).name : "", curLabel(CUR).replace(/^\S+ /, ""))) }, "📤 Share this week")));
 
   // per chapter
   const rows = CONTENT[psid].chapters.slice().sort((a, b) => chNum(a) - chNum(b)).map((c) => {
@@ -1946,14 +1950,32 @@ async function copyText(t, msg) {
   try { await navigator.clipboard.writeText(t); toast(msg); }
   catch (e) { window.prompt("Copy this:", t); }
 }
-async function shareClass(code, name) {
-  const text = shareText(code, name);
+// Opens the phone's share menu (WhatsApp, Messages, email…), or copies the text where there is none.
+async function shareOut(title, text, copied) {
   if (navigator.share) {
-    try { await navigator.share({ title: "Join my Hero Academy class", text }); return; }
+    try { await navigator.share({ title, text }); return; }
     catch (e) { if (e && e.name === "AbortError") return; } // closed the share menu
   }
-  copyText(text, "Invite copied. Paste it in WhatsApp, email or a message.");
+  copyText(text, copied || "Copied. Paste it in WhatsApp, email or a message.");
 }
+function shareClass(code, name) { return shareOut("Join my Hero Academy class", shareText(code, name), "Invite copied. Paste it in WhatsApp, email or a message."); }
+function appLink() { return location.origin + location.pathname; }
+// A child's score, without their name (children share this one themselves).
+function resultShareText(r) {
+  const badges = (r.badges || []).length ? " I also earned the " + r.badges.join(" and ") + " badge" + (r.badges.length > 1 ? "s" : "") + "!" : "";
+  const head = r.battle
+    ? (r.score >= 7 ? "I beat " + r.villain + " with " + r.score + " hits" : "I landed " + r.score + " hits on " + r.villain)
+    : "I won " + (r.stars ? "⭐".repeat(r.stars) : "a practice round") + " (" + r.score + "/" + r.total + ") in “" + r.title + "”";
+  return head + " on Hero Academy!" + badges + " Play free: " + appLink();
+}
+// The parents' weekly summary (shared from the PIN-locked Parents page).
+function weekShareText(name, wk, strongName, board) {
+  const parts = [wk.mins + " min of study", wk.quizzes + " quiz" + (wk.quizzes === 1 ? "" : "zes")];
+  if (strongName) parts.push("strongest: " + strongName + " (" + wk.strong.acc + "%)");
+  if (wk.weak) parts.push("practising: " + wk.weak.c.title + " (" + wk.weak.acc + "%)");
+  return name + "'s week on Hero Academy (" + board + "): " + parts.join(", ") + ".";
+}
+const APP_PITCH = "Hero Academy: a free quiz game for CBSE Class 4 and Cambridge Primary Grade 3. Science, Maths, English, Tamil and more, chapter by chapter with the textbooks. ";
 function ShareRow(code, name, small) {
   const st = small ? "padding:4px 12px;font-size:.9rem" : "";
   return h("div", { class: "row share-row", style: "justify-content:center;gap:8px" },
@@ -2207,7 +2229,9 @@ function Login() {
       choice("🔑", "Log in", "Joined on another device", "signin"),
       choice("💾", "Play offline", "Saved on this device only", "local")),
     h("p", { class: "note", style: "text-align:center;margin:4px 0 0" },
-      h("button", { class: "btn ghost", type: "button", onclick: () => { L.step = "makeclass"; L.made = null; render(false); } }, "🏫 Parents & teachers: create a class")));
+      h("button", { class: "btn ghost", type: "button", onclick: () => { L.step = "makeclass"; L.made = null; render(false); } }, "🏫 Parents & teachers: create a class"),
+      " ",
+      h("button", { class: "btn ghost", type: "button", onclick: () => shareOut("Hero Academy", APP_PITCH + appLink()) }, "📤 Share Hero Academy")));
 }
 /* ---------- create a class (needs the creator key the app's owner gives out) ---------- */
 function MakeClassForm() {

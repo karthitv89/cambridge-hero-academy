@@ -179,6 +179,7 @@ const TESTS = [
     await waitFor(() => btn("Play offline"), "Play offline");
     ok(D().title.includes("Hero Academy"), "page title");
     ok(D().body.textContent.includes("Cambridge") && D().body.textContent.includes("CBSE"), "both boards are mentioned");
+    ok(btn("Share Hero Academy"), "a Share Hero Academy button for other parents");
   }],
   ["A shared class link opens “Join my class” with the code filled in", async () => {
     await new Promise((res) => { frame.onload = () => res(); frame.src = APP_URL + "?join=star3"; });
@@ -222,6 +223,7 @@ const TESTS = [
     eq(resultStars(), "3 stars", "stars on the results screen");
     ok(D().querySelector(".result").textContent.includes("10 / 10"), "score 10 / 10");
     ok(Object.values(myProfile().ch).some((c) => c.stars === 3), "3 stars saved");
+    ok(btn("Share my score"), "a Share my score button on the results screen");
   }],
   ["Cambridge Grade 3 Global Perspectives quiz: one wrong answer is marked and explained", async () => {
     const key = await answerKey(...CAM);
@@ -339,6 +341,7 @@ const TESTS = [
     ok(Number(tile(wk, "Minutes")) >= 0, "minutes shown");
     ok(/English|Science|Maths|Global/.test(tile(wk, "Strongest subject")), "strongest subject named: " + tile(wk, "Strongest subject"));
     ok(/%/.test(tile(wk, "Needs practice")), "weakest chapter named: " + tile(wk, "Needs practice"));
+    ok([...wk.querySelectorAll("button")].some((b) => b.textContent.includes("Share this week")), "a Share this week button");
   }],
   ["Practise this: the parent's pick is the next mission on the child's home", async () => {
     const wk = D().querySelector(".week");

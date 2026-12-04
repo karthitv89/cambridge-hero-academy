@@ -38,9 +38,10 @@ test("share buttons appear after creating a class, on the Parents page and by th
 });
 
 test("uses the phone's share menu when there is one, else copies the invite", () => {
-  const f = APP.slice(APP.indexOf("async function shareClass"), APP.indexOf("function ShareRow"));
+  const f = APP.slice(APP.indexOf("async function shareOut"), APP.indexOf("function shareClass"));
   assert.match(f, /navigator\.share/);
   assert.match(f, /copyText\(text/);
+  assert.match(APP, /function shareClass\(code, name\) \{ return shareOut\(/, "class invites use the same share menu");
   assert.match(APP, /https:\/\/wa\.me\/\?text=" \+ encodeURIComponent\(shareText/, "WhatsApp link is URL-encoded");
 });
 
@@ -51,4 +52,40 @@ test("opening a shared link fills the code, opens Join, and is removed from the 
   assert.match(boot, /history\.replaceState/);
   assert.match(boot, /loginState\.step = "join"/);
   void load;
+});
+
+/* ---------- other shareable things ---------- */
+const M = new Function(
+  "const location = { origin: 'https://karthitv89.github.io', pathname: '/cambridge-hero-academy/' };\n" +
+  ["appLink", "resultShareText", "weekShareText"].map((n) => require("./lib").fn(n)).join("\n") +
+  "\nreturn { appLink, resultShareText, weekShareText };")();
+
+test("score share: stars, score, chapter and the app link, never the child's name", () => {
+  const t = M.resultShareText({ battle: false, score: 10, total: 10, stars: 3, title: "Magnets", badges: [] });
+  assert.equal(t, "I won ⭐⭐⭐ (10/10) in “Magnets” on Hero Academy! Play free: https://karthitv89.github.io/cambridge-hero-academy/");
+  assert.match(M.resultShareText({ battle: false, score: 3, total: 10, stars: 0, title: "Light" }), /I won a practice round \(3\/10\)/);
+  assert.ok(!/Agaran|student/.test(APP.slice(APP.indexOf("function resultShareText"), APP.indexOf("function weekShareText"))), "no name in the score message");
+});
+
+test("score share: villain battles and new badges", () => {
+  assert.match(M.resultShareText({ battle: true, score: 8, villain: "Doctor Muddle" }), /^I beat Doctor Muddle with 8 hits on Hero Academy!/);
+  assert.match(M.resultShareText({ battle: true, score: 4, villain: "Doctor Muddle" }), /^I landed 4 hits on Doctor Muddle/);
+  assert.match(M.resultShareText({ battle: false, score: 9, total: 10, stars: 3, title: "X", badges: ["First Mission"] }), /I also earned the First Mission badge!/);
+  assert.match(M.resultShareText({ battle: false, score: 9, total: 10, stars: 3, title: "X", badges: ["A", "B"] }), /the A and B badges!/);
+});
+
+test("weekly share: a short summary for the other parent or a teacher", () => {
+  const wk = { mins: 45, quizzes: 6, strong: { sid: "science", acc: 92 }, weak: { c: { title: "Fractions" }, acc: 40 } };
+  assert.equal(M.weekShareText("Agaran", wk, "Science", "CBSE · Class 4"),
+    "Agaran's week on Hero Academy (CBSE · Class 4): 45 min of study, 6 quizzes, strongest: Science (92%), practising: Fractions (40%).");
+  assert.equal(M.weekShareText("Meera", { mins: 10, quizzes: 1, strong: null, weak: null }, "", "Cambridge Primary · Grade 3"),
+    "Meera's week on Hero Academy (Cambridge Primary · Grade 3): 10 min of study, 1 quiz.");
+});
+
+test("share buttons on the results screen, the Parents week card and the login screen", () => {
+  assert.match(APP, /"📤 Share my score"/);
+  assert.match(APP, /weekShareText\(student\.name, wk,[\s\S]{0,120}"📤 Share this week"/);
+  assert.match(APP, /shareOut\("Hero Academy", APP_PITCH \+ appLink\(\)\) \}, "📤 Share Hero Academy"/);
+  const weekShare = APP.slice(APP.indexOf("const weekCard"), APP.indexOf("// per chapter"));
+  assert.match(weekShare, /📤 Share this week/, "the weekly share sits on the PIN-locked Parents page");
 });
