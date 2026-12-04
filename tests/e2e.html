@@ -60,6 +60,21 @@ function typeInto(input, value) {
   Object.getOwnPropertyDescriptor(frame.contentWindow.HTMLInputElement.prototype, "value").set.call(input, value);
   input.dispatchEvent(new frame.contentWindow.Event("input", { bubbles: true }));
 }
+// Types digits on the on-screen PIN pad.
+async function pad(digits) {
+  for (const d of digits) {
+    (await waitFor(() => all(".pinpad button").find((b) => b.textContent === d), "key " + d + " (screen: " + heading() + ")")).click();
+    await sleep(60);
+  }
+  await sleep(300);
+}
+async function openParents() {
+  D().getElementById("tab-parent").click();
+  await waitFor(() => heading() === "Parents only", "the parent PIN screen");
+  await pad("2468");
+  await waitFor(() => heading() === "Parent dashboard", "the dashboard");
+}
+const tile = (scope, label) => { const t = [...scope.querySelectorAll(".tile")].find((x) => x.querySelector("span").textContent === label); return t ? t.querySelector("b").textContent : null; };
 function loadApp() {
   return new Promise((res) => { frame.onload = () => res(); frame.src = APP_URL + "?t=" + Date.now(); });
 }
@@ -281,8 +296,17 @@ const TESTS = [
     await sleep(500); // let the login finish loading before the next step
     eq(starsChip(), starsCam, "stars after logging back in");
   }],
+  ["A hard English quiz (all wrong) gives 0 stars", async () => {
+    const key = await answerKey(...CAM);
+    (await waitFor(() => all("main button.subject").find((b) => b.textContent.includes("English")), "English card")).click();
+    (await waitFor(() => D().querySelector("main button.mission"), "an English mission")).click();
+    await press("Start quiz");
+    await playQuiz(key, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    eq(resultStars(), "0 stars", "no stars");
+    D().getElementById("tab-kid").click();
+    await waitFor(() => btn("Change class"), "home");
+  }],
   ["Parents page needs a parent PIN (set, lock, wrong, right)", async () => {
-    const pad = async (digits) => { for (const d of digits) { (await waitFor(() => all(".pinpad button").find((b) => b.textContent === d), "key " + d + " (screen: " + heading() + ", keys: " + all(".pinpad button").map((b) => b.textContent).join("") + ")")).click(); await sleep(60); } await sleep(300); };
     D().getElementById("tab-parent").click();
     await waitFor(() => heading() === "Set a parent PIN", "set-PIN screen");
     await pad("2468");
@@ -298,12 +322,68 @@ const TESTS = [
     await pad("2468");
     await waitFor(() => heading() === "Parent dashboard", "the right PIN opens it");
   }],
+  ["Parents page: This week card shows minutes, quizzes and the chapter to practise", async () => {
+    const wk = await waitFor(() => D().querySelector(".week"), "the This week card");
+    const totals = all("main .tiles").find((t) => !wk.contains(t));
+    ok(totals && (wk.compareDocumentPosition(totals) & Node.DOCUMENT_POSITION_FOLLOWING), "it sits at the top, before the all-time totals");
+    ok(Number(tile(wk, "Quizzes")) >= 5, "this week's quizzes counted (" + tile(wk, "Quizzes") + ")");
+    ok(Number(tile(wk, "Minutes")) >= 0, "minutes shown");
+    ok(/English|Science|Maths|Global/.test(tile(wk, "Strongest subject")), "strongest subject named: " + tile(wk, "Strongest subject"));
+    ok(/%/.test(tile(wk, "Needs practice")), "weakest chapter named: " + tile(wk, "Needs practice"));
+  }],
+  ["Practise this: the parent's pick is the next mission on the child's home", async () => {
+    const wk = D().querySelector(".week");
+    const chTitle = tile(wk, "Needs practice").replace(/ · \d+%$/, "");
+    const b = await waitFor(() => [...wk.querySelectorAll("button")].find((x) => x.textContent.includes("Practise this")), "the Practise this button");
+    b.click();
+    await waitFor(() => [...D().querySelectorAll(".week button")].some((x) => x.textContent.includes("Queued")), "button shows Queued");
+    D().getElementById("tab-kid").click();
+    const goal = await waitFor(() => D().querySelector(".bubble .goal"), "the sidekick's goal line");
+    ok(goal.textContent.includes("grown-up picked") && goal.textContent.includes(chTitle), "sidekick names the picked chapter: " + goal.textContent);
+    ok(D().querySelector(".bubble").textContent.includes(chTitle), "it is the next mission");
+    (await waitFor(() => all("main button.subject").find((x) => x.textContent.includes("English")), "English card")).click();
+    const tag = await waitFor(() => D().querySelector(".practise-tag"), "the Practise this tag on the chapter map");
+    ok(tag.closest(".mission").textContent.includes(chTitle), "tag is on that chapter");
+  }],
+  ["Sidekick line: playing the picked chapter clears it and shows the next goal", async () => {
+    const key = await answerKey(...CAM);
+    D().getElementById("tab-kid").click();
+    await press(/Next .+ mission/);
+    await press("Start quiz");
+    await playQuiz(key);
+    D().getElementById("tab-kid").click();
+    const goal = await waitFor(() => D().querySelector(".bubble .goal"), "the goal line");
+    ok(!goal.textContent.includes("grown-up picked"), "the pick is cleared after playing it");
+    ok(/more star|stars left|Every star/.test(goal.textContent), "a star goal: " + goal.textContent);
+    ok(goal.textContent.length < 90, "one short line");
+  }],
+  ["Screen time: after the daily limit the child sees a break; the parent PIN allows more", async () => {
+    await openParents();
+    await press("20 min");
+    eq(myProfile().limit, 20, "limit saved");
+    // pretend 22 minutes were already studied today, then reopen the app
+    frame.src = "about:blank"; await sleep(400);
+    const id = me().id, k = "ca-sess-" + id, list = JSON.parse(localStorage.getItem(k) || "[]");
+    const d = new Date(), day = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    list.unshift({ ts: Date.now(), day, mode: "learn", ch: 0, title: "test time", secs: 22 * 60 });
+    localStorage.setItem(k, JSON.stringify(list));
+    await loadApp();
+    await waitFor(() => heading() === "Great work! Time for a break", "the break screen");
+    ok(!btn("Start quiz") && !btn(/Next .+ mission/), "no way to start a mission");
+    await press("allow more time");
+    await waitFor(() => heading() === "Allow more time?", "the PIN screen for more time");
+    await pad("2468");
+    await waitFor(() => btn("Change class"), "home again");
+    ok(myProfile().breakOff, "more time allowed for today");
+    await openParents();
+  }],
   ["Parent reset erases stars but keeps the world and the parent PIN", async () => {
     await press("Reset progress");
     await press("Yes, erase");
     await waitFor(() => /⭐ 0 \//.test(starsChip()), "stars at 0");
     eq(D().documentElement.dataset.theme, "doodle", "world kept");
     ok(myProfile().parentPin, "parent PIN kept");
+    eq(myProfile().limit, 20, "screen-time limit kept");
     D().getElementById("tab-kid").click(); await sleep(200);
     D().getElementById("tab-parent").click();
     await waitFor(() => heading() === "Parents only", "still locked by the PIN");

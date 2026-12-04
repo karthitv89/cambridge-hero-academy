@@ -139,7 +139,8 @@ test("the break never interrupts a quiz half-way, only new missions", () => {
 test("more time needs the parent PIN; the limit is set only on the (PIN-locked) Parents page", () => {
   assert.match(APP, /view = \{ name: "pgate", next: \{ name: "more-time" \} \}/);
   assert.match(APP, /view\.next\.name === "more-time"\) \{[\s\S]{0,200}prof\.breakOff = dayKey\(Date\.now\(\)\)/);
-  const setters = [...APP.matchAll(/prof\.limit = /g)].length;
+  // Only the Parents page chooses a new limit (reset just keeps the old value: prof.limit = lim).
+  const setters = [...APP.matchAll(/prof\.limit = (?!lim\b)/g)].length;
   assert.equal(setters, 1, "one place sets the limit");
   assert.ok(APP.indexOf("prof.limit = m") > APP.indexOf("function ScreenTimePanel"), "and it is the Parents page panel");
 });
