@@ -313,6 +313,7 @@ td.num { text-align: right; white-space: nowrap; }
 .who .out-lbl { font-size: .78rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--red-soft); color: var(--ink); white-space: nowrap; }
 .bubble .goal { display: block; margin-top: 6px; font-size: .92em; font-weight: 800; }
 .practise-tag { display: inline-block; font-size: .78rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--gold-soft); border: 2px solid var(--gold); justify-self: start; }
+a.btn { color: inherit; }
 .who .av { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--gold-soft); font-size: 1.1rem; }
 body.out .tabs, body.out #btn-theme, body.out #btn-who, body.out #btn-voice, body.out #btn-sound, body.out .status { display: none; }
 .login-head { text-align: center; display: flex; flex-direction: column; gap: 6px; align-items: center; }
@@ -1933,6 +1934,33 @@ let loginState = { step: "list", pinFor: null, entered: "", err: "", emo: "🦸"
 function resetLogin() { loginState = { step: "list", pinFor: null, entered: "", err: "", emo: "🦸", busy: false, cur: null }; }
 function lastCode() { try { return localStorage.getItem("ca-class") || ""; } catch (e) { return ""; } }
 function rememberCode(c) { try { localStorage.setItem("ca-class", c); } catch (e) {} }
+/* ---------- share a class: link with the code filled in ---------- */
+const cleanCode = (c) => String(c || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12);
+function joinLink(code) { return location.origin + location.pathname + "?join=" + encodeURIComponent(cleanCode(code)); }
+function shareText(code, name) {
+  const c = cleanCode(code);
+  return "Join " + (name ? "“" + name + "”" : "our class") + " on Hero Academy, the free quiz game for CBSE Class 4 and Cambridge Grade 3! " +
+    "Open " + joinLink(c) + " and tap “Join my class”. Class code: " + c;
+}
+async function copyText(t, msg) {
+  try { await navigator.clipboard.writeText(t); toast(msg); }
+  catch (e) { window.prompt("Copy this:", t); }
+}
+async function shareClass(code, name) {
+  const text = shareText(code, name);
+  if (navigator.share) {
+    try { await navigator.share({ title: "Join my Hero Academy class", text }); return; }
+    catch (e) { if (e && e.name === "AbortError") return; } // closed the share menu
+  }
+  copyText(text, "Invite copied. Paste it in WhatsApp, email or a message.");
+}
+function ShareRow(code, name, small) {
+  const st = small ? "padding:4px 12px;font-size:.9rem" : "";
+  return h("div", { class: "row share-row", style: "justify-content:center;gap:8px" },
+    h("button", { class: "btn primary", type: "button", style: st, onclick: () => shareClass(code, name) }, "📤 Share class"),
+    h("a", { class: "btn", style: st, href: "https://wa.me/?text=" + encodeURIComponent(shareText(code, name)), target: "_blank", rel: "noopener" }, "💬 WhatsApp"),
+    h("button", { class: "btn ghost", type: "button", style: st, onclick: () => copyText(joinLink(code), "Join link copied") }, "🔗 Copy link"));
+}
 const ERRS = {
   bad_key: "That creator key isn't right. Ask the person who runs this app.",
   bad_class_name: "Please type a class name (2 to 40 letters).",
@@ -2191,10 +2219,10 @@ function MakeClassForm() {
       h("h2", { style: "font-size:1.8rem" }, "“" + L.made.name + "” is ready!"),
       h("p", { class: "note", style: "margin:0" }, "Share this class code with the children and their parents:"),
       h("p", { style: "font-size:2.6rem;font-weight:900;letter-spacing:.15em;margin:4px 0" }, code),
-      h("p", { class: "note", style: "margin:0;max-width:46ch" }, "They tap “Join my class”, type " + code + ", their name and a PIN. Keep your teacher PIN safe: it will be used to manage this class."),
+      h("p", { class: "note", style: "margin:0;max-width:46ch" }, "Share the link: it opens “Join my class” with the code filled in. They just add their name and a PIN. Keep your teacher PIN safe: it will be used to manage this class."),
+      ShareRow(code, L.made.name),
       h("div", { class: "row", style: "justify-content:center" },
-        h("button", { class: "btn", type: "button", onclick: () => { try { navigator.clipboard.writeText(code); toast("Class code copied"); } catch (e) {} } }, "📋 Copy code"),
-        h("button", { class: "btn primary", type: "button", onclick: () => { rememberCode(code); resetLogin(); loginState.step = "join"; render(false); } }, "➕ Join this class now"),
+        h("button", { class: "btn", type: "button", onclick: () => { rememberCode(code); resetLogin(); loginState.step = "join"; render(false); } }, "➕ Join this class now"),
         h("button", { class: "btn ghost", type: "button", onclick: () => { resetLogin(); render(false); } }, "Done")));
   }
   const key = h("input", { type: "password", autocomplete: "off", maxlength: "20", placeholder: "From the person who runs this app" });
@@ -2253,7 +2281,9 @@ function Leaderboard() {
     }));
   }).catch(() => list.replaceChildren(h("li", null, h("span", { class: "note" }, "The leaderboard needs the internet."))));
   return h("section", { class: "panel" },
-    h("div", { class: "section-title" }, h("h2", null, "Class leaderboard"), h("span", { class: "kicker" }, "Class " + student.code)), list);
+    h("div", { class: "section-title" }, h("h2", null, "Class leaderboard"), h("span", { class: "kicker" }, "Class " + student.code)), list,
+    h("div", { class: "row", style: "margin-top:10px" },
+      h("button", { class: "btn", type: "button", onclick: () => shareClass(student.code, "") }, "📤 Invite a friend")));
 }
 
 /* ---------- account, PIN and backup (parents page) ---------- */
@@ -2272,8 +2302,9 @@ function PinPanel() {
   return h("section", { class: "panel" },
     h("div", { class: "section-title" }, h("h2", null, "Login & PIN"), h("span", { class: "kicker" }, cloud ? "Online · class " + student.code : "This device only")),
     h("p", { class: "note", style: "margin:8px 0 10px" }, cloud
-      ? student.name + " logs in with class code " + student.code + ", their name and a 4-digit PIN. Share the class code (" + student.code + ") with friends so they can join."
+      ? student.name + " logs in with class code " + student.code + ", their name and a 4-digit PIN. Share the class so friends can join."
       : student.name + (student.pin ? " has a 4-digit PIN. " : " plays without a PIN. ") + "Progress stays on this computer."),
+    cloud ? h("div", { style: "margin:0 0 10px" }, ShareRow(student.code, "", true)) : null,
     h("div", { class: "row" }, input,
       h("button", { class: "btn", type: "button", onclick: () => { const v = input.value.trim(); if (!/^\d{4}$/.test(v)) { toast("Type exactly 4 numbers"); return; } setPin(v); } }, cloud || student.pin ? "Change PIN" : "Set PIN"),
       !cloud && student.pin ? h("button", { class: "btn ghost", type: "button", onclick: () => setPin("") }, "Remove PIN") : null,
@@ -2409,8 +2440,16 @@ document.addEventListener("keydown", (e) => {
   let last = null;
   try { last = localStorage.getItem("ca-who"); } catch (e) {}
   const st = roster.find((x) => x.id === last && (x.mode === "local" || x.token));
-  if (st) login(st); // this device stays logged in until "Switch student"
-  else { view = { name: "login" }; render(true); }
+  // A shared link (?join=CODE) fills in the class code and opens "Join my class".
+  let joinCode = "";
+  try { joinCode = cleanCode(new URLSearchParams(location.search).get("join")); } catch (e) {}
+  if (joinCode) {
+    rememberCode(joinCode);
+    try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {} // a reload shouldn't re-open the form
+  }
+  if (st && !joinCode) login(st); // this device stays logged in until "Log out"
+  else if (st && joinCode) { login(st); toast("Class code " + joinCode + " saved. Log out to join it as a new player."); }
+  else { view = { name: "login" }; if (joinCode) loginState.step = "join"; render(true); }
   setTimeout(syncToggles, 1500);
 })();
 })();

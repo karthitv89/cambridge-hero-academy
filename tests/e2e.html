@@ -180,6 +180,15 @@ const TESTS = [
     ok(D().title.includes("Hero Academy"), "page title");
     ok(D().body.textContent.includes("Cambridge") && D().body.textContent.includes("CBSE"), "both boards are mentioned");
   }],
+  ["A shared class link opens “Join my class” with the code filled in", async () => {
+    await new Promise((res) => { frame.onload = () => res(); frame.src = APP_URL + "?join=star3"; });
+    const code = await waitFor(() => all("main input").find((i) => i.placeholder === "e.g. STAR3"), "the class code box");
+    eq(code.value, "STAR3", "code filled in");
+    ok(/join/i.test(heading()), "the Join form is open: " + heading());
+    ok(!frame.contentWindow.location.search.includes("join"), "the link is tidied from the address bar");
+    await loadApp(); // back to the normal login screen
+    await waitFor(() => btn("Play offline"), "Play offline");
+  }],
   ["A new offline player picks Singapore Cambridge Grade 3", async () => {
     await press("Play offline");
     const name = await waitFor(() => all("main input").find((i) => /Meera|name/i.test(i.placeholder)), "the name box");
