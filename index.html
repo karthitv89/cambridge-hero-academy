@@ -159,7 +159,9 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; letter-spacing: 0.04
 .subjects { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
 .subject { text-align: left; border: 3px solid var(--line); border-radius: var(--radius); padding: 16px; background: var(--panel); box-shadow: 4px 4px 0 var(--line); display: flex; flex-direction: column; gap: 6px; min-height: 150px; }
 .subject .emo { font-size: 2.2rem; line-height: 1; }
-.subject h3 { font-size: 1.6rem; }
+.subject h3 { font-size: 1.6rem; overflow-wrap: anywhere; }
+.subject h3.long { font-size: 1.15rem; } /* names with a long word, like Perspectives, in wide display fonts */
+.subject > * { min-width: 0; max-width: 100%; }
 .subject.active { background: linear-gradient(160deg, var(--panel) 60%, var(--green-soft)); }
 .subject.locked { box-shadow: none; border-style: dashed; color: var(--ink-soft); cursor: default; background: rgba(255,255,255,.6); }
 .subject .meta { margin-top: auto; font-weight: 800; font-size: .9rem; }
@@ -1184,18 +1186,20 @@ function renderStatus() {
 let view = { name: "home" };
 function go(v) {
   stopSpeech();
+  if (v.name !== "parent" && v.name !== "pgate") parentOk = null; // leaving the parents area locks it again
   view = v;
   $("tab-kid").setAttribute("aria-current", v.name === "parent" ? "false" : "page");
-  $("tab-parent").setAttribute("aria-current", v.name === "parent" ? "page" : "false");
+  $("tab-parent").setAttribute("aria-current", v.name === "parent" || v.name === "pgate" ? "page" : "false");
   render(true);
 }
 const NO_BANK_VIEWS = ["login", "wait", "curpick"];
 function render(scroll) {
   if (!student && view.name !== "login") view = { name: "login" };
   if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
+  if (view.name === "parent" && (!student || parentOk !== student.id)) view = { name: "pgate", next: view };
   if (student && prof.theme) applyTheme(prof.theme);
   renderStatus();
-  const fn = { login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent }[view.name] || Home;
+  const fn = { pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent }[view.name] || Home;
   app.replaceChildren(fn(view));
   if (scroll) window.scrollTo(0, 0);
 }
@@ -1248,10 +1252,10 @@ function Home() {
   const subjects = h("section", { class: "subjects", "aria-label": "Subjects" },
     SUBJECTS.map((s) => CONTENT[s.id]
       ? h("button", { class: "subject active", type: "button", onclick: () => openSubject(s.id) },
-          h("span", { class: "emo" }, s.emo), h("h3", null, s.name), h("span", { class: "note" }, s.book),
+          h("span", { class: "emo" }, s.emo), h("h3", { class: /\S{10,}/.test(s.name) ? "long" : null }, s.name), h("span", { class: "note" }, s.book),
           h("span", { class: "meta" }, "⭐ " + totalStars(s.id) + " / " + maxStars(s.id) + " stars · " + CONTENT[s.id].chapters.length + " missions"))
       : h("div", { class: "subject locked", "aria-disabled": "true" },
-          h("span", { class: "emo" }, s.emo), h("h3", null, s.name), h("span", { class: "note" }, "Unlocking soon"),
+          h("span", { class: "emo" }, s.emo), h("h3", { class: /\S{10,}/.test(s.name) ? "long" : null }, s.name), h("span", { class: "note" }, "Unlocking soon"),
           h("span", { class: "meta" }, "🔒 Coming soon")))
   );
   const badges = h("section", { class: "panel" },
@@ -1622,6 +1626,64 @@ function Result(v) {
   return h("div", { class: "wrap", style: "padding:0" }, res, review);
 }
 
+/* ---------- parent PIN: the Parents page (dashboard, PINs, backup, reset) is for grown-ups ----------
+   The PIN is stored hashed in the student's profile, so it works on every device the student logs in on. */
+let parentOk = null; // the student id whose Parents page is unlocked right now
+let gate = { entered: "", first: "", err: "", wait: 0, tries: 0 };
+async function parentHash(pin) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("hero-parent:" + student.id + ":" + pin));
+  return Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, "0")).join("");
+}
+async function gateKey(k) {
+  const g = gate, now = Date.now();
+  if (g.busy || g.wait > now) return;
+  if (k === "back") g.entered = g.entered.slice(0, -1); else if (g.entered.length < 4) g.entered += k;
+  g.err = "";
+  if (g.entered.length === 4) {
+    const pin = g.entered; g.entered = ""; g.busy = true;
+    const setting = !prof.parentPin;
+    if (setting && !g.first) { g.first = pin; g.busy = false; render(false); return; }
+    if (setting) {
+      if (pin !== g.first) { g.first = ""; g.err = "The two PINs didn't match. Start again."; blip("no"); }
+      else { prof.parentPin = await parentHash(pin); persist(); return unlockParent("Parent PIN saved. Keep it secret from " + student.name + "!"); }
+    } else if (await parentHash(pin) === prof.parentPin) return unlockParent();
+    else {
+      g.tries++; blip("no");
+      if (g.tries >= 5) { g.wait = now + 60000; g.tries = 0; g.err = "Too many wrong tries. Wait 1 minute."; setTimeout(() => { if (view.name === "pgate") render(false); }, 60500); }
+      else g.err = "That's not the parent PIN.";
+    }
+    g.busy = false;
+  }
+  render(false);
+}
+function unlockParent(msg) {
+  const next = (view.next && view.next.name === "parent") ? view.next : { name: "parent" };
+  gate = { entered: "", first: "", err: "", wait: 0, tries: 0 };
+  parentOk = student.id; blip("ok"); if (msg) toast(msg);
+  go(next);
+}
+function ParentGate() {
+  const g = gate, setting = !prof.parentPin;
+  const title = setting ? (g.first ? "Type the parent PIN again" : "Set a parent PIN") : "Parents only";
+  const note = setting
+    ? "The Parents page shows the progress dashboard and lets you change PINs, back up and reset. Pick a 4-number PIN that " + student.name + " doesn't know."
+    : "Type the parent PIN to open " + student.name + "'s dashboard.";
+  return h("section", { class: "panel pinbox" },
+    h("span", { class: "av", style: "font-size:3rem" }, "🔐"),
+    h("h2", { style: "font-size:2rem" }, title),
+    h("p", { class: "note", style: "margin:0;max-width:46ch" }, note),
+    h("div", { class: "pin-dots", "aria-label": g.entered.length + " of 4 digits" }, [0, 1, 2, 3].map((i) => h("i", { class: i < g.entered.length ? "on" : "" }))),
+    g.err ? h("p", { class: "note", role: "alert", style: "color:var(--red);margin:0" }, g.err) : null,
+    h("div", { class: "pinpad" },
+      ["1", "2", "3", "4", "5", "6", "7", "8", "9"].map((d) => h("button", { type: "button", onclick: () => gateKey(d) }, d)),
+      h("button", { type: "button", "aria-label": "Delete", onclick: () => gateKey("back") }, "⌫"),
+      h("button", { type: "button", onclick: () => gateKey("0") }, "0"),
+      h("span")),
+    h("div", { class: "row" },
+      h("button", { class: "btn ghost", type: "button", onclick: () => { gate = { entered: "", first: "", err: "", wait: 0, tries: 0 }; go({ name: "home" }); } }, "← Back to " + T.hq)),
+    setting ? null : h("p", { class: "note", style: "margin:0" }, "Forgot it? Ask the person who runs this app to clear it."));
+}
+
 /* ---------- parent dashboard ---------- */
 let confirmReset = false;
 function Parent(v) {
@@ -1712,7 +1774,7 @@ function Parent(v) {
 
   const reset = confirmReset
     ? h("div", { class: "confirm" }, "Erase all of " + student.name + "'s stars, XP and history, in every board and grade? This can't be undone.",
-        h("button", { class: "btn primary", type: "button", onclick: () => { const th = prof.theme, cu = prof.cur; prof = blankProfile(); prof.theme = th; prof.cur = cu; prof.updated = Date.now(); confirmReset = false; persist(); toast("Stars, XP and badges erased"); render(false); } }, "Yes, erase"),
+        h("button", { class: "btn primary", type: "button", onclick: () => { const th = prof.theme, cu = prof.cur, pp = prof.parentPin; prof = blankProfile(); prof.theme = th; prof.cur = cu; if (pp) prof.parentPin = pp; prof.updated = Date.now(); confirmReset = false; persist(); toast("Stars, XP and badges erased"); render(false); } }, "Yes, erase"),
         h("button", { class: "btn", type: "button", onclick: () => { confirmReset = false; render(false); } }, "Cancel"))
     : h("button", { class: "btn ghost", type: "button", onclick: () => { confirmReset = true; render(false); } }, "Reset progress…");
 
@@ -1726,6 +1788,10 @@ function Parent(v) {
     h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, "Recent quizzes")), h("div", { style: "margin-top:10px" }, recentEl)),
     h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, "Coaching tips")), h("ul", { class: "tips", style: "margin-top:12px" }, tips.map((t) => h("li", null, t)))),
     PinPanel(),
+    h("section", { class: "panel" },
+      h("div", { class: "section-title" }, h("h2", null, "Parent PIN"), h("span", { class: "kicker" }, "Locks this page")),
+      h("p", { class: "note", style: "margin:8px 0 10px" }, "This page locks again whenever you go back to " + T.hq + "."),
+      h("button", { class: "btn", type: "button", onclick: () => { delete prof.parentPin; parentOk = null; gate = { entered: "", first: "", err: "", wait: 0, tries: 0 }; view = { name: "pgate" }; render(true); } }, "🔐 Change parent PIN")),
     BackupPanel(),
     VoiceCheck(),
     h("div", null, reset));
@@ -2135,7 +2201,7 @@ $("logo").addEventListener("click", () => go({ name: student ? "home" : "login" 
 $("btn-theme").addEventListener("click", () => { if (student) go({ name: "themes" }); });
 $("btn-who").addEventListener("click", logout);
 $("tab-kid").addEventListener("click", () => go({ name: "home" }));
-$("tab-parent").addEventListener("click", () => go({ name: "parent" }));
+$("tab-parent").addEventListener("click", () => go({ name: "parent" })); // render() sends it through the parent PIN
 function syncToggles() {
   $("btn-voice").setAttribute("aria-pressed", String(prefs.voice));
   $("btn-sound").setAttribute("aria-pressed", String(prefs.sound));
@@ -2144,6 +2210,10 @@ function syncToggles() {
 $("btn-voice").addEventListener("click", () => { prefs.voice = !prefs.voice; savePrefs(); syncToggles(); if (!prefs.voice) stopSpeech(); toast(prefs.voice ? "Questions will be read aloud" : "Read-aloud is off. Tap Listen to hear a question."); });
 $("btn-sound").addEventListener("click", () => { prefs.sound = !prefs.sound; savePrefs(); syncToggles(); toast(prefs.sound ? "Sound effects on" : "Sound effects off"); });
 document.addEventListener("keydown", (e) => {
+  if (view.name === "pgate" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+    if (/^[0-9]$/.test(e.key)) { e.preventDefault(); gateKey(e.key); } else if (e.key === "Backspace") { e.preventDefault(); gateKey("back"); }
+    return;
+  }
   if (view.name === "login" && loginState.pinFor && !e.ctrlKey && !e.metaKey && !e.altKey) {
     if (/^[0-9]$/.test(e.key)) { e.preventDefault(); pinKey(e.key); } else if (e.key === "Backspace") { e.preventDefault(); pinKey("back"); }
     return;
