@@ -310,6 +310,7 @@ td.num { text-align: right; white-space: nowrap; }
 
 /* student login, theme picker */
 .who { display: inline-flex; align-items: center; gap: 8px; border: 2.5px solid var(--line); background: var(--panel); border-radius: 999px; padding: 4px 12px 4px 4px; font-weight: 800; font-size: .95rem; }
+.who .out-lbl { font-size: .78rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--red-soft); color: var(--ink); white-space: nowrap; }
 .who .av { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--gold-soft); font-size: 1.1rem; }
 body.out .tabs, body.out #btn-theme, body.out #btn-who, body.out #btn-voice, body.out #btn-sound, body.out .status { display: none; }
 .login-head { text-align: center; display: flex; flex-direction: column; gap: 6px; align-items: center; }
@@ -478,7 +479,7 @@ html[data-theme="pup"] .kicker, html[data-theme="pup"] .power, html[data-theme="
     <button class="iconbtn" type="button" id="btn-voice" aria-pressed="true" title="Read questions aloud automatically">🔊</button>
     <button class="iconbtn" type="button" id="btn-sound" aria-pressed="true" title="Sound effects">🎵</button>
     <button class="iconbtn" type="button" id="btn-theme" title="Change world" aria-label="Change world">🎨</button>
-    <button class="who" type="button" id="btn-who" title="Switch student"></button>
+    <button class="who" type="button" id="btn-who" title="Log out (progress is saved)"></button>
   </header>
   <div class="status" id="status"></div>
   <main id="app" class="wrap" style="padding:0;max-width:none"></main>
@@ -905,6 +906,20 @@ function pushCloud() {
   });
 }
 window.addEventListener("online", () => pushCloud());
+// Closing the tab, restarting or switching apps: save on this device at once and send what we can.
+function flushNow() {
+  if (!student) return;
+  saveLocal();
+  const who = student;
+  if (who.mode !== "cloud" || !who.token) return;
+  try {
+    const body = JSON.stringify({ p_token: who.token, p_profile: Object.assign(JSON.parse(JSON.stringify(prof)), { starsTotal: totalStars() }), p_session: null });
+    if (body.length < 60000) fetch(SB_URL + "/rest/v1/rpc/save_progress", { method: "POST", keepalive: true, headers: { apikey: SB_KEY, "Content-Type": "application/json" }, body }).catch(() => {});
+    else pushCloud();
+  } catch (e) {}
+}
+window.addEventListener("pagehide", flushNow);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flushNow(); });
 
 function closeStudent() { clearTimeout(pushTimer); }
 // Loads the logged-in student's progress: this device's copy first, then the class database.
@@ -925,12 +940,15 @@ async function openStudent() {
     if (student !== me) return;
     const remote = r && r.profile && Object.keys(r.profile).length ? normalise(r.profile) : null;
     const localNewer = (prof.updated || 0) > (remote ? remote.updated || 0 : 0);
-    if (remote && !localNewer) prof = remote;
+    // Progress is never thrown away: if this device and the class database both have some
+    // (say, played offline here and online on another device), keep the best of both.
+    if (remote && local.p) { const loc = prof; prof = remote; mergeBackup(loc, [], true); }
+    else if (remote) prof = remote;
     const pend = loadPending(me.id);
     if (r && Array.isArray(r.sessions)) sessions = pend.slice().reverse().concat(r.sessions);
     storeState = "online";
     saveLocal();
-    if (localNewer || pend.length) pushCloud();
+    if (localNewer || pend.length || (remote && local.p)) pushCloud();
   } catch (e) {
     if (student !== me) return;
     storeState = e.code === "bad_token" ? "relogin" : "offline";
@@ -1188,7 +1206,7 @@ function go(v) {
   stopSpeech();
   if (v.name !== "parent" && v.name !== "pgate") parentOk = null; // leaving the parents area locks it again
   view = v;
-  $("tab-kid").setAttribute("aria-current", v.name === "parent" ? "false" : "page");
+  $("tab-kid").setAttribute("aria-current", v.name === "parent" || v.name === "pgate" ? "false" : "page");
   $("tab-parent").setAttribute("aria-current", v.name === "parent" || v.name === "pgate" ? "page" : "false");
   render(true);
 }
@@ -1429,7 +1447,7 @@ function langOf(t) {
 // make maths symbols sound right when read aloud
 function speakable(t) {
   // In Tamil/Hindi text, symbols like + = × are word-split and opposite markers, not maths.
-  if (langOf(t) !== "en") return String(t).replace(/[+=×↔→–]/g, ", ").replace(/s*([^)]*[A-Za-z][^)]*)/g, "");
+  if (langOf(t) !== "en") return String(t).replace(/[+=×↔→–]/g, ", ").replace(/\s*\([^)]*[A-Za-z][^)]*\)/g, "");
   return t
     .replace(/(\d)\s*\/\s*(\d)/g, "$1 over $2")
     .replace(/×/g, " times ").replace(/÷/g, " divided by ").replace(/−/g, " minus ")
@@ -1539,6 +1557,7 @@ function record(v, ok, extra) {
   if (ok) s[0]++; else s[1]++;
   s[2] = Date.now();
   prof.q[q.id] = s;
+  prof.updated = Date.now(); saveLocal(); // keep each answer even if the tab is closed mid-quiz
   blip(ok ? "ok" : "no");
   stopSpeech();
   render(false);
@@ -1664,6 +1683,7 @@ function unlockParent(msg) {
 }
 function ParentGate() {
   const g = gate, setting = !prof.parentPin;
+  if (g.err && g.wait && g.wait <= Date.now()) { g.err = ""; g.wait = 0; }
   const title = setting ? (g.first ? "Type the parent PIN again" : "Set a parent PIN") : "Parents only";
   const note = setting
     ? "The Parents page shows the progress dashboard and lets you change PINs, back up and reset. Pick a 4-number PIN that " + student.name + " doesn't know."
@@ -1680,7 +1700,7 @@ function ParentGate() {
       h("button", { type: "button", onclick: () => gateKey("0") }, "0"),
       h("span")),
     h("div", { class: "row" },
-      h("button", { class: "btn ghost", type: "button", onclick: () => { gate = { entered: "", first: "", err: "", wait: 0, tries: 0 }; go({ name: "home" }); } }, "← Back to " + T.hq)),
+      h("button", { class: "btn ghost", type: "button", onclick: () => { Object.assign(gate, { entered: "", first: "", err: "" }); go({ name: "home" }); } }, "← Back to " + T.hq)),
     setting ? null : h("p", { class: "note", style: "margin:0" }, "Forgot it? Ask the person who runs this app to clear it."));
 }
 
@@ -1804,6 +1824,9 @@ function resetLogin() { loginState = { step: "list", pinFor: null, entered: "", 
 function lastCode() { try { return localStorage.getItem("ca-class") || ""; } catch (e) { return ""; } }
 function rememberCode(c) { try { localStorage.setItem("ca-class", c); } catch (e) {} }
 const ERRS = {
+  bad_key: "That creator key isn't right. Ask the person who runs this app.",
+  bad_class_name: "Please type a class name (2 to 40 letters).",
+  too_many: "Lots of classes were made in the last hour. Please try again later.",
   bad_class: "That class code doesn't exist. Check it with the friend or parent who shared it.",
   name_taken: "That name is already taken in this class. Add your surname's first letter, like “Meera S”.",
   bad_name: "Please type a name (up to 20 letters).",
@@ -1817,7 +1840,8 @@ const errText = (e) => ERRS[e && e.code] || "Something went wrong (" + ((e && e.
 function syncWho() {
   const b = $("btn-who");
   if (!student) { b.replaceChildren(); return; }
-  b.replaceChildren(h("span", { class: "av" }, student.emo || "🙂"), student.name);
+  b.replaceChildren(h("span", { class: "av" }, student.emo || "🙂"), student.name, h("span", { class: "out-lbl" }, "🚪 Log out"));
+  b.setAttribute("aria-label", "Log out " + student.name + " (progress is saved)");
 }
 async function login(st) {
   student = st;
@@ -1880,7 +1904,10 @@ function CurPick(v) {
 function logout() {
   stopSpeech();
   const was = student;
-  if (was) pushCloud(); // send anything unsent before the key is forgotten
+  if (was) {
+    if (view.name === "quiz" && view.answers.length) prof.secs += Math.round(view.active); // a quiz left half-way still counts its time
+    persist(); // saves on this device and sends to the class database before the key is forgotten
+  }
   closeStudent();
   if (was && was.mode === "cloud") { roster = roster.map((s) => { if (s.id !== was.id) return s; const c = Object.assign({}, s); delete c.token; return c; }); saveRoster(); } // the PIN is needed next time
   student = null;
@@ -2018,6 +2045,7 @@ function Login() {
   if (L.step === "join") return JoinForm();
   if (L.step === "signin") return SignInForm();
   if (L.step === "local") return LocalForm();
+  if (L.step === "makeclass") return MakeClassForm();
   const tap = (old) => {
     const st = roster.find((s) => s.id === old.id) || old;
     if (st.mode === "cloud" && st.token) { login(st); return; }
@@ -2039,7 +2067,44 @@ function Login() {
     h("div", { class: "students" },
       choice("➕", "Join my class", "New player · online", "join"),
       choice("🔑", "Log in", "Joined on another device", "signin"),
-      choice("💾", "Play offline", "Saved on this device only", "local")));
+      choice("💾", "Play offline", "Saved on this device only", "local")),
+    h("p", { class: "note", style: "text-align:center;margin:4px 0 0" },
+      h("button", { class: "btn ghost", type: "button", onclick: () => { L.step = "makeclass"; L.made = null; render(false); } }, "🏫 Parents & teachers: create a class")));
+}
+/* ---------- create a class (needs the creator key the app's owner gives out) ---------- */
+function MakeClassForm() {
+  const L = loginState;
+  if (L.made) {
+    const code = L.made.code;
+    return h("section", { class: "panel pinbox" },
+      h("span", { class: "av", style: "font-size:3rem" }, "🏫"),
+      h("h2", { style: "font-size:1.8rem" }, "“" + L.made.name + "” is ready!"),
+      h("p", { class: "note", style: "margin:0" }, "Share this class code with the children and their parents:"),
+      h("p", { style: "font-size:2.6rem;font-weight:900;letter-spacing:.15em;margin:4px 0" }, code),
+      h("p", { class: "note", style: "margin:0;max-width:46ch" }, "They tap “Join my class”, type " + code + ", their name and a PIN. Keep your teacher PIN safe: it will be used to manage this class."),
+      h("div", { class: "row", style: "justify-content:center" },
+        h("button", { class: "btn", type: "button", onclick: () => { try { navigator.clipboard.writeText(code); toast("Class code copied"); } catch (e) {} } }, "📋 Copy code"),
+        h("button", { class: "btn primary", type: "button", onclick: () => { rememberCode(code); resetLogin(); loginState.step = "join"; render(false); } }, "➕ Join this class now"),
+        h("button", { class: "btn ghost", type: "button", onclick: () => { resetLogin(); render(false); } }, "Done")));
+  }
+  const key = h("input", { type: "password", autocomplete: "off", maxlength: "20", placeholder: "From the person who runs this app" });
+  const cname = h("input", { type: "text", maxlength: "40", autocomplete: "off", placeholder: "e.g. Grade 3 Maple, Singapore" });
+  const who = h("input", { type: "text", maxlength: "40", autocomplete: "off", placeholder: "e.g. Mrs Tan" });
+  const tpin = h("input", { type: "password", inputmode: "numeric", maxlength: "8", autocomplete: "off", placeholder: "4 to 8 numbers" });
+  return formPanel("Create a class", "For parents and teachers · online", [
+    field("Creator key", key, "Only people given this key can create classes, so the app stays free of strangers."),
+    field("Class name", cname), field("Your name", who),
+    field("Teacher PIN", tpin, "4 to 8 numbers, for managing this class later. Not for children.")
+  ], "🏫 Create class", async (fail) => {
+    const n = cname.value.trim(), tp = tpin.value.trim();
+    if (!key.value.trim()) { fail("Type the creator key."); key.focus(); return; }
+    if (n.length < 2) { fail(ERRS.bad_class_name); cname.focus(); return; }
+    if (!/^\d{4,8}$/.test(tp)) { fail("The teacher PIN must be 4 to 8 numbers."); tpin.focus(); return; }
+    try {
+      const r = await rpc("create_class", { p_key: key.value.trim().toUpperCase(), p_name: n, p_teacher: who.value.trim(), p_teacher_pin: tp });
+      loginState.made = r; render(false);
+    } catch (e) { fail(errText(e)); }
+  });
 }
 function Themes() {
   return h("div", { class: "wrap", style: "padding:0" },
@@ -2102,11 +2167,11 @@ function PinPanel() {
     h("div", { class: "row" }, input,
       h("button", { class: "btn", type: "button", onclick: () => { const v = input.value.trim(); if (!/^\d{4}$/.test(v)) { toast("Type exactly 4 numbers"); return; } setPin(v); } }, cloud || student.pin ? "Change PIN" : "Set PIN"),
       !cloud && student.pin ? h("button", { class: "btn ghost", type: "button", onclick: () => setPin("") }, "Remove PIN") : null,
-      h("button", { class: "btn ghost", type: "button", onclick: logout }, "👤 Switch student")));
+      h("button", { class: "btn ghost", type: "button", onclick: logout }, "🚪 Log out")));
 }
 // Adds a backup's progress to this student's. Nothing already here is lost: each board/grade in the
 // backup replaces only that board/grade if it has more stars, and XP, streak and totals keep the higher number.
-function mergeBackup(inc, incSessions) {
+function mergeBackup(inc, incSessions, sameStudent) {
   const buckets = (p) => { const b = Object.assign({}, p.other); if (p.cur) b[p.cur] = { ch: p.ch, q: p.q, badges: p.badges }; return b; };
   const stars = (b) => Object.values((b && b.ch) || {}).reduce((t, x) => t + (x.stars || 0), 0) + Object.keys((b && b.q) || {}).length / 1000;
   const mine = buckets(prof), theirs = buckets(inc);
@@ -2118,6 +2183,7 @@ function mergeBackup(inc, incSessions) {
   for (const k of ["xp", "secs", "quizzes", "battles"]) prof[k] = Math.max(prof[k] || 0, inc[k] || 0);
   if ((inc.streak && inc.streak.last || "") > (prof.streak.last || "")) prof.streak = Object.assign({}, inc.streak);
   if (!prof.theme) prof.theme = inc.theme;
+  if (sameStudent && !prof.parentPin && inc.parentPin) prof.parentPin = inc.parentPin; // never taken from a backup file
   const seen = new Set(sessions.map((x) => x.ts));
   sessions = sessions.concat(incSessions.filter((x) => x && !seen.has(x.ts))).sort((a, b) => b.ts - a.ts).slice(0, 120);
   if (CUR && CUR.id !== cur) loadCurriculum(cur).then(() => render(false), () => {});
