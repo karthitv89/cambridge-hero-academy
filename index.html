@@ -1,4 +1,14 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Hero Academy</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2F5BEA">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hero Academy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@500;700;800;900&family=Noto+Sans+Tamil:wght@500;700;800&family=Permanent+Marker&family=Patrick+Hand&family=Russo+One&family=Exo+2:wght@500;700;800&family=Luckiest+Guy&family=Bungee&family=Fredoka:wght@500;600;700&family=Cinzel+Decorative:wght@700;900&family=Comic+Neue:wght@400;700&display=swap">
@@ -1975,6 +1985,28 @@ function weekShareText(name, wk, strongName, board) {
   if (wk.weak) parts.push("practising: " + wk.weak.c.title + " (" + wk.weak.acc + "%)");
   return name + "'s week on Hero Academy (" + board + "): " + parts.join(", ") + ".";
 }
+/* ---------- install as an app (home screen icon, full screen, works offline) ---------- */
+let installEvt = null; // Chrome/Edge/Android hand us this when the app can be installed
+const isInstalled = () => { try { return matchMedia("(display-mode: standalone)").matches || navigator.standalone === true; } catch (e) { return false; } };
+const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; if (view && ["login", "parent"].includes(view.name)) render(false); });
+window.addEventListener("appinstalled", () => { installEvt = null; toast("Hero Academy is installed. Find it on your home screen."); });
+async function installApp() {
+  if (installEvt) {
+    const e = installEvt; installEvt = null;
+    try { e.prompt(); const c = await e.userChoice; if (c && c.outcome !== "accepted") installEvt = e; } catch (err) {}
+    render(false);
+  } else if (isIOS()) toast("On iPhone or iPad: tap the Share button, then “Add to Home Screen”.");
+  else toast("Open your browser menu (⋮) and choose “Install app” or “Add to Home screen”.");
+}
+// Shown only when installing is possible and the app isn't already installed.
+function InstallBtn(small) {
+  if (isInstalled() || (!installEvt && !isIOS())) return null;
+  return h("button", { class: "btn ghost", type: "button", style: small ? "padding:4px 12px;font-size:.9rem" : "", onclick: installApp }, "📲 Install app");
+}
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+}
 const APP_PITCH = "Hero Academy: a free quiz game for CBSE Class 4 and Cambridge Primary Grade 3. Science, Maths, English, Tamil and more, chapter by chapter with the textbooks. ";
 function ShareRow(code, name, small) {
   const st = small ? "padding:4px 12px;font-size:.9rem" : "";
@@ -2231,7 +2263,9 @@ function Login() {
     h("p", { class: "note", style: "text-align:center;margin:4px 0 0" },
       h("button", { class: "btn ghost", type: "button", onclick: () => { L.step = "makeclass"; L.made = null; render(false); } }, "🏫 Parents & teachers: create a class"),
       " ",
-      h("button", { class: "btn ghost", type: "button", onclick: () => shareOut("Hero Academy", APP_PITCH + appLink()) }, "📤 Share Hero Academy")));
+      h("button", { class: "btn ghost", type: "button", onclick: () => shareOut("Hero Academy", APP_PITCH + appLink()) }, "📤 Share Hero Academy"),
+      " ",
+      InstallBtn()));
 }
 /* ---------- create a class (needs the creator key the app's owner gives out) ---------- */
 function MakeClassForm() {
@@ -2332,7 +2366,8 @@ function PinPanel() {
     h("div", { class: "row" }, input,
       h("button", { class: "btn", type: "button", onclick: () => { const v = input.value.trim(); if (!/^\d{4}$/.test(v)) { toast("Type exactly 4 numbers"); return; } setPin(v); } }, cloud || student.pin ? "Change PIN" : "Set PIN"),
       !cloud && student.pin ? h("button", { class: "btn ghost", type: "button", onclick: () => setPin("") }, "Remove PIN") : null,
-      h("button", { class: "btn ghost", type: "button", onclick: logout }, "🚪 Log out")));
+      h("button", { class: "btn ghost", type: "button", onclick: logout }, "🚪 Log out"),
+      InstallBtn()));
 }
 // Adds a backup's progress to this student's. Nothing already here is lost: each board/grade in the
 // backup replaces only that board/grade if it has more stars, and XP, streak and totals keep the higher number.

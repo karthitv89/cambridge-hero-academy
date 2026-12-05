@@ -30,3 +30,13 @@ npm run test:cambridge   # only the Cambridge Grade 3 quiz
 Cambridge Grade 3 and CBSE Class 4 quizzes, switches worlds and boards, reloads, logs out and back in, and
 checks the parent PIN and reset. It puts this browser's saved players back exactly as they were afterwards.
 It also works on the live site: https://karthitv89.github.io/cambridge-hero-academy/tests/e2e.html
+
+## Install as an app
+
+Hero Academy is an installable web app: `manifest.webmanifest`, `icons/` and `sw.js`.
+- **Android / Chrome / Edge:** tap "📲 Install app" on the login screen or the Parents page, or use the browser menu, then "Install app".
+- **iPhone / iPad (Safari):** tap Share, then "Add to Home Screen".
+
+The installed app opens full screen and works offline. Offline players can play anywhere; online players need internet to save to their class.
+`sw.js` loads files from the network first and uses the saved copy only when there's no internet, so updates arrive straight away.
+To redraw the icons, run `node tools/make-icons.js`.
