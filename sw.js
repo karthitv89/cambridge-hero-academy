@@ -36,6 +36,7 @@ self.addEventListener("fetch", (e) => {
     return;
   }
   if (url.origin !== self.location.origin) return; // Supabase and anything else: straight to the network
+  if (url.pathname.endsWith("/admin.html")) return; // the owner's dashboard is never saved on the device
 
   e.respondWith((async () => {
     const c = await caches.open(CACHE);

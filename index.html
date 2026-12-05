@@ -1,5 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://gsszlmvuxmdpunyidgpk.supabase.co; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Hero Academy</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#2F5BEA">
@@ -480,7 +482,12 @@ html[data-theme="pup"] .kicker, html[data-theme="pup"] .power, html[data-theme="
 
 </head>
 <body>
-<script>document.body.classList.add("out");</script>
+<script>document.body.classList.add("out");
+(function () { // only this site may show the game in a frame (its own browser tests do)
+  if (window.top === window.self) return;
+  var same = false; try { same = window.top.location.origin === window.location.origin; } catch (e) {}
+  if (!same) { document.documentElement.style.display = "none"; try { window.top.location = window.location.href; } catch (e) {} }
+})();</script>
 <div class="wrap">
   <header class="topbar">
     <button class="logo" id="logo" type="button" aria-label="Go home"><span id="logo-icon" style="display:contents"></span><b id="logo-text"></b></button>
@@ -898,6 +905,11 @@ function savePending(id, a) { try { localStorage.setItem("ca-pend-" + id, JSON.s
 function persist(sessionDoc) {
   prof.updated = Date.now();
   if (sessionDoc) { sessions.unshift(sessionDoc); sessions = sessions.slice(0, 120); }
+  if (sessionDoc) {
+    const c = sessionDoc.ch ? chap(sessionDoc.ch) : null;
+    track(sessionDoc.mode === "learn" ? "learn" : "quiz", { mode: sessionDoc.mode, sid: c ? c.sid : undefined, ch: String(sessionDoc.ch || ""), title: sessionDoc.title,
+      score: sessionDoc.score, total: sessionDoc.total, secs: sessionDoc.secs, missed: (sessionDoc.missed || []).slice(0, 10) });
+  }
   if (!student) return;
   saveLocal();
   if (student.mode !== "cloud") return;
@@ -939,6 +951,67 @@ function flushNow() {
 }
 window.addEventListener("pagehide", flushNow);
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flushNow(); });
+
+/* ---------- usage events (only the app's owner sees them, on a private dashboard) ----------
+   What is sent: which screens and quizzes are used, scores, minutes, theme, board, device type
+   and errors. Offline players are anonymous: only a random device number. Never PINs or typed answers. */
+const APP_VER = "2026.12.05";
+let evQueue = [], evTimer = 0, evSending = false, evErrors = 0;
+try { evQueue = JSON.parse(localStorage.getItem("ca-evq") || "[]"); if (!Array.isArray(evQueue)) evQueue = []; } catch (e) { evQueue = []; }
+function deviceId() {
+  let d = "";
+  try { d = localStorage.getItem("ca-dev") || ""; } catch (e) {}
+  if (!/^[a-z0-9]{8,40}$/.test(d)) {
+    d = Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => (b % 36).toString(36)).join("");
+    try { localStorage.setItem("ca-dev", d); } catch (e) {}
+  }
+  return d;
+}
+function osName() {
+  const u = navigator.userAgent;
+  return /Android/.test(u) ? "Android" : /iPad|iPhone|iPod/.test(u) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1) ? "iOS" : /Windows/.test(u) ? "Windows" : /Mac/.test(u) ? "Mac" : /CrOS/.test(u) ? "ChromeOS" : /Linux/.test(u) ? "Linux" : "Other";
+}
+// Not counted: the browser tests, and any device the owner marked on the dashboard ("Don't count this device").
+function noTrack() {
+  try { if (localStorage.getItem("ca-notrack") === "1") return true; } catch (e) {}
+  try { return window.top !== window.self && /e2e/.test(window.top.location.pathname); } catch (e) { return false; }
+}
+function track(k, d) {
+  if (noTrack()) return;
+  try {
+    const p = typeof prof !== "undefined" && prof ? prof : null;
+    const tok = student && student.mode === "cloud" && student.token ? student.token : null; // kept on this device only, to say which player
+    evQueue.push({ k, t: Date.now(), cur: (p && p.cur) || undefined, th: (p && p.theme) || undefined, v: APP_VER, d: d || {}, tok });
+    if (evQueue.length > 300) evQueue = evQueue.slice(-300);
+    localStorage.setItem("ca-evq", JSON.stringify(evQueue));
+  } catch (e) {}
+  clearTimeout(evTimer); evTimer = setTimeout(sendEvents, 10000);
+}
+async function sendEvents(keep) {
+  if (evSending || !evQueue.length || navigator.onLine === false) return;
+  const tok = evQueue[0].tok || null;
+  let n = 0; while (n < evQueue.length && n < 50 && (evQueue[n].tok || null) === tok) n++; // one player per batch
+  const batch = evQueue.slice(0, n).map((e) => ({ k: e.k, t: e.t, cur: e.cur, th: e.th, v: e.v, d: e.d }));
+  const body = JSON.stringify({ p_device: deviceId(), p_token: tok, p_events: batch });
+  evSending = true;
+  try {
+    const r = await fetch(SB_URL + "/rest/v1/rpc/log_events", { method: "POST", keepalive: !!keep && body.length < 60000, headers: { apikey: SB_KEY, "Content-Type": "application/json" }, body });
+    if (r.ok) {
+      evQueue = evQueue.slice(n);
+      try { localStorage.setItem("ca-evq", JSON.stringify(evQueue)); } catch (e) {}
+      if (evQueue.length) setTimeout(sendEvents, 1500);
+    }
+  } catch (e) {} finally { evSending = false; }
+}
+window.addEventListener("pagehide", () => sendEvents(true));
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") sendEvents(true); });
+window.addEventListener("online", () => sendEvents());
+function trackError(msg, where) {
+  if (++evErrors > 5) return; // at most 5 per visit
+  track("error", { msg: String(msg || "").slice(0, 200), where: String(where || "").slice(0, 80), os: osName() });
+}
+window.addEventListener("error", (e) => trackError(e.message, (e.filename || "").split("/").pop() + ":" + e.lineno));
+window.addEventListener("unhandledrejection", (e) => trackError("promise: " + (e.reason && (e.reason.message || e.reason.code) || e.reason), ""));
 
 function closeStudent() { clearTimeout(pushTimer); }
 // Loads the logged-in student's progress: this device's copy first, then the class database.
@@ -1962,6 +2035,7 @@ async function copyText(t, msg) {
 }
 // Opens the phone's share menu (WhatsApp, Messages, email…), or copies the text where there is none.
 async function shareOut(title, text, copied) {
+  track("share", { what: /class/.test(title) ? "class" : /score/.test(title) ? "score" : /week/.test(title) ? "week" : "app" }); // never the child's name
   if (navigator.share) {
     try { await navigator.share({ title, text }); return; }
     catch (e) { if (e && e.name === "AbortError") return; } // closed the share menu
@@ -1994,9 +2068,9 @@ window.addEventListener("appinstalled", () => { installEvt = null; toast("Hero A
 async function installApp() {
   if (installEvt) {
     const e = installEvt; installEvt = null;
-    try { e.prompt(); const c = await e.userChoice; if (c && c.outcome !== "accepted") installEvt = e; } catch (err) {}
+    try { e.prompt(); const c = await e.userChoice; track("install", { outcome: c ? c.outcome : "?" }); if (c && c.outcome !== "accepted") installEvt = e; } catch (err) {}
     render(false);
-  } else if (isIOS()) toast("On iPhone or iPad: tap the Share button, then “Add to Home Screen”.");
+  } else if (isIOS()) track("install", { outcome: "ios_help" }), toast("On iPhone or iPad: tap the Share button, then “Add to Home Screen”.");
   else toast("Open your browser menu (⋮) and choose “Install app” or “Add to Home screen”.");
 }
 // Shown only when installing is possible and the app isn't already installed.
@@ -2018,13 +2092,14 @@ function ShareRow(code, name, small) {
 const ERRS = {
   bad_key: "That creator key isn't right. Ask the person who runs this app.",
   bad_class_name: "Please type a class name (2 to 40 letters).",
-  too_many: "Lots of classes were made in the last hour. Please try again later.",
+  too_many: "Too many new sign-ups right now. Please try again in an hour.",
   bad_class: "That class code doesn't exist. Check it with the friend or parent who shared it.",
   name_taken: "That name is already taken in this class. Add your surname's first letter, like “Meera S”.",
   bad_name: "Please type a name (up to 20 letters).",
-  bad_pin: "That PIN isn't right. Try again!",
-  no_student: "No player with that name in this class. Check the spelling, or join as a new player.",
-  locked: "Too many wrong PINs. Wait 5 minutes, then try again.",
+  bad_pin: "That name or PIN isn't right. Check both and try again.",
+  no_student: "That name or PIN isn't right. Check both and try again.",
+  bad_login: "That name or PIN isn't right. Check both and try again.",
+  locked: "Too many wrong tries. Please wait at least 15 minutes, then try again.",
   class_full: "This class is full (200 players).",
   network: "Can't reach the internet. Check the Wi-Fi, or play offline on this device."
 };
@@ -2046,6 +2121,7 @@ async function login(st) {
   render(true);
   await openStudent();
   if (student !== st) return;
+  track("login", { mode: st.mode });
   if (!prof.cur && st.cur) prof.cur = st.cur; // chosen on the join form
   if (!prof.cur) { go({ name: "curpick", first: true }); return; }
   await afterCurriculum(st);
@@ -2061,6 +2137,7 @@ async function afterCurriculum(st) {
 // Moves to another board/grade. The old one's stars and answers are tucked away, never deleted.
 async function switchCurriculum(id) {
   const st = student;
+  if (prof.cur !== id) track("cur_change", { from: prof.cur || "", to: id });
   if (prof.cur && prof.cur !== id) {
     prof.other[prof.cur] = { ch: prof.ch, q: prof.q, badges: prof.badges };
     const back = prof.other[id] || { ch: {}, q: {}, badges: [] };
@@ -2099,6 +2176,7 @@ function logout() {
   if (was) {
     if (view.name === "quiz" && view.answers.length) prof.secs += Math.round(view.active); // a quiz left half-way still counts its time
     persist(); // saves on this device and sends to the class database before the key is forgotten
+    track("logout", {}); sendEvents(true);
   }
   closeStudent();
   if (was && was.mode === "cloud") { roster = roster.map((s) => { if (s.id !== was.id) return s; const c = Object.assign({}, s); delete c.token; return c; }); saveRoster(); } // the PIN is needed next time
@@ -2141,7 +2219,7 @@ function avatarPicker() {
   return h("div", null, h("b", null, "Pick a picture"), row);
 }
 function field(label, input, hint) { return h("label", null, label, input, hint ? h("span", { class: "note", style: "font-weight:600" }, hint) : null); }
-function codeInput() { return h("input", { type: "text", maxlength: "12", autocomplete: "off", autocapitalize: "characters", placeholder: "e.g. STAR3", value: lastCode(), style: "text-transform:uppercase" }); }
+function codeInput() { return h("input", { type: "text", maxlength: "12", autocomplete: "off", autocapitalize: "characters", placeholder: "e.g. K7P2QX", value: lastCode(), style: "text-transform:uppercase" }); }
 function pinInput(optional) { return h("input", { type: "password", inputmode: "numeric", maxlength: "4", autocomplete: "off", placeholder: optional ? "4 numbers, or leave empty" : "4 numbers" }); }
 function formPanel(title, kicker, fields, submitLabel, onSubmit) {
   const err = h("p", { class: "note", role: "alert", style: "color:var(--red);margin:0" });
@@ -2181,6 +2259,7 @@ function JoinForm() {
     if (p !== pin2.value.trim()) { fail("The two PINs don't match."); pin2.focus(); return; }
     try {
       const r = await rpc("sign_up", { p_code: c, p_name: n, p_emo: loginState.emo, p_pin: p });
+      track("signup", { mode: "cloud" });
       rememberCode(r.cls);
       login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls, mode: "cloud", token: r.token, cur: loginState.cur });
     } catch (e) { fail(errText(e)); }
@@ -2317,6 +2396,7 @@ function Themes() {
         h("div", { class: "tagrow" }, h("span", null, "Sidekick: " + th.buddyName), h("span", null, "Villain: " + th.villain.name))))));
 }
 function pickTheme(id) {
+  if (prof.theme !== id) track("theme", { from: prof.theme || "", to: id });
   prof.theme = id; persist();
   applyTheme(id);
   blip("win");
@@ -2340,6 +2420,7 @@ function Leaderboard() {
   }).catch(() => list.replaceChildren(h("li", null, h("span", { class: "note" }, "The leaderboard needs the internet."))));
   return h("section", { class: "panel" },
     h("div", { class: "section-title" }, h("h2", null, "Class leaderboard"), h("span", { class: "kicker" }, "Class " + student.code)), list,
+    h("p", { class: "note", style: "margin:8px 0 0" }, "🔒 Classmates show only their first letter, to keep everyone's name private."),
     h("div", { class: "row", style: "margin-top:10px" },
       h("button", { class: "btn", type: "button", onclick: () => shareClass(student.code, "") }, "📤 Invite a friend")));
 }
@@ -2367,7 +2448,8 @@ function PinPanel() {
       h("button", { class: "btn", type: "button", onclick: () => { const v = input.value.trim(); if (!/^\d{4}$/.test(v)) { toast("Type exactly 4 numbers"); return; } setPin(v); } }, cloud || student.pin ? "Change PIN" : "Set PIN"),
       !cloud && student.pin ? h("button", { class: "btn ghost", type: "button", onclick: () => setPin("") }, "Remove PIN") : null,
       h("button", { class: "btn ghost", type: "button", onclick: logout }, "🚪 Log out"),
-      InstallBtn()));
+      InstallBtn()),
+    h("p", { class: "note", style: "margin:10px 0 0" }, "To improve Hero Academy, the app records how it is used: quizzes played, scores, minutes and errors. Only the app's maker sees this. Offline players stay anonymous, and PINs and typed answers are never sent."));
 }
 // Adds a backup's progress to this student's. Nothing already here is lost: each board/grade in the
 // backup replaces only that board/grade if it has more stars, and XP, streak and totals keep the higher number.
@@ -2502,6 +2584,8 @@ document.addEventListener("keydown", (e) => {
   // A shared link (?join=CODE) fills in the class code and opens "Join my class".
   let joinCode = "";
   try { joinCode = cleanCode(new URLSearchParams(location.search).get("join")); } catch (e) {}
+  track("app_open", { os: osName(), installed: isInstalled(), w: Math.round(innerWidth), lang: (navigator.language || "").slice(0, 10), join: !!joinCode });
+  setTimeout(sendEvents, 3000);
   if (joinCode) {
     rememberCode(joinCode);
     try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {} // a reload shouldn't re-open the form

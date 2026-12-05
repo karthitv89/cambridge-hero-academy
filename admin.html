@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://gsszlmvuxmdpunyidgpk.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Hero Academy · Owner dashboard</title>
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<style>
+/* Owner-only analytics. Nothing here is linked from the game; every number comes from
+   admin_stats(), which checks the admin key on the server. */
+:root {
+  color-scheme: light;
+  --bg: #f4f6fb; --surface-1: #ffffff; --line: #e3e7f0; --grid: #eef1f6;
+  --text-primary: #191919; --text-secondary: #666666; --accent: #2F5BEA;
+  --series-1: #257de0; --series-1-soft: #cce3fd;
+  --good: #17955A; --bad: #d13b3b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #111317; --surface-1: #191919; --line: #2c2f36; --grid: #24262b;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --accent: #7d9bff;
+    --series-1: #338ced; --series-1-soft: #1b3a5e;
+    --good: #3fcf86; --bad: #f07272;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--text-primary); font: 15px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: var(--surface-1); border-bottom: 1px solid var(--line); padding: 10px 18px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+header h1 { font-size: 1.05rem; margin: 0 auto 0 0; }
+header h1 small { color: var(--text-secondary); font-weight: 500; }
+main { max-width: 1180px; margin: 0 auto; padding: 18px; display: grid; gap: 16px; }
+button, select, input { font: inherit; color: inherit; }
+button, select { background: var(--surface-1); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+label.check { display: inline-flex; gap: 6px; align-items: center; color: var(--text-secondary); font-size: .9rem; }
+.card { background: var(--surface-1); border: 1px solid var(--line); border-radius: 12px; padding: 16px; min-width: 0; }
+.card h2 { font-size: 1rem; margin: 0 0 2px; }
+.card .sub { color: var(--text-secondary); font-size: .85rem; margin: 0 0 12px; }
+.grid2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+.grid3 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.kpis { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.kpi { background: var(--surface-1); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.kpi .v { font-size: 1.7rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.kpi .l { color: var(--text-secondary); font-size: .85rem; }
+.login { max-width: 420px; margin: 12vh auto; }
+.login input { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-1); letter-spacing: .08em; margin: 8px 0 10px; }
+.err { color: var(--bad); font-weight: 600; min-height: 1.4em; margin: 0; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 600; font-size: .8rem; }
+td.n, th.n { text-align: right; }
+.scroll { overflow: auto; max-height: 420px; }
+.muted { color: var(--text-secondary); }
+.empty { color: var(--text-secondary); font-style: italic; padding: 8px 0; }
+code { font-size: .82rem; }
+/* charts */
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .axis text { fill: var(--text-secondary); font-size: 11px; }
+.chart .grid line { stroke: var(--grid); }
+.chart .bar { fill: var(--series-1); }
+.chart .hit { fill: transparent; cursor: default; }
+.chart .hit:hover + .bar, .chart .bar.on { fill: var(--accent); }
+.tip { position: absolute; pointer-events: none; background: var(--text-primary); color: var(--surface-1); font-size: .8rem; padding: 4px 8px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -110%); opacity: 0; transition: opacity .1s; }
+.tip.show { opacity: 1; }
+.hbars { display: grid; gap: 6px; }
+.hrow { display: grid; grid-template-columns: minmax(90px, 34%) 1fr auto; gap: 8px; align-items: center; font-size: .88rem; }
+.hrow .track, .hrow .fill { display: block; }
+.hrow .track { height: 12px; background: var(--grid); border-radius: 4px; overflow: hidden; }
+.hrow .fill { height: 100%; background: var(--series-1); border-radius: 0 4px 4px 0; min-width: 2px; }
+.hrow .val { font-variant-numeric: tabular-nums; color: var(--text-secondary); white-space: nowrap; }
+.hrow .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+details summary { cursor: pointer; color: var(--text-secondary); font-size: .85rem; margin-top: 8px; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 99px; background: var(--grid); font-size: .78rem; }
+.acc-low { color: var(--bad); font-weight: 600; }
+.acc-high { color: var(--good); font-weight: 600; }
+</style>
+</head>
+<body>
+<header id="top" hidden>
+  <h1>Hero Academy <small>· Owner dashboard</small></h1>
+  <label class="check">Period
+    <select id="days"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last 12 months</option></select>
+  </label>
+  <button id="refresh" type="button">↻ Refresh</button>
+  <button id="csv" type="button">⬇ Download CSV</button>
+  <label class="check" title="Your own visits to the game on this device won't be counted"><input type="checkbox" id="notrack"> Don't count this device</label>
+  <button id="lock" type="button">🔒 Lock</button>
+</header>
+<main id="app"></main>
+<script>
+"use strict";
+if (window.top !== window.self) { document.documentElement.style.display = "none"; throw new Error("framed"); } // never inside a frame
+const SB_URL = "https://gsszlmvuxmdpunyidgpk.supabase.co";
+const SB_KEY = "sb_publishable_64vuQTrtyEbzrjPMH5PYnw_NFJtLM8Y";
+const CURS = {
+  "cbse-g4": { label: "CBSE · Class 4", dir: "cbse/g4/", subjects: { science: "Science", maths: "Maths", english: "English", hindi: "Hindi", tamil: "Tamil" } },
+  "cam-g3": { label: "Cambridge · Grade 3", dir: "cambridge/g3/", subjects: { science: "Science", maths: "Maths", english: "English", gp: "Global Perspectives", tamil: "Tamil" } }
+};
+const KEY_STORE = "ca-admin-key"; // sessionStorage only: forgotten when the tab closes
+const $ = (id) => document.getElementById(id);
+const app = $("app");
+let data = null, kindFilter = "";
+
+// Builds elements. Every value goes in as text, never as HTML (player names come from the public).
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k.startsWith("on")) el.addEventListener(k.slice(2), v); else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) el.append(k instanceof Node ? k : String(k));
+  return el;
+}
+const svg = (tag, attrs) => { const el = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const [k, v] of Object.entries(attrs || {})) el.setAttribute(k, v); return el; };
+const fmt = (n) => n == null ? "–" : Number(n).toLocaleString();
+const pct = (n) => n == null ? "–" : n + "%";
+const curName = (c) => (CURS[c] && CURS[c].label) || c || "–";
+const subjName = (c, s) => s === "battle" ? "Villain battles" : (CURS[c] && CURS[c].subjects[s]) || s || "–";
+const ago = (t) => {
+  if (!t) return "never";
+  const s = (Date.now() - new Date(t).getTime()) / 1000;
+  return s < 90 ? "just now" : s < 5400 ? Math.round(s / 60) + " min ago" : s < 129600 ? Math.round(s / 3600) + " h ago" : Math.round(s / 86400) + " days ago";
+};
+const when = (t) => t ? new Date(t).toLocaleString([], { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "–";
+const accCell = (a) => h("td", { class: "n " + (a == null ? "" : a < 50 ? "acc-low" : a >= 80 ? "acc-high" : "") }, pct(a));
+
+async function rpc(fn, args) {
+  const r = await fetch(SB_URL + "/rest/v1/rpc/" + fn, { method: "POST", headers: { apikey: SB_KEY, "Content-Type": "application/json" }, body: JSON.stringify(args) });
+  let body = null; try { body = await r.json(); } catch (e) {}
+  if (!r.ok) { const e = new Error((body && body.message) || "HTTP " + r.status); e.code = body && body.message; throw e; }
+  if (body && !Array.isArray(body) && body.error) { const e = new Error(body.error); e.code = body.error; throw e; } // bad_key or locked
+  return body;
+}
+
+/* ---------- this device's secret: only two registered devices can open the dashboard ---------- */
+const DEVICE_STORE = "ca-admin-device";
+function deviceSecret() {
+  let d = "";
+  try { d = localStorage.getItem(DEVICE_STORE) || ""; } catch (e) {}
+  if (!/^[a-f0-9]{64}$/.test(d)) {
+    d = Array.from(crypto.getRandomValues(new Uint8Array(32)), (b) => b.toString(16).padStart(2, "0")).join("");
+    try { localStorage.setItem(DEVICE_STORE, d); } catch (e) {}
+  }
+  return d;
+}
+// The key works with or without dashes, in any letters case.
+function tidyKey(v) {
+  const s = String(v || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  return s.length === 20 ? s.match(/.{5}/g).join("-") : s;
+}
+const ERR_TEXT = {
+  bad_key: "That key is not right.",
+  locked: "Too many wrong tries. The dashboard is locked for 15 minutes.",
+  not_allowed: "This device isn't one of your two registered devices, so the dashboard stays locked. To use a new device, ask for the old registration to be cleared.",
+  bad_device: "This browser couldn't make a device secret. Try another browser."
+};
+
+/* ---------- unlock ---------- */
+function showLogin(msg) {
+  $("top").hidden = true;
+  const input = h("input", { type: "password", autocomplete: "off", placeholder: "Your admin key", "aria-label": "Admin key", spellcheck: "false" });
+  const err = h("p", { class: "err", role: "alert" }, msg || "");
+  const go = async () => {
+    const k = tidyKey(input.value);
+    if (!k) return;
+    err.textContent = "Checking…";
+    try { await load(k); sessionStorage.setItem(KEY_STORE, k); }
+    catch (e) {
+      if (e.code === "new_device") { sessionStorage.setItem(KEY_STORE, k); showRegister(); return; }
+      err.textContent = ERR_TEXT[e.code] || "Couldn't reach the database: " + e.message;
+    }
+  };
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter") go(); });
+  app.replaceChildren(h("section", { class: "card login" },
+    h("h2", null, "🔒 Owner dashboard"),
+    h("p", { class: "sub" }, "Type your admin key. It stays in this tab only and is forgotten when you close it. Only your two registered devices can open the dashboard."),
+    input, h("button", { class: "primary", type: "button", onclick: go }, "Open dashboard"), err));
+  input.focus();
+}
+// First visit on a device: register it (allowed only while fewer than two are registered).
+function showRegister() {
+  $("top").hidden = true;
+  const label = h("input", { type: "text", maxlength: "30", placeholder: "e.g. Laptop or Phone", "aria-label": "Name for this device", value: /Mobi|Android|iPhone/.test(navigator.userAgent) ? "Phone" : "Laptop" });
+  const err = h("p", { class: "err", role: "alert" });
+  const reg = async () => {
+    err.textContent = "Registering…";
+    try {
+      await rpc("admin_register", { p_key: key(), p_device: deviceSecret(), p_label: label.value.trim() });
+      await load(key());
+    } catch (e) {
+      if (e.code === "bad_key" || e.code === "locked") { sessionStorage.removeItem(KEY_STORE); showLogin(ERR_TEXT[e.code]); return; }
+      err.textContent = ERR_TEXT[e.code] || "Couldn't register: " + e.message;
+    }
+  };
+  app.replaceChildren(h("section", { class: "card login" },
+    h("h2", null, "📱 Register this device"),
+    h("p", { class: "sub" }, "The key is right. This device isn't registered yet. You can register two devices (your laptop and your phone); after that, no other device can open the dashboard, even with the key."),
+    label, h("button", { class: "primary", type: "button", onclick: reg }, "Register this device"),
+    h("p", { class: "muted", style: "font-size:.85rem;margin:10px 0 0" }, "Clearing this browser's site data removes the registration from this device."),
+    err));
+}
+async function load(k) {
+  const d = await rpc("admin_stats", { p_key: k, p_days: +$("days").value, p_device: deviceSecret() });
+  data = d; render(); return d;
+}
+const key = () => sessionStorage.getItem(KEY_STORE) || "";
+
+/* ---------- charts ---------- */
+// Vertical bars over days (one series, so no legend: the card title names it). Hover shows the value.
+function dayBars(rows, field, unit) {
+  const W = 560, H = 170, L = 34, B = 22, T = 8;
+  const max = Math.max(1, ...rows.map((r) => +r[field] || 0));
+  const nice = (() => { const p = Math.pow(10, Math.floor(Math.log10(max))); for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= max) return m * p; return 10 * p; })();
+  const s = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": unit + " per day" });
+  const g = svg("g", { class: "grid" }), ax = svg("g", { class: "axis" });
+  for (let i = 0; i <= 2; i++) {
+    const v = (nice * i) / 2, y = T + (H - T - B) * (1 - v / nice);
+    g.append(svg("line", { x1: L, x2: W, y1: y, y2: y }));
+    const t = svg("text", { x: L - 6, y: y + 4, "text-anchor": "end" }); t.textContent = fmt(v); ax.append(t);
+  }
+  s.append(g, ax);
+  const n = rows.length, slot = (W - L) / n, bw = Math.max(2, Math.min(28, slot - 2));
+  const wrap = h("div", { class: "chart" }), tip = h("div", { class: "tip" });
+  rows.forEach((r, i) => {
+    const v = +r[field] || 0, bh = ((H - T - B) * v) / nice, x = L + i * slot + (slot - bw) / 2, y = H - B - bh;
+    const hit = svg("rect", { class: "hit", x: L + i * slot, y: T, width: slot, height: H - T - B });
+    const rad = Math.min(4, bw / 2, bh);
+    const bar = svg("path", { class: "bar", d: bh <= 0 ? "" : `M${x},${H - B} V${y + rad} Q${x},${y} ${x + rad},${y} H${x + bw - rad} Q${x + bw},${y} ${x + bw},${y + rad} V${H - B} Z` });
+    const show = () => {
+      bar.classList.add("on");
+      const box = s.getBoundingClientRect(), k = box.width / W;
+      tip.textContent = new Date(r.day + "T00:00").toLocaleDateString([], { weekday: "short", day: "numeric", month: "short" }) + ": " + fmt(v) + " " + unit;
+      tip.style.left = (x + bw / 2) * k + "px"; tip.style.top = Math.max(0, y * k - 4) + "px"; tip.classList.add("show");
+    };
+    const hide = () => { bar.classList.remove("on"); tip.classList.remove("show"); };
+    hit.addEventListener("mouseenter", show); hit.addEventListener("mouseleave", hide);
+    hit.addEventListener("touchstart", show, { passive: true });
+    s.append(hit, bar);
+    const every = Math.ceil(n / 8);
+    if ((n - 1 - i) % every === 0) { // counted back from today, so today is always labelled and labels never crowd
+      const t = svg("text", { x: x + bw / 2, y: H - 6, "text-anchor": "middle" });
+      t.textContent = new Date(r.day + "T00:00").toLocaleDateString([], { day: "numeric", month: "short" });
+      ax.append(t);
+    }
+  });
+  wrap.append(s, tip);
+  const table = h("details", null, h("summary", null, "Show as table"),
+    h("div", { class: "scroll" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Day"), h("th", { class: "n" }, unit))),
+      h("tbody", null, rows.slice().reverse().map((r) => h("tr", null, h("td", null, r.day), h("td", { class: "n" }, fmt(r[field]))))))));
+  return [wrap, table];
+}
+// Horizontal bars with the name and value written beside each bar.
+function hbars(rows, label, value, extra) {
+  if (!rows.length) return h("p", { class: "empty" }, "Nothing yet.");
+  const max = Math.max(1, ...rows.map((r) => +value(r) || 0));
+  return h("div", { class: "hbars" }, rows.map((r) => h("div", { class: "hrow", title: label(r) + ": " + fmt(value(r)) + (extra ? " · " + extra(r) : "") },
+    h("span", { class: "name" }, label(r)),
+    h("span", { class: "track" }, h("span", { class: "fill", style: "width:" + (100 * (+value(r) || 0)) / max + "%" })),
+    h("span", { class: "val" }, fmt(value(r)) + (extra ? " · " + extra(r) : "")))));
+}
+function table(cols, rows, empty) {
+  if (!rows.length) return h("p", { class: "empty" }, empty || "Nothing yet.");
+  return h("div", { class: "scroll" }, h("table", null,
+    h("thead", null, h("tr", null, cols.map((c) => h("th", { class: c.n ? "n" : null }, c.t)))),
+    h("tbody", null, rows.map((r) => h("tr", null, cols.map((c) => { const v = c.v(r); return v instanceof Node && v.tagName === "TD" ? v : h("td", { class: c.n ? "n" : null }, v); }))))));
+}
+const card = (title, sub, ...body) => h("section", { class: "card" }, h("h2", null, title), sub ? h("p", { class: "sub" }, sub) : null, ...body);
+
+/* ---------- question text for "most missed" ---------- */
+const qText = {};
+async function loadQuestions(curs) {
+  for (const c of curs) {
+    const cur = CURS[c]; if (!cur || qText["_" + c]) continue;
+    qText["_" + c] = true;
+    await Promise.all(Object.keys(cur.subjects).map((s) => fetch(cur.dir + s + ".json").then((r) => r.ok ? r.json() : null).then((d) => {
+      if (d) for (const ch of d.chapters) for (const q of ch.questions) qText[c + ":" + q.id] = { q: q.q, ch: ch.title, s };
+    }).catch(() => {})));
+  }
+}
+
+/* ---------- the dashboard ---------- */
+function render() {
+  const d = data, k = d.kpi;
+  $("top").hidden = false;
+  try { $("notrack").checked = localStorage.getItem("ca-notrack") === "1"; } catch (e) {}
+  const tile = (v, l) => h("div", { class: "kpi" }, h("div", { class: "v" }, v), h("div", { class: "l" }, l));
+  const f = d.funnel, base = Math.max(1, f.opened);
+  const kinds = [...new Set(d.recent.map((e) => e.kind))].sort();
+  const recent = d.recent.filter((e) => !kindFilter || e.kind === kindFilter);
+  const detail = (e) => {
+    const x = e.data || {};
+    if (e.kind === "quiz") return (x.mode === "battle" ? "Battle" : subjName(e.cur, x.sid) + " · " + (x.title || "")) + " · " + x.score + "/" + x.total + " in " + Math.round((x.secs || 0) / 60) + " min";
+    if (e.kind === "learn") return subjName(e.cur, x.sid) + " · " + (x.title || "");
+    if (e.kind === "app_open") return (x.os || "") + (x.installed ? " · installed app" : " · browser") + (x.join ? " · from a class link" : "");
+    if (e.kind === "error") return x.msg + (x.where ? " (" + x.where + ")" : "");
+    return Object.entries(x).map(([a, b]) => a + ": " + b).join(", ");
+  };
+
+  app.replaceChildren(
+    h("div", { class: "kpis" },
+      tile(fmt(k.devices_today), "Active devices today"),
+      tile(fmt(k.devices_7d), "Active devices, 7 days"),
+      tile(fmt(k.quizzes), "Quizzes played"),
+      tile(pct(k.accuracy), "Average score"),
+      tile(fmt(k.minutes), "Study minutes"),
+      tile(fmt(k.notes_read), "Notes read"),
+      tile(fmt(k.signups), "New online players"),
+      tile(fmt(k.installed_devices), "Devices using the installed app"),
+      tile(fmt(k.errors), "Errors")),
+    h("p", { class: "muted", style: "margin:-4px 0 0;font-size:.85rem" },
+      "Numbers cover the " + (d.days === 365 ? "last 12 months" : "last " + d.days + " days") + " unless they say otherwise. A device is one phone or computer; offline players are counted by device only. " +
+      fmt(k.players_online) + " online players in " + fmt(k.classes) + " classes so far. Updated " + when(d.generated) + "."),
+    h("div", { class: "grid3" },
+      card("Active devices per day", null, ...dayBars(d.daily, "devices", "devices")),
+      card("Quizzes per day", null, ...dayBars(d.daily, "quizzes", "quizzes")),
+      card("Study minutes per day", "Quizzes plus reading notes.", ...dayBars(d.daily, "minutes", "minutes"))),
+    h("div", { class: "grid2" },
+      card("From opening to coming back", "Devices that reached each step, as a share of devices that opened the app.",
+        hbars([["Opened the app", f.opened], ["Logged in", f.logged_in], ["Read notes", f.read_notes], ["Played a quiz", f.played_quiz], ["Came back another day", f.came_back]],
+          (r) => r[0], (r) => r[1], (r) => Math.round((100 * r[1]) / base) + "%")),
+      card("Subjects", "Quizzes played, with the average score.",
+        hbars(d.by_subject, (r) => subjName(r.cur, r.sid) + (d.by_cur.length > 1 ? " · " + (r.cur === "cbse-g4" ? "CBSE" : "Cambridge") : ""), (r) => r.quizzes, (r) => pct(r.accuracy) + " avg"))),
+    h("div", { class: "grid3" },
+      card("Boards", "Quizzes and devices per board.", table([
+        { t: "Board", v: (r) => curName(r.cur) }, { t: "Quizzes", n: 1, v: (r) => fmt(r.quizzes) }, { t: "Devices", n: 1, v: (r) => fmt(r.devices) }, { t: "Avg", n: 1, v: (r) => accCell(r.accuracy) }], d.by_cur)),
+      card("Worlds (themes)", "Devices using each world.", hbars(d.by_theme, (r) => r.theme, (r) => r.devices)),
+      card("Devices", "Phones and computers, and whether they use the installed app.", hbars(d.platform, (r) => r.platform, (r) => r.devices))),
+    h("div", { class: "grid2" },
+      card("Hardest chapters", "Lowest average score (chapters played at least twice). Good candidates for easier notes or questions.", table([
+        { t: "Chapter", v: (r) => r.title || r.ch }, { t: "Subject", v: (r) => subjName(r.cur, r.sid) }, { t: "Plays", n: 1, v: (r) => fmt(r.plays) }, { t: "Avg", n: 1, v: (r) => accCell(r.accuracy) }], d.hard_chapters)),
+      card("Most played chapters", null, table([
+        { t: "Chapter", v: (r) => r.title || r.ch }, { t: "Subject", v: (r) => subjName(r.cur, r.sid) }, { t: "Plays", n: 1, v: (r) => fmt(r.plays) }, { t: "Avg", n: 1, v: (r) => accCell(r.accuracy) }], d.top_chapters))),
+    card("Most missed questions", "Check these for unclear wording or a wrong answer key.", h("div", { id: "missed" }, table([
+      { t: "Question", v: (r) => { const q = qText[r.cur + ":" + r.qid]; return q ? q.q : r.qid; } },
+      { t: "Chapter", v: (r) => { const q = qText[r.cur + ":" + r.qid]; return q ? subjName(r.cur, q.s) + " · " + q.ch : curName(r.cur); } },
+      { t: "Missed", n: 1, v: (r) => fmt(r.misses) }], d.missed_questions))),
+    h("div", { class: "grid2" },
+      card("Classes", "Online players per class, and who was active in the last 7 days.", table([
+        { t: "Class", v: (r) => h("td", null, r.name, " ", h("span", { class: "pill" }, r.code)) }, { t: "Made by", v: (r) => r.created_by || "–" },
+        { t: "Players", n: 1, v: (r) => fmt(r.players) }, { t: "Active 7d", n: 1, v: (r) => fmt(r.active_7d) }, { t: "Last seen", v: (r) => ago(r.last_seen) }], d.classes)),
+      card("Online players", "Offline players are anonymous and not listed.", table([
+        { t: "Player", v: (r) => (r.emo || "") + " " + r.name }, { t: "Class", v: (r) => r.class_code }, { t: "Stars", n: 1, v: (r) => fmt(r.stars) },
+        { t: "Quizzes", n: 1, v: (r) => fmt(r.quizzes) }, { t: "Avg", n: 1, v: (r) => accCell(r.accuracy) }, { t: "Last seen", v: (r) => ago(r.last_seen) }], d.players))),
+    h("div", { class: "grid2" },
+      card("Errors", "Problems the game hit on players' devices. The newest come first.", table([
+        { t: "When", v: (r) => when(r.ts) }, { t: "Error", v: (r) => h("td", null, h("code", null, r.msg || "?"), r.at ? h("div", { class: "muted" }, r.at) : null) },
+        { t: "Device", v: (r) => r.os || "–" }, { t: "Version", v: (r) => r.app_ver || "–" }, { t: "Times", n: 1, v: (r) => fmt(r.times) }], d.errors, "No errors. 🎉")),
+      card("Shares", "What players shared from the app.", hbars(d.shares, (r) => ({ class: "Class invite", score: "Quiz score", week: "Parents' weekly summary", app: "The app" })[r.what] || r.what, (r) => r.n))),
+    card("Event log", "The latest 150 events. Use “Download CSV” for everything in the period.",
+      h("div", { style: "margin:0 0 8px" }, h("label", { class: "check" }, "Show ",
+        h("select", { onchange: (e) => { kindFilter = e.target.value; render(); } },
+          h("option", { value: "" }, "all events"), kinds.map((x) => h("option", { value: x, selected: x === kindFilter }, x))))),
+      table([
+        { t: "When", v: (r) => when(r.ts) }, { t: "Event", v: (r) => h("td", null, h("span", { class: "pill" }, r.kind)) },
+        { t: "Player", v: (r) => r.player || h("td", { class: "muted" }, "device " + r.device) }, { t: "Board", v: (r) => r.cur === "cbse-g4" ? "CBSE" : r.cur === "cam-g3" ? "Cambridge" : "–" },
+        { t: "Details", v: detail }], recent))
+  );
+  // fill in question text for "most missed" once the banks load
+  const curs = [...new Set(d.missed_questions.map((r) => r.cur))].filter((c) => !qText["_" + c]);
+  if (curs.length) loadQuestions(curs).then(() => { if (data === d) render(); });
+}
+
+/* ---------- toolbar ---------- */
+async function refresh() {
+  try { await load(key()); } catch (e) { if (e.code === "bad_key" || e.code === "locked" || e.code === "not_allowed" || e.code === "new_device") { sessionStorage.removeItem(KEY_STORE); showLogin(ERR_TEXT[e.code] || "Please type the key again."); } else alert("Couldn't refresh: " + e.message); }
+}
+$("days").addEventListener("change", refresh);
+$("refresh").addEventListener("click", refresh);
+$("lock").addEventListener("click", () => { sessionStorage.removeItem(KEY_STORE); data = null; showLogin(); });
+$("notrack").addEventListener("change", (e) => { try { if (e.target.checked) localStorage.setItem("ca-notrack", "1"); else localStorage.removeItem("ca-notrack"); } catch (err) {} });
+$("csv").addEventListener("click", async () => {
+  const btn = $("csv"); btn.disabled = true; btn.textContent = "Preparing…";
+  try {
+    const rows = await rpc("admin_export", { p_key: key(), p_days: +$("days").value, p_device: deviceSecret() });
+    const cols = ["ts", "kind", "cur", "theme", "app_ver", "device", "player", "class_code", "data"];
+    // quote every cell; a leading = + - @ is prefixed so spreadsheets don't run it as a formula
+    const cell = (v) => { let s = v == null ? "" : typeof v === "object" ? JSON.stringify(v) : String(v); if (/^[=+\-@]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
+    const csv = [cols.join(",")].concat(rows.map((r) => cols.map((c) => cell(r[c])).join(","))).join("\r\n");
+    const a = h("a", { href: URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv" })), download: "hero-academy-events-" + new Date().toISOString().slice(0, 10) + ".csv" });
+    document.body.append(a); a.click(); a.remove();
+  } catch (e) { alert("Couldn't download: " + e.message); }
+  btn.disabled = false; btn.textContent = "⬇ Download CSV";
+});
+
+if (key()) load(key()).catch((e) => { if (e.code === "new_device") showRegister(); else { sessionStorage.removeItem(KEY_STORE); showLogin(ERR_TEXT[e.code] || ""); } });
+else showLogin();
+</script>
+</body>
+</html>
