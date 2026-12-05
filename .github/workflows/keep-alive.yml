@@ -1,0 +1,26 @@
+# Supabase pauses free projects after 7 days without activity (for example in school holidays),
+# and then the game can't log anyone in. This pings the game's database twice a week so it stays awake.
+# It uses only the public browser key that is already in the game page, and the keep_alive function,
+# which just tidies old rows and returns {"ok": true}.
+name: Keep the database awake
+
+on:
+  schedule:
+    - cron: "17 2 * * 1,4" # Mondays and Thursdays, 10:17 Singapore time
+  workflow_dispatch: {} # can also be run by hand from the Actions tab
+
+permissions: {} # needs no access to the repository
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping Supabase
+        run: |
+          code=$(curl -s -o response.json -w "%{http_code}" -X POST \
+            "https://gsszlmvuxmdpunyidgpk.supabase.co/rest/v1/rpc/keep_alive" \
+            -H "apikey: sb_publishable_64vuQTrtyEbzrjPMH5PYnw_NFJtLM8Y" \
+            -H "Content-Type: application/json" -d "{}")
+          cat response.json; echo
+          test "$code" = "200"
