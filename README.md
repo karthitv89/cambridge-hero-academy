@@ -5,7 +5,7 @@ A superhero quiz game for primary school. Each player picks their own board and 
 - 🇮🇳 **CBSE · Class 4** (NCERT books): Science, Maths, English, Hindi, Tamil, in `cbse/g4/`
 - 🇸🇬 **Cambridge Primary · Grade 3** (Stage 3 books): Science, Maths, English, Global Perspectives, Tamil, in `cambridge/g3/`
 
-Players join online with a class code, their name and a 4-digit PIN, or play offline on one device. Progress is kept separately for each board and grade, so switching never loses stars. XP and streaks are shared. There are seven worlds (themes) to choose from.
+Anyone can register with their full name, a username and a password, and log in with the username and password from any device. A class code is optional: it adds the player to a class leaderboard, and can be added later on the Parents page. Players from before usernames log in once the old way (class code, name and PIN) and then pick a username and password. Players can also play offline on one device. Progress is kept separately for each board and grade, so switching never loses stars. XP and streaks are shared. There are seven worlds (themes) to choose from.
 
 To add a board or grade, put its `<subject>.json` files in a new folder and add an entry to `CURRICULA` in `index.html`.
 
@@ -63,8 +63,9 @@ The game sends usage events to the `log_events` function in the game's Supabase 
 ## Security and privacy
 
 - **Database:** the tables can't be read or written directly. The page calls only functions that check a login token, a PIN or a key. Login tokens expire after 180 days.
-- **Logins:** an unknown name and a wrong PIN get the same answer, so nobody can test who is in a class. After 5 wrong PINs a player is locked for 15 minutes, and the lock doubles each time up to 4 hours. One network (a whole school shares one) is blocked for an hour only after 300 wrong PINs in an hour, or 60 within one class. A class accepts up to 60 new players an hour.
-- **Privacy:** on the class leaderboard each child sees their own name and only the first letter of classmates' names. A shared score never includes the child's name. The weekly summary can only be shared from the PIN-locked Parents page.
+- **Accounts:** passwords (6 to 64 characters, not the username) are stored only as bcrypt hashes and never kept on the device. An unknown username and a wrong password get the same answer and take the same time. The same lockouts as PINs apply. Open sign-up is limited to 5 new accounts a day per network and 300 an hour in all. There is no email, so a forgotten password is changed from the Parents page on a device that is still logged in.
+- **Old logins:** an unknown name and a wrong PIN get the same answer, so nobody can test who is in a class. After 5 wrong PINs a player is locked for 15 minutes, and the lock doubles each time up to 4 hours. One network (a whole school shares one) is blocked for an hour only after 300 wrong PINs in an hour, or 60 within one class. A class accepts up to 60 new players an hour.
+- **Privacy:** the full name is seen only by the player and on the PIN-locked Parents page. On the class leaderboard each child sees their own name, and classmates' names are hidden like “M**** S****”. Players with no class see no leaderboard. A shared score never includes the child's name. The weekly summary can only be shared from the PIN-locked Parents page.
 - **Page:** a Content Security Policy lets the page talk only to this site, Google Fonts and the game's database. The game never runs inside another website's frame, and the address isn't sent to other sites.
 - **Questions:** not in any public file (see "Questions are not public" above). The private repo's upload key exists only on the owner's computer, and the database keeps only its sha256 fingerprint.
 - **Secrets:** the only key in the code is Supabase's publishable browser key, which is meant to be public. The creator key and the admin key exist only as bcrypt hashes in the database.

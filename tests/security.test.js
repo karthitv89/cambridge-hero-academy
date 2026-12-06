@@ -70,16 +70,22 @@ test("HTML is only ever set from the app's own drawings, never from names or oth
   assert.ok(!/outerHTML|insertAdjacentHTML|document\.write|\beval\(/.test(APP));
 });
 
-test("login never tells a stranger whether a name is in a class", () => {
-  const m = APP.match(/no_student: "([^"]+)",\s*bad_login: "([^"]+)"/);
-  assert.ok(m);
-  assert.equal(m[1], m[2], "same message for unknown name and wrong PIN");
-  assert.match(APP, new RegExp('bad_pin: "' + m[1].replace(/[.?]/g, "\\$&") + '"'), "the server's wrong-PIN answer gets the same message too");
-  assert.ok(!/No player with that name/.test(APP));
+test("login never tells a stranger whether a name or username exists", () => {
+  const pin = APP.match(/bad_pin: "([^"]+)"/)[1], nostu = APP.match(/no_student: "([^"]+)"/)[1];
+  assert.equal(pin, nostu, "old login: same message for an unknown name and a wrong PIN");
+  assert.match(APP, /bad_login: "That username or password isn't right\./, "new login: one message for an unknown username and a wrong password (the server answers bad_login for both)");
+  assert.ok(!/No player with that name|username doesn't exist|no such user/i.test(APP));
 });
 
 test("classmates' names are private on the leaderboard", () => {
-  assert.match(APP, /Classmates show only their first letter/);
+  assert.match(APP, /Classmates' names are hidden \(like “M\*\*\*\* S\*\*\*\*”\)/, "the page explains it (the server masks the names)");
+  assert.match(APP, /if \(!student\.code\) return h\("section"/, "no class, no leaderboard");
+});
+
+test("passwords: typed once with Show, never stored on the device, never sent to analytics", () => {
+  assert.match(APP, /R\.pw = "";/, "the Register form forgets the password after use");
+  assert.ok(!/keepInRoster\([^)]*pw/.test(APP) && !/pw: p\b[^}]*keepInRoster/.test(APP), "the roster never holds a password");
+  assert.ok(!/track\([^)]*(pw|password)/i.test(APP), "never tracked");
 });
 
 test("the example class code isn't a real class", () => {

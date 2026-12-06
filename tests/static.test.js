@@ -20,7 +20,7 @@ test("talks only to the game's own Supabase project, with a publishable key", ()
 
 test("the page only calls the PIN-checked database functions", () => {
   const calls = new Set([...APP.matchAll(/rpc\("([a-z_]+)"/g)].map((m) => m[1]));
-  const allowed = new Set(["sign_up", "log_in", "get_progress", "save_progress", "change_pin", "leaderboard", "create_class", "get_chapter"]);
+  const allowed = new Set(["sign_up", "log_in", "get_progress", "save_progress", "change_pin", "leaderboard", "create_class", "get_chapter", "register", "login_user", "upgrade_account", "join_class", "change_password"]);
   for (const c of calls) assert.ok(allowed.has(c), "unexpected rpc " + c);
   assert.ok(!/\/rest\/v1\/(?!rpc)/.test(APP), "no direct table access");
 });

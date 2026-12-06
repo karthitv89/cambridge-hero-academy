@@ -182,9 +182,9 @@ const TESTS = [
   }],
   ["A shared class link opens “Register” with the code filled in", async () => {
     await new Promise((res) => { frame.onload = () => res(); frame.src = APP_URL + "?join=star3"; });
-    const code = await waitFor(() => all("main input").find((i) => i.placeholder === "e.g. K7P2QX"), "the class code box");
-    eq(code.value, "STAR3", "code filled in");
+    await waitFor(() => all("main input").find((i) => i.placeholder === "e.g. meera.s"), "the Register form");
     ok(/register/i.test(heading()), "the Register form is open: " + heading());
+    eq(frame.contentWindow.localStorage.getItem("ca-class"), "STAR3", "code kept for step 2 (and Play offline)");
     ok(!frame.contentWindow.location.search.includes("join"), "the link is tidied from the address bar");
     await loadApp(); // back to the normal login screen
     await waitFor(() => btn("Play offline"), "Play offline");

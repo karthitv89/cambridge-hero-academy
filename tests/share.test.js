@@ -26,7 +26,7 @@ test("the invite message has the class name, the link and the code", () => {
   const t = S.shareText("k7p2qx", "Grade 3 Maple");
   assert.match(t, /“Grade 3 Maple”/);
   assert.match(t, /\?join=K7P2QX/);
-  assert.match(t, /Class code: K7P2QX$/);
+  assert.match(t, /Add the class code K7P2QX when it asks\.$/);
   assert.match(S.shareText("STAR3", ""), /^Join our class on Hero Academy/);
   assert.ok(t.length < 300, "short enough for a WhatsApp message");
 });

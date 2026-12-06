@@ -1138,6 +1138,7 @@ async function withChapters(ids, then, opts) {
   const bad = res.find((r) => r.status === "rejected");
   if (list.some(chapterReady) && (!bad || (opts && opts.some))) { then(); return; }
   const code = bad ? bad.reason.code : "not_found";
+  if ((code === "no_access" || code === "bad_token") && student && student.mode === "cloud") { toast("Please log in again to open new chapters (tap your name at the top)."); return; }
   if (code === "no_access" || code === "bad_token") { go({ name: "needcode", back: view, retry: () => withChapters(ids, then, opts) }); return; }
   if (!(opts && opts.quiet)) toast(CH_ERRS[code] || CH_ERRS.network);
 }
@@ -1414,7 +1415,7 @@ function go(v) {
   $("tab-parent").setAttribute("aria-current", v.name === "parent" || v.name === "pgate" ? "page" : "false");
   render(true);
 }
-const NO_BANK_VIEWS = ["login", "wait", "curpick"];
+const NO_BANK_VIEWS = ["login", "wait", "curpick", "upgrade"];
 function render(scroll) {
   if (!student && view.name !== "login") view = { name: "login" };
   if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
@@ -1424,14 +1425,14 @@ function render(scroll) {
   if (view.name === "learn" && SCI && (!chap(view.ch) || !chapterReady(chap(view.ch)))) view = { name: "brief", ch: view.ch }; // cards not on this device yet
   if (student && prof.theme) applyTheme(prof.theme);
   renderStatus();
-  const fn = { rest: Rest, pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent, needcode: NeedCode }[view.name] || Home;
+  const fn = { rest: Rest, pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent, needcode: NeedCode, upgrade: Upgrade }[view.name] || Home;
   app.replaceChildren(fn(view));
   if (scroll) window.scrollTo(0, 0);
 }
 // called when synced data arrives: never rebuild a quiz or lesson mid-play
 function refresh() {
   if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
-  if (view.name === "quiz" || view.name === "learn" || view.name === "wait" || view.name === "needcode") { renderStatus(); return; }
+  if (["quiz", "learn", "wait", "needcode", "upgrade"].includes(view.name)) { renderStatus(); return; }
   render(false);
 }
 
@@ -2077,7 +2078,7 @@ function Parent(v) {
 
   return h("div", { class: "wrap", style: "padding:0" },
     h("div", { class: "screen-head" }, h("h2", null, "Parent dashboard"), h("span", { class: "kicker" }, student.name + " · " + curLabel(CUR))),
-    h("p", { class: "note", style: "margin:-6px 0 0" }, storeState === "online" ? "Synced online. Log in on a phone with the same class code, name and PIN to check progress. To see another child, use the name button at the top to switch student." : storeState === "local" ? "Saved on this device only (it stays after a restart)." : storeState === "offline" ? "Offline right now: progress is kept on this device and syncs later." : storeState === "relogin" ? "Log in again to sync." : "Syncing…"),
+    h("p", { class: "note", style: "margin:-6px 0 0" }, storeState === "online" ? "Synced online. Log in on a phone with " + (student.user ? "the same username and password" : "the same class code, name and PIN") + " to check progress. To see another child, use the name button at the top to switch student." : storeState === "local" ? "Saved on this device only (it stays after a restart)." : storeState === "offline" ? "Offline right now: progress is kept on this device and syncs later." : storeState === "relogin" ? "Log in again to sync." : "Syncing…"),
     weekCard,
     tiles,
     ScreenTimePanel(),
@@ -2126,7 +2127,7 @@ function joinLink(code) { return location.origin + location.pathname + "?join=" 
 function shareText(code, name) {
   const c = cleanCode(code);
   return "Join " + (name ? "“" + name + "”" : "our class") + " on Hero Academy, the free quiz game for CBSE Class 4 and Cambridge Grade 3! " +
-    "Open " + joinLink(c) + " and tap “Register”. Class code: " + c;
+    "Open " + joinLink(c) + " and tap “Register”. Add the class code " + c + " when it asks.";
 }
 async function copyText(t, msg) {
   try { await navigator.clipboard.writeText(t); toast(msg); }
@@ -2191,13 +2192,18 @@ function ShareRow(code, name, small) {
 const ERRS = {
   bad_key: "That creator key isn't right. Ask the person who runs this app.",
   bad_class_name: "Please type a class name (2 to 40 letters).",
-  too_many: "Too many new sign-ups right now. Please try again in an hour.",
+  too_many: "Too many new accounts from this network today. Please try again tomorrow.",
   bad_class: "That class code doesn't exist. Check it with the friend or parent who shared it.",
   name_taken: "That name is already taken in this class. Add your surname's first letter, like “Meera S”.",
   bad_name: "Please type a name (up to 20 letters).",
   bad_pin: "That name or PIN isn't right. Check both and try again.",
   no_student: "That name or PIN isn't right. Check both and try again.",
-  bad_login: "That name or PIN isn't right. Check both and try again.",
+  bad_login: "That username or password isn't right. Check both and try again.",
+  bad_username: "Pick a username of 3 to 20 small letters, numbers, dots or _ (no spaces).",
+  username_taken: "That username is taken. Try adding a number, like meera.s2.",
+  bad_password: "The password needs at least 6 characters, and can't be the same as the username.",
+  bad_full_name: "Please type your full name (2 to 60 letters).",
+  upgrade_first: "Pick a username and password first.",
   locked: "Too many wrong tries. Please wait at least 15 minutes, then try again.",
   class_full: "This class is full (200 players).",
   network: "Can't reach the internet. Check the Wi-Fi, or play offline on this device."
@@ -2221,7 +2227,11 @@ async function login(st) {
   await openStudent();
   if (student !== st) return;
   track("login", { mode: st.mode });
-  if (!prof.cur && st.cur) prof.cur = st.cur; // chosen on the join form
+  if (st.mode === "cloud" && st.token && !st.user) { go({ name: "upgrade" }); return; } // joined before usernames
+  continueLogin(st);
+}
+async function continueLogin(st) {
+  if (!prof.cur && st.cur) prof.cur = st.cur; // chosen on the Register form
   if (!prof.cur) { go({ name: "curpick", first: true }); return; }
   await afterCurriculum(st);
 }
@@ -2351,56 +2361,81 @@ function pinField(label, input, hint) {
   return h("label", null, label, h("div", { class: "pin-wrap" }, input, eye), hint ? h("span", { class: "note", style: "font-weight:600" }, hint) : null);
 }
 const nameInput = (ph) => h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: ph || "e.g. Meera" });
-// Register, step 1 of 2: class code and name. Step 2 of 2: board and grade, picture, PIN.
+// Register, step 1 of 2: full name, username, password. Step 2 of 2: board and grade, picture, class code (optional).
 function JoinForm() {
-  const L = loginState, R = L.reg || (L.reg = { code: lastCode(), name: "" });
+  const L = loginState, R = L.reg || (L.reg = { full: "", user: "", code: lastCode() });
   if (R.step === 2) {
-    const pin = pinInput(false);
-    const panel = formPanel("Register", "Step 2 of 2 · almost done", [
-      h("p", { class: "note", style: "margin:0" }, "Hi " + R.name + "! Class " + R.code + "."),
+    const code = codeInput(); code.value = R.code || "";
+    return formPanel("Register", "Step 2 of 2 · almost done", [
+      h("p", { class: "note", style: "margin:0" }, "Hi " + R.full + "! Your username is " + R.user + "."),
       curField(), avatarPicker(),
-      pinField("Make a secret 4-number PIN", pin, "You'll use it to log in. Tap 👁 Show to check it.")
+      field("Class code (optional)", code, "Have one from a teacher or friend? Add it to see your class leaderboard. You can also add it later.")
     ], "✓ Create my account", async (fail) => {
-      const p = pin.value.trim();
       if (!L.cur) { fail("Pick what you study: your board and grade."); return; }
-      if (!/^\d{4}$/.test(p)) { fail("The PIN must be exactly 4 numbers."); pin.focus(); return; }
+      const c = cleanCode(code.value);
       try {
-        const r = await rpc("sign_up", { p_code: R.code, p_name: R.name, p_emo: L.emo, p_pin: p });
-        track("signup", { mode: "cloud" });
-        rememberCode(r.cls);
-        login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls, mode: "cloud", token: r.token, cur: L.cur });
+        const r = await rpc("register", { p_username: R.user, p_password: R.pw, p_full_name: R.full, p_emo: L.emo, p_code: c || null });
+        track("signup", { mode: "cloud", cls: !!r.cls });
+        if (r.cls) rememberCode(r.cls);
+        R.pw = "";
+        login({ id: r.id, name: r.name, emo: r.emo, user: r.user, code: r.cls || "", cls: r.cls ? "Class " + r.cls : "Online", mode: "cloud", token: r.token, cur: L.cur });
       } catch (e) {
-        if (e.code === "name_taken" || e.code === "bad_class" || e.code === "bad_name") { R.step = 1; R.err = errText(e); render(false); return; }
+        if (["username_taken", "bad_username", "bad_password", "bad_full_name"].includes(e.code)) { R.step = 1; R.err = errText(e); render(false); return; }
         fail(errText(e));
       }
     }, () => { R.step = 1; render(false); });
-    return panel;
   }
-  const code = codeInput(), name = nameInput();
-  code.value = R.code || ""; name.value = R.name || "";
+  const full = h("input", { type: "text", maxlength: "60", autocomplete: "name", placeholder: "e.g. Meera Sharma" });
+  const user = h("input", { type: "text", maxlength: "20", autocomplete: "username", autocapitalize: "none", spellcheck: "false", placeholder: "e.g. meera.s" });
+  const pw = h("input", { type: "password", maxlength: "64", autocomplete: "new-password", placeholder: "At least 6 letters or numbers" });
+  full.value = R.full || ""; user.value = R.user || "";
   const panel = formPanel("Register", "Step 1 of 2 · I'm new here", [
-    field("Class code", code, "From the parent or teacher who shared Hero Academy."),
-    field("Your name", name, "Your first name is enough. Classmates see only its first letter.")
+    field("Full name", full, "Only you and your parents see your full name. Other players see it hidden, like “M**** S****”."),
+    field("Username", user, "3 to 20 small letters, numbers, dots or _. You'll log in with it."),
+    pinField("Password", pw, "At least 6 characters. Ask a parent to keep a note of it.")
   ], "Next →", async (fail) => {
-    const c = cleanCode(code.value), n = name.value.trim();
-    if (!c) { fail("Type your class code."); code.focus(); return; }
-    if (!n) { fail(ERRS.bad_name); name.focus(); return; }
-    try { await rpc("get_chapter", { p_token: null, p_code: c, p_cur: null, p_ch: null }); } // is it a real class?
-    catch (e) { fail(e.code === "network" ? ERRS.network : e.code === "locked" ? ERRS.locked : ERRS.bad_class); code.focus(); return; }
-    Object.assign(R, { code: c, name: n, step: 2, err: "" });
+    const f = full.value.trim().replace(/\s+/g, " "), u = user.value.trim().toLowerCase(), p = pw.value;
+    if (f.length < 2) { fail(ERRS.bad_full_name); full.focus(); return; }
+    if (!/^[a-z0-9_.]{3,20}$/.test(u)) { fail(ERRS.bad_username); user.focus(); return; }
+    if (p.length < 6 || p.toLowerCase() === u) { fail(ERRS.bad_password); pw.focus(); return; }
+    Object.assign(R, { full: f, user: u, pw: p, step: 2, err: "" });
     render(false);
   });
   if (R.err) { panel.querySelector('[role="alert"]').textContent = R.err; R.err = ""; }
   return panel;
 }
-// Log in: name and PIN. The class code is remembered on this device; it's asked for only the first time.
+// Log in: username and password.
 function SignInForm() {
+  const L = loginState;
+  const user = h("input", { type: "text", maxlength: "20", autocomplete: "username", autocapitalize: "none", spellcheck: "false", placeholder: "Your username" });
+  const pw = h("input", { type: "password", maxlength: "64", autocomplete: "current-password", placeholder: "Your password" });
+  if (L.user) user.value = L.user;
+  const panel = formPanel("Log in", "Welcome back", [field("Username", user), pinField("Password", pw),
+    h("p", { class: "note", style: "margin:0" }, "Joined before with a class code and a 4-number PIN? ",
+      h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px", onclick: () => { L.step = "oldsignin"; render(false); } }, "Log in the old way"))
+  ], "🔑 Log in", async (fail) => {
+    const u = user.value.trim().toLowerCase(), p = pw.value;
+    if (!u) { fail("Type your username."); user.focus(); return; }
+    if (!p) { fail("Type your password."); pw.focus(); return; }
+    try {
+      const r = await rpc("login_user", { p_username: u, p_password: p });
+      if (r.cls) rememberCode(r.cls);
+      login({ id: r.id, name: r.name, emo: r.emo, user: r.user, code: r.cls || "", cls: r.cls ? "Class " + r.cls : "Online", mode: "cloud", token: r.token });
+    } catch (e) { fail(errText(e)); }
+  });
+  if (L.user) setTimeout(() => pw.focus({ preventScroll: true }), 0);
+  return panel;
+}
+// The old way (class code + name + PIN), only for players who joined before usernames. They pick a username next.
+function OldSignInForm() {
   const L = loginState, known = lastCode();
-  const code = codeInput(), name = nameInput("The name you registered with"), pin = pinInput(false);
+  const code = codeInput(), name = nameInput("The name you joined with"), pin = pinInput(false);
   const codeRow = known && !L.askCode
     ? h("p", { class: "note", style: "margin:0" }, "Class " + known + " · ", h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px", onclick: () => { L.askCode = true; render(false); } }, "Different class?"))
-    : field("Class code", code, "From the parent or teacher who shared Hero Academy.");
-  return formPanel("Log in", "Welcome back", [codeRow, field("Your name", name), pinField("Your PIN", pin)], "🔑 Log in", async (fail) => {
+    : field("Class code", code);
+  return formPanel("Log in the old way", "Class code, name and PIN", [codeRow, field("Your name", name), pinField("Your PIN", pin),
+    h("p", { class: "note", style: "margin:0" }, "After this you'll pick a username and password, and use those from then on.")
+  ], "🔑 Log in", async (fail) => {
     const c = known && !L.askCode ? known : cleanCode(code.value), n = name.value.trim(), p = pin.value.trim();
     if (!c) { fail("Type your class code."); code.focus(); return; }
     if (!n) { fail("Type your name."); name.focus(); return; }
@@ -2409,8 +2444,39 @@ function SignInForm() {
       const r = await rpc("log_in", { p_code: c, p_name: n, p_pin: p });
       rememberCode(r.cls);
       login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls, mode: "cloud", token: r.token });
-    } catch (e) { fail(errText(e)); }
+    } catch (e) { fail(errText(e) + (e.code === "bad_pin" ? " If you already have a username, use the normal Log in." : "")); }
+  }, () => { L.step = "signin"; render(false); });
+}
+// Shown once to players who joined before usernames: pick a username, a password and your full name.
+function Upgrade(v) {
+  const full = h("input", { type: "text", maxlength: "60", autocomplete: "name", placeholder: "e.g. Meera Sharma", value: student.name || "" });
+  const user = h("input", { type: "text", maxlength: "20", autocomplete: "username", autocapitalize: "none", spellcheck: "false", placeholder: "e.g. meera.s" });
+  const pw = h("input", { type: "password", maxlength: "64", autocomplete: "new-password", placeholder: "At least 6 letters or numbers" });
+  const err = h("p", { class: "note", role: "alert", style: "color:var(--red);margin:0" });
+  const btn = h("button", { class: "btn primary", type: "submit" }, "✓ Save and continue");
+  const form = h("form", { class: "form", style: "margin-top:14px" },
+    h("p", { class: "note", style: "margin:0" }, "Hero Academy now uses a username and password. Your stars and progress stay exactly the same."),
+    field("Full name", full, "Only you and your parents see it. Other players see it hidden, like “M**** S****”."),
+    field("Username", user, "3 to 20 small letters, numbers, dots or _."),
+    pinField("Password", pw, "At least 6 characters. Ask a parent to keep a note of it."),
+    err, h("div", { class: "row" }, btn));
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (btn.disabled) return;
+    const f = full.value.trim().replace(/\s+/g, " "), u = user.value.trim().toLowerCase(), p = pw.value;
+    if (f.length < 2) { err.textContent = ERRS.bad_full_name; return; }
+    if (!/^[a-z0-9_.]{3,20}$/.test(u)) { err.textContent = ERRS.bad_username; return; }
+    if (p.length < 6 || p.toLowerCase() === u) { err.textContent = ERRS.bad_password; return; }
+    btn.disabled = true; err.textContent = "Saving…";
+    try {
+      const r = await rpc("upgrade_account", { p_token: student.token, p_username: u, p_password: p, p_full_name: f });
+      student = Object.assign({}, student, { name: r.name, user: r.user });
+      keepInRoster(student); syncWho();
+      toast("All set! Next time, log in with " + r.user + ".");
+      continueLogin(student);
+    } catch (e2) { err.textContent = errText(e2); btn.disabled = false; }
   });
+  return h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, "Pick a username and password"), h("span", { class: "kicker" }, "One-time step")), form);
 }
 function LocalForm() {
   const name = h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: "e.g. Meera" }), pin = pinInput(true);
@@ -2456,14 +2522,16 @@ function Login() {
   }
   if (L.step === "join") return JoinForm();
   if (L.step === "signin") return SignInForm();
+  if (L.step === "oldsignin") return OldSignInForm();
   if (L.step === "local") return LocalForm();
   if (L.step === "makeclass") return MakeClassForm();
   const tap = (old) => {
     const st = roster.find((s) => s.id === old.id) || old;
     if (st.mode === "cloud" && st.token) { login(st); return; }
+    if (st.mode === "cloud" && st.user) { L.step = "signin"; L.user = st.user; render(false); return; } // logged out: username + password
     if (st.mode === "cloud" || st.pin) { L.pinFor = st.id; L.entered = ""; L.err = ""; render(false); } else login(st);
   };
-  const open = (step) => () => { L.step = step; L.emo = "🦸"; L.reg = null; L.askCode = false; render(false); };
+  const open = (step) => () => { L.step = step; L.emo = "🦸"; L.reg = null; L.askCode = false; L.user = ""; render(false); };
   const start = (cls, emo, title, sub, step) => h("button", { class: "start-btn " + cls, type: "button", onclick: open(step) },
     h("span", { class: "big-emo" }, emo), h("b", null, title), h("span", { class: "note", style: "margin:0" }, sub));
   return h("div", { class: "wrap", style: "padding:0" },
@@ -2474,8 +2542,8 @@ function Login() {
     roster.length ? h("div", { class: "students" },
       roster.map((st) => h("button", { class: "student", type: "button", onclick: () => tap(st) },
         h("span", { class: "av" }, st.emo || "🙂"), h("b", null, st.name),
-        h("span", { class: "note" }, st.mode === "cloud" ? "☁️ Class " + st.code : "💾 This device"),
-        (st.mode === "cloud" && !st.token) || st.pin ? h("span", { class: "note" }, "🔒 PIN") : null))) : null,
+        h("span", { class: "note" }, st.mode === "cloud" ? (st.user ? "☁️ " + st.user : "☁️ Class " + st.code) : "💾 This device"),
+        (st.mode === "cloud" && !st.token) || st.pin ? h("span", { class: "note" }, st.user ? "🔒 Password" : "🔒 PIN") : null))) : null,
     h("div", { class: "section-title" }, h("h2", null, roster.length ? "Someone else?" : "Let's get started")),
     h("div", { class: "start-pick" },
       start("new", "🆕", "Register", "I'm new here", "join"),
@@ -2551,6 +2619,9 @@ function pickTheme(id) {
 /* ---------- class leaderboard (online players) ---------- */
 function Leaderboard() {
   if (!student || student.mode !== "cloud" || !student.token) return null;
+  if (!student.code) return h("section", { class: "panel" },
+    h("div", { class: "section-title" }, h("h2", null, "Class leaderboard")),
+    h("p", { class: "note", style: "margin:8px 0 0" }, "Join a class to race your classmates. Ask a parent to add the class code on the Parents page."));
   const list = h("ol", { class: "lb" }, h("li", null, h("span", { class: "note" }, "Loading…")));
   rpc("leaderboard", { p_token: student.token }).then((rows) => {
     rows = Array.isArray(rows) ? rows : [];
@@ -2564,15 +2635,16 @@ function Leaderboard() {
   }).catch(() => list.replaceChildren(h("li", null, h("span", { class: "note" }, "The leaderboard needs the internet."))));
   return h("section", { class: "panel" },
     h("div", { class: "section-title" }, h("h2", null, "Class leaderboard"), h("span", { class: "kicker" }, "Class " + student.code)), list,
-    h("p", { class: "note", style: "margin:8px 0 0" }, "🔒 Classmates show only their first letter, to keep everyone's name private."),
+    h("p", { class: "note", style: "margin:8px 0 0" }, "🔒 Classmates' names are hidden (like “M**** S****”) to keep everyone private."),
     h("div", { class: "row", style: "margin-top:10px" },
       h("button", { class: "btn", type: "button", onclick: () => shareClass(student.code, "") }, "📤 Invite a friend")));
 }
 
 /* ---------- account, PIN and backup (parents page) ---------- */
 function PinPanel() {
-  const input = h("input", { type: "password", inputmode: "numeric", maxlength: "4", autocomplete: "off", placeholder: "4 digits", class: "numin", style: "width:8ch;font-size:1.2rem" });
   const cloud = student.mode === "cloud";
+  if (cloud && student.user) return AccountPanel();
+  const input = h("input", { type: "password", inputmode: "numeric", maxlength: "4", autocomplete: "off", placeholder: "4 digits", class: "numin", style: "width:8ch;font-size:1.2rem" });
   const setPin = async (pin) => {
     if (cloud) {
       try { await rpc("change_pin", { p_token: student.token, p_pin: pin }); toast("New PIN saved for " + student.name); input.value = ""; }
@@ -2593,7 +2665,40 @@ function PinPanel() {
       !cloud && student.pin ? h("button", { class: "btn ghost", type: "button", onclick: () => setPin("") }, "Remove PIN") : null,
       h("button", { class: "btn ghost", type: "button", onclick: logout }, "🚪 Log out"),
       InstallBtn()),
-    h("p", { class: "note", style: "margin:10px 0 0" }, "To improve Hero Academy, the app records how it is used: quizzes played, scores, minutes and errors. Only the app's maker sees this. Offline players stay anonymous, and PINs and typed answers are never sent."));
+    PrivacyNote());
+}
+function PrivacyNote() {
+  return h("p", { class: "note", style: "margin:10px 0 0" }, "To improve Hero Academy, the app records how it is used: quizzes played, scores, minutes and errors. Only the app's maker sees this. Offline players stay anonymous, and passwords, PINs and typed answers are never sent.");
+}
+// Online accounts (username + password): new password, and join or change a class.
+function AccountPanel() {
+  const pw = h("input", { type: "password", maxlength: "64", autocomplete: "new-password", placeholder: "New password (6+ characters)" });
+  const code = h("input", { type: "text", maxlength: "12", autocomplete: "off", autocapitalize: "characters", placeholder: "e.g. K7P2QX", style: "text-transform:uppercase;width:14ch" });
+  const savePw = async () => {
+    const p = pw.value;
+    if (p.length < 6 || p.toLowerCase() === student.user) { toast(ERRS.bad_password); return; }
+    try { await rpc("change_password", { p_token: student.token, p_password: p }); pw.value = ""; toast("New password saved for " + student.user); }
+    catch (e) { toast(e.code === "bad_token" ? "Log in again first, then change the password." : errText(e)); }
+  };
+  const join = async () => {
+    const c = cleanCode(code.value);
+    if (!c) { toast("Type the class code."); return; }
+    try {
+      const r = await rpc("join_class", { p_token: student.token, p_code: c });
+      rememberCode(r.cls);
+      student = Object.assign({}, student, { code: r.cls, cls: "Class " + r.cls });
+      keepInRoster(student); toast("Joined class " + r.cls + "!"); render(false);
+    } catch (e) { toast(e.code === "bad_token" ? "Log in again first." : errText(e)); }
+  };
+  return h("section", { class: "panel" },
+    h("div", { class: "section-title" }, h("h2", null, "Account"), h("span", { class: "kicker" }, student.code ? "Online · class " + student.code : "Online · no class yet")),
+    h("p", { class: "note", style: "margin:8px 0 10px" }, student.name + " logs in with the username " + student.user + " and a password. Only " + student.name.split(" ")[0] + " and you see the full name; other players see it hidden."),
+    h("div", { class: "row" }, pinField("New password", pw), h("button", { class: "btn", type: "button", onclick: savePw }, "Change password")),
+    h("div", { class: "row", style: "margin-top:10px" }, field(student.code ? "Move to another class" : "Join a class (for the class leaderboard)", code),
+      h("button", { class: "btn", type: "button", onclick: join }, student.code ? "Change class" : "Join class")),
+    student.code ? h("div", { style: "margin:10px 0 0" }, ShareRow(student.code, "", true)) : null,
+    h("div", { class: "row", style: "margin-top:10px" }, h("button", { class: "btn ghost", type: "button", onclick: logout }, "🚪 Log out"), InstallBtn()),
+    PrivacyNote());
 }
 // Adds a backup's progress to this student's. Nothing already here is lost: each board/grade in the
 // backup replaces only that board/grade if it has more stars, and XP, streak and totals keep the higher number.

@@ -65,6 +65,6 @@ test("the app registers the worker and offers Install where it is possible", () 
   assert.match(APP, /navigator\.serviceWorker\.register\("sw\.js"\)/);
   assert.match(APP, /addEventListener\("beforeinstallprompt"/);
   assert.match(APP, /function InstallBtn\(small\) \{\s*if \(isInstalled\(\) \|\| \(!installEvt && !isIOS\(\)\)\) return null;/, "hidden once installed, and where it can't install");
-  assert.equal((APP.match(/InstallBtn\(\)/g) || []).length, 2, "on the login screen and the Parents page");
+  assert.equal((APP.match(/InstallBtn\(\)/g) || []).length, 3, "on the login screen and the Parents page (offline and online accounts)");
   assert.match(APP, /Add to Home Screen/, "iPhone instructions");
 });
