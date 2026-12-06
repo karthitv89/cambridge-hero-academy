@@ -336,6 +336,16 @@ body.out .tabs, body.out #btn-theme, body.out #btn-who, body.out #btn-voice, bod
 .student .av { font-size: 3rem; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: var(--gold-soft); border: 3px solid var(--line); }
 .student b { font-family: var(--display); font-weight: 400; font-size: 1.6rem; letter-spacing: .03em; }
 .student.add { border-style: dashed; box-shadow: none; background: transparent; }
+.start-pick { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; max-width: 640px; margin: 0 auto; width: 100%; }
+.start-btn { border: 3px solid var(--line); border-radius: var(--radius); box-shadow: 4px 4px 0 var(--line); padding: 20px 16px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; transition: transform .1s; color: var(--ink); }
+.start-btn:hover { transform: translate(-2px,-2px); }
+.start-btn .big-emo { font-size: 2.6rem; line-height: 1; }
+.start-btn b { font-family: var(--display); font-weight: 400; font-size: 1.9rem; letter-spacing: .03em; }
+.start-btn.new { background: var(--gold-soft); }
+.start-btn.back { background: var(--panel); }
+.steps { font-weight: 800; font-size: .9rem; opacity: .75; }
+.pin-wrap { display: flex; gap: 8px; align-items: center; }
+.pin-wrap input { flex: 1; min-width: 0; }
 .pinbox { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
 .pin-dots { display: flex; gap: 12px; }
 .pin-dots i { width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--line); }
@@ -2116,7 +2126,7 @@ function joinLink(code) { return location.origin + location.pathname + "?join=" 
 function shareText(code, name) {
   const c = cleanCode(code);
   return "Join " + (name ? "“" + name + "”" : "our class") + " on Hero Academy, the free quiz game for CBSE Class 4 and Cambridge Grade 3! " +
-    "Open " + joinLink(c) + " and tap “Join my class”. Class code: " + c;
+    "Open " + joinLink(c) + " and tap “Register”. Class code: " + c;
 }
 async function copyText(t, msg) {
   try { await navigator.clipboard.writeText(t); toast(msg); }
@@ -2310,11 +2320,11 @@ function avatarPicker() {
 function field(label, input, hint) { return h("label", null, label, input, hint ? h("span", { class: "note", style: "font-weight:600" }, hint) : null); }
 function codeInput() { return h("input", { type: "text", maxlength: "12", autocomplete: "off", autocapitalize: "characters", placeholder: "e.g. K7P2QX", value: lastCode(), style: "text-transform:uppercase" }); }
 function pinInput(optional) { return h("input", { type: "password", inputmode: "numeric", maxlength: "4", autocomplete: "off", placeholder: optional ? "4 numbers, or leave empty" : "4 numbers" }); }
-function formPanel(title, kicker, fields, submitLabel, onSubmit) {
+function formPanel(title, kicker, fields, submitLabel, onSubmit, onBack) {
   const err = h("p", { class: "note", role: "alert", style: "color:var(--red);margin:0" });
   const btn = h("button", { class: "btn primary", type: "submit" }, submitLabel);
   const form = h("form", { class: "form", style: "margin-top:14px" }, fields, err,
-    h("div", { class: "row" }, btn, h("button", { class: "btn ghost", type: "button", onclick: () => { resetLogin(); render(false); } }, "Cancel")));
+    h("div", { class: "row" }, btn, h("button", { class: "btn ghost", type: "button", onclick: onBack || (() => { resetLogin(); render(false); }) }, onBack ? "← Back" : "Cancel")));
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (btn.disabled) return;
@@ -2332,33 +2342,69 @@ function curField() {
   draw();
   return box;
 }
+// A 4-number PIN box with a "Show" button, so children type it once and can check it.
+function pinField(label, input, hint) {
+  const eye = h("button", { class: "btn ghost", type: "button", style: "padding:6px 12px", "aria-pressed": "false", onclick: () => {
+    const show = input.type === "password"; input.type = show ? "text" : "password";
+    eye.textContent = show ? "🙈 Hide" : "👁 Show"; eye.setAttribute("aria-pressed", String(show));
+  } }, "👁 Show");
+  return h("label", null, label, h("div", { class: "pin-wrap" }, input, eye), hint ? h("span", { class: "note", style: "font-weight:600" }, hint) : null);
+}
+const nameInput = (ph) => h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: ph || "e.g. Meera" });
+// Register, step 1 of 2: class code and name. Step 2 of 2: board and grade, picture, PIN.
 function JoinForm() {
-  const code = codeInput(), name = h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: "e.g. Meera" }), pin = pinInput(false), pin2 = pinInput(false);
-  return formPanel("Join your class", "Online · plays on any device", [
-    field("Class code", code, "Ask the friend or parent who shared this game."),
-    field("Your name", name), avatarPicker(), curField(),
-    field("Make a secret 4-number PIN", pin, "You'll need it to log in on another computer or phone."),
-    field("Type the PIN again", pin2)
-  ], "✓ Join & start", async (fail) => {
-    const c = code.value.trim().toUpperCase(), n = name.value.trim(), p = pin.value.trim();
+  const L = loginState, R = L.reg || (L.reg = { code: lastCode(), name: "" });
+  if (R.step === 2) {
+    const pin = pinInput(false);
+    const panel = formPanel("Register", "Step 2 of 2 · almost done", [
+      h("p", { class: "note", style: "margin:0" }, "Hi " + R.name + "! Class " + R.code + "."),
+      curField(), avatarPicker(),
+      pinField("Make a secret 4-number PIN", pin, "You'll use it to log in. Tap 👁 Show to check it.")
+    ], "✓ Create my account", async (fail) => {
+      const p = pin.value.trim();
+      if (!L.cur) { fail("Pick what you study: your board and grade."); return; }
+      if (!/^\d{4}$/.test(p)) { fail("The PIN must be exactly 4 numbers."); pin.focus(); return; }
+      try {
+        const r = await rpc("sign_up", { p_code: R.code, p_name: R.name, p_emo: L.emo, p_pin: p });
+        track("signup", { mode: "cloud" });
+        rememberCode(r.cls);
+        login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls, mode: "cloud", token: r.token, cur: L.cur });
+      } catch (e) {
+        if (e.code === "name_taken" || e.code === "bad_class" || e.code === "bad_name") { R.step = 1; R.err = errText(e); render(false); return; }
+        fail(errText(e));
+      }
+    }, () => { R.step = 1; render(false); });
+    return panel;
+  }
+  const code = codeInput(), name = nameInput();
+  code.value = R.code || ""; name.value = R.name || "";
+  const panel = formPanel("Register", "Step 1 of 2 · I'm new here", [
+    field("Class code", code, "From the parent or teacher who shared Hero Academy."),
+    field("Your name", name, "Your first name is enough. Classmates see only its first letter.")
+  ], "Next →", async (fail) => {
+    const c = cleanCode(code.value), n = name.value.trim();
     if (!c) { fail("Type your class code."); code.focus(); return; }
     if (!n) { fail(ERRS.bad_name); name.focus(); return; }
-    if (!loginState.cur) { fail("Pick what you study: your board and grade."); return; }
-    if (!/^\d{4}$/.test(p)) { fail("The PIN must be exactly 4 numbers."); pin.focus(); return; }
-    if (p !== pin2.value.trim()) { fail("The two PINs don't match."); pin2.focus(); return; }
-    try {
-      const r = await rpc("sign_up", { p_code: c, p_name: n, p_emo: loginState.emo, p_pin: p });
-      track("signup", { mode: "cloud" });
-      rememberCode(r.cls);
-      login({ id: r.id, name: r.name, emo: r.emo, code: r.cls, cls: "Class " + r.cls, mode: "cloud", token: r.token, cur: loginState.cur });
-    } catch (e) { fail(errText(e)); }
+    try { await rpc("get_chapter", { p_token: null, p_code: c, p_cur: null, p_ch: null }); } // is it a real class?
+    catch (e) { fail(e.code === "network" ? ERRS.network : e.code === "locked" ? ERRS.locked : ERRS.bad_class); code.focus(); return; }
+    Object.assign(R, { code: c, name: n, step: 2, err: "" });
+    render(false);
   });
+  if (R.err) { panel.querySelector('[role="alert"]').textContent = R.err; R.err = ""; }
+  return panel;
 }
+// Log in: name and PIN. The class code is remembered on this device; it's asked for only the first time.
 function SignInForm() {
-  const code = codeInput(), name = h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: "The name you joined with" }), pin = pinInput(false);
-  return formPanel("Log in", "Already joined on another device", [field("Class code", code), field("Your name", name), field("Your PIN", pin)], "🔑 Log in", async (fail) => {
-    const c = code.value.trim().toUpperCase(), n = name.value.trim(), p = pin.value.trim();
-    if (!c || !n || !/^\d{4}$/.test(p)) { fail("Fill in the class code, your name and your 4-number PIN."); return; }
+  const L = loginState, known = lastCode();
+  const code = codeInput(), name = nameInput("The name you registered with"), pin = pinInput(false);
+  const codeRow = known && !L.askCode
+    ? h("p", { class: "note", style: "margin:0" }, "Class " + known + " · ", h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px", onclick: () => { L.askCode = true; render(false); } }, "Different class?"))
+    : field("Class code", code, "From the parent or teacher who shared Hero Academy.");
+  return formPanel("Log in", "Welcome back", [codeRow, field("Your name", name), pinField("Your PIN", pin)], "🔑 Log in", async (fail) => {
+    const c = known && !L.askCode ? known : cleanCode(code.value), n = name.value.trim(), p = pin.value.trim();
+    if (!c) { fail("Type your class code."); code.focus(); return; }
+    if (!n) { fail("Type your name."); name.focus(); return; }
+    if (!/^\d{4}$/.test(p)) { fail("Type your 4-number PIN."); pin.focus(); return; }
     try {
       const r = await rpc("log_in", { p_code: c, p_name: n, p_pin: p });
       rememberCode(r.cls);
@@ -2369,9 +2415,10 @@ function SignInForm() {
 function LocalForm() {
   const name = h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: "e.g. Meera" }), pin = pinInput(true);
   const code = h("input", { type: "text", maxlength: "12", autocomplete: "off", autocapitalize: "characters", placeholder: "e.g. HERO42" });
-  return formPanel("Play on this device only", "Progress stays on this device", [
+  code.value = lastCode();
+  return formPanel("Play offline", "Saved on this device only", [
     h("p", { class: "note", style: "margin:0" }, "Progress is kept on this computer, even after you close the browser or restart. It won't show up on other devices or on the class leaderboard. Use Parents › Backup to copy it to a file. Each chapter needs the internet the first time; after that it works offline."),
-    field("Your name", name), field("Class code (from your parent or teacher)", code), avatarPicker(), curField(), field("PIN (optional)", pin)
+    field("Your name", name), field("Class code (from your parent or teacher)", code), avatarPicker(), curField(), pinField("PIN (optional)", pin)
   ], "✓ Save & start", async (fail) => {
     const n = name.value.trim(), p = pin.value.trim();
     if (!n) { fail(ERRS.bad_name); name.focus(); return; }
@@ -2416,23 +2463,26 @@ function Login() {
     if (st.mode === "cloud" && st.token) { login(st); return; }
     if (st.mode === "cloud" || st.pin) { L.pinFor = st.id; L.entered = ""; L.err = ""; render(false); } else login(st);
   };
-  const choice = (emo, title, sub, step) => h("button", { class: "student add", type: "button", onclick: () => { L.step = step; L.emo = "🦸"; render(false); } },
-    h("span", { class: "av" }, emo), h("b", null, title), h("span", { class: "note" }, sub));
+  const open = (step) => () => { L.step = step; L.emo = "🦸"; L.reg = null; L.askCode = false; render(false); };
+  const start = (cls, emo, title, sub, step) => h("button", { class: "start-btn " + cls, type: "button", onclick: open(step) },
+    h("span", { class: "big-emo" }, emo), h("b", null, title), h("span", { class: "note", style: "margin:0" }, sub));
   return h("div", { class: "wrap", style: "padding:0" },
     h("section", { class: "panel login-head" },
       buddy("happy"),
       h("h1", null, "Who's studying today?"),
-      h("p", { class: "note", style: "margin:0" }, roster.length ? "Tap your name to log in." : "🇮🇳 CBSE Class 4 and 🇸🇬 Cambridge Primary Grade 3 · pick your own board and grade")),
+      h("p", { class: "note", style: "margin:0" }, roster.length ? "Tap your picture to play." : "🇮🇳 CBSE Class 4 and 🇸🇬 Cambridge Primary Grade 3 · pick your own board and grade")),
     roster.length ? h("div", { class: "students" },
       roster.map((st) => h("button", { class: "student", type: "button", onclick: () => tap(st) },
         h("span", { class: "av" }, st.emo || "🙂"), h("b", null, st.name),
         h("span", { class: "note" }, st.mode === "cloud" ? "☁️ Class " + st.code : "💾 This device"),
         (st.mode === "cloud" && !st.token) || st.pin ? h("span", { class: "note" }, "🔒 PIN") : null))) : null,
-    h("div", { class: "section-title" }, h("h2", null, roster.length ? "Someone new?" : "Let's get started")),
-    h("div", { class: "students" },
-      choice("➕", "Join my class", "New player · online", "join"),
-      choice("🔑", "Log in", "Joined on another device", "signin"),
-      choice("💾", "Play offline", "Saved on this device only", "local")),
+    h("div", { class: "section-title" }, h("h2", null, roster.length ? "Someone else?" : "Let's get started")),
+    h("div", { class: "start-pick" },
+      start("new", "🆕", "Register", "I'm new here", "join"),
+      start("back", "🔑", "Log in", "I already have an account", "signin")),
+    h("p", { class: "note", style: "text-align:center;margin:4px 0 0" },
+      h("button", { class: "btn ghost", type: "button", onclick: open("local") }, "💾 Play offline"),
+      " · No account, saved on this device only"),
     h("p", { class: "note", style: "text-align:center;margin:4px 0 0" },
       h("button", { class: "btn ghost", type: "button", onclick: () => { L.step = "makeclass"; L.made = null; render(false); } }, "🏫 Parents & teachers: create a class"),
       " ",
@@ -2450,10 +2500,10 @@ function MakeClassForm() {
       h("h2", { style: "font-size:1.8rem" }, "“" + L.made.name + "” is ready!"),
       h("p", { class: "note", style: "margin:0" }, "Share this class code with the children and their parents:"),
       h("p", { style: "font-size:2.6rem;font-weight:900;letter-spacing:.15em;margin:4px 0" }, code),
-      h("p", { class: "note", style: "margin:0;max-width:46ch" }, "Share the link: it opens “Join my class” with the code filled in. They just add their name and a PIN. Keep your teacher PIN safe: it will be used to manage this class."),
+      h("p", { class: "note", style: "margin:0;max-width:46ch" }, "Share the link: it opens “Register” with the code filled in. They just add their name and a PIN. Keep your teacher PIN safe: it will be used to manage this class."),
       ShareRow(code, L.made.name),
       h("div", { class: "row", style: "justify-content:center" },
-        h("button", { class: "btn", type: "button", onclick: () => { rememberCode(code); resetLogin(); loginState.step = "join"; render(false); } }, "➕ Join this class now"),
+        h("button", { class: "btn", type: "button", onclick: () => { rememberCode(code); resetLogin(); loginState.step = "join"; render(false); } }, "➕ Register in this class"),
         h("button", { class: "btn ghost", type: "button", onclick: () => { resetLogin(); render(false); } }, "Done")));
   }
   const key = h("input", { type: "password", autocomplete: "off", maxlength: "20", placeholder: "From the person who runs this app" });
@@ -2675,7 +2725,7 @@ document.addEventListener("keydown", (e) => {
   let last = null;
   try { last = localStorage.getItem("ca-who"); } catch (e) {}
   const st = roster.find((x) => x.id === last && (x.mode === "local" || x.token));
-  // A shared link (?join=CODE) fills in the class code and opens "Join my class".
+  // A shared link (?join=CODE) fills in the class code and opens "Register".
   let joinCode = "";
   try { joinCode = cleanCode(new URLSearchParams(location.search).get("join")); } catch (e) {}
   track("app_open", { os: osName(), installed: isInstalled(), w: Math.round(innerWidth), lang: (navigator.language || "").slice(0, 10), join: !!joinCode });

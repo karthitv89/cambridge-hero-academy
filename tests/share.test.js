@@ -1,4 +1,4 @@
-// Share class: an invite link that opens "Join my class" with the class code filled in.
+// Share class: an invite link that opens "Register" with the class code filled in.
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
