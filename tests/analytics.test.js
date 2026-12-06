@@ -51,7 +51,7 @@ test("the dashboard is not linked from the game and is hidden from search engine
 });
 
 test("the dashboard gets data only through the key-checked functions", () => {
-  assert.deepEqual([...new Set([...ADMIN_JS.matchAll(/rpc\("([a-z_]+)"/g)].map((m) => m[1]))].sort(), ["admin_export", "admin_question_text", "admin_register", "admin_stats"]);
+  assert.deepEqual([...new Set([...ADMIN_JS.matchAll(/rpc\("([a-z_]+)"/g)].map((m) => m[1]))].sort(), ["admin_clear_reports", "admin_export", "admin_question_text", "admin_register", "admin_reports", "admin_stats"]);
   assert.match(ADMIN_JS, /sessionStorage\.setItem\(KEY_STORE, k\)/, "key kept for this tab only");
   assert.ok(!/localStorage\.setItem\(KEY_STORE/.test(ADMIN_JS), "key never saved for good");
   assert.match(ADMIN_JS, /gsszlmvuxmdpunyidgpk\.supabase\.co/, "the game's own database only");

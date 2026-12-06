@@ -343,6 +343,8 @@ function render() {
       { t: "Question", v: (r) => { const q = qText[r.cur + ":" + r.qid]; return q ? q.q : r.qid; } },
       { t: "Chapter", v: (r) => { const q = qText[r.cur + ":" + r.qid]; return q ? subjName(r.cur, q.s) + " · " + q.ch : curName(r.cur); } },
       { t: "Missed", n: 1, v: (r) => fmt(r.misses) }], d.missed_questions))),
+    card("Question reports", "Questions players flagged with “This looks wrong”. No names are sent. Fix the question in the private content repo, publish, then mark it fixed here.",
+      h("div", { id: "reports" }, h("p", { class: "empty" }, "Loading…"))),
     h("div", { class: "grid2" },
       card("Classes", "Online players per class, and who was active in the last 7 days.", table([
         { t: "Class", v: (r) => h("td", null, r.name, " ", h("span", { class: "pill" }, r.code)) }, { t: "Made by", v: (r) => r.created_by || "–" },
@@ -364,9 +366,40 @@ function render() {
         { t: "Player", v: (r) => r.player || h("td", { class: "muted" }, "device " + r.device) }, { t: "Board", v: (r) => r.cur === "cbse-g4" ? "CBSE" : r.cur === "cam-g3" ? "Cambridge" : "–" },
         { t: "Details", v: detail }], recent))
   );
+  loadReports();
   // fill in question text for "most missed" once the banks load
   const curs = [...new Set(d.missed_questions.map((r) => r.cur))].filter((c) => !qText["_" + c]);
   if (curs.length) loadQuestions(curs).then(() => { if (data === d) render(); });
+}
+
+/* ---------- question reports ---------- */
+const REASON = { wrong: "answer is wrong", confusing: "confusing", spelling: "spelling", other: "something else" };
+async function loadReports() {
+  const box = $("reports"); if (!box) return;
+  let rows;
+  try { rows = await rpc("admin_reports", { p_key: key(), p_device: deviceSecret() }); }
+  catch (e) { box.replaceChildren(h("p", { class: "empty" }, "Couldn't load reports: " + e.message)); return; }
+  if (!Array.isArray(rows) || !rows.length) { box.replaceChildren(h("p", { class: "empty" }, "No reports. 🎉")); return; }
+  box.replaceChildren(table([
+    { t: "Question", v: (r) => {
+      const q = r.question;
+      if (!q) return h("td", { class: "muted" }, r.qid + " (no longer in the bank)");
+      const opts = Array.isArray(q.o) ? q.o.map((o, i) => h("li", { style: i === q.a ? "font-weight:700" : null }, o + (i === q.a ? "  ✓" : ""))) : [];
+      return h("td", null, h("div", { style: "font-weight:600" }, q.q), opts.length ? h("ol", { type: "A", style: "margin:4px 0 0" }, opts) : null,
+        typeof q.a === "string" ? h("div", null, "Answer: ", h("b", null, q.a)) : null,
+        q.w ? h("div", { class: "muted" }, "Why: " + q.w) : null);
+    } },
+    { t: "Where", v: (r) => h("td", null, curName(r.cur), h("div", { class: "muted" }, r.question ? subjName(r.cur, r.question.s) + " · " + r.question.ch : ""), h("code", null, r.qid)) },
+    { t: "Said", v: (r) => h("td", null, Object.entries(r.reasons || {}).map(([k, n]) => h("div", null, (REASON[k] || k) + (n > 1 ? " × " + n : ""))),
+      (r.answers || []).length ? h("div", { class: "muted" }, "Picked: " + r.answers.join(" | ")) : null) },
+    { t: "Reports", n: 1, v: (r) => fmt(r.n) },
+    { t: "Last", v: (r) => ago(r.last) },
+    { t: "", v: (r) => h("td", null, h("button", { type: "button", onclick: async (e) => {
+      if (!confirm("Mark " + r.qid + " as fixed? Its reports are removed.")) return;
+      e.target.disabled = true;
+      try { await rpc("admin_clear_reports", { p_key: key(), p_device: deviceSecret(), p_cur: r.cur, p_qid: r.qid }); loadReports(); }
+      catch (err) { alert("Couldn't clear: " + err.message); e.target.disabled = false; }
+    } }, "✓ Fixed")) }], rows));
 }
 
 /* ---------- toolbar ---------- */

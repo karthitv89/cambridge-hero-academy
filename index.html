@@ -488,6 +488,8 @@ html[data-theme="pup"] .kicker, html[data-theme="pup"] .power, html[data-theme="
 .lb .rank { width: 2em; text-align: center; font-weight: 900; }
 .lb .av { font-size: 1.4rem; }
 .lb b { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.rec-code{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rec-code code{font:800 1.5rem/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.08em;padding:10px 14px;border:3px dashed var(--ink,#222);border-radius:12px;background:var(--card,#fff);user-select:all}
 </style>
 
 </head>
@@ -877,7 +879,7 @@ function savePrefs() { try { localStorage.setItem("ca-prefs", JSON.stringify(pre
 
 /* ---------- profile & storage ---------- */
 function blankProfile() {
-  return { name: student ? student.name : "", theme: "", cur: "", other: {}, xp: 0, ch: {}, q: {}, streak: { n: 0, last: "" }, badges: [], secs: 0, quizzes: 0, battles: 0, practice: {}, limit: 0, breakOff: "", updated: 0 };
+  return { name: student ? student.name : "", theme: "", cur: "", other: {}, xp: 0, ch: {}, q: {}, streak: { n: 0, last: "" }, badges: [], secs: 0, quizzes: 0, battles: 0, practice: {}, fix: {}, daily: {}, limit: 0, breakOff: "", updated: 0 };
 }
 let prof = blankProfile();
 let sessions = [];
@@ -892,6 +894,8 @@ function normalise(p) {
   out.badges = Array.isArray(out.badges) ? out.badges.slice() : [];
   out.other = Object.assign({}, out.other); // progress of the other boards/grades: { curId: { ch, q, badges } }
   out.practice = Object.assign({}, out.practice); // chapters a parent queued: { curId: [chapterId, ...] }
+  out.fix = Object.assign({}, out.fix); // questions to fix: { curId: { questionId: [rightsSoFar, dueTime] } }
+  out.daily = Object.assign({}, out.daily); // daily challenge done: { curId: "2026-12-07" }
   if (![0, 20, 30, 45].includes(out.limit)) out.limit = 0; // daily screen-time limit in minutes (0 = off)
   if (!out.cur && out.updated) out.cur = LEGACY_CUR;
   delete out.starsTotal;
@@ -1202,6 +1206,27 @@ function todaySecs(sess, now) { const d = dayKey(now); return (sess || []).reduc
 // True when a parent's daily limit is used up and they haven't allowed more time today.
 function breakDue(p, sess, now) { return !!(p && p.limit > 0 && p.breakOff !== dayKey(now) && todaySecs(sess, now) >= p.limit * 60); }
 // Chapters a parent queued for this board.
+// "Fix my mistakes": a wrong answer puts the question on the list, ready at once. Right once moves it
+// 2 days ahead; right again when it comes back takes it off. A wrong answer starts it over.
+const FIX_GAP = 2 * 86400000, FIX_MAX = 300;
+function noteFix(p, curId, qid, ok, now) {
+  const m = p.fix[curId] || (p.fix[curId] = {});
+  if (!ok) {
+    m[qid] = [0, now];
+    const ids = Object.keys(m);
+    if (ids.length > FIX_MAX) ids.sort((a, b) => m[a][1] - m[b][1]).slice(0, ids.length - FIX_MAX).forEach((id) => delete m[id]);
+    return;
+  }
+  const e = m[qid];
+  if (!e || e[1] > now) return; // not on the list, or not due yet
+  if (e[0] >= 1) delete m[qid]; else m[qid] = [1, now + FIX_GAP];
+}
+function fixDue(p, curId, now) {
+  const m = (p.fix && p.fix[curId]) || {};
+  return Object.keys(m).filter((id) => m[id][1] <= now).sort((a, b) => m[a][1] - m[b][1]);
+}
+const DAILY_LEN = 5, DAILY_XP = 20;
+function dailyDone(p, curId, now) { return !!(p.daily && p.daily[curId] === dayKey(now)); }
 function practiceList(p, curId) { return (p.practice && Array.isArray(p.practice[curId])) ? p.practice[curId] : []; }
 function togglePractice(p, curId, chId) {
   const list = practiceList(p, curId).filter((x) => String(x) !== String(chId));
@@ -1415,7 +1440,7 @@ function go(v) {
   $("tab-parent").setAttribute("aria-current", v.name === "parent" || v.name === "pgate" ? "page" : "false");
   render(true);
 }
-const NO_BANK_VIEWS = ["login", "wait", "curpick", "upgrade"];
+const NO_BANK_VIEWS = ["login", "wait", "curpick", "upgrade", "recovery"];
 function render(scroll) {
   if (!student && view.name !== "login") view = { name: "login" };
   if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
@@ -1425,14 +1450,14 @@ function render(scroll) {
   if (view.name === "learn" && SCI && (!chap(view.ch) || !chapterReady(chap(view.ch)))) view = { name: "brief", ch: view.ch }; // cards not on this device yet
   if (student && prof.theme) applyTheme(prof.theme);
   renderStatus();
-  const fn = { rest: Rest, pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent, needcode: NeedCode, upgrade: Upgrade }[view.name] || Home;
+  const fn = { rest: Rest, pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent, needcode: NeedCode, upgrade: Upgrade, recovery: RecoveryView }[view.name] || Home;
   app.replaceChildren(fn(view));
   if (scroll) window.scrollTo(0, 0);
 }
 // called when synced data arrives: never rebuild a quiz or lesson mid-play
 function refresh() {
   if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
-  if (["quiz", "learn", "wait", "needcode", "upgrade"].includes(view.name)) { renderStatus(); return; }
+  if (["quiz", "learn", "wait", "needcode", "upgrade", "recovery"].includes(view.name)) { renderStatus(); return; }
   render(false);
 }
 
@@ -1452,6 +1477,12 @@ function greeting() {
   return part;
 }
 
+function fixBtn() {
+  const due = fixDue(prof, prof.cur, Date.now());
+  if (!due.length) return null;
+  return h("button", { class: "btn blue", type: "button", onclick: () => withChapters([...new Set(due.map(chIdOfQ))], () => startQuiz("fix"), { some: true }) },
+    "🩹 Fix my mistakes (" + due.length + ")");
+}
 function Home() {
   const sid = currentSubject();
   const m = suggestMission();
@@ -1475,6 +1506,11 @@ function Home() {
         h("button", { class: "btn gold", type: "button", disabled: !canBattle, title: canBattle ? "" : "Play one mission to unlock", onclick: () => withChapters(allChapters().filter((c) => chStat(c.id).plays > 0).map((c) => c.id), () => startQuiz("battle"), { some: true }) }, T.villain.btn),
         speakBtn(() => lines + (goal ? " " + goal.replace(/^\S+ /, "") : ""))
       ),
+      h("div", { class: "row", style: "margin-top:10px" },
+        fixBtn(),
+        h("button", { class: "btn", type: "button", disabled: !canBattle || dailyDone(prof, prof.cur, Date.now()), title: canBattle ? "" : "Play one mission to unlock",
+          onclick: () => withChapters(allChapters().filter((c) => chStat(c.id).plays > 0).map((c) => c.id), () => startQuiz("daily"), { some: true }) },
+          dailyDone(prof, prof.cur, Date.now()) ? "✅ Today's challenge done" : "📅 Daily challenge · " + DAILY_LEN + " questions, +" + DAILY_XP + " XP")),
       !canBattle ? h("p", { class: "note", style: "margin:8px 0 0" }, T.villain.intro) : null
     )
   );
@@ -1659,11 +1695,13 @@ function prepare(q) {
 }
 function startQuiz(mode, chId) {
   if (breakDue(prof, sessions, Date.now())) { go({ name: "rest" }); return; }
-  let pool;
-  if (mode === "battle") pool = allChapters().filter((c) => chStat(c.id).plays > 0).flatMap((c) => c.questions);
+  let pool, items;
+  if (mode === "battle" || mode === "daily") pool = allChapters().filter((c) => chStat(c.id).plays > 0).flatMap((c) => c.questions);
+  else if (mode === "fix") pool = fixDue(prof, prof.cur, Date.now()).map((id) => QINDEX[id] && QINDEX[id].q).filter(Boolean);
   else pool = chap(chId).questions;
-  if (!pool.length) { toast(CH_ERRS.network); return; }
-  const items = pick(pool, Math.min(QUIZ_LEN, pool.length), mode === "battle").map(prepare);
+  if (!pool.length) { toast(mode === "fix" ? "Nothing to fix right now. Well done!" : CH_ERRS.network); return; }
+  if (mode === "fix") items = pool.slice(0, QUIZ_LEN).sort((a, b) => a.l - b.l).map(prepare); // the oldest mistakes first
+  else items = pick(pool, Math.min(mode === "daily" ? DAILY_LEN : QUIZ_LEN, pool.length), mode !== "chapter").map(prepare);
   go({ name: "quiz", mode, ch: chId, items, i: 0, answers: [], combo: 0, bestCombo: 0, t0: Date.now(), qStart: Date.now(), active: 0, picked: [] });
   if (prefs.voice) autoRead(readQ(items[0]));
 }
@@ -1716,8 +1754,8 @@ function answerNum(v, it, typed) { if (v.answers.length > v.i) return; record(v,
 
 function Quiz(v) {
   const it = v.items[v.i], q = it.q, done = v.answers.length > v.i;
-  const battle = v.mode === "battle";
-  const c = battle ? null : chap(v.ch);
+  const battle = v.mode === "battle", mixed = battle || v.mode === "fix" || v.mode === "daily";
+  const c = mixed ? null : chap(v.ch);
   const prog = h("div", { class: "progress", "aria-label": "Question " + (v.i + 1) + " of " + v.items.length },
     v.items.map((_, i) => h("i", { class: i < v.answers.length ? (v.answers[i].ok ? "ok" : "no") : i === v.i ? "cur" : "" })));
   const comboEl = h("span", { class: "combo" + (v.combo >= 2 && done ? " pop" : ""), "aria-live": "polite" }, v.combo >= 2 ? "Combo x" + v.combo + "!" : "");
@@ -1737,7 +1775,7 @@ function Quiz(v) {
   }
   const body = h("section", { class: "panel question" },
     h("div", { class: "qmeta" },
-      h("span", { class: "kicker" }, (battle ? subj(QINDEX[q.id].c.sid).name + " Ch " + chNum(QINDEX[q.id].c) + " · " : "") + "Question " + (v.i + 1) + " of " + v.items.length),
+      h("span", { class: "kicker" }, (mixed ? subj(QINDEX[q.id].c.sid).name + " Ch " + chNum(QINDEX[q.id].c) + " · " : "") + "Question " + (v.i + 1) + " of " + v.items.length),
       h("span", { class: "lvl l" + q.l }, ["", "Warm-up", "Thinker", T.hard][q.l]),
       h("div", { class: "spacer" }),
       speakBtn(() => readQ(it))),
@@ -1745,7 +1783,8 @@ function Quiz(v) {
     q.type === "order" ? orderUI(v, it, done) : q.type === "num" ? numUI(v, it, done) : optionsUI(v, it, done),
     done ? feedbackUI(v, it) : null);
   return h("div", { class: "wrap", style: "padding:0" }, top, villain, body,
-    !battle ? h("p", { class: "note", style: "text-align:center;margin:0" }, c.emoji + " " + c.title + " · press 1–4 to answer, Enter for next") : null);
+    !mixed ? h("p", { class: "note", style: "text-align:center;margin:0" }, c.emoji + " " + c.title + " · press 1–4 to answer, Enter for next")
+      : v.mode !== "battle" ? h("p", { class: "note", style: "text-align:center;margin:0" }, (v.mode === "fix" ? "🩹 Fix my mistakes" : "📅 Daily challenge") + " · press 1–4 to answer, Enter for next") : null);
 }
 function optionsUI(v, it, done) {
   const ans = v.answers[v.i];
@@ -1784,7 +1823,29 @@ function feedbackUI(v, it) {
     h("p", { style: "font-weight:600" }, "💡 " + q.w));
   const nextBtn = h("button", { class: "btn primary big", type: "button", id: "next-btn", onclick: () => nextQ(v) }, last ? "🏁 See results" : "Next →");
   return h("div", { style: "display:flex;flex-direction:column;gap:12px" }, fb,
-    h("div", { class: "qfoot" }, speakBtn(() => (a.ok ? "Correct! " : "The answer is " + (rightText || "shown on screen") + ". ") + q.w) || h("span"), nextBtn));
+    h("div", { class: "qfoot" }, speakBtn(() => (a.ok ? "Correct! " : "The answer is " + (rightText || "shown on screen") + ". ") + q.w) || h("span"), nextBtn),
+    ReportRow(v, it));
+}
+// "This looks wrong": sends the question id, a reason and the picked option to the app's owner. No name is sent,
+// and typed answers stay on the device.
+const REPORT_REASONS = [["wrong", "The answer is wrong"], ["confusing", "It's confusing"], ["spelling", "Spelling or typing mistake"], ["other", "Something else"]];
+function ReportRow(v, it) {
+  const a = v.answers[v.i], q = it.q;
+  if (v.reported && v.reported[q.id]) return h("p", { class: "note", style: "margin:0;text-align:right" }, "🚩 Report sent");
+  const box = h("div", { class: "row", style: "justify-content:flex-end;gap:6px" });
+  const send = async (reason) => {
+    const picked = q.type === "order" ? (a.seq || []).join(" → ") : q.type === "num" ? "" : (it.opts[a.choice] || {}).text || "";
+    box.replaceChildren(h("span", { class: "note" }, "Sending…"));
+    try {
+      await rpc("report_question", { p_device: deviceId(), p_token: student.mode === "cloud" && student.token ? student.token : null, p_cur: prof.cur, p_qid: q.id, p_reason: reason, p_answer: picked });
+      (v.reported || (v.reported = {}))[q.id] = true;
+      box.replaceChildren(h("span", { class: "note" }, "🚩 Report sent"));
+    } catch (e) { box.replaceChildren(h("span", { class: "note" }, e.code === "network" ? "No internet. Try again later." : e.code === "too_many" ? "That's a lot of reports today. Try again tomorrow." : "Couldn't send it.")); }
+  };
+  box.append(h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px;font-size:.85rem", onclick: () => {
+    box.replaceChildren(h("span", { class: "note" }, "What's wrong?"), ...REPORT_REASONS.map(([k, t]) => h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px;font-size:.85rem", onclick: () => send(k) }, t)));
+  } }, "🚩 This looks wrong"));
+  return box;
 }
 function record(v, ok, extra) {
   const q = v.items[v.i].q;
@@ -1798,6 +1859,7 @@ function record(v, ok, extra) {
   if (ok) s[0]++; else s[1]++;
   s[2] = Date.now();
   prof.q[q.id] = s;
+  noteFix(prof, prof.cur, q.id, ok, Date.now());
   prof.updated = Date.now(); saveLocal(); // keep each answer even if the tab is closed mid-quiz
   blip(ok ? "ok" : "no");
   stopSpeech();
@@ -1821,11 +1883,11 @@ function nextQ(v) {
 }
 function quitQuiz(v) {
   if (v.answers.length) { prof.secs += Math.round(v.active); persist(); }
-  go(v.mode === "battle" ? { name: "home" } : { name: "brief", ch: v.ch });
+  go(v.mode === "chapter" ? { name: "brief", ch: v.ch } : { name: "home" });
 }
 function finishQuiz(v) {
   const total = v.items.length, score = v.answers.filter((a) => a.ok).length;
-  const battle = v.mode === "battle";
+  const battle = v.mode === "battle", mixed = battle || v.mode === "fix" || v.mode === "daily";
   const before = levelInfo(prof.xp).n;
   let xp = score * 10 + Math.max(0, v.bestCombo - 2) * 5 + (score === total ? 30 : 0);
   const extra = [];
@@ -1833,6 +1895,10 @@ function finishQuiz(v) {
   if (battle) {
     prof.battles = (prof.battles || 0) + 1;
     if (score >= 7) { extra.push("villain"); xp += 25; }
+  } else if (v.mode === "daily") {
+    if (!dailyDone(prof, prof.cur, Date.now())) { xp += DAILY_XP; prof.daily[prof.cur] = dayKey(Date.now()); }
+  } else if (v.mode === "fix") {
+    // nothing else to do: each answer already moved the question along the fix list
   } else {
     const s = Object.assign({}, chStat(v.ch));
     stars = starsFor(score, total);
@@ -1847,25 +1913,28 @@ function finishQuiz(v) {
   prof.secs += Math.round(v.active);
   bumpStreak();
   const fresh = awardBadges(extra);
-  const c = battle ? null : chap(v.ch);
-  persist({ ts: Date.now(), day: dayKey(Date.now()), mode: battle ? "battle" : "chapter", ch: battle ? 0 : v.ch, title: battle ? "Battle: " + T.villain.name : c.title, score, total, secs: Math.round(v.active), xp, missed: v.answers.filter((a) => !a.ok).map((a) => a.id) });
+  const c = mixed ? null : chap(v.ch);
+  persist({ ts: Date.now(), day: dayKey(Date.now()), mode: v.mode, ch: mixed ? 0 : v.ch, title: battle ? "Battle: " + T.villain.name : v.mode === "fix" ? "Fix my mistakes" : v.mode === "daily" ? "Daily challenge" : c.title, score, total, secs: Math.round(v.active), xp, missed: v.answers.filter((a) => !a.ok).map((a) => a.id) });
   const levelUp = levelInfo(prof.xp).n > before;
   if (score >= 7) { blip("win"); confetti(); }
   go({ name: "result", mode: v.mode, ch: v.ch, score, total, xp, stars, improved, fresh, levelUp, missed: v.answers.filter((a) => !a.ok), items: v.items });
 }
 
 function Result(v) {
-  const battle = v.mode === "battle";
-  const win = battle ? v.score >= 7 : v.stars >= 1;
-  const title = battle ? (win ? T.villain.win : T.villain.lose) : v.score === v.total ? T.results[4] : T.results[v.stars];
+  const battle = v.mode === "battle", fix = v.mode === "fix", daily = v.mode === "daily";
+  const win = battle ? v.score >= 7 : fix || daily ? v.score * 2 >= v.total : v.stars >= 1;
+  const left = fix ? fixDue(prof, prof.cur, Date.now()).length : 0;
+  const title = battle ? (win ? T.villain.win : T.villain.lose) : fix ? "Mistakes fixed: " + v.score + " of " + v.total : daily ? "Daily challenge done!" : v.score === v.total ? T.results[4] : T.results[v.stars];
   const line = battle
     ? (win ? `You beat ${T.villain.name} with ${v.score} hits! Your memory is super strong, ${student.name}.` : `You landed ${v.score} hits. ${T.villain.name} got away! Read the answers below and try again.`)
+    : fix ? "Each one you got right comes back in 2 days. Get it right again and it's fixed for good!" + (left ? " " + left + " more to fix now." : "")
+    : daily ? `You got ${v.score} out of ${v.total}, ${student.name}! Come back tomorrow for a new challenge.`
     : (v.stars === 0 ? `You got ${v.score} out of ${v.total}. Read the ${T.cards} again, then try once more. Practice makes perfect!` : `You got ${v.score} out of ${v.total}, ${student.name}!` + (v.improved ? " New star record!" : ""));
   const L = levelInfo(prof.xp);
   const res = h("section", { class: "panel result" },
     buddy(win ? "wow" : "sad"),
     h("h2", null, title),
-    battle ? null : h("div", { class: "bigstars", "aria-label": v.stars + " stars" }, [0, 1, 2].map((i) => h("span", { class: i < v.stars ? "" : "off" }, "⭐"))),
+    battle || fix || daily ? null : h("div", { class: "bigstars", "aria-label": v.stars + " stars" }, [0, 1, 2].map((i) => h("span", { class: i < v.stars ? "" : "off" }, "⭐"))),
     h("p", { style: "font-weight:800;font-size:1.15rem;margin:0;max-width:46ch" }, line),
     h("div", { class: "reward" },
       h("span", { class: "chip" }, "⚡ +" + v.xp + " XP"),
@@ -1873,12 +1942,12 @@ function Result(v) {
       v.levelUp ? h("span", { class: "chip", style: "background:var(--gold)" }, "🆙 Level " + L.n + ": " + L.title + "!") : null,
       v.fresh.map((b) => h("span", { class: "chip", style: "background:var(--gold-soft)" }, "🏅 " + b.emo + " " + b.name))),
     h("div", { class: "row", style: "justify-content:center;margin-top:6px" },
-      h("button", { class: "btn primary big", type: "button", onclick: () => startQuiz(v.mode, v.ch) }, battle ? T.villain.again : "🔁 Play again"),
-      battle ? null : h("button", { class: "btn blue", type: "button", onclick: () => go({ name: "learn", ch: v.ch, i: 0, t0: Date.now() }) }, "📚 " + T.cards),
-      h("button", { class: "btn", type: "button", onclick: () => go(battle ? { name: "home" } : { name: "map", sid: chap(v.ch).sid }) }, battle ? T.hq : "All missions")),
+      daily || (fix && !left) ? null : h("button", { class: "btn primary big", type: "button", onclick: () => startQuiz(v.mode, v.ch) }, battle ? T.villain.again : fix ? "🩹 Fix more" : "🔁 Play again"),
+      battle || fix || daily ? null : h("button", { class: "btn blue", type: "button", onclick: () => go({ name: "learn", ch: v.ch, i: 0, t0: Date.now() }) }, "📚 " + T.cards),
+      h("button", { class: "btn" + (daily || (fix && !left) ? " primary big" : ""), type: "button", onclick: () => go(battle || fix || daily ? { name: "home" } : { name: "map", sid: chap(v.ch).sid }) }, battle || fix || daily ? T.hq : "All missions")),
     speakBtn(() => title + " " + line),
     h("button", { class: "btn ghost", type: "button", style: "padding:4px 12px;font-size:.9rem", onclick: () => shareOut("My Hero Academy score", resultShareText({
-      battle, score: v.score, total: v.total, stars: v.stars, villain: T.villain.name, title: battle ? "" : chap(v.ch).title, badges: v.fresh.map((b) => b.name) })) }, "📤 Share my score"));
+      battle, score: v.score, total: v.total, stars: v.stars, villain: T.villain.name, title: battle ? "" : fix ? "Fix my mistakes" : daily ? "Daily challenge" : chap(v.ch).title, badges: v.fresh.map((b) => b.name) })) }, "📤 Share my score"));
   const review = v.missed.length ? h("section", { class: "panel" },
     h("div", { class: "section-title" }, h("h2", null, T.review), h("span", { class: "kicker" }, "Learn these and you'll get them next time")),
     h("div", { class: "review", style: "margin-top:12px" }, v.missed.map((a) => {
@@ -2118,6 +2187,7 @@ function ScreenTimePanel() {
 /* ---------- login & world picker ---------- */
 const AVATARS = ["🦸", "🦸‍♀️", "🧒", "👧", "👦", "🐶", "🐱", "🦊", "🐼", "🦁", "🐯", "🚀", "⚽", "🎨"];
 let loginState = { step: "list", pinFor: null, entered: "", err: "", emo: "🦸", busy: false };
+let pendingRecovery = ""; // shown once after Register or a password reset; never saved
 function resetLogin() { loginState = { step: "list", pinFor: null, entered: "", err: "", emo: "🦸", busy: false, cur: null }; }
 function lastCode() { try { return localStorage.getItem("ca-class") || ""; } catch (e) { return ""; } }
 function rememberCode(c) { try { localStorage.setItem("ca-class", c); } catch (e) {} }
@@ -2199,6 +2269,7 @@ const ERRS = {
   bad_pin: "That name or PIN isn't right. Check both and try again.",
   no_student: "That name or PIN isn't right. Check both and try again.",
   bad_login: "That username or password isn't right. Check both and try again.",
+  bad_recovery: "That username or recovery code isn't right. Check both and try again.",
   bad_username: "Pick a username of 3 to 20 small letters, numbers, dots or _ (no spaces).",
   username_taken: "That username is taken. Try adding a number, like meera.s2.",
   bad_password: "The password needs at least 6 characters, and can't be the same as the username.",
@@ -2228,6 +2299,7 @@ async function login(st) {
   if (student !== st) return;
   track("login", { mode: st.mode });
   if (st.mode === "cloud" && st.token && !st.user) { go({ name: "upgrade" }); return; } // joined before usernames
+  if (pendingRecovery) { const code = pendingRecovery; pendingRecovery = ""; go({ name: "recovery", code, next: () => continueLogin(st) }); return; }
   continueLogin(st);
 }
 async function continueLogin(st) {
@@ -2378,6 +2450,7 @@ function JoinForm() {
         track("signup", { mode: "cloud", cls: !!r.cls });
         if (r.cls) rememberCode(r.cls);
         R.pw = "";
+        pendingRecovery = r.recovery || "";
         login({ id: r.id, name: r.name, emo: r.emo, user: r.user, code: r.cls || "", cls: r.cls ? "Class " + r.cls : "Online", mode: "cloud", token: r.token, cur: L.cur });
       } catch (e) {
         if (["username_taken", "bad_username", "bad_password", "bad_full_name"].includes(e.code)) { R.step = 1; R.err = errText(e); render(false); return; }
@@ -2412,7 +2485,8 @@ function SignInForm() {
   if (L.user) user.value = L.user;
   const panel = formPanel("Log in", "Welcome back", [field("Username", user), pinField("Password", pw),
     h("p", { class: "note", style: "margin:0" }, "Joined before with a class code and a 4-number PIN? ",
-      h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px", onclick: () => { L.step = "oldsignin"; render(false); } }, "Log in the old way"))
+      h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px", onclick: () => { L.step = "oldsignin"; render(false); } }, "Log in the old way")),
+    h("p", { class: "note", style: "margin:0" }, h("button", { class: "btn ghost", type: "button", style: "padding:2px 10px", onclick: () => { L.user = user.value.trim().toLowerCase(); L.step = "forgot"; render(false); } }, "Forgot the password?"))
   ], "🔑 Log in", async (fail) => {
     const u = user.value.trim().toLowerCase(), p = pw.value;
     if (!u) { fail("Type your username."); user.focus(); return; }
@@ -2473,10 +2547,50 @@ function Upgrade(v) {
       student = Object.assign({}, student, { name: r.name, user: r.user });
       keepInRoster(student); syncWho();
       toast("All set! Next time, log in with " + r.user + ".");
-      continueLogin(student);
+      const st = student;
+      if (r.recovery) go({ name: "recovery", code: r.recovery, next: () => continueLogin(st) }); else continueLogin(student);
     } catch (e2) { err.textContent = errText(e2); btn.disabled = false; }
   });
   return h("section", { class: "panel" }, h("div", { class: "section-title" }, h("h2", null, "Pick a username and password"), h("span", { class: "kicker" }, "One-time step")), form);
+}
+// The recovery code, shown once. Only its scrambled hash is kept online; it is never saved on the device.
+function RecoveryCodeBox(code) {
+  return h("div", { class: "rec-code" },
+    h("code", { "aria-label": "Recovery code " + code.split("").join(" ") }, code),
+    h("button", { class: "btn", type: "button", onclick: () => copyText(code, "Recovery code copied. Keep it somewhere safe.") }, "📋 Copy"));
+}
+function RecoveryView(v) {
+  if (!v.code) { setTimeout(() => go({ name: "home" }), 0); return h("div"); }
+  return h("section", { class: "panel" },
+    h("div", { class: "section-title" }, h("h2", null, "Save your recovery code"), h("span", { class: "kicker" }, "For a grown-up")),
+    h("p", { style: "margin:10px 0" }, "If the password is ever forgotten, this code lets you set a new one. Write it down or take a photo, and keep it somewhere safe. It is shown only now."),
+    RecoveryCodeBox(v.code),
+    h("p", { class: "note", style: "margin:10px 0" }, "Lost it? A parent can make a new one on the Parents page."),
+    h("div", { class: "row" }, h("button", { class: "btn primary big", type: "button", onclick: () => { const n = v.next; v.code = ""; n ? n() : go({ name: "home" }); } }, "✓ I've saved it, continue")));
+}
+// Forgotten password: username, recovery code and a new password. Every device is logged out.
+function ForgotForm() {
+  const L = loginState;
+  const user = h("input", { type: "text", maxlength: "20", autocomplete: "username", autocapitalize: "none", spellcheck: "false", placeholder: "Your username" });
+  const rc = h("input", { type: "text", maxlength: "20", autocomplete: "off", autocapitalize: "characters", spellcheck: "false", placeholder: "e.g. ABCD-EFGH-JKMN", style: "text-transform:uppercase" });
+  const pw = h("input", { type: "password", maxlength: "64", autocomplete: "new-password", placeholder: "At least 6 letters or numbers" });
+  if (L.user) user.value = L.user;
+  return formPanel("Forgot the password?", "Use the recovery code", [
+    h("p", { class: "note", style: "margin:0" }, "You got a recovery code when the account was made. No code? Log in on a device that is still logged in, and change the password on the Parents page."),
+    field("Username", user), field("Recovery code", rc), pinField("New password", pw, "At least 6 characters.")
+  ], "🔑 Set new password", async (fail) => {
+    const u = user.value.trim().toLowerCase(), c = rc.value.trim(), p = pw.value;
+    if (!u) { fail("Type your username."); user.focus(); return; }
+    if (c.replace(/[^A-Za-z0-9]/g, "").length !== 12) { fail("The recovery code has 12 letters and numbers."); rc.focus(); return; }
+    if (p.length < 6 || p.toLowerCase() === u) { fail(ERRS.bad_password); pw.focus(); return; }
+    try {
+      const r = await rpc("reset_password", { p_username: u, p_code: c, p_password: p });
+      if (r.cls) rememberCode(r.cls);
+      pendingRecovery = r.recovery || "";
+      toast("New password saved.");
+      login({ id: r.id, name: r.name, emo: r.emo, user: r.user, code: r.cls || "", cls: r.cls ? "Class " + r.cls : "Online", mode: "cloud", token: r.token });
+    } catch (e) { fail(errText(e)); }
+  }, () => { L.step = "signin"; render(false); });
 }
 function LocalForm() {
   const name = h("input", { type: "text", maxlength: "20", autocomplete: "off", placeholder: "e.g. Meera" }), pin = pinInput(true);
@@ -2523,6 +2637,7 @@ function Login() {
   if (L.step === "join") return JoinForm();
   if (L.step === "signin") return SignInForm();
   if (L.step === "oldsignin") return OldSignInForm();
+  if (L.step === "forgot") return ForgotForm();
   if (L.step === "local") return LocalForm();
   if (L.step === "makeclass") return MakeClassForm();
   const tap = (old) => {
@@ -2690,10 +2805,35 @@ function AccountPanel() {
       keepInRoster(student); toast("Joined class " + r.cls + "!"); render(false);
     } catch (e) { toast(e.code === "bad_token" ? "Log in again first." : errText(e)); }
   };
+  const full = h("input", { type: "text", maxlength: "60", autocomplete: "off", value: student.name || "" });
+  const user = h("input", { type: "text", maxlength: "20", autocomplete: "off", autocapitalize: "none", spellcheck: "false", value: student.user || "" });
+  const saveNames = async () => {
+    const f = full.value.trim().replace(/\s+/g, " "), u = user.value.trim().toLowerCase();
+    if (f.length < 2) { toast(ERRS.bad_full_name); return; }
+    if (!/^[a-z0-9_.]{3,20}$/.test(u)) { toast(ERRS.bad_username); return; }
+    if (f === student.name && u === student.user) { toast("Nothing changed."); return; }
+    try {
+      const r = await rpc("change_account", { p_token: student.token, p_username: u, p_full_name: f });
+      student = Object.assign({}, student, { name: r.name, user: r.user });
+      prof.name = r.name; persist();
+      keepInRoster(student); syncWho(); toast("Saved. Log in with " + r.user + " from now on."); render(false);
+    } catch (e) { toast(e.code === "bad_token" ? "Log in again first." : errText(e)); }
+  };
+  const recBox = h("div", { style: "margin-top:10px" },
+    h("button", { class: "btn ghost", type: "button", onclick: async () => {
+      if (!confirm("Make a new recovery code? The old one will stop working.")) return;
+      try {
+        const r = await rpc("new_recovery_code", { p_token: student.token });
+        recBox.replaceChildren(h("p", { class: "note", style: "margin:0 0 6px" }, "New recovery code for " + student.user + ". Write it down: it is shown only now."), RecoveryCodeBox(r.recovery));
+      } catch (e) { toast(e.code === "bad_token" ? "Log in again first." : errText(e)); }
+    } }, "🗝️ Make a new recovery code"),
+    h("span", { class: "note", style: "margin-left:6px" }, "For a forgotten password. Making a new one stops the old one working."));
   return h("section", { class: "panel" },
     h("div", { class: "section-title" }, h("h2", null, "Account"), h("span", { class: "kicker" }, student.code ? "Online · class " + student.code : "Online · no class yet")),
     h("p", { class: "note", style: "margin:8px 0 10px" }, student.name + " logs in with the username " + student.user + " and a password. Only " + student.name.split(" ")[0] + " and you see the full name; other players see it hidden."),
-    h("div", { class: "row" }, pinField("New password", pw), h("button", { class: "btn", type: "button", onclick: savePw }, "Change password")),
+    h("div", { class: "row" }, field("Full name", full), field("Username", user), h("button", { class: "btn", type: "button", onclick: saveNames }, "Save name")),
+    h("div", { class: "row", style: "margin-top:10px" }, pinField("New password", pw), h("button", { class: "btn", type: "button", onclick: savePw }, "Change password")),
+    recBox,
     h("div", { class: "row", style: "margin-top:10px" }, field(student.code ? "Move to another class" : "Join a class (for the class leaderboard)", code),
       h("button", { class: "btn", type: "button", onclick: join }, student.code ? "Change class" : "Join class")),
     student.code ? h("div", { style: "margin:10px 0 0" }, ShareRow(student.code, "", true)) : null,
