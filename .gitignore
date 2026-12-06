@@ -1,0 +1,2 @@
+# raw timings from load-test runs (regenerated each run)
+tests/load/results-*.csv

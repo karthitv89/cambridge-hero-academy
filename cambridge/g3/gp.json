@@ -1,0 +1,60 @@
+{
+ "subject": "gp",
+ "book": "Cambridge Primary Global Perspectives Learner's Skills Book 3",
+ "units": [
+  {
+   "id": "gu1",
+   "num": 1,
+   "name": "Our world, our choices",
+   "power": "World Changer",
+   "color": "#0E9AA7",
+   "icon": "🌏"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "g1",
+   "n": 1,
+   "unit": "gu1",
+   "title": "How do we travel to school?",
+   "emoji": "🚌",
+   "mission": "Research how people travel, compare choices and think about safety and the planet.",
+   "qn": 40,
+   "cn": 5,
+   "v": "02a28ff795ef1f5b"
+  },
+  {
+   "id": "g2",
+   "n": 2,
+   "unit": "gu1",
+   "title": "Can we help children to eat well?",
+   "emoji": "🥗",
+   "mission": "Investigate healthy eating, plan balanced meals and share ideas with others.",
+   "qn": 40,
+   "cn": 5,
+   "v": "1556d5d2a3d28dbb"
+  },
+  {
+   "id": "g3",
+   "n": 3,
+   "unit": "gu1",
+   "title": "Can we learn outside school?",
+   "emoji": "🌳",
+   "mission": "Explore learning in parks, museums, kitchens and libraries, and share your experiences.",
+   "qn": 40,
+   "cn": 5,
+   "v": "643088376a0dda3b"
+  },
+  {
+   "id": "g4",
+   "n": 4,
+   "unit": "gu1",
+   "title": "How can we look after our oceans?",
+   "emoji": "🌊",
+   "mission": "Discover what harms oceans and plan actions to protect sea life.",
+   "qn": 40,
+   "cn": 5,
+   "v": "d8d5335f682f7160"
+  }
+ ]
+}

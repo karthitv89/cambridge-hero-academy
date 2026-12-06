@@ -1,0 +1,219 @@
+{
+ "subject": "maths",
+ "book": "Cambridge Primary Mathematics Learner's Book 3 (2nd edition)",
+ "units": [
+  {
+   "id": "mu1",
+   "num": 1,
+   "name": "Term 1 · Numbers, data and shapes",
+   "power": "Number Ninja",
+   "color": "#E23744",
+   "icon": "🔢"
+  },
+  {
+   "id": "mu2",
+   "num": 2,
+   "name": "Term 2 · Fractions, time and calculating",
+   "power": "Calculation Captain",
+   "color": "#2F5BEA",
+   "icon": "➗"
+  },
+  {
+   "id": "mu3",
+   "num": 3,
+   "name": "Term 3 · Measures, angles, chance and patterns",
+   "power": "Pattern Master",
+   "color": "#17955A",
+   "icon": "📐"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "n": 1,
+   "unit": "mu1",
+   "title": "Numbers to 1000",
+   "emoji": "💯",
+   "mission": "Master hundreds, tens and ones; compare, order, estimate and round.",
+   "qn": 40,
+   "cn": 5,
+   "v": "da46e134223c35c8"
+  },
+  {
+   "id": "m2",
+   "n": 2,
+   "unit": "mu1",
+   "title": "Statistics: tally charts and frequency tables",
+   "emoji": "📋",
+   "mission": "Collect data with tally marks and read frequency tables.",
+   "qn": 40,
+   "cn": 5,
+   "v": "27e5d18ba91a68bd"
+  },
+  {
+   "id": "m3",
+   "n": 3,
+   "unit": "mu1",
+   "title": "Addition, subtraction and money",
+   "emoji": "💵",
+   "mission": "Add and subtract 2- and 3-digit numbers, and work with dollars and cents.",
+   "qn": 40,
+   "cn": 5,
+   "v": "dcbb482530d27c12"
+  },
+  {
+   "id": "m4",
+   "n": 4,
+   "unit": "mu1",
+   "title": "3D shapes",
+   "emoji": "🧊",
+   "mission": "Name 3D shapes and count their faces, edges and vertices.",
+   "qn": 40,
+   "cn": 5,
+   "v": "5bbc33622ce00394"
+  },
+  {
+   "id": "m5",
+   "n": 5,
+   "unit": "mu1",
+   "title": "Multiplication and division",
+   "emoji": "✖️",
+   "mission": "Connect the 2×, 4× and 8× tables, and the 3×, 6× and 9× tables.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e127def14beb0475"
+  },
+  {
+   "id": "m6",
+   "n": 6,
+   "unit": "mu1",
+   "title": "Measurement, area and perimeter",
+   "emoji": "📏",
+   "mission": "Measure lengths, walk around shapes for perimeter, and count squares for area.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e772dd4ee99700a1"
+  },
+  {
+   "id": "m7",
+   "n": 7,
+   "unit": "mu2",
+   "title": "Fractions of shapes",
+   "emoji": "🍕",
+   "mission": "Find halves, quarters, thirds and more, and spot equivalent fractions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "276ad15e4e05875c"
+  },
+  {
+   "id": "m8",
+   "n": 8,
+   "unit": "mu2",
+   "title": "Time",
+   "emoji": "⏰",
+   "mission": "Read clocks to 5 minutes, and use days, weeks, months and years.",
+   "qn": 40,
+   "cn": 5,
+   "v": "dc3dbb496366dada"
+  },
+  {
+   "id": "m9",
+   "n": 9,
+   "unit": "mu2",
+   "title": "More addition and subtraction",
+   "emoji": "🧮",
+   "mission": "Regroup tens, reorder numbers and find complements.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6125a0297024624b"
+  },
+  {
+   "id": "m10",
+   "n": 10,
+   "unit": "mu2",
+   "title": "Graphs",
+   "emoji": "📊",
+   "mission": "Read and draw pictograms, bar charts, Venn and Carroll diagrams.",
+   "qn": 40,
+   "cn": 5,
+   "v": "942dc31a4b1eaf69"
+  },
+  {
+   "id": "m11",
+   "n": 11,
+   "unit": "mu2",
+   "title": "More multiplication and division",
+   "emoji": "🔢",
+   "mission": "Multiply by 10, use arrays, and solve trickier division.",
+   "qn": 40,
+   "cn": 5,
+   "v": "99a09d46aad7e806"
+  },
+  {
+   "id": "m12",
+   "n": 12,
+   "unit": "mu2",
+   "title": "More fractions",
+   "emoji": "🥧",
+   "mission": "Find fractions of numbers, compare them and add simple fractions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e24bcfc568eef945"
+  },
+  {
+   "id": "m13",
+   "n": 13,
+   "unit": "mu3",
+   "title": "Measure: mass, capacity and temperature",
+   "emoji": "⚖️",
+   "mission": "Weigh, pour and read thermometers like a scientist.",
+   "qn": 40,
+   "cn": 5,
+   "v": "bf4d4e81312e842b"
+  },
+  {
+   "id": "m14",
+   "n": 14,
+   "unit": "mu3",
+   "title": "Time (2): timetables",
+   "emoji": "🚌",
+   "mission": "Read timetables and work out how long journeys take.",
+   "qn": 40,
+   "cn": 5,
+   "v": "0c3c4ce36cc8ef22"
+  },
+  {
+   "id": "m15",
+   "n": 15,
+   "unit": "mu3",
+   "title": "Angles and movement",
+   "emoji": "🧭",
+   "mission": "Turn, find right angles and give directions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "fa87aed73251230f"
+  },
+  {
+   "id": "m16",
+   "n": 16,
+   "unit": "mu3",
+   "title": "Chance",
+   "emoji": "🎲",
+   "mission": "Use the language of chance: certain, likely, unlikely, impossible.",
+   "qn": 40,
+   "cn": 5,
+   "v": "b896e915c12c9cc6"
+  },
+  {
+   "id": "m17",
+   "n": 17,
+   "unit": "mu3",
+   "title": "Pattern and symmetry",
+   "emoji": "🦋",
+   "mission": "Find lines of symmetry and continue patterns.",
+   "qn": 40,
+   "cn": 5,
+   "v": "68c363fd44e2d8f3"
+  }
+ ]
+}

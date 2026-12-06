@@ -1,0 +1,183 @@
+{
+ "subject": "tamil",
+ "book": "முத்தமிழ் – Makave Pearl Series, Class 4, Term 2",
+ "units": [
+  {
+   "id": "tu6",
+   "num": 6,
+   "name": "நீதிக் கதைகள் (Stories of Justice)",
+   "power": "நீதி வீரன்",
+   "color": "#7E57C2",
+   "icon": "⚖️"
+  },
+  {
+   "id": "tu7",
+   "num": 7,
+   "name": "அறிவியலும் இயற்கையும் (Science and Nature)",
+   "power": "இயற்கைக் காவலன்",
+   "color": "#17955A",
+   "icon": "🌿"
+  },
+  {
+   "id": "tu8",
+   "num": 8,
+   "name": "நாடும் மொழியும் (Our Land and Language)",
+   "power": "மொழி மன்னன்",
+   "color": "#2F5BEA",
+   "icon": "🗣️"
+  },
+  {
+   "id": "tu9",
+   "num": 9,
+   "name": "அறிவும் உறவும் (Wisdom and Family)",
+   "power": "அறிவுச் சுடர்",
+   "color": "#E23744",
+   "icon": "💡"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "t1",
+   "n": 1,
+   "unit": "tu6",
+   "title": "திருக்குறள் கதைகள்",
+   "emoji": "📜",
+   "mission": "நான்கு கதைகள், நான்கு குறள்கள்! வள்ளுவரின் ஞானத்தைக் கற்போம். (Four stories, four kurals of Thiruvalluvar.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "81c29ab675c6781c"
+  },
+  {
+   "id": "t2",
+   "n": 2,
+   "unit": "tu6",
+   "title": "பசுவுக்குக் கிடைத்த நீதி",
+   "emoji": "🐄",
+   "mission": "ஆராய்ச்சி மணி ஒலிக்கிறது! மனுநீதிச் சோழனின் நீதியைக் காண்போம். (The justice bell rings – see King Manuneedhi's justice.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "04d113115bea2783"
+  },
+  {
+   "id": "t3",
+   "n": 3,
+   "unit": "tu6",
+   "title": "வேலைக்கேற்ற கூலி",
+   "emoji": "🪓",
+   "mission": "விறகுவெட்டிக்கு ஏன் குறைந்த கூலி? அழகாபுரி மன்னரின் புத்திசாலித்தனத்தைப் பார்! (Why do people earn different pay?)",
+   "qn": 40,
+   "cn": 5,
+   "v": "c2fe47b48d8f5d9d"
+  },
+  {
+   "id": "t4",
+   "n": 4,
+   "unit": "tu7",
+   "title": "உலா வரும் செயற்கைக்கோள்",
+   "emoji": "🛰️",
+   "mission": "வானில் சுற்றும் 'பறவைக் கப்பல்' நமக்கு என்ன செய்கிறது? பார்ப்போம்! (What does the satellite in the sky do for us?)",
+   "qn": 40,
+   "cn": 5,
+   "v": "7a61173b5b6e2e65"
+  },
+  {
+   "id": "t5",
+   "n": 5,
+   "unit": "tu7",
+   "title": "மாசில்லாத உலகம் படைப்போம்",
+   "emoji": "♻️",
+   "mission": "மின்னணுக் கழிவு அரக்கனை வெல்வோம்! தூய்மையான உலகம் படைப்போம். (Defeat the e-waste monster; make a clean world.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "5e44c33ead60d174"
+  },
+  {
+   "id": "t6",
+   "n": 6,
+   "unit": "tu7",
+   "title": "காட்டுக்குள்ளே பாட்டுப்போட்டி",
+   "emoji": "🎤",
+   "mission": "காட்டில் பாட்டுப்போட்டி! 'பாட்டு ராணி' யார்? (A singing contest in the forest – who wins?)",
+   "qn": 40,
+   "cn": 5,
+   "v": "bc3c1ba7c8664051"
+  },
+  {
+   "id": "t7",
+   "n": 7,
+   "unit": "tu8",
+   "title": "ஆனந்தம் விளையும் பூமியடி",
+   "emoji": "💃",
+   "mission": "கும்மியடிப்போம்! நம் பாரத நாட்டின் பெருமையைப் பாடுவோம். (Sing and dance the kummi for our country.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "8aab07e50afc3965"
+  },
+  {
+   "id": "t8",
+   "n": 8,
+   "unit": "tu8",
+   "title": "கணினி உலகம்",
+   "emoji": "💻",
+   "mission": "பூவிழியின் அத்தையுடன் கணினி உலகத்துக்குள் நுழைவோம்! (Enter the world of computers.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "054483179feceda5"
+  },
+  {
+   "id": "t9",
+   "n": 9,
+   "unit": "tu8",
+   "title": "மலையும் எதிரொலியும்",
+   "emoji": "⛰️",
+   "mission": "மலை உன் குரலைத் திருப்பிச் சொல்கிறது! அதன் இரகசியம் என்ன? (The mountain echoes you – what's the secret?)",
+   "qn": 40,
+   "cn": 5,
+   "v": "5bb21c83ca354493"
+  },
+  {
+   "id": "t10",
+   "n": 10,
+   "unit": "tu8",
+   "title": "எழுவாய், பயனிலை",
+   "emoji": "✍️",
+   "mission": "தொடரின் நாயகன் யார்? எழுவாயையும் பயனிலையையும் கண்டுபிடி! (Find the subject and the predicate.)",
+   "qn": 41,
+   "cn": 5,
+   "v": "f7d144f4a80329be"
+  },
+  {
+   "id": "t11",
+   "n": 11,
+   "unit": "tu9",
+   "title": "நீதிநெறி விளக்கம்",
+   "emoji": "📖",
+   "mission": "குமரகுருபரரின் பாடல் சொல்லும் கல்வியின் சிறப்பைக் கற்போம். (Learn Kumaraguruparar's poem on true learning.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "ec118c4c39263b0f"
+  },
+  {
+   "id": "t12",
+   "n": 12,
+   "unit": "tu9",
+   "title": "உறவுமுறைக் கடிதம்",
+   "emoji": "✉️",
+   "mission": "குறள்செல்வியின் கடிதத்தைப் படிப்போம்; நம் பாரம்பரிய விளையாட்டுகளை அறிவோம்! (Read a letter about traditional games.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "c8a1926c676c1c8f"
+  },
+  {
+   "id": "t13",
+   "n": 13,
+   "unit": "tu9",
+   "title": "அறிவு நிலா",
+   "emoji": "🌙",
+   "mission": "மூன்று புதிர்கள்! யார் புத்திசாலி? கவின்நிலாவின் அறிவைப் பார்! (Three riddles – who is the wisest?)",
+   "qn": 40,
+   "cn": 5,
+   "v": "0e22ef338e13323a"
+  }
+ ]
+}

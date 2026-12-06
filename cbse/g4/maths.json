@@ -1,0 +1,197 @@
+{
+ "subject": "maths",
+ "book": "Maths Mela (NCERT, Class 4)",
+ "units": [
+  {
+   "id": "mu1",
+   "name": "Shapes and Space",
+   "power": "Shape Shifter",
+   "color": "#E23744",
+   "icon": "🔷"
+  },
+  {
+   "id": "mu2",
+   "name": "Big Numbers",
+   "power": "Number Ninja",
+   "color": "#2F5BEA",
+   "icon": "🔢"
+  },
+  {
+   "id": "mu3",
+   "name": "Fractions and Measuring",
+   "power": "Measure Master",
+   "color": "#17955A",
+   "icon": "📏"
+  },
+  {
+   "id": "mu4",
+   "name": "Add, Multiply, Divide",
+   "power": "Calculator Brain",
+   "color": "#F4A100",
+   "icon": "✖️"
+  },
+  {
+   "id": "mu5",
+   "name": "Time and Data",
+   "power": "Time Keeper",
+   "color": "#7B4CE0",
+   "icon": "⏰"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "n": 1,
+   "unit": "mu1",
+   "title": "Shapes Around Us",
+   "emoji": "🧊",
+   "mission": "Crack the secrets of solids, nets, angles and circles.",
+   "qn": 40,
+   "cn": 6,
+   "v": "19b6f0ccbc01acc3"
+  },
+  {
+   "id": "m2",
+   "n": 2,
+   "unit": "mu1",
+   "title": "Hide and Seek",
+   "emoji": "🙈",
+   "mission": "Master views, grids, steps and maps like a secret agent.",
+   "qn": 40,
+   "cn": 6,
+   "v": "78506cae498daf30"
+  },
+  {
+   "id": "m3",
+   "n": 3,
+   "unit": "mu2",
+   "title": "Pattern Around Us",
+   "emoji": "🔁",
+   "mission": "Spot patterns, groups, and odd and even numbers.",
+   "qn": 40,
+   "cn": 6,
+   "v": "8617d22aaf0fa3d1"
+  },
+  {
+   "id": "m4",
+   "n": 4,
+   "unit": "mu2",
+   "title": "Thousands Around Us",
+   "emoji": "🔢",
+   "mission": "Become a master of numbers up to 9999.",
+   "qn": 40,
+   "cn": 6,
+   "v": "6db8c5ff98225f47"
+  },
+  {
+   "id": "m5",
+   "n": 5,
+   "unit": "mu3",
+   "title": "Sharing and Measuring",
+   "emoji": "🍕",
+   "mission": "Share fairly with halves, quarters and fractions.",
+   "qn": 40,
+   "cn": 6,
+   "v": "7bc7b79b4fb35e7e"
+  },
+  {
+   "id": "m6",
+   "n": 6,
+   "unit": "mu3",
+   "title": "Measuring Length",
+   "emoji": "📏",
+   "mission": "Measure heights, jumps and boundaries in metres and centimetres.",
+   "qn": 40,
+   "cn": 6,
+   "v": "289c70e0d519e7cf"
+  },
+  {
+   "id": "m7",
+   "n": 7,
+   "unit": "mu4",
+   "title": "The Cleanest Village",
+   "emoji": "🛒",
+   "mission": "Shop, add, subtract and give change like a pro.",
+   "qn": 40,
+   "cn": 6,
+   "v": "559daa3da7b996d5"
+  },
+  {
+   "id": "m8",
+   "n": 8,
+   "unit": "mu3",
+   "title": "Weigh it, Pour it",
+   "emoji": "⚖️",
+   "mission": "Weigh sweets and pour oil with kilograms and litres.",
+   "qn": 40,
+   "cn": 6,
+   "v": "8d1e5595afd1aa88"
+  },
+  {
+   "id": "m9",
+   "n": 9,
+   "unit": "mu4",
+   "title": "Equal Groups",
+   "emoji": "🐸",
+   "mission": "Jump with frogs and rabbits to master times and sharing.",
+   "qn": 40,
+   "cn": 6,
+   "v": "31b01359c5f49f61"
+  },
+  {
+   "id": "m10",
+   "n": 10,
+   "unit": "mu2",
+   "title": "Elephants, Tigers and Leopards",
+   "emoji": "🐯",
+   "mission": "Count wild animals with big additions and subtractions.",
+   "qn": 40,
+   "cn": 6,
+   "v": "3883a78c0aff82ec"
+  },
+  {
+   "id": "m11",
+   "n": 11,
+   "unit": "mu1",
+   "title": "Fun with Symmetry",
+   "emoji": "🦋",
+   "mission": "Fold, mirror and tile your way to symmetry power.",
+   "qn": 40,
+   "cn": 6,
+   "v": "eb0612645e8f2467"
+  },
+  {
+   "id": "m12",
+   "n": 12,
+   "unit": "mu5",
+   "title": "Ticking Clocks and Turning Calendar",
+   "emoji": "⏰",
+   "mission": "Master hours, minutes, days and leap years.",
+   "qn": 40,
+   "cn": 6,
+   "v": "0f1fc559898ac2c2"
+  },
+  {
+   "id": "m13",
+   "n": 13,
+   "unit": "mu4",
+   "title": "The Transport Museum",
+   "emoji": "🚂",
+   "mission": "Ride trains and buses with big multiplication and division.",
+   "qn": 40,
+   "cn": 6,
+   "v": "6dae408d784f3992"
+  },
+  {
+   "id": "m14",
+   "n": 14,
+   "unit": "mu5",
+   "title": "Data Handling",
+   "emoji": "📊",
+   "mission": "Run surveys and read tallies and pictographs.",
+   "qn": 40,
+   "cn": 6,
+   "v": "d2f4c67bc5619e76"
+  }
+ ]
+}

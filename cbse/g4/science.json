@@ -1,0 +1,143 @@
+{
+ "subject": "science",
+ "book": "Our Wondrous World (NCERT EVS, Class 4)",
+ "units": [
+  {
+   "id": 1,
+   "name": "Our Community",
+   "power": "Team Power",
+   "color": "#E63946",
+   "icon": "🤝"
+  },
+  {
+   "id": 2,
+   "name": "Life Around Us",
+   "power": "Nature Sense",
+   "color": "#2A9D5C",
+   "icon": "🌿"
+  },
+  {
+   "id": 3,
+   "name": "Health and Well-being",
+   "power": "Super Strength",
+   "color": "#F4A100",
+   "icon": "💪"
+  },
+  {
+   "id": 4,
+   "name": "Things Around Us",
+   "power": "Gadget Genius",
+   "color": "#3A6FF7",
+   "icon": "⚙️"
+  },
+  {
+   "id": 5,
+   "name": "Our Environment",
+   "power": "Sky Vision",
+   "color": "#7B4CE0",
+   "icon": "🔭"
+  }
+ ],
+ "chapters": [
+  {
+   "id": 1,
+   "unit": 1,
+   "title": "Living Together",
+   "emoji": "🏘️",
+   "mission": "Discover how people in a community help each other.",
+   "qn": 40,
+   "cn": 6,
+   "v": "8d053d5543b5e6d4"
+  },
+  {
+   "id": 2,
+   "unit": 1,
+   "title": "Exploring Our Neighbourhood",
+   "emoji": "🗺️",
+   "mission": "Explore the post office, the bank, roads and directions.",
+   "qn": 40,
+   "cn": 6,
+   "v": "ce200d0cf9ed672c"
+  },
+  {
+   "id": 3,
+   "unit": 2,
+   "title": "Nature Trail",
+   "emoji": "🦜",
+   "mission": "Explore the Pachmarhi forest with Abha Didi.",
+   "qn": 40,
+   "cn": 6,
+   "v": "d7b4d47daf592e45"
+  },
+  {
+   "id": 4,
+   "unit": 2,
+   "title": "Growing Up With Nature",
+   "emoji": "🌺",
+   "mission": "Learn how villages live in harmony with nature.",
+   "qn": 40,
+   "cn": 6,
+   "v": "8fb367061aee0ad4"
+  },
+  {
+   "id": 5,
+   "unit": 3,
+   "title": "Food for Health",
+   "emoji": "🥗",
+   "mission": "Power up with the six tastes and the food groups.",
+   "qn": 41,
+   "cn": 6,
+   "v": "b18c2fbdd25584a3"
+  },
+  {
+   "id": 6,
+   "unit": 3,
+   "title": "Happy and Healthy Living",
+   "emoji": "😊",
+   "mission": "Learn the secrets of a strong, happy and safe hero.",
+   "qn": 40,
+   "cn": 6,
+   "v": "6b814e97cee23386"
+  },
+  {
+   "id": 7,
+   "unit": 4,
+   "title": "How Things Work",
+   "emoji": "🌀",
+   "mission": "Test spinners, floating and sinking like a gadget genius.",
+   "qn": 40,
+   "cn": 6,
+   "v": "226a8f7ce1d370a1"
+  },
+  {
+   "id": 8,
+   "unit": 4,
+   "title": "How Things are Made",
+   "emoji": "📄",
+   "mission": "Make recycled paper and master the 5 Rs.",
+   "qn": 40,
+   "cn": 6,
+   "v": "84f7ed7a1557d1aa"
+  },
+  {
+   "id": 9,
+   "unit": 5,
+   "title": "Different Lands, Different Lives",
+   "emoji": "🏔️",
+   "mission": "Travel to mountains, deserts, coasts and plains.",
+   "qn": 41,
+   "cn": 6,
+   "v": "82484d06d74c34da"
+  },
+  {
+   "id": 10,
+   "unit": 5,
+   "title": "Our Sky",
+   "emoji": "🌙",
+   "mission": "Study the Sun, Moon, stars and shadows with Sky Vision.",
+   "qn": 40,
+   "cn": 6,
+   "v": "c1c1ac7ddd2edc10"
+  }
+ ]
+}

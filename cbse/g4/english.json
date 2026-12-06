@@ -1,0 +1,168 @@
+{
+ "subject": "english",
+ "book": "Santoor (NCERT English, Class 4)",
+ "units": [
+  {
+   "id": "eu1",
+   "name": "My Land",
+   "power": "Kind Heart",
+   "color": "#E23744",
+   "icon": "🤝"
+  },
+  {
+   "id": "eu2",
+   "name": "My Beautiful World",
+   "power": "Story Seeker",
+   "color": "#17955A",
+   "icon": "🌍"
+  },
+  {
+   "id": "eu3",
+   "name": "Fun with Games",
+   "power": "Game Changer",
+   "color": "#2F5BEA",
+   "icon": "🏑"
+  },
+  {
+   "id": "eu4",
+   "name": "Up High",
+   "power": "Sky Climber",
+   "color": "#7B4CE0",
+   "icon": "🏔️"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "e1",
+   "n": 1,
+   "unit": "eu1",
+   "title": "Together We Can",
+   "emoji": "🤝",
+   "mission": "Discover teamwork, collective nouns and words for places.",
+   "qn": 40,
+   "cn": 5,
+   "v": "345f7764e5339285"
+  },
+  {
+   "id": "e2",
+   "n": 2,
+   "unit": "eu1",
+   "title": "The Tinkling Bells",
+   "emoji": "🔔",
+   "mission": "Learn about honesty with Chinna and his tinkling bells.",
+   "qn": 40,
+   "cn": 5,
+   "v": "d8015ffc6ba456f8"
+  },
+  {
+   "id": "e3",
+   "n": 3,
+   "unit": "eu1",
+   "title": "Be Smart, Be Safe",
+   "emoji": "🚦",
+   "mission": "Become a road-safety hero and learn countable nouns.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9672b3431dfe69d2"
+  },
+  {
+   "id": "e4",
+   "n": 4,
+   "unit": "eu2",
+   "title": "One Thing at a Time",
+   "emoji": "🎯",
+   "mission": "Learn the poem about focus, and find its rhyming words.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8df44337b5e24514"
+  },
+  {
+   "id": "e5",
+   "n": 5,
+   "unit": "eu2",
+   "title": "The Old Stag",
+   "emoji": "🦌",
+   "mission": "Learn from the kind old stag, and master words that end in -ly.",
+   "qn": 40,
+   "cn": 5,
+   "v": "4fd024028407b74e"
+  },
+  {
+   "id": "e6",
+   "n": 6,
+   "unit": "eu2",
+   "title": "Braille",
+   "emoji": "👆",
+   "mission": "Discover how people read with their fingertips.",
+   "qn": 40,
+   "cn": 5,
+   "v": "fbcd4ae7b942fec7"
+  },
+  {
+   "id": "e7",
+   "n": 7,
+   "unit": "eu3",
+   "title": "Fit Body, Fit Mind, Fit Nation",
+   "emoji": "🏑",
+   "mission": "Meet Active Anant and Graceful Geeta, and play with describing words.",
+   "qn": 40,
+   "cn": 5,
+   "v": "0e4746a2189f0063"
+  },
+  {
+   "id": "e8",
+   "n": 8,
+   "unit": "eu3",
+   "title": "The Lagori Champions",
+   "emoji": "🥏",
+   "mission": "Play Lagori with the Sundarpur Tigers and sort out word order.",
+   "qn": 40,
+   "cn": 5,
+   "v": "d7cb81ec466d071c"
+  },
+  {
+   "id": "e9",
+   "n": 9,
+   "unit": "eu3",
+   "title": "Hekko",
+   "emoji": "🐯",
+   "mission": "Learn Nagaland's tiger game, homophones and past-tense verbs.",
+   "qn": 40,
+   "cn": 5,
+   "v": "62480373564bf853"
+  },
+  {
+   "id": "e10",
+   "n": 10,
+   "unit": "eu4",
+   "title": "The Swing",
+   "emoji": "🎠",
+   "mission": "Swing high with the poem and spot nouns, verbs and prepositions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "09be9a674bede858"
+  },
+  {
+   "id": "e11",
+   "n": 11,
+   "unit": "eu4",
+   "title": "A Journey to the Magical Mountains",
+   "emoji": "🏔️",
+   "mission": "Trek with Minam and her grandfather, and join sentences with and, but, because.",
+   "qn": 40,
+   "cn": 5,
+   "v": "844eec8a431ad761"
+  },
+  {
+   "id": "e12",
+   "n": 12,
+   "unit": "eu4",
+   "title": "Maheshwar",
+   "emoji": "🏰",
+   "mission": "Visit Queen Ahilya Bai's fort on the Narmada, and learn a, an and the.",
+   "qn": 40,
+   "cn": 5,
+   "v": "27996deb538e8d1f"
+  }
+ ]
+}

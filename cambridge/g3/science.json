@@ -1,0 +1,331 @@
+{
+ "subject": "science",
+ "book": "Cambridge Primary Science Learner's Book 3 (2nd edition)",
+ "units": [
+  {
+   "id": "su1",
+   "num": 1,
+   "name": "Plants are living things",
+   "power": "Green Guardian",
+   "color": "#17955A",
+   "icon": "🌱"
+  },
+  {
+   "id": "su2",
+   "num": 2,
+   "name": "Mixing materials",
+   "power": "Potion Master",
+   "color": "#7E57C2",
+   "icon": "🧪"
+  },
+  {
+   "id": "su3",
+   "num": 3,
+   "name": "Light and shadows",
+   "power": "Shadow Shifter",
+   "color": "#F29D0A",
+   "icon": "🔦"
+  },
+  {
+   "id": "su4",
+   "num": 4,
+   "name": "Staying alive",
+   "power": "Life Defender",
+   "color": "#E23744",
+   "icon": "❤️"
+  },
+  {
+   "id": "su5",
+   "num": 5,
+   "name": "Forces and magnets",
+   "power": "Force Field",
+   "color": "#2F5BEA",
+   "icon": "🧲"
+  },
+  {
+   "id": "su6",
+   "num": 6,
+   "name": "The Earth and the Moon",
+   "power": "Space Ranger",
+   "color": "#1D2B64",
+   "icon": "🌙"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "s1",
+   "n": 1,
+   "unit": "su1",
+   "title": "Alive or not alive?",
+   "emoji": "🔍",
+   "mission": "Find out how scientists decide if something is alive.",
+   "qn": 40,
+   "cn": 5,
+   "v": "ff846e9b575c26d1"
+  },
+  {
+   "id": "s2",
+   "n": 2,
+   "unit": "su1",
+   "title": "Plant parts",
+   "emoji": "🌻",
+   "mission": "Meet the roots, stem, leaves and flowers, and the job each one does.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e95ba5994e277666"
+  },
+  {
+   "id": "s3",
+   "n": 3,
+   "unit": "su1",
+   "title": "Plants and light",
+   "emoji": "☀️",
+   "mission": "Test what happens to plants with and without light.",
+   "qn": 40,
+   "cn": 5,
+   "v": "706e4fb0bcc4b642"
+  },
+  {
+   "id": "s4",
+   "n": 4,
+   "unit": "su1",
+   "title": "Plants need water and the right temperature",
+   "emoji": "💧",
+   "mission": "Discover how water and warmth help plants grow.",
+   "qn": 40,
+   "cn": 5,
+   "v": "12371c6efdcadb51"
+  },
+  {
+   "id": "s5",
+   "n": 5,
+   "unit": "su2",
+   "title": "Solids, liquids and gases",
+   "emoji": "🧊",
+   "mission": "Sort materials into solids, liquids and gases.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8ff8ef81bf7d781e"
+  },
+  {
+   "id": "s6",
+   "n": 6,
+   "unit": "su2",
+   "title": "Separating mixtures",
+   "emoji": "🥣",
+   "mission": "Learn to separate mixed-up materials like a scientist.",
+   "qn": 40,
+   "cn": 5,
+   "v": "49ba8e03c7e00671"
+  },
+  {
+   "id": "s7",
+   "n": 7,
+   "unit": "su2",
+   "title": "Dissolving materials",
+   "emoji": "🥤",
+   "mission": "Find out which materials vanish into water, and where they go.",
+   "qn": 40,
+   "cn": 5,
+   "v": "a9ea26905f7c7a71"
+  },
+  {
+   "id": "s8",
+   "n": 8,
+   "unit": "su2",
+   "title": "Filtering",
+   "emoji": "☕",
+   "mission": "Use filters to clean muddy water and catch sand.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2c908d3b4a242cf0"
+  },
+  {
+   "id": "s9",
+   "n": 9,
+   "unit": "su2",
+   "title": "Separating materials from rocks",
+   "emoji": "⛏️",
+   "mission": "See how useful materials like salt and metals are taken out of rocks.",
+   "qn": 40,
+   "cn": 5,
+   "v": "5e660165110fbee2"
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "unit": "su3",
+   "title": "Shadows",
+   "emoji": "👤",
+   "mission": "Find out how shadows are made.",
+   "qn": 40,
+   "cn": 5,
+   "v": "ed59936f651b26d4"
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "unit": "su3",
+   "title": "Changing shadows",
+   "emoji": "🌅",
+   "mission": "Make shadows grow, shrink and move around the clock.",
+   "qn": 40,
+   "cn": 5,
+   "v": "70da0b671ccebd0c"
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "unit": "su3",
+   "title": "Transparent materials",
+   "emoji": "🪟",
+   "mission": "Test which materials let light shine through.",
+   "qn": 40,
+   "cn": 5,
+   "v": "f11c33f72791e681"
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "unit": "su3",
+   "title": "Translucent materials",
+   "emoji": "🌫️",
+   "mission": "Discover the materials in between see-through and blocking.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6197c7e8fd03a803"
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "unit": "su4",
+   "title": "Human organs",
+   "emoji": "🫀",
+   "mission": "Explore the organs inside your body and what they do.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2ceb99eff5b431ab"
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "unit": "su4",
+   "title": "Animal groups and life cycles",
+   "emoji": "🦋",
+   "mission": "Sort animals into groups and follow their life cycles.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c2e9430ee36139fc"
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "unit": "su4",
+   "title": "Food chains",
+   "emoji": "🔗",
+   "mission": "Follow the energy from the Sun through plants and animals.",
+   "qn": 40,
+   "cn": 5,
+   "v": "ba76e7f60ba705ce"
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "unit": "su4",
+   "title": "Fossils",
+   "emoji": "🦖",
+   "mission": "Dig into fossils and what they tell us about the past.",
+   "qn": 40,
+   "cn": 5,
+   "v": "7e73024421e51abd"
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "unit": "su5",
+   "title": "Forces and forcemeters",
+   "emoji": "💪",
+   "mission": "Push, pull and measure forces in newtons.",
+   "qn": 40,
+   "cn": 5,
+   "v": "4cf7b7ea0797a0d8"
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "unit": "su5",
+   "title": "Gravity",
+   "emoji": "🍎",
+   "mission": "Discover the invisible force that pulls everything down.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e1dc19ad87226728"
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "unit": "su5",
+   "title": "Friction",
+   "emoji": "🛝",
+   "mission": "Find out why things slow down, and how grip keeps us safe.",
+   "qn": 40,
+   "cn": 5,
+   "v": "13697898b87cf2fa"
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "unit": "su5",
+   "title": "Amazing magnets",
+   "emoji": "🧲",
+   "mission": "Investigate how magnets attract and repel.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9274976d72b23ed5"
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "unit": "su5",
+   "title": "Magnetic materials",
+   "emoji": "🔩",
+   "mission": "Test which materials magnets attract, and which they ignore.",
+   "qn": 40,
+   "cn": 5,
+   "v": "bd524f7cb3ec4ae1"
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "unit": "su6",
+   "title": "The shape of the Earth, Sun and Moon",
+   "emoji": "🌍",
+   "mission": "Discover the shapes and sizes of our neighbours in space.",
+   "qn": 40,
+   "cn": 5,
+   "v": "bf5686e327cd87ba"
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "unit": "su6",
+   "title": "The Moon",
+   "emoji": "🌕",
+   "mission": "Explore the Moon's surface and how it moves around the Earth.",
+   "qn": 40,
+   "cn": 5,
+   "v": "3d335876ed39eb33"
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "unit": "su6",
+   "title": "The phases of the Moon",
+   "emoji": "🌓",
+   "mission": "Find out why the Moon seems to change shape each month.",
+   "qn": 40,
+   "cn": 5,
+   "v": "a41b2fa9c4135c2d"
+  }
+ ]
+}

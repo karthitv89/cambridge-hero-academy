@@ -1,0 +1,179 @@
+{
+ "subject": "hindi",
+ "book": "वीणा (NCERT Hindi, Class 4)",
+ "units": [
+  {
+   "id": "hu1",
+   "name": "प्रकृति और हम (Nature and Us)",
+   "power": "प्रकृति मित्र",
+   "color": "#17955A",
+   "icon": "🌳"
+  },
+  {
+   "id": "hu2",
+   "name": "सेहत और सच (Health and Truth)",
+   "power": "सच्चा वीर",
+   "color": "#E23744",
+   "icon": "💎"
+  },
+  {
+   "id": "hu3",
+   "name": "भारत की सैर (Tour of India)",
+   "power": "भारत यात्री",
+   "color": "#2F5BEA",
+   "icon": "🗺️"
+  },
+  {
+   "id": "hu4",
+   "name": "हँसी-खुशी (Fun and Laughter)",
+   "power": "हँसमुख हीरो",
+   "color": "#F4A100",
+   "icon": "😄"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "h1",
+   "n": 1,
+   "unit": "hu1",
+   "title": "चिड़िया का गीत",
+   "emoji": "🐦",
+   "mission": "छोटी चिड़िया के साथ बड़ी दुनिया देखो। (See the big world with a little bird.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "e7dff72101cf4e5b"
+  },
+  {
+   "id": "h2",
+   "n": 2,
+   "unit": "hu1",
+   "title": "बगीचे का घोंघा",
+   "emoji": "🐌",
+   "mission": "छोटे घोंघे के साथ बगीचे के बाहर की दुनिया देखो। (Explore beyond the garden with a little snail.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "006a4c2c05a41d8d"
+  },
+  {
+   "id": "h3",
+   "n": 3,
+   "unit": "hu1",
+   "title": "नीम",
+   "emoji": "🌳",
+   "mission": "कड़वे पर प्यारे नीम से सीखो। (Learn from the bitter but kind neem tree.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "e08e171397bf902c"
+  },
+  {
+   "id": "h4",
+   "n": 4,
+   "unit": "hu2",
+   "title": "हमारा आहार",
+   "emoji": "🥗",
+   "mission": "सेहतमंद खाने की कविता सीखो। (Learn the poem about healthy eating.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "7eac0a10984a529f"
+  },
+  {
+   "id": "h5",
+   "n": 5,
+   "unit": "hu2",
+   "title": "आसमान गिरा",
+   "emoji": "🐰",
+   "mission": "डरे हुए खरगोश की मज़ेदार कहानी। (The funny story of a frightened rabbit.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "5601ea40e316ee09"
+  },
+  {
+   "id": "h6",
+   "n": 6,
+   "unit": "hu3",
+   "title": "जयपुर से पत्र",
+   "emoji": "✉️",
+   "mission": "अमर के पत्र से गुलाबी नगरी जयपुर घूमो। (Tour Jaipur through Amar's letter.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "183035c9c3e4d501"
+  },
+  {
+   "id": "h7",
+   "n": 7,
+   "unit": "hu2",
+   "title": "नकली हीरे",
+   "emoji": "💎",
+   "mission": "सच्चे युवक की कहानी से ईमानदारी सीखो। (Learn honesty from the truthful young man.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "5e207ba0293d1d0b"
+  },
+  {
+   "id": "h8",
+   "n": 8,
+   "unit": "hu3",
+   "title": "ओणम के रंग",
+   "emoji": "🌸",
+   "mission": "केरल के रंगीन त्योहार ओणम की सैर। (Celebrate Kerala's colourful Onam festival.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "314a0ef9761710dc"
+  },
+  {
+   "id": "h9",
+   "n": 9,
+   "unit": "hu4",
+   "title": "मिठाइयों का सम्मेलन",
+   "emoji": "🍬",
+   "mission": "मिठाइयों की मज़ेदार सभा में सेहत की बात सुनो। (Hear the sweets' funny meeting about health.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "7b4fcfae9f7f66ea"
+  },
+  {
+   "id": "h10",
+   "n": 10,
+   "unit": "hu4",
+   "title": "कैमरा",
+   "emoji": "📷",
+   "mission": "छोटू के साथ कैमरे का जादू समझो। (Discover the camera's magic with Chhotu.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "10ae343db87c2c45"
+  },
+  {
+   "id": "h11",
+   "n": 11,
+   "unit": "hu4",
+   "title": "कविता का कमाल",
+   "emoji": "📜",
+   "mission": "मदन की अनोखी कविता ने चोर कैसे पकड़वाए? (How did Madan's poem catch thieves?)",
+   "qn": 40,
+   "cn": 5,
+   "v": "113044367284f313"
+  },
+  {
+   "id": "h12",
+   "n": 12,
+   "unit": "hu4",
+   "title": "शतरंज में मात",
+   "emoji": "♟️",
+   "mission": "चतुर तेनालीराम की चाल देखो। (See clever Tenali Rama's smart moves.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "c0a2e2a7bbde390c"
+  },
+  {
+   "id": "h13",
+   "n": 13,
+   "unit": "hu3",
+   "title": "हमारा आदित्य",
+   "emoji": "☀️",
+   "mission": "भारत का सूर्य मिशन—आदित्य-एल1! (India's mission to the Sun, Aditya-L1!)",
+   "qn": 40,
+   "cn": 5,
+   "v": "20abe3778b5c6d40"
+  }
+ ]
+}

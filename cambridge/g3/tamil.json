@@ -1,0 +1,134 @@
+{
+ "subject": "tamil",
+ "book": "தமிழ் மொழி · தொடக்கநிலை 3 (Singapore Primary 3 Tamil)",
+ "units": [
+  {
+   "id": "tu1",
+   "num": 1,
+   "name": "3A · நானும் என் உலகமும் (Me and my world)",
+   "power": "தமிழ்ச் சுடர்",
+   "color": "#E23744",
+   "icon": "🌺"
+  },
+  {
+   "id": "tu2",
+   "num": 2,
+   "name": "3B · நம் சிங்கப்பூர் (Our Singapore)",
+   "power": "மொழி வீரன்",
+   "color": "#7E57C2",
+   "icon": "🦁"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "t1",
+   "n": 1,
+   "unit": "tu1",
+   "title": "என் குடும்பம்",
+   "emoji": "👨‍👩‍👧‍👦",
+   "mission": "குடும்ப உறவுப் பெயர்களும் ஒருமை–பன்மையும் கற்போம். (Family words and singular–plural.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "52ca502d9c5f4553"
+  },
+  {
+   "id": "t2",
+   "n": 2,
+   "unit": "tu1",
+   "title": "என் பள்ளி",
+   "emoji": "🏫",
+   "mission": "பள்ளிச் சொற்களும் வினாச் சொற்களும் கற்போம். (School words and question words.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "873ee3f696c5c360"
+  },
+  {
+   "id": "t3",
+   "n": 3,
+   "unit": "tu1",
+   "title": "நல்ல பழக்கங்கள்",
+   "emoji": "🪥",
+   "mission": "ஆத்திசூடியும் நல்ல பழக்கங்களும் கற்போம். (Aathichoodi and good habits.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "f3f15b3b82e0dc7c"
+  },
+  {
+   "id": "t4",
+   "n": 4,
+   "unit": "tu1",
+   "title": "சத்தான உணவு",
+   "emoji": "🍛",
+   "mission": "உணவுச் சொற்களும் காலங்களும் கற்போம். (Healthy food and tenses.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "dd1e39866b8b8469"
+  },
+  {
+   "id": "t5",
+   "n": 5,
+   "unit": "tu1",
+   "title": "விலங்குகளும் பறவைகளும்",
+   "emoji": "🐘",
+   "mission": "விலங்குகளின் ஒலிகள், இருப்பிடங்கள், இளமைப் பெயர்கள் அறிவோம். (Animals, sounds, homes, young ones.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "14a26b028f94168f"
+  },
+  {
+   "id": "t6",
+   "n": 6,
+   "unit": "tu2",
+   "title": "நம் பண்டிகைகள்",
+   "emoji": "🪔",
+   "mission": "சிங்கப்பூரில் கொண்டாடும் பண்டிகைகளை அறிவோம். (Festivals in Singapore.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "7c50d2a289482ada"
+  },
+  {
+   "id": "t7",
+   "n": 7,
+   "unit": "tu2",
+   "title": "நம் அண்டைப்புறம்",
+   "emoji": "🏘️",
+   "mission": "சமூகப் பணியாளர்களையும் இடங்களையும் அறிவோம். (Our neighbourhood and community helpers.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "8fb48c5a6bdf210a"
+  },
+  {
+   "id": "t8",
+   "n": 8,
+   "unit": "tu2",
+   "title": "இயற்கையைப் போற்றுவோம்",
+   "emoji": "🌳",
+   "mission": "இயற்கை, மழை, மரங்கள் பற்றிய சொற்களும் ஒத்த சொற்களும் கற்போம். (Nature and synonyms.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "2c92741c15729abc"
+  },
+  {
+   "id": "t9",
+   "n": 9,
+   "unit": "tu2",
+   "title": "திருக்குறள் கதைகள்",
+   "emoji": "📖",
+   "mission": "திருக்குறளும் நீதிக் கதைகளும் கற்போம். (Thirukkural and moral stories.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "7d9f4e5f84c9bc82"
+  },
+  {
+   "id": "t10",
+   "n": 10,
+   "unit": "tu2",
+   "title": "எழுத்தும் சொல்லும்",
+   "emoji": "🔤",
+   "mission": "உயிர், மெய், உயிர்மெய் எழுத்துகளும் சொல் விளையாட்டுகளும். (Tamil letters and word games.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "c3d142217012c30e"
+  }
+ ]
+}

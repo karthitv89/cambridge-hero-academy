@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero Academy · browser tests</title>
+<style>
+  body { font: 15px/1.45 system-ui, sans-serif; margin: 20px; color: #1b1f2a; }
+  h1 { margin: 0 0 4px; font-size: 1.4rem; }
+  .bar { display: flex; gap: 12px; align-items: center; margin: 12px 0; flex-wrap: wrap; }
+  button { font: inherit; font-weight: 700; padding: 8px 16px; border-radius: 8px; border: 2px solid #1b1f2a; background: #ffd34d; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  #log { list-style: none; padding: 0; margin: 0; columns: 2 420px; }
+  #log li { padding: 3px 0; break-inside: avoid; }
+  .pass::before { content: "✅ "; } .fail::before { content: "❌ "; } .skip::before { content: "⏭️ "; } .run::before { content: "⏳ "; }
+  .fail small { display: block; color: #b00020; margin-left: 1.6em; white-space: pre-wrap; }
+  #summary { font-weight: 800; font-size: 1.1rem; margin: 10px 0; }
+  iframe { width: 100%; height: 640px; border: 2px solid #c9cfdc; border-radius: 10px; }
+</style>
+</head>
+<body>
+<h1>Hero Academy · browser tests</h1>
+<p style="margin:0;max-width:75ch">Opens the real app below and plays it the way a child would: makes an offline test player, plays full
+  <b>Cambridge Grade 3</b> and <b>CBSE Class 4</b> quizzes, switches worlds and boards, reloads, logs out, and checks the parent PIN.
+  It uses a test player only. Players already saved in this browser are put back exactly as they were when it finishes.
+  Online (class code) players are not touched.</p>
+<div class="bar">
+  <button id="run" type="button">▶ Run all tests</button>
+  <span id="summary" role="status"></span>
+</div>
+<ol id="log"></ol>
+<iframe id="app" title="Hero Academy under test"></iframe>
+
+<script>
+"use strict";
+const APP_URL = "../index.html";
+const frame = document.getElementById("app");
+const D = () => frame.contentDocument;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/* ---------- tiny test kit ---------- */
+class Fail extends Error {}
+function ok(cond, msg) { if (!cond) throw new Fail(msg); }
+function eq(a, b, msg) { if (a !== b) throw new Fail(msg + " (got " + JSON.stringify(a) + ", want " + JSON.stringify(b) + ")"); }
+async function waitFor(fn, what, ms = 8000) {
+  const t0 = Date.now();
+  for (;;) {
+    let v = null; try { v = fn(); } catch (e) {}
+    if (v) return v;
+    if (Date.now() - t0 > ms) throw new Fail("timed out waiting for " + what);
+    await sleep(60);
+  }
+}
+const all = (sel) => [...D().querySelectorAll(sel)];
+const btn = (text, scope = "main button") => all(scope).find((b) => (text instanceof RegExp ? text.test(b.textContent) : b.textContent.includes(text)) && !b.disabled);
+async function press(text, scope) { const b = await waitFor(() => btn(text, scope), "button “" + text + "”"); b.click(); await sleep(120); return b; }
+const heading = () => { const e = D().querySelector("main h1, main h2"); return e ? e.textContent.trim() : ""; };
+const starsChip = () => { const c = all("#status .chip").find((x) => x.textContent.includes("⭐")); return c ? c.textContent.trim() : ""; };
+function typeInto(input, value) {
+  Object.getOwnPropertyDescriptor(frame.contentWindow.HTMLInputElement.prototype, "value").set.call(input, value);
+  input.dispatchEvent(new frame.contentWindow.Event("input", { bubbles: true }));
+}
+// Types digits on the on-screen PIN pad.
+async function pad(digits) {
+  for (const d of digits) {
+    (await waitFor(() => all(".pinpad button").find((b) => b.textContent === d), "key " + d + " (screen: " + heading() + ")")).click();
+    await sleep(60);
+  }
+  await sleep(300);
+}
+async function openParents() {
+  D().getElementById("tab-parent").click();
+  await waitFor(() => heading() === "Parents only", "the parent PIN screen");
+  await pad("2468");
+  await waitFor(() => heading() === "Parent dashboard", "the dashboard");
+}
+const tile = (scope, label) => { const t = [...scope.querySelectorAll(".tile")].find((x) => x.querySelector("span").textContent === label); return t ? t.querySelector("b").textContent : null; };
+function loadApp() {
+  return new Promise((res) => { frame.onload = () => res(); frame.src = APP_URL + "?t=" + Date.now(); });
+}
+
+/* ---------- keep the real players safe ---------- */
+let saved = null;
+const CLASS_CODE = (new URLSearchParams(location.search).get("code") || "").trim().toUpperCase(); // never saved in this file
+const TEST_NAME = "E2E Tester " + Math.random().toString(36).slice(2, 6).toUpperCase();
+function idb(op, key, value) {
+  return new Promise((res) => {
+    setTimeout(() => res(null), 2000); // some browsers never answer
+    const r = indexedDB.open("cambridge-academy", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("kv");
+    r.onerror = () => res(null);
+    r.onsuccess = () => {
+      const db = r.result;
+      try {
+        const st = db.transaction("kv", op === "get" ? "readonly" : "readwrite").objectStore("kv");
+        const q = op === "get" ? st.get(key) : op === "put" ? st.put(value, key) : st.delete(key);
+        q.onsuccess = () => { res(op === "get" ? q.result : true); db.close(); };
+        q.onerror = () => { res(null); db.close(); };
+      } catch (e) { res(null); db.close(); }
+    };
+  });
+}
+async function snapshot() {
+  const ls = {};
+  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("ca-")) ls[k] = localStorage.getItem(k); }
+  saved = { ls, roster: await idb("get", "roster") };
+  localStorage.removeItem("ca-who"); // start at the login screen
+  localStorage.setItem("ca-prefs", JSON.stringify({ voice: false, sound: false })); // quiet while testing
+}
+async function restore() {
+  if (!saved) return;
+  frame.src = "about:blank"; await sleep(100);
+  const ids = (JSON.parse(localStorage.getItem("ca-roster") || "[]")).filter((s) => s.name === TEST_NAME).map((s) => s.id);
+  for (const id of ids) { await idb("delete", "prof-" + id); await idb("delete", "sess-" + id); }
+  for (const k of Object.keys(localStorage)) if (k.startsWith("ca-")) localStorage.removeItem(k);
+  for (const [k, v] of Object.entries(saved.ls)) localStorage.setItem(k, v);
+  if (saved.roster) await idb("put", "roster", saved.roster); else await idb("delete", "roster");
+  saved = null;
+}
+const me = () => (JSON.parse(localStorage.getItem("ca-roster") || "[]")).find((s) => s.name === TEST_NAME);
+const myProfile = () => { const s = me(); return s ? JSON.parse(localStorage.getItem("ca-prof-" + s.id) || "null") : null; };
+
+/* ---------- answer key: the questions are not public files any more, so read the chapters
+   the app itself fetched (with the class code) and saved on this device ---------- */
+async function answerKey(dir) { return { cur: dir.startsWith("cambridge") ? "cam-g3" : "cbse-g4" }; }
+async function lookup(key, text) {
+  const saved = (await idb("get", "bank:" + key.cur)) || {};
+  const list = [];
+  for (const x of Object.values(saved)) for (const q of (x.data && x.data.questions) || []) if (q.q === text) list.push(q);
+  return list;
+}
+const CAM = ["cambridge/g3/", ["science.json", "maths.json", "english.json", "gp.json", "tamil.json"]];
+const CBSE = ["cbse/g4/", ["science.json", "maths.json", "english.json", "hindi.json", "tamil.json"]];
+
+// Plays the open quiz to the end. wrongAt: question numbers (0-based) to answer wrongly on purpose.
+async function playQuiz(key, wrongAt = []) {
+  const seen = { types: new Set(), wrongShown: 0 };
+  for (let i = 0; i < 20; i++) {
+    const qt = await waitFor(() => D().querySelector(".qtext"), "a question");
+    const list = await lookup(key, qt.textContent);
+    ok(list && list.length, "question is in the bank: " + qt.textContent);
+    const q = list[0], type = q.type || "mcq", wrong = wrongAt.includes(i);
+    seen.types.add(type);
+    if (type === "mcq" || type === "tf") {
+      const want = String(q.o[q.a]);
+      const opts = all(".opt");
+      const right = opts.find((o) => o.lastChild.textContent === want);
+      ok(right, "the right answer is on screen: " + want);
+      (wrong ? opts.find((o) => o !== right) : right).click();
+    } else if (type === "num") {
+      const inp = await waitFor(() => D().getElementById("num-answer"), "the answer box");
+      typeInto(inp, wrong ? "999999" : q.a);
+      await press("Check");
+    } else if (type === "order") {
+      const steps = wrong ? q.o.slice().reverse() : q.o;
+      for (const s of steps) { all(".pick").find((p) => p.textContent === s).click(); await sleep(40); }
+      await press("Check order");
+    }
+    await waitFor(() => D().querySelector(".feedback"), "feedback");
+    const fb = D().querySelector(".feedback");
+    ok(fb.classList.contains(wrong ? "no" : "ok"), "question " + (i + 1) + " marked " + (wrong ? "wrong" : "right"));
+    if (wrong) { seen.wrongShown++; ok(type === "order" || fb.textContent.includes("The answer is"), "a wrong answer shows the right one"); }
+    const next = D().getElementById("next-btn");
+    const last = next.textContent.includes("results");
+    next.click(); await sleep(150);
+    if (last) break;
+  }
+  await waitFor(() => D().querySelector(".result"), "the results screen");
+  return seen;
+}
+const resultStars = () => { const b = D().querySelector(".bigstars"); return b ? b.getAttribute("aria-label") : ""; };
+
+/* ---------- the tests (in order: each builds on the one before) ---------- */
+let starsCam = "";
+const TESTS = [
+  ["App opens at the login screen with an offline option", async () => {
+    await loadApp();
+    await waitFor(() => btn("Play offline"), "Play offline");
+    ok(D().title.includes("Hero Academy"), "page title");
+    ok(D().body.textContent.includes("Cambridge") && D().body.textContent.includes("CBSE"), "both boards are mentioned");
+    ok(btn("Share Hero Academy"), "a Share Hero Academy button for other parents");
+  }],
+  ["A shared class link opens “Join my class” with the code filled in", async () => {
+    await new Promise((res) => { frame.onload = () => res(); frame.src = APP_URL + "?join=star3"; });
+    const code = await waitFor(() => all("main input").find((i) => i.placeholder === "e.g. K7P2QX"), "the class code box");
+    eq(code.value, "STAR3", "code filled in");
+    ok(/join/i.test(heading()), "the Join form is open: " + heading());
+    ok(!frame.contentWindow.location.search.includes("join"), "the link is tidied from the address bar");
+    await loadApp(); // back to the normal login screen
+    await waitFor(() => btn("Play offline"), "Play offline");
+  }],
+  ["A new offline player picks Singapore Cambridge Grade 3", async () => {
+    await press("Play offline");
+    const name = await waitFor(() => all("main input").find((i) => /Meera|name/i.test(i.placeholder)), "the name box");
+    typeInto(name, TEST_NAME);
+    ok(CLASS_CODE, "add your class code to the address: tests/e2e.html?code=YOURCODE");
+    typeInto(await waitFor(() => all("main input").find((i) => i.placeholder === "e.g. HERO42"), "the class code box"), CLASS_CODE);
+    const save = btn("Save & start");
+    await press("Grade 3");
+    save.click();
+    await waitFor(() => /Pick your world/i.test(heading()), "the world picker");
+    ok(me(), "the player is in this device's list");
+  }],
+  ["Picking a world opens the Cambridge Grade 3 home", async () => {
+    (await waitFor(() => D().querySelector('button.world[data-theme="web"]'), "Web Swing City")).click();
+    await waitFor(() => btn("Change class"), "home");
+    eq(D().documentElement.dataset.theme, "web", "world applied");
+    ok(D().querySelector("main").textContent.includes("Cambridge Primary · Grade 3"), "shows the Cambridge Grade 3 label");
+    eq(myProfile().cur, "cam-g3", "board saved in the profile");
+  }],
+  ["Cambridge Grade 3 lists its 5 subjects and every name fits its card", async () => {
+    for (const s of ["Science", "Maths", "English", "Global Perspectives", "Tamil"]) {
+      const b = all("main button.subject").find((x) => x.querySelector("h3") && x.querySelector("h3").textContent === s);
+      ok(b, s + " card");
+      const h3 = b.querySelector("h3"), r = h3.getBoundingClientRect(), p = b.getBoundingClientRect();
+      ok(h3.scrollWidth <= h3.clientWidth + 1 && r.right <= p.right + 1, s + " title fits inside its card");
+    }
+  }],
+  ["Cambridge Grade 3 first quiz: all right = 10/10 and 3 stars", async () => {
+    const key = await answerKey(...CAM);
+    await press(/Next .+ mission/);
+    await press("Start quiz");
+    await playQuiz(key);
+    eq(resultStars(), "3 stars", "stars on the results screen");
+    ok(D().querySelector(".result").textContent.includes("10 / 10"), "score 10 / 10");
+    ok(Object.values(myProfile().ch).some((c) => c.stars === 3), "3 stars saved");
+    ok(btn("Share my score"), "a Share my score button on the results screen");
+  }],
+  ["Cambridge Grade 3 Global Perspectives quiz: one wrong answer is marked and explained", async () => {
+    const key = await answerKey(...CAM);
+    D().getElementById("tab-kid").click();
+    (await waitFor(() => all("main button.subject").find((b) => b.textContent.includes("Global Perspectives")), "GP card")).click();
+    (await waitFor(() => D().querySelector("main button.mission"), "a GP mission")).click();
+    await press("Start quiz");
+    const seen = await playQuiz(key, [0]);
+    eq(seen.wrongShown, 1, "one wrong answer");
+    ok(D().querySelector(".result").textContent.includes("9 / 10"), "score 9 / 10");
+    ok(D().querySelector(".review-item"), "the missed question is in the review list");
+  }],
+  ["Cambridge Grade 3 Maths quiz (typed and ordered answers work)", async () => {
+    const key = await answerKey(...CAM);
+    D().getElementById("tab-kid").click();
+    (await waitFor(() => all("main button.subject").find((b) => b.querySelector("h3") && b.querySelector("h3").textContent === "Maths"), "Maths card")).click();
+    (await waitFor(() => D().querySelector("main button.mission"), "a Maths mission")).click();
+    await press("Start quiz");
+    await playQuiz(key);
+    eq(resultStars(), "3 stars", "3 stars");
+    D().getElementById("tab-kid").click();
+    starsCam = await waitFor(() => starsChip(), "the stars counter");
+  }],
+  ["Switching world keeps every star", async () => {
+    D().getElementById("btn-theme").click();
+    (await waitFor(() => D().querySelector('button.world[data-theme="doodle"]'), "Doodle Diary")).click();
+    await waitFor(() => D().documentElement.dataset.theme === "doodle", "the new world");
+    eq(starsChip(), starsCam, "stars after switching world");
+  }],
+  ["Switching to CBSE Class 4 and back keeps both boards' progress", async () => {
+    await press("Change class");
+    await press("Class 4");
+    await waitFor(() => D().querySelector("main") && D().querySelector("main").textContent.includes("CBSE · Class 4"), "CBSE home");
+    ok(/⭐ 0 \//.test(starsChip()), "CBSE starts with 0 stars");
+    const key = await answerKey(...CBSE);
+    await press(/Next .+ mission/);
+    await press("Start quiz");
+    await playQuiz(key);
+    eq(resultStars(), "3 stars", "CBSE quiz 3 stars");
+    D().getElementById("tab-kid").click();
+    await press("Change class");
+    await press("Grade 3");
+    await waitFor(() => D().querySelector("main").textContent.includes("Cambridge Primary · Grade 3"), "Cambridge home");
+    eq(starsChip(), starsCam, "Cambridge stars are all back");
+    ok(myProfile().other["cbse-g4"] && Object.values(myProfile().other["cbse-g4"].ch).some((c) => c.stars === 3), "CBSE progress kept");
+  }],
+  ["Progress survives closing and reopening the app", async () => {
+    await loadApp();
+    await waitFor(() => btn("Change class") && starsChip(), "home after reload");
+    await sleep(500);
+    eq(starsChip(), starsCam, "stars after reload");
+    eq(D().documentElement.dataset.theme, "doodle", "world after reload");
+  }],
+  ["An answer given mid-quiz is saved even if the quiz is left", async () => {
+    const before = Object.keys(myProfile().q).length;
+    D().getElementById("tab-kid").click();
+    (await waitFor(() => all("main button.subject").find((b) => b.textContent.includes("English")), "English card")).click();
+    (await waitFor(() => D().querySelector("main button.mission"), "an English mission")).click();
+    await press("Start quiz");
+    const key = await answerKey(...CAM);
+    const qt = await waitFor(() => D().querySelector(".qtext"), "a question");
+    const q = (await lookup(key, qt.textContent))[0];
+    if (q.type === "num") { typeInto(D().getElementById("num-answer"), q.a); await press("Check"); }
+    else if (q.type === "order") { for (const s of q.o) all(".pick").find((p) => p.textContent === s).click(); await press("Check order"); }
+    else all(".opt").find((o) => o.lastChild.textContent === String(q.o[q.a])).click();
+    await waitFor(() => D().querySelector(".feedback"), "feedback");
+    ok(Object.keys(myProfile().q).length > before || myProfile().q[q.id], "the answer is already saved on the device");
+  }],
+  ["Log out (from the middle of a quiz) saves and goes to the login screen", async () => {
+    const secs = myProfile().secs;
+    const who = D().getElementById("btn-who");
+    ok(who.textContent.includes("Log out"), "the header says Log out");
+    who.click();
+    await waitFor(() => btn("Play offline"), "the login screen");
+    ok(myProfile().secs >= secs, "time spent is kept");
+    ok(!localStorage.getItem("ca-who"), "nobody is logged in");
+  }],
+  ["Logging back in brings everything back", async () => {
+    (await waitFor(() => all("main button").find((b) => b.textContent.includes(TEST_NAME)), "the test player's button")).click();
+    await waitFor(() => btn("Change class") && starsChip(), "home");
+    await sleep(500); // let the login finish loading before the next step
+    eq(starsChip(), starsCam, "stars after logging back in");
+  }],
+  ["A hard English quiz (all wrong) gives 0 stars", async () => {
+    const key = await answerKey(...CAM);
+    (await waitFor(() => all("main button.subject").find((b) => b.textContent.includes("English")), "English card")).click();
+    (await waitFor(() => D().querySelector("main button.mission"), "an English mission")).click();
+    await press("Start quiz");
+    await playQuiz(key, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    eq(resultStars(), "0 stars", "no stars");
+    D().getElementById("tab-kid").click();
+    await waitFor(() => btn("Change class"), "home");
+  }],
+  ["Parents page needs a parent PIN (set, lock, wrong, right)", async () => {
+    D().getElementById("tab-parent").click();
+    await waitFor(() => heading() === "Set a parent PIN", "set-PIN screen");
+    await pad("2468");
+    await waitFor(() => heading() === "Type the parent PIN again", "confirm screen");
+    await pad("2468");
+    await waitFor(() => heading() === "Parent dashboard", "the dashboard");
+    ok(myProfile().parentPin && myProfile().parentPin.length === 64 && myProfile().parentPin !== "2468", "PIN stored hashed");
+    D().getElementById("tab-kid").click(); await sleep(200);
+    D().getElementById("tab-parent").click();
+    await waitFor(() => heading() === "Parents only", "locked again after leaving");
+    await pad("1111");
+    ok(D().querySelector('[role="alert"]') && heading() === "Parents only", "a wrong PIN is refused");
+    await pad("2468");
+    await waitFor(() => heading() === "Parent dashboard", "the right PIN opens it");
+  }],
+  ["Parents page: This week card shows minutes, quizzes and the chapter to practise", async () => {
+    const wk = await waitFor(() => D().querySelector(".week"), "the This week card");
+    const totals = all("main .tiles").find((t) => !wk.contains(t));
+    ok(totals && (wk.compareDocumentPosition(totals) & Node.DOCUMENT_POSITION_FOLLOWING), "it sits at the top, before the all-time totals");
+    ok(Number(tile(wk, "Quizzes")) >= 5, "this week's quizzes counted (" + tile(wk, "Quizzes") + ")");
+    ok(Number(tile(wk, "Minutes")) >= 0, "minutes shown");
+    ok(/English|Science|Maths|Global/.test(tile(wk, "Strongest subject")), "strongest subject named: " + tile(wk, "Strongest subject"));
+    ok(/%/.test(tile(wk, "Needs practice")), "weakest chapter named: " + tile(wk, "Needs practice"));
+    ok([...wk.querySelectorAll("button")].some((b) => b.textContent.includes("Share this week")), "a Share this week button");
+  }],
+  ["Practise this: the parent's pick is the next mission on the child's home", async () => {
+    const wk = D().querySelector(".week");
+    const chTitle = tile(wk, "Needs practice").replace(/ · \d+%$/, "");
+    const b = await waitFor(() => [...wk.querySelectorAll("button")].find((x) => x.textContent.includes("Practise this")), "the Practise this button");
+    b.click();
+    await waitFor(() => [...D().querySelectorAll(".week button")].some((x) => x.textContent.includes("Queued")), "button shows Queued");
+    D().getElementById("tab-kid").click();
+    const goal = await waitFor(() => D().querySelector(".bubble .goal"), "the sidekick's goal line");
+    ok(goal.textContent.includes("grown-up picked") && goal.textContent.includes(chTitle), "sidekick names the picked chapter: " + goal.textContent);
+    ok(D().querySelector(".bubble").textContent.includes(chTitle), "it is the next mission");
+    (await waitFor(() => all("main button.subject").find((x) => x.textContent.includes("English")), "English card")).click();
+    const tag = await waitFor(() => D().querySelector(".practise-tag"), "the Practise this tag on the chapter map");
+    ok(tag.closest(".mission").textContent.includes(chTitle), "tag is on that chapter");
+  }],
+  ["Sidekick line: playing the picked chapter clears it and shows the next goal", async () => {
+    const key = await answerKey(...CAM);
+    D().getElementById("tab-kid").click();
+    await press(/Next .+ mission/);
+    await press("Start quiz");
+    await playQuiz(key);
+    D().getElementById("tab-kid").click();
+    const goal = await waitFor(() => D().querySelector(".bubble .goal"), "the goal line");
+    ok(!goal.textContent.includes("grown-up picked"), "the pick is cleared after playing it");
+    ok(/more star|stars left|Every star/.test(goal.textContent), "a star goal: " + goal.textContent);
+    ok(goal.textContent.length < 90, "one short line");
+  }],
+  ["Screen time: after the daily limit the child sees a break; the parent PIN allows more", async () => {
+    await openParents();
+    await press("20 min");
+    eq(myProfile().limit, 20, "limit saved");
+    // pretend 22 minutes were already studied today, then reopen the app
+    frame.src = "about:blank"; await sleep(400);
+    const id = me().id, k = "ca-sess-" + id, list = JSON.parse(localStorage.getItem(k) || "[]");
+    const d = new Date(), day = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    list.unshift({ ts: Date.now(), day, mode: "learn", ch: 0, title: "test time", secs: 22 * 60 });
+    localStorage.setItem(k, JSON.stringify(list));
+    await loadApp();
+    await waitFor(() => heading() === "Great work! Time for a break", "the break screen");
+    ok(!btn("Start quiz") && !btn(/Next .+ mission/), "no way to start a mission");
+    await press("allow more time");
+    await waitFor(() => heading() === "Allow more time?", "the PIN screen for more time");
+    await pad("2468");
+    await waitFor(() => btn("Change class"), "home again");
+    ok(myProfile().breakOff, "more time allowed for today");
+    await openParents();
+  }],
+  ["Parent reset erases stars but keeps the world and the parent PIN", async () => {
+    await press("Reset progress");
+    await press("Yes, erase");
+    await waitFor(() => /⭐ 0 \//.test(starsChip()), "stars at 0");
+    eq(D().documentElement.dataset.theme, "doodle", "world kept");
+    ok(myProfile().parentPin, "parent PIN kept");
+    eq(myProfile().limit, 20, "screen-time limit kept");
+    D().getElementById("tab-kid").click(); await sleep(200);
+    D().getElementById("tab-parent").click();
+    await waitFor(() => heading() === "Parents only", "still locked by the PIN");
+  }]
+];
+
+/* ---------- runner ---------- */
+async function runAll() {
+  const run = document.getElementById("run"), log = document.getElementById("log"), sum = document.getElementById("summary");
+  run.disabled = true; log.replaceChildren(); sum.textContent = "Running…";
+  const rows = TESTS.map(([name]) => { const li = document.createElement("li"); li.textContent = name; log.append(li); return li; });
+  let pass = 0, fail = 0, broken = false;
+  await snapshot();
+  try {
+    for (let i = 0; i < TESTS.length; i++) {
+      const li = rows[i];
+      if (broken) { li.className = "skip"; continue; }
+      li.className = "run";
+      try { await TESTS[i][1](); li.className = "pass"; pass++; }
+      catch (e) {
+        li.className = "fail"; fail++; broken = true; // later tests build on this one
+        const s = document.createElement("small"); s.textContent = e instanceof Fail ? e.message : (e && e.stack) || String(e); li.append(s);
+      }
+    }
+  } finally {
+    await restore();
+  }
+  const skipped = TESTS.length - pass - fail;
+  sum.textContent = (fail ? "❌ " : "✅ ") + pass + " passed, " + fail + " failed" + (skipped ? ", " + skipped + " skipped" : "") + " · saved players restored";
+  document.title = (fail ? "FAIL" : "PASS") + " · Hero Academy tests";
+  window.__results = { pass, fail, skipped };
+  run.disabled = false;
+}
+document.getElementById("run").addEventListener("click", runAll);
+if (location.hash === "#run") runAll();
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+{
+ "subject": "english",
+ "book": "Cambridge Primary English Learner's Book 3 (2nd edition)",
+ "units": [
+  {
+   "id": "eu1",
+   "num": 1,
+   "name": "Term 1 · Stories, instructions and poems",
+   "power": "Word Wizard",
+   "color": "#E23744",
+   "icon": "📚"
+  },
+  {
+   "id": "eu2",
+   "num": 2,
+   "name": "Term 2 · Myths, letters and plays",
+   "power": "Story Spinner",
+   "color": "#2F5BEA",
+   "icon": "🐉"
+  },
+  {
+   "id": "eu3",
+   "num": 3,
+   "name": "Term 3 · Adventures, facts and funny poems",
+   "power": "Pen Champion",
+   "color": "#17955A",
+   "icon": "🖋️"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "e1",
+   "n": 1,
+   "unit": "eu1",
+   "title": "Story writing with Roald Dahl",
+   "emoji": "🍫",
+   "mission": "Meet Roald Dahl's characters and learn nouns, adjectives, verbs and speech marks.",
+   "qn": 40,
+   "cn": 5,
+   "v": "7b26a6e6b744b1f8"
+  },
+  {
+   "id": "e2",
+   "n": 2,
+   "unit": "eu1",
+   "title": "Let's have a party!",
+   "emoji": "🎉",
+   "mission": "Read and write invitations, recipes and instructions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2f0b349d8afe1057"
+  },
+  {
+   "id": "e3",
+   "n": 3,
+   "unit": "eu1",
+   "title": "Poems from around the world",
+   "emoji": "🌍",
+   "mission": "Enjoy poems from different cultures, with onomatopoeia, syllables and haiku.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8aa2933a1c11cf82"
+  },
+  {
+   "id": "e4",
+   "n": 4,
+   "unit": "eu2",
+   "title": "Myths and legends",
+   "emoji": "🐉",
+   "mission": "Explore myths and legends like Mulan and Sinbad, with pronouns, suffixes and paragraphs.",
+   "qn": 40,
+   "cn": 5,
+   "v": "3e4b91b95ef0e60b"
+  },
+  {
+   "id": "e5",
+   "n": 5,
+   "unit": "eu2",
+   "title": "Writing to each other",
+   "emoji": "✉️",
+   "mission": "Write emails, postcards and letters, formal and informal.",
+   "qn": 40,
+   "cn": 5,
+   "v": "828e18122150f142"
+  },
+  {
+   "id": "e6",
+   "n": 6,
+   "unit": "eu2",
+   "title": "Bringing stories alive: playscripts",
+   "emoji": "🎭",
+   "mission": "Read and write playscripts based on 'Four Clever Brothers'.",
+   "qn": 40,
+   "cn": 5,
+   "v": "de70b20074e32889"
+  },
+  {
+   "id": "e7",
+   "n": 7,
+   "unit": "eu3",
+   "title": "Going on an adventure",
+   "emoji": "🧭",
+   "mission": "Read adventure stories like Dragon Boy and Alfie Small, and use similes and the past tense.",
+   "qn": 40,
+   "cn": 5,
+   "v": "bcef0ae18fca28c2"
+  },
+  {
+   "id": "e8",
+   "n": 8,
+   "unit": "eu3",
+   "title": "Wonderful world: information texts",
+   "emoji": "🌏",
+   "mission": "Find facts using contents pages and indexes, and spot facts versus opinions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "4edb6341110447ac"
+  },
+  {
+   "id": "e9",
+   "n": 9,
+   "unit": "eu3",
+   "title": "Laughing allowed: funny poems",
+   "emoji": "😂",
+   "mission": "Giggle through limericks, shape poems, puns and calligrams.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6d6dca46e9818773"
+  }
+ ]
+}
