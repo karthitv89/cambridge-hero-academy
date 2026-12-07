@@ -1133,7 +1133,7 @@ const CH_ERRS = {
   locked: "Too many tries. Please wait a while and try again.",
   not_found: "This chapter isn't ready yet. Please try again later."
 };
-// Runs `then` once the chapters are on the device. Offline players without a class code are asked for it.
+// Runs `then` once the chapters are on the device. An offline player whose saved class code stopped working is asked what to do.
 async function withChapters(ids, then, opts) {
   const list = ids.map((id) => chap(id)).filter(Boolean);
   if (list.every(chapterReady) && list.every((c) => (bankSaved[CUR.id] || {})[c.id] && bankSaved[CUR.id][c.id].v === c.v)) { then(); return; }
@@ -1450,14 +1450,14 @@ function render(scroll) {
   if (view.name === "learn" && SCI && (!chap(view.ch) || !chapterReady(chap(view.ch)))) view = { name: "brief", ch: view.ch }; // cards not on this device yet
   if (student && prof.theme) applyTheme(prof.theme);
   renderStatus();
-  const fn = { rest: Rest, pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent, needcode: NeedCode, upgrade: Upgrade, recovery: RecoveryView }[view.name] || Home;
+  const fn = { rest: Rest, pgate: ParentGate, login: Login, wait: Wait, curpick: CurPick, themes: Themes, home: Home, map: SubjectMap, brief: Briefing, learn: Learn, quiz: Quiz, result: Result, parent: Parent, needcode: NeedCode, classask: ClassAsk, upgrade: Upgrade, recovery: RecoveryView }[view.name] || Home;
   app.replaceChildren(fn(view));
   if (scroll) window.scrollTo(0, 0);
 }
 // called when synced data arrives: never rebuild a quiz or lesson mid-play
 function refresh() {
   if (!SCI && !NO_BANK_VIEWS.includes(view.name)) return;
-  if (["quiz", "learn", "wait", "needcode", "upgrade", "recovery"].includes(view.name)) { renderStatus(); return; }
+  if (["quiz", "learn", "wait", "needcode", "classask", "upgrade", "recovery"].includes(view.name)) { renderStatus(); return; }
   render(false);
 }
 
@@ -1610,12 +1610,47 @@ function NeedCode(v) {
     if (v.retry) v.retry();
   };
   return h("section", { class: "panel", style: "max-width:520px;margin:0 auto;display:grid;gap:12px" },
-    h("h2", null, "🔑 Class code needed"),
-    h("p", { class: "note", style: "margin:0" }, "New chapters come from the internet, and only players with a class code can open them. Ask your parent or teacher for the code. You only need to type it once on this device."),
+    h("h2", null, "🔑 That class code doesn't work any more"),
+    h("p", { class: "note", style: "margin:0" }, "Type a new class code, or play without a class."),
     field("Class code", input), msg,
     h("div", { class: "row" },
       h("button", { class: "btn primary", type: "button", onclick: save }, "✓ Save"),
+      h("button", { class: "btn ghost", type: "button", onclick: () => { student.code = ""; keepInRoster(student); view = v.back || { name: "home" }; render(true); if (v.retry) v.retry(); } }, "Play without a class"),
       h("button", { class: "btn ghost", type: "button", onclick: () => go(v.back || { name: "home" }) }, "← Back")));
+}
+
+// Before the first quiz, an online player without a class is asked once whether they are in one. Their choice.
+const classAskKey = () => "ca-classask-" + student.id;
+function classAskDue() {
+  if (!student || student.mode !== "cloud" || !student.token || student.code) return false;
+  try { return !localStorage.getItem(classAskKey()); } catch (e) { return false; }
+}
+function ClassAsk(v) {
+  const input = h("input", { type: "text", maxlength: "12", autocomplete: "off", autocapitalize: "characters", placeholder: "e.g. HERO42" });
+  const msg = h("p", { class: "note", role: "alert", style: "color:var(--red);margin:0" });
+  const done = () => { try { localStorage.setItem(classAskKey(), "1"); } catch (e) {} if (v.then) v.then(); else go({ name: "home" }); };
+  const join = async () => {
+    const c = cleanCode(input.value);
+    if (!c) { msg.textContent = "Type the class code, or tap “No, just play”."; return; }
+    msg.textContent = "Checking…";
+    try {
+      const r = await rpc("join_class", { p_token: student.token, p_code: c });
+      rememberCode(r.cls);
+      student = Object.assign({}, student, { code: r.cls, cls: "Class " + r.cls });
+      keepInRoster(student); toast("Joined class " + r.cls + "!"); done();
+    } catch (e) { msg.textContent = e.code === "bad_token" ? "Log in again first." : errText(e); }
+  };
+  return h("section", { class: "panel", style: "max-width:520px;margin:0 auto;display:grid;gap:12px" },
+    h("h2", null, "🏫 Are you part of a class?"),
+    h("p", { class: "note", style: "margin:0" }, "You don't need a class to play. If a teacher, parent or friend gave you a class code, joining lets you:"),
+    h("ul", { class: "note", style: "margin:0;padding-left:20px" },
+      h("li", null, "🏆 race your classmates on the class leaderboard"),
+      h("li", null, "🤝 play together with friends who use the same code")),
+    h("p", { class: "note", style: "margin:0" }, "🔒 Classmates only see your picture, a hidden name (like “M**** S****”) and your stars. You can join or change a class later on the Parents page."),
+    field("Class code", input), msg,
+    h("div", { class: "row" },
+      h("button", { class: "btn primary", type: "button", onclick: join }, "✓ Join this class"),
+      h("button", { class: "btn ghost", type: "button", onclick: done }, "No, just play")));
 }
 
 function Learn(v) {
@@ -1695,6 +1730,7 @@ function prepare(q) {
 }
 function startQuiz(mode, chId) {
   if (breakDue(prof, sessions, Date.now())) { go({ name: "rest" }); return; }
+  if (classAskDue()) { go({ name: "classask", then: () => startQuiz(mode, chId) }); return; }
   let pool, items;
   if (mode === "battle" || mode === "daily") pool = allChapters().filter((c) => chStat(c.id).plays > 0).flatMap((c) => c.questions);
   else if (mode === "fix") pool = fixDue(prof, prof.cur, Date.now()).map((id) => QINDEX[id] && QINDEX[id].q).filter(Boolean);
@@ -2598,7 +2634,7 @@ function LocalForm() {
   code.value = lastCode();
   return formPanel("Play offline", "Saved on this device only", [
     h("p", { class: "note", style: "margin:0" }, "Progress is kept on this computer, even after you close the browser or restart. It won't show up on other devices or on the class leaderboard. Use Parents › Backup to copy it to a file. Each chapter needs the internet the first time; after that it works offline."),
-    field("Your name", name), field("Class code (from your parent or teacher)", code), avatarPicker(), curField(), pinField("PIN (optional)", pin)
+    field("Your name", name), field("Class code (optional)", code, "Only if a parent or teacher gave you one. You can play without it."), avatarPicker(), curField(), pinField("PIN (optional)", pin)
   ], "✓ Save & start", async (fail) => {
     const n = name.value.trim(), p = pin.value.trim();
     if (!n) { fail(ERRS.bad_name); name.focus(); return; }
@@ -2606,9 +2642,9 @@ function LocalForm() {
     if (p && !/^\d{4}$/.test(p)) { fail("The PIN must be exactly 4 numbers, or left empty."); return; }
     if (roster.some((s) => s.mode === "local" && s.name.toLowerCase() === n.toLowerCase())) { fail("There's already a player called " + n + " on this device."); return; }
     const cc = code.value.trim().toUpperCase();
-    if (!/^[A-Z0-9-]{3,12}$/.test(cc)) { fail("Type the class code from your parent or teacher."); code.focus(); return; }
-    try { await rpc("get_chapter", { p_token: null, p_code: cc, p_cur: null, p_ch: null }); }
-    catch (e) { fail(e.code === "network" ? ERRS.network : e.code === "locked" ? CH_ERRS.locked : "That class code doesn't work. Check it with your parent or teacher."); return; }
+    if (cc && !/^[A-Z0-9-]{3,12}$/.test(cc)) { fail("That doesn't look like a class code. Leave it empty to play without a class."); code.focus(); return; }
+    if (cc) try { await rpc("get_chapter", { p_token: null, p_code: cc, p_cur: null, p_ch: null }); }
+    catch (e) { fail(e.code === "network" ? ERRS.network : e.code === "locked" ? CH_ERRS.locked : "That class code doesn't work. Check it, or leave it empty to play without a class."); return; }
     const slug = n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "player";
     const st = { id: "local-" + slug + "-" + Math.random().toString(36).slice(2, 6), name: n, emo: loginState.emo, cls: "This device", mode: "local", cur: loginState.cur, code: cc };
     if (p) st.pin = p;
@@ -2736,7 +2772,7 @@ function Leaderboard() {
   if (!student || student.mode !== "cloud" || !student.token) return null;
   if (!student.code) return h("section", { class: "panel" },
     h("div", { class: "section-title" }, h("h2", null, "Class leaderboard")),
-    h("p", { class: "note", style: "margin:8px 0 0" }, "Join a class to race your classmates. Ask a parent to add the class code on the Parents page."));
+    h("p", { class: "note", style: "margin:8px 0 0" }, "Not in a class? That's fine. If you get a class code, add it on the Parents page to race your classmates."));
   const list = h("ol", { class: "lb" }, h("li", null, h("span", { class: "note" }, "Loading…")));
   rpc("leaderboard", { p_token: student.token }).then((rows) => {
     rows = Array.isArray(rows) ? rows : [];

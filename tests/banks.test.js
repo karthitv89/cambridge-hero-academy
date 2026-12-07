@@ -52,9 +52,15 @@ test("chapters come only from the login-checked get_chapter function, and are ke
   assert.ok(!/from\("content_chapters"\)|content_chapters\?/.test(APP), "never reads the table directly");
 });
 
-test("quiz and Power Card buttons wait for the chapter; the offline form asks for a class code", () => {
+test("quiz and Power Card buttons wait for the chapter; a class code is optional everywhere", () => {
   assert.match(APP, /withChapters\(\[c\.id\], \(\) => startQuiz\("chapter", c\.id\)\)/);
   assert.match(APP, /withChapters\(\[c\.id\], \(\) => go\(\{ name: "learn"/);
-  assert.match(APP, /Class code \(from your parent or teacher\)/);
+  assert.match(APP, /field\("Class code \(optional\)", code, "Only if/, "offline form: code optional");
+  assert.match(APP, /if \(cc && !/, "the code is only checked when typed");
+  assert.match(APP, /"Play without a class"/);
+  assert.match(APP, /if \(classAskDue\(\)\) \{ go\(\{ name: "classask"/, "asked before the first quiz");
+  assert.match(APP, /student\.mode !== "cloud" \|\| !student\.token \|\| student\.code\) return false/, "only online players without a class");
+  assert.match(APP, /"No, just play"/);
+  assert.match(APP, /classask: ClassAsk/);
   assert.match(APP, /needcode: NeedCode/);
 });
