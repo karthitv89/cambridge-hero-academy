@@ -1,0 +1,56 @@
+{
+ "subject": "gp",
+ "book": "Cambridge Global Perspectives 4",
+ "units": [
+  {
+   "id": "gu1",
+   "num": 1,
+   "name": "Our world, our future",
+   "power": "World Changer",
+   "color": "#1D9A8A",
+   "icon": "🌏"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "g1",
+   "unit": "gu1",
+   "title": "How can we reduce waste?",
+   "emoji": "🗑️",
+   "mission": "Research where our rubbish goes and plan ways to make less of it.",
+   "qn": 40,
+   "cn": 5,
+   "v": "a34b543294393a66"
+  },
+  {
+   "id": "g2",
+   "unit": "gu1",
+   "title": "How can we stay healthy?",
+   "emoji": "🥗",
+   "mission": "Investigate food, exercise and sleep, and share healthy habits.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9d23893720fa47d4"
+  },
+  {
+   "id": "g3",
+   "unit": "gu1",
+   "title": "How do people celebrate?",
+   "emoji": "🎉",
+   "mission": "Explore festivals and traditions around the world and respect differences.",
+   "qn": 40,
+   "cn": 5,
+   "v": "fb5eec1ad4f66cca"
+  },
+  {
+   "id": "g4",
+   "unit": "gu1",
+   "title": "How can we save water?",
+   "emoji": "💧",
+   "mission": "Find out where our water comes from and how to use it wisely.",
+   "qn": 40,
+   "cn": 5,
+   "v": "cabea6920871f803"
+  }
+ ]
+}

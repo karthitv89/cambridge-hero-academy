@@ -1,0 +1,192 @@
+{
+ "subject": "maths",
+ "book": "Cambridge Primary Mathematics 4",
+ "units": [
+  {
+   "id": "mu1",
+   "num": 1,
+   "name": "Term 1 · Numbers, calculating and data",
+   "power": "Number Ninja",
+   "color": "#2F5BEA",
+   "icon": "🔢"
+  },
+  {
+   "id": "mu2",
+   "num": 2,
+   "name": "Term 2 · Charts, chance, fractions and time",
+   "power": "Fraction Force",
+   "color": "#E63946",
+   "icon": "🍕"
+  },
+  {
+   "id": "mu3",
+   "num": 3,
+   "name": "Term 3 · Measures, shapes and position",
+   "power": "Shape Shifter",
+   "color": "#2A9D5C",
+   "icon": "📐"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "unit": "mu1",
+   "title": "Numbers to 10 000",
+   "emoji": "🔢",
+   "mission": "Read, write, compare and round numbers up to 10 000, and meet negative numbers.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8d2470ffdd5844f3"
+  },
+  {
+   "id": "m2",
+   "unit": "mu1",
+   "title": "Sequences and patterns",
+   "emoji": "🔁",
+   "mission": "Spot the rule and continue number and shape patterns.",
+   "qn": 40,
+   "cn": 5,
+   "v": "204c5fd6af171d73"
+  },
+  {
+   "id": "m3",
+   "unit": "mu1",
+   "title": "Addition and subtraction",
+   "emoji": "➕",
+   "mission": "Add and subtract 2-, 3- and 4-digit numbers using mental and written methods.",
+   "qn": 40,
+   "cn": 5,
+   "v": "20a728e5424f509d"
+  },
+  {
+   "id": "m4",
+   "unit": "mu1",
+   "title": "Multiplication facts",
+   "emoji": "✖️",
+   "mission": "Master the times tables to 10 × 10, multiples and factors.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9d4e1a491e0bfe92"
+  },
+  {
+   "id": "m5",
+   "unit": "mu1",
+   "title": "Multiplying and dividing",
+   "emoji": "🧮",
+   "mission": "Multiply and divide larger numbers and deal with remainders.",
+   "qn": 40,
+   "cn": 5,
+   "v": "00207816069d41aa"
+  },
+  {
+   "id": "m6",
+   "unit": "mu1",
+   "title": "Statistics: sorting and tables",
+   "emoji": "📋",
+   "mission": "Sort data with Venn and Carroll diagrams and read frequency tables.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6a267f0584c06ccf"
+  },
+  {
+   "id": "m7",
+   "unit": "mu2",
+   "title": "Bar charts, pictograms and dot plots",
+   "emoji": "📊",
+   "mission": "Read and draw charts, and use the scale to find values.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6ddd2e9c2b88ae95"
+  },
+  {
+   "id": "m8",
+   "unit": "mu2",
+   "title": "Chance and probability",
+   "emoji": "🎲",
+   "mission": "Use the language of chance to describe how likely things are.",
+   "qn": 40,
+   "cn": 5,
+   "v": "5232acbd886e8ba8"
+  },
+  {
+   "id": "m9",
+   "unit": "mu2",
+   "title": "Fractions",
+   "emoji": "🍕",
+   "mission": "Find equivalent fractions, compare them and find fractions of amounts.",
+   "qn": 40,
+   "cn": 5,
+   "v": "95ad9891f9d0d691"
+  },
+  {
+   "id": "m10",
+   "unit": "mu2",
+   "title": "Decimals and percentages",
+   "emoji": "💯",
+   "mission": "Use tenths and hundredths as decimals and meet simple percentages.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c94aa1b0d258535c"
+  },
+  {
+   "id": "m11",
+   "unit": "mu2",
+   "title": "Time and timetables",
+   "emoji": "⏰",
+   "mission": "Use 12-hour and 24-hour clocks and read timetables.",
+   "qn": 40,
+   "cn": 5,
+   "v": "36203c5949ad659e"
+  },
+  {
+   "id": "m12",
+   "unit": "mu3",
+   "title": "Length, mass and capacity",
+   "emoji": "⚖️",
+   "mission": "Measure and convert lengths, masses and capacities.",
+   "qn": 40,
+   "cn": 5,
+   "v": "14a19e2897a86b98"
+  },
+  {
+   "id": "m13",
+   "unit": "mu3",
+   "title": "Area and perimeter",
+   "emoji": "🟩",
+   "mission": "Measure around shapes and find how much surface they cover.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2e627b676bd349c2"
+  },
+  {
+   "id": "m14",
+   "unit": "mu3",
+   "title": "2D shapes and symmetry",
+   "emoji": "🔷",
+   "mission": "Name and sort 2D shapes and find lines of symmetry.",
+   "qn": 40,
+   "cn": 5,
+   "v": "7f97a2632e2b20ce"
+  },
+  {
+   "id": "m15",
+   "unit": "mu3",
+   "title": "3D shapes and nets",
+   "emoji": "🧊",
+   "mission": "Describe 3D shapes by faces, edges and vertices and match them to nets.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2e59b489e1b9ca45"
+  },
+  {
+   "id": "m16",
+   "unit": "mu3",
+   "title": "Angles, position and direction",
+   "emoji": "🧭",
+   "mission": "Compare angles, use compass directions and plot coordinates.",
+   "qn": 40,
+   "cn": 5,
+   "v": "437d6508dcc37fe9"
+  }
+ ]
+}

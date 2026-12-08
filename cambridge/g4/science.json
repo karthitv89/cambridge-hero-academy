@@ -1,0 +1,256 @@
+{
+ "subject": "science",
+ "book": "Cambridge Primary Science 4",
+ "units": [
+  {
+   "id": "su1",
+   "num": 1,
+   "name": "Humans and animals",
+   "power": "Body Builder",
+   "color": "#E63946",
+   "icon": "🦴"
+  },
+  {
+   "id": "su2",
+   "num": 2,
+   "name": "Living things in their environment",
+   "power": "Habitat Hero",
+   "color": "#2A9D5C",
+   "icon": "🌳"
+  },
+  {
+   "id": "su3",
+   "num": 3,
+   "name": "Materials changing state",
+   "power": "State Shifter",
+   "color": "#2F5BEA",
+   "icon": "🧊"
+  },
+  {
+   "id": "su4",
+   "num": 4,
+   "name": "The Earth and its habitats",
+   "power": "Earth Shaker",
+   "color": "#B5651D",
+   "icon": "🌋"
+  },
+  {
+   "id": "su5",
+   "num": 5,
+   "name": "Sound",
+   "power": "Sonic Sense",
+   "color": "#8E44AD",
+   "icon": "🔊"
+  },
+  {
+   "id": "su6",
+   "num": 6,
+   "name": "Electricity",
+   "power": "Spark Master",
+   "color": "#F29D0A",
+   "icon": "⚡"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "s1",
+   "unit": "su1",
+   "title": "Skeletons",
+   "emoji": "🦴",
+   "mission": "Find out what your skeleton does and meet animals with skeletons inside and outside.",
+   "qn": 40,
+   "cn": 5,
+   "v": "96656a1bda97881f"
+  },
+  {
+   "id": "s2",
+   "unit": "su1",
+   "title": "Muscles and movement",
+   "emoji": "💪",
+   "mission": "See how muscles pull on bones so you can run, jump and wave.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2c0b86e90c5e0454"
+  },
+  {
+   "id": "s3",
+   "unit": "su1",
+   "title": "Medicines and infections",
+   "emoji": "💊",
+   "mission": "Learn how germs spread, how medicines help and how to use them safely.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6398b11171ab2162"
+  },
+  {
+   "id": "s4",
+   "unit": "su2",
+   "title": "Habitats",
+   "emoji": "🏞️",
+   "mission": "Explore habitats and see how plants and animals suit where they live.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c0f6c591b9789806"
+  },
+  {
+   "id": "s5",
+   "unit": "su2",
+   "title": "Identification keys",
+   "emoji": "🔑",
+   "mission": "Use yes/no questions to sort and name living things.",
+   "qn": 40,
+   "cn": 5,
+   "v": "5f8c3d6b46b1c9d3"
+  },
+  {
+   "id": "s6",
+   "unit": "su2",
+   "title": "Food chains",
+   "emoji": "🔗",
+   "mission": "Follow the energy from the Sun through plants and animals.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e60fdacc58e656c2"
+  },
+  {
+   "id": "s7",
+   "unit": "su2",
+   "title": "Caring for the environment",
+   "emoji": "♻️",
+   "mission": "Spot how people change the environment and how we can protect it.",
+   "qn": 40,
+   "cn": 5,
+   "v": "b1bae88b451634fa"
+  },
+  {
+   "id": "s8",
+   "unit": "su3",
+   "title": "Solids, liquids and gases",
+   "emoji": "🧊",
+   "mission": "Sort materials into solids, liquids and gases and see how their particles behave.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6264f1038539bb00"
+  },
+  {
+   "id": "s9",
+   "unit": "su3",
+   "title": "Melting and freezing",
+   "emoji": "🍦",
+   "mission": "Heat and cool materials to watch them change state.",
+   "qn": 40,
+   "cn": 5,
+   "v": "3142cd1cd4e80710"
+  },
+  {
+   "id": "s10",
+   "unit": "su3",
+   "title": "Boiling, evaporation and condensation",
+   "emoji": "♨️",
+   "mission": "Watch water turn to gas and back again.",
+   "qn": 40,
+   "cn": 5,
+   "v": "4bc4b7538f13dd27"
+  },
+  {
+   "id": "s11",
+   "unit": "su3",
+   "title": "The water cycle",
+   "emoji": "🌧️",
+   "mission": "Follow a drop of water from the sea to the sky and back.",
+   "qn": 40,
+   "cn": 5,
+   "v": "a5b19d6d95cea4e2"
+  },
+  {
+   "id": "s12",
+   "unit": "su4",
+   "title": "Structure of the Earth",
+   "emoji": "🌍",
+   "mission": "Dig deep into the layers of our planet.",
+   "qn": 40,
+   "cn": 5,
+   "v": "50aa17488bb8114b"
+  },
+  {
+   "id": "s13",
+   "unit": "su4",
+   "title": "Volcanoes",
+   "emoji": "🌋",
+   "mission": "Discover how volcanoes form and erupt, and how people live near them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "96936731d4da40ac"
+  },
+  {
+   "id": "s14",
+   "unit": "su4",
+   "title": "Earthquakes",
+   "emoji": "🫨",
+   "mission": "Find out why the ground shakes and how to stay safe.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c8be6cbdbd9752d1"
+  },
+  {
+   "id": "s15",
+   "unit": "su5",
+   "title": "How sound travels",
+   "emoji": "🔊",
+   "mission": "Discover that every sound is a vibration and find out how it reaches your ears.",
+   "qn": 40,
+   "cn": 5,
+   "v": "7438f73ba49c537a"
+  },
+  {
+   "id": "s16",
+   "unit": "su5",
+   "title": "Loud and quiet sounds",
+   "emoji": "📢",
+   "mission": "Change how loud a sound is and protect your ears from noise.",
+   "qn": 40,
+   "cn": 5,
+   "v": "74928cb9b357aa66"
+  },
+  {
+   "id": "s17",
+   "unit": "su5",
+   "title": "Pitch and musical instruments",
+   "emoji": "🎸",
+   "mission": "Make high and low notes and find out how instruments change pitch.",
+   "qn": 40,
+   "cn": 5,
+   "v": "136e671be3ce7a77"
+  },
+  {
+   "id": "s18",
+   "unit": "su6",
+   "title": "Circuits",
+   "emoji": "🔋",
+   "mission": "Build circuits that light bulbs and buzz buzzers.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2f82b3c173062a83"
+  },
+  {
+   "id": "s19",
+   "unit": "su6",
+   "title": "Conductors and insulators",
+   "emoji": "🧲",
+   "mission": "Test which materials let electricity through.",
+   "qn": 40,
+   "cn": 5,
+   "v": "3ef79c2a7cc77144"
+  },
+  {
+   "id": "s20",
+   "unit": "su6",
+   "title": "Switches and electrical safety",
+   "emoji": "🔦",
+   "mission": "Control circuits with switches and learn to stay safe with electricity.",
+   "qn": 40,
+   "cn": 5,
+   "v": "1f7c1b8e19c4ff43"
+  }
+ ]
+}

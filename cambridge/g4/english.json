@@ -1,0 +1,122 @@
+{
+ "subject": "english",
+ "book": "Cambridge Primary English 4",
+ "units": [
+  {
+   "id": "eu1",
+   "num": 1,
+   "name": "Term 1 · Stories, instructions and poems",
+   "power": "Story Spinner",
+   "color": "#8E44AD",
+   "icon": "📚"
+  },
+  {
+   "id": "eu2",
+   "num": 2,
+   "name": "Term 2 · Myths, news and plays",
+   "power": "Word Wizard",
+   "color": "#2F5BEA",
+   "icon": "📰"
+  },
+  {
+   "id": "eu3",
+   "num": 3,
+   "name": "Term 3 · Persuasion, facts and story poems",
+   "power": "Grammar Guardian",
+   "color": "#E63946",
+   "icon": "✒️"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "e1",
+   "unit": "eu1",
+   "title": "Story settings and characters",
+   "emoji": "🏰",
+   "mission": "Build amazing settings and characters with powerful words.",
+   "qn": 40,
+   "cn": 5,
+   "v": "4bcb72a21bc952d3"
+  },
+  {
+   "id": "e2",
+   "unit": "eu1",
+   "title": "Instructions and explanations",
+   "emoji": "📋",
+   "mission": "Write clear instructions and explain how things work.",
+   "qn": 40,
+   "cn": 5,
+   "v": "7fae3c36297a4a46"
+  },
+  {
+   "id": "e3",
+   "unit": "eu1",
+   "title": "Poems about the senses",
+   "emoji": "🌈",
+   "mission": "Read and write poems that paint pictures with words.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e84a879119b1351d"
+  },
+  {
+   "id": "e4",
+   "unit": "eu2",
+   "title": "Myths, legends and fables",
+   "emoji": "🐉",
+   "mission": "Explore old stories from around the world and the lessons they teach.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2399731c2e14ce74"
+  },
+  {
+   "id": "e5",
+   "unit": "eu2",
+   "title": "News reports",
+   "emoji": "📰",
+   "mission": "Read and write news reports that answer who, what, where, when and why.",
+   "qn": 40,
+   "cn": 5,
+   "v": "b9f1d8151c1b9cbc"
+  },
+  {
+   "id": "e6",
+   "unit": "eu2",
+   "title": "Playscripts",
+   "emoji": "🎭",
+   "mission": "Read and write playscripts and bring characters to life on stage.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9756dd18725ec5ac"
+  },
+  {
+   "id": "e7",
+   "unit": "eu3",
+   "title": "Persuasive writing",
+   "emoji": "📣",
+   "mission": "Use powerful words to persuade readers to agree with you.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c5ab44117b9d051e"
+  },
+  {
+   "id": "e8",
+   "unit": "eu3",
+   "title": "Information texts and biographies",
+   "emoji": "📖",
+   "mission": "Find facts fast and learn about real people's lives.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9ba3aa50d701c8bb"
+  },
+  {
+   "id": "e9",
+   "unit": "eu3",
+   "title": "Story poems and performance",
+   "emoji": "🎤",
+   "mission": "Read and perform poems that tell a story.",
+   "qn": 40,
+   "cn": 5,
+   "v": "96f8c9c3fa5b4ed0"
+  }
+ ]
+}

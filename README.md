@@ -3,7 +3,9 @@
 A superhero quiz game for primary school. Each player picks their own board and grade:
 
 - 🇮🇳 **CBSE · Class 4** (NCERT books): Science, Maths, English, Hindi, Tamil, in `cbse/g4/`
+- 🇮🇳 **CBSE · Class 5** (NCERT books): EVS, Maths, English, Hindi, Tamil, in `cbse/g5/`
 - 🇸🇬 **Cambridge Primary · Grade 3** (Stage 3 books): Science, Maths, English, Global Perspectives, Tamil, in `cambridge/g3/`
+- 🇸🇬 **Cambridge Primary · Grade 4** (Stage 4 topics): Science, Maths, English, Global Perspectives, Tamil, in `cambridge/g4/`
 
 Anyone can register with their full name, a username and a password, and log in with the username and password from any device. A class code is optional: it adds the player to a class leaderboard, and can be added later on the Parents page. Players from before usernames log in once the old way (class code, name and PIN) and then pick a username and password. Players can also play offline on one device.
 
