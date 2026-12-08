@@ -11,14 +11,14 @@ const { ROOT, APP, load, readJSON } = require("./lib");
 const { CURRICULA, QUIZ_LEN } = load(["const CURRICULA", "const QUIZ_LEN"]);
 
 test("CURRICULA lists both boards, and every subject has its summary file", () => {
-  assert.deepEqual(CURRICULA.map((c) => c.id).sort(), ["cam-g3", "cbse-g4"]);
+  assert.deepEqual(CURRICULA.map((c) => c.id).sort(), ["cam-g3", "cbse-g4", "cbse-g5"]);
   for (const c of CURRICULA) for (const s of c.subjects.filter((x) => x.file))
     assert.ok(fs.existsSync(path.join(ROOT, c.dir + s.file)), c.dir + s.file + " exists");
 });
 
 test("no questions, answers or Power Cards in any public file", () => {
   const banned = /"(questions|cards)"\s*:|"[aow]"\s*:/;
-  for (const dir of ["cbse/g4", "cambridge/g3"]) for (const f of fs.readdirSync(path.join(ROOT, dir))) {
+  for (const dir of ["cbse/g4", "cbse/g5", "cambridge/g3"]) for (const f of fs.readdirSync(path.join(ROOT, dir))) {
     const text = fs.readFileSync(path.join(ROOT, dir, f), "utf8");
     assert.ok(!banned.test(text), dir + "/" + f + " must be a summary only");
   }

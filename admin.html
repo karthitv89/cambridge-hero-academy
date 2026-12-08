@@ -101,6 +101,7 @@ const SB_URL = "https://gsszlmvuxmdpunyidgpk.supabase.co";
 const SB_KEY = "sb_publishable_64vuQTrtyEbzrjPMH5PYnw_NFJtLM8Y";
 const CURS = {
   "cbse-g4": { label: "CBSE · Class 4", dir: "cbse/g4/", subjects: { science: "Science", maths: "Maths", english: "English", hindi: "Hindi", tamil: "Tamil" } },
+  "cbse-g5": { label: "CBSE · Class 5", dir: "cbse/g5/", subjects: { science: "EVS", maths: "Maths", english: "English", hindi: "Hindi", tamil: "Tamil" } },
   "cam-g3": { label: "Cambridge · Grade 3", dir: "cambridge/g3/", subjects: { science: "Science", maths: "Maths", english: "English", gp: "Global Perspectives", tamil: "Tamil" } }
 };
 const KEY_STORE = "ca-admin-key"; // sessionStorage only: forgotten when the tab closes
@@ -363,7 +364,7 @@ function render() {
           h("option", { value: "" }, "all events"), kinds.map((x) => h("option", { value: x, selected: x === kindFilter }, x))))),
       table([
         { t: "When", v: (r) => when(r.ts) }, { t: "Event", v: (r) => h("td", null, h("span", { class: "pill" }, r.kind)) },
-        { t: "Player", v: (r) => r.player || h("td", { class: "muted" }, "device " + r.device) }, { t: "Board", v: (r) => r.cur === "cbse-g4" ? "CBSE" : r.cur === "cam-g3" ? "Cambridge" : "–" },
+        { t: "Player", v: (r) => r.player || h("td", { class: "muted" }, "device " + r.device) }, { t: "Board", v: (r) => /^cbse-/.test(r.cur || "") ? "CBSE" : /^cam-/.test(r.cur || "") ? "Cambridge" : "–" },
         { t: "Details", v: detail }], recent))
   );
   loadReports();

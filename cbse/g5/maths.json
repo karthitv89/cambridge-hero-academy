@@ -1,0 +1,198 @@
+{
+ "subject": "maths",
+ "book": "Maths Mela (NCERT, Class 5)",
+ "units": [
+  {
+   "id": "mu1",
+   "num": 1,
+   "name": "Big numbers and turns",
+   "power": "Number Navigator",
+   "color": "#E23744",
+   "icon": "🧭"
+  },
+  {
+   "id": "mu2",
+   "num": 2,
+   "name": "Distances and the dairy",
+   "power": "Measure Master",
+   "color": "#2F5BEA",
+   "icon": "📏"
+  },
+  {
+   "id": "mu3",
+   "num": 3,
+   "name": "Shapes, weights and farms",
+   "power": "Shape Shifter",
+   "color": "#17955A",
+   "icon": "🔷"
+  },
+  {
+   "id": "mu4",
+   "num": 4,
+   "name": "Designs, quilts and time",
+   "power": "Pattern Pro",
+   "color": "#7E57C2",
+   "icon": "🧩"
+  },
+  {
+   "id": "mu5",
+   "num": 5,
+   "name": "Jumps, maps and data",
+   "power": "Data Detective",
+   "color": "#F29D0A",
+   "icon": "📊"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "unit": "mu1",
+   "title": "We the Travellers — I",
+   "emoji": "🚆",
+   "mission": "Read, write and compare big numbers in thousands and lakhs.",
+   "qn": 40,
+   "cn": 5,
+   "v": "866bc0ded05243d1"
+  },
+  {
+   "id": "m2",
+   "unit": "mu1",
+   "title": "Fractions",
+   "emoji": "🍕",
+   "mission": "Find equal fractions, compare them and add fractions with the same bottom number.",
+   "qn": 40,
+   "cn": 5,
+   "v": "ea2be9793362c83c"
+  },
+  {
+   "id": "m3",
+   "unit": "mu1",
+   "title": "Angles as Turns",
+   "emoji": "🔄",
+   "mission": "See angles as turns: quarter, half and full turns, and right angles.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8e432f0f1a92fbf6"
+  },
+  {
+   "id": "m4",
+   "unit": "mu2",
+   "title": "We the Travellers — II",
+   "emoji": "🧳",
+   "mission": "Add, subtract and estimate with big numbers on a journey.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6450e76f82a3b979"
+  },
+  {
+   "id": "m5",
+   "unit": "mu2",
+   "title": "Far and Near",
+   "emoji": "📏",
+   "mission": "Measure lengths in mm, cm, m and km, and change between them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "198574661ac15770"
+  },
+  {
+   "id": "m6",
+   "unit": "mu2",
+   "title": "The Dairy Farm",
+   "emoji": "🐄",
+   "mission": "Multiply and divide to solve problems on a dairy farm.",
+   "qn": 40,
+   "cn": 5,
+   "v": "347aba09d3d3a25a"
+  },
+  {
+   "id": "m7",
+   "unit": "mu3",
+   "title": "Shapes and Patterns",
+   "emoji": "🔷",
+   "mission": "Name 2D shapes by their sides and corners, and spot shape patterns.",
+   "qn": 40,
+   "cn": 5,
+   "v": "45ad7d0009654cd3"
+  },
+  {
+   "id": "m8",
+   "unit": "mu3",
+   "title": "Weight and Capacity",
+   "emoji": "⚖️",
+   "mission": "Measure weight in g and kg and capacity in mL and L.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e34ab2bed78a2a14"
+  },
+  {
+   "id": "m9",
+   "unit": "mu3",
+   "title": "Coconut Farm",
+   "emoji": "🥥",
+   "mission": "Use multiplication and division to count coconuts, trees and money on a farm.",
+   "qn": 40,
+   "cn": 5,
+   "v": "782401f88e98a302"
+  },
+  {
+   "id": "m10",
+   "unit": "mu4",
+   "title": "Symmetrical Designs",
+   "emoji": "🦋",
+   "mission": "Find lines of symmetry and complete mirror-image designs.",
+   "qn": 40,
+   "cn": 5,
+   "v": "d9802ecfd4d46f6a"
+  },
+  {
+   "id": "m11",
+   "unit": "mu4",
+   "title": "Grandmother's Quilt",
+   "emoji": "🧵",
+   "mission": "Find area by counting squares and perimeter by measuring around.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8a91cfbac50fd241"
+  },
+  {
+   "id": "m12",
+   "unit": "mu4",
+   "title": "Racing Seconds",
+   "emoji": "⏱️",
+   "mission": "Measure short times in seconds and work with minutes and hours.",
+   "qn": 40,
+   "cn": 5,
+   "v": "0388c22dcea3a3bb"
+  },
+  {
+   "id": "m13",
+   "unit": "mu5",
+   "title": "Animal Jumps",
+   "emoji": "🐸",
+   "mission": "Use jumps on a number line to find multiples, factors and common multiples.",
+   "qn": 40,
+   "cn": 5,
+   "v": "b5d6d2dd330810a3"
+  },
+  {
+   "id": "m14",
+   "unit": "mu5",
+   "title": "Maps and Locations",
+   "emoji": "🗺️",
+   "mission": "Read maps, follow directions and use a scale to find real distances.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9701275f458897e2"
+  },
+  {
+   "id": "m15",
+   "unit": "mu5",
+   "title": "Data Through Pictures",
+   "emoji": "📊",
+   "mission": "Read and make tally charts, pictographs and bar graphs.",
+   "qn": 40,
+   "cn": 5,
+   "v": "0398b9c120b39259"
+  }
+ ]
+}

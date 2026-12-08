@@ -1,0 +1,160 @@
+{
+ "subject": "hindi",
+ "book": "वीणा (NCERT Hindi, Class 5)",
+ "units": [
+  {
+   "id": "hu1",
+   "num": 1,
+   "name": "कविता और कल्पना (Poems and imagination)",
+   "power": "कल्पना वीर",
+   "color": "#E23744",
+   "icon": "🌙"
+  },
+  {
+   "id": "hu2",
+   "num": 2,
+   "name": "न्याय और समझदारी (Fairness and wisdom)",
+   "power": "न्याय मित्र",
+   "color": "#7E57C2",
+   "icon": "⚖️"
+  },
+  {
+   "id": "hu3",
+   "num": 3,
+   "name": "हमारा भारत (Our India)",
+   "power": "भारत दर्शक",
+   "color": "#F29D0A",
+   "icon": "🇮🇳"
+  },
+  {
+   "id": "hu4",
+   "num": 4,
+   "name": "प्रकृति और कला (Nature and art)",
+   "power": "कला रक्षक",
+   "color": "#17955A",
+   "icon": "🎨"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "h1",
+   "unit": "hu1",
+   "title": "किरण",
+   "emoji": "☀️",
+   "mission": "सूरज की किरणों पर कविता पढ़ो और प्रकाश के शब्द सीखो। (Read a poem about sunrays.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "7949cc38902128bf"
+  },
+  {
+   "id": "h2",
+   "unit": "hu2",
+   "title": "न्याय की कुर्सी",
+   "emoji": "🪑",
+   "mission": "न्याय और सच्चाई की कहानी पढ़ो। (Read a story about a seat of justice and fairness.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "849f983ba117fbfe"
+  },
+  {
+   "id": "h3",
+   "unit": "hu1",
+   "title": "चाँद का कुर्ता",
+   "emoji": "🌙",
+   "mission": "रामधारी सिंह 'दिनकर' की मज़ेदार कविता पढ़ो — चाँद माँ से कुर्ता माँगता है! (Dinkar's funny poem.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "c0b1df28bcd6c9ba"
+  },
+  {
+   "id": "h4",
+   "unit": "hu3",
+   "title": "साङकेन",
+   "emoji": "💦",
+   "mission": "अरुणाचल प्रदेश के पानी वाले त्योहार साङकेन के बारे में जानो। (Learn about Sangken, a water festival.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "5265e9bb3a32712a"
+  },
+  {
+   "id": "h5",
+   "unit": "hu4",
+   "title": "सुंदरिया",
+   "emoji": "🌸",
+   "mission": "सुंदरता और प्रकृति से जुड़े शब्द और व्याकरण का अभ्यास करो। (Practise words about beauty and nature.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "b6717e6744fc456d"
+  },
+  {
+   "id": "h6",
+   "unit": "hu2",
+   "title": "चतुर चित्रकार",
+   "emoji": "🎨",
+   "mission": "एक चित्रकार और शेर की मज़ेदार कविता पढ़ो — चतुराई से मुसीबत टल गई! (A clever painter and a lion.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "65abc77fdbf37160"
+  },
+  {
+   "id": "h7",
+   "unit": "hu1",
+   "title": "मेरा बचपन",
+   "emoji": "🧒",
+   "mission": "बचपन की यादों के बारे में पढ़ो और अपनी यादें लिखना सीखो। (Read about childhood memories.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "3786db733caaba42"
+  },
+  {
+   "id": "h8",
+   "unit": "hu3",
+   "title": "काज़ीरंगा राष्ट्रीय उद्यान की यात्रा",
+   "emoji": "🦏",
+   "mission": "असम के काज़ीरंगा राष्ट्रीय उद्यान की सैर करो और एक सींग वाले गैंडे से मिलो! (Visit Kaziranga.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "6887f114f965a62e"
+  },
+  {
+   "id": "h9",
+   "unit": "hu2",
+   "title": "न्याय",
+   "emoji": "🦢",
+   "mission": "घायल हंस की कहानी पढ़ो — मारने वाले से बचाने वाला बड़ा है। (The injured swan: compassion wins.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "ce3370aba3d097c0"
+  },
+  {
+   "id": "h10",
+   "unit": "hu2",
+   "title": "तीन मछलियाँ",
+   "emoji": "🐟",
+   "mission": "पंचतंत्र की कहानी पढ़ो — दूरदर्शिता और समझदारी से संकट टलता है। (Three fish: think ahead!)",
+   "qn": 40,
+   "cn": 5,
+   "v": "777be603ba3f8a7e"
+  },
+  {
+   "id": "h11",
+   "unit": "hu4",
+   "title": "हमारे ये कलामंदिर",
+   "emoji": "🛕",
+   "mission": "भारत की प्राचीन कला और मंदिरों-गुफ़ाओं की धरोहर के बारे में जानो। (India's art heritage.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "974571bf514c4530"
+  },
+  {
+   "id": "h12",
+   "unit": "hu4",
+   "title": "गंगा की कहानी",
+   "emoji": "🌊",
+   "mission": "गंगोत्री से बंगाल की खाड़ी तक गंगा नदी की यात्रा जानो। (The story of the Ganga.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "64af8c4b3e433589"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "subject": "science",
+ "book": "Our Wondrous World (NCERT EVS, Class 5)",
+ "units": [
+  {
+   "id": "su1",
+   "num": 1,
+   "name": "Life Around Us",
+   "power": "Nature Sense",
+   "color": "#2A9D5C",
+   "icon": "🌿"
+  },
+  {
+   "id": "su2",
+   "num": 2,
+   "name": "Health and Well-being",
+   "power": "Healthy Hero",
+   "color": "#E63946",
+   "icon": "💪"
+  },
+  {
+   "id": "su3",
+   "num": 3,
+   "name": "Incredible India",
+   "power": "India Explorer",
+   "color": "#F29D0A",
+   "icon": "🇮🇳"
+  },
+  {
+   "id": "su4",
+   "num": 4,
+   "name": "Things Around Us",
+   "power": "Maker Mind",
+   "color": "#2F5BEA",
+   "icon": "⚙️"
+  },
+  {
+   "id": "su5",
+   "num": 5,
+   "name": "Our Amazing Planet",
+   "power": "Planet Protector",
+   "color": "#1D2B64",
+   "icon": "🌍"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "s1",
+   "unit": "su1",
+   "title": "Water — The Essence of Life",
+   "emoji": "💧",
+   "mission": "Discover why every living thing needs water and how we can save it.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2fb502381054beb5"
+  },
+  {
+   "id": "s2",
+   "unit": "su1",
+   "title": "Journey of a River",
+   "emoji": "🏞️",
+   "mission": "Follow the Godavari from the hills to the sea and see how a river helps life.",
+   "qn": 40,
+   "cn": 5,
+   "v": "7223cdd0a83639d5"
+  },
+  {
+   "id": "s3",
+   "unit": "su2",
+   "title": "The Mystery of Food",
+   "emoji": "🍞",
+   "mission": "Find out about tiny microbes that spoil food, make curd and help us.",
+   "qn": 40,
+   "cn": 5,
+   "v": "1962c59c9800b33f"
+  },
+  {
+   "id": "s4",
+   "unit": "su2",
+   "title": "Our School — A Happy Place",
+   "emoji": "🏫",
+   "mission": "Find out what makes a school safe, clean, kind and fun for everyone.",
+   "qn": 40,
+   "cn": 5,
+   "v": "53f43051429382c6"
+  },
+  {
+   "id": "s5",
+   "unit": "su3",
+   "title": "Our Vibrant Country",
+   "emoji": "🇮🇳",
+   "mission": "Explore India's languages, money, symbols and the many ways we live together.",
+   "qn": 40,
+   "cn": 5,
+   "v": "278f02347d60642f"
+  },
+  {
+   "id": "s6",
+   "unit": "su3",
+   "title": "Some Unique Places",
+   "emoji": "🧭",
+   "mission": "Travel to amazing places in India: salt deserts, river islands, root bridges and more.",
+   "qn": 40,
+   "cn": 5,
+   "v": "72d45d1504a70fdb"
+  },
+  {
+   "id": "s7",
+   "unit": "su4",
+   "title": "Energy — How Things Work",
+   "emoji": "⚡",
+   "mission": "Find where energy comes from and how we can use it wisely.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c10fb97929166484"
+  },
+  {
+   "id": "s8",
+   "unit": "su4",
+   "title": "Clothes — How Things are Made",
+   "emoji": "🧵",
+   "mission": "Follow cloth from plant or animal to the clothes we wear.",
+   "qn": 40,
+   "cn": 5,
+   "v": "cb7e7bf859bbe74f"
+  },
+  {
+   "id": "s9",
+   "unit": "su5",
+   "title": "Rhythms of Nature",
+   "emoji": "🌗",
+   "mission": "Notice the patterns that repeat in nature: days, seasons, the Moon and migration.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c1cf3dd7e844f8d9"
+  },
+  {
+   "id": "s10",
+   "unit": "su5",
+   "title": "Earth — Our Shared Home",
+   "emoji": "🌍",
+   "mission": "See how all living things share the Earth and how we can care for it.",
+   "qn": 40,
+   "cn": 5,
+   "v": "31dbf8a16826f680"
+  }
+ ]
+}

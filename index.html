@@ -538,6 +538,15 @@ const CURRICULA = [
       { id: "hindi", name: "Hindi", emo: "🪔", book: "वीणा (Veena)", file: "hindi.json" },
       { id: "tamil", name: "Tamil", emo: "🌺", book: "முத்தமிழ் (Term 2)", file: "tamil.json" }
     ] },
+  { id: "cbse-g5", flag: "🇮🇳", country: "India", board: "CBSE", grade: "Class 5", books: "NCERT books", dir: "cbse/g5/", speech: "en-IN",
+    tip: "Questions follow the NCERT Class 5 books chapter by chapter. Ask which chapter the class is on and pick that mission first.",
+    subjects: [
+      { id: "science", name: "EVS", emo: "🔬", book: "Our Wondrous World", file: "science.json" },
+      { id: "maths", name: "Maths", emo: "🧮", book: "Maths Mela", file: "maths.json" },
+      { id: "english", name: "English", emo: "📖", book: "Santoor", file: "english.json" },
+      { id: "hindi", name: "Hindi", emo: "🪔", book: "वीणा (Veena)", file: "hindi.json" },
+      { id: "tamil", name: "Tamil", emo: "🌺", book: "தமிழ் (common Class 5 topics)", file: "tamil.json" }
+    ] },
   { id: "cam-g3", flag: "🇸🇬", country: "Singapore", board: "Cambridge Primary", grade: "Grade 3", books: "Cambridge Primary Stage 3 books", dir: "cambridge/g3/", speech: "en-SG",
     tip: "Questions follow the Cambridge Primary Stage 3 books unit by unit. Ask what unit the class is on and pick that mission first.",
     subjects: [
@@ -2232,7 +2241,7 @@ const cleanCode = (c) => String(c || "").trim().toUpperCase().replace(/[^A-Z0-9]
 function joinLink(code) { return location.origin + location.pathname + "?join=" + encodeURIComponent(cleanCode(code)); }
 function shareText(code, name) {
   const c = cleanCode(code);
-  return "Join " + (name ? "“" + name + "”" : "our class") + " on Hero Academy, the free quiz game for CBSE Class 4 and Cambridge Grade 3! " +
+  return "Join " + (name ? "“" + name + "”" : "our class") + " on Hero Academy, the free quiz game for CBSE Classes 4–5 and Cambridge Grade 3! " +
     "Open " + joinLink(c) + " and tap “Register”. Add the class code " + c + " when it asks.";
 }
 async function copyText(t, msg) {
@@ -2287,7 +2296,7 @@ function InstallBtn(small) {
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
 }
-const APP_PITCH = "Hero Academy: a free quiz game for CBSE Class 4 and Cambridge Primary Grade 3. Science, Maths, English, Tamil and more, chapter by chapter with the textbooks. ";
+const APP_PITCH = "Hero Academy: a free quiz game for CBSE Classes 4–5 and Cambridge Primary Grade 3. Science, Maths, English, Tamil and more, chapter by chapter with the textbooks. ";
 function ShareRow(code, name, small) {
   const st = small ? "padding:4px 12px;font-size:.9rem" : "";
   return h("div", { class: "row share-row", style: "justify-content:center;gap:8px" },
@@ -2689,7 +2698,7 @@ function Login() {
     h("section", { class: "panel login-head" },
       buddy("happy"),
       h("h1", null, "Who's studying today?"),
-      h("p", { class: "note", style: "margin:0" }, roster.length ? "Tap your picture to play." : "🇮🇳 CBSE Class 4 and 🇸🇬 Cambridge Primary Grade 3 · pick your own board and grade")),
+      h("p", { class: "note", style: "margin:0" }, roster.length ? "Tap your picture to play." : "🇮🇳 CBSE Classes 4–5 and 🇸🇬 Cambridge Primary Grade 3 · pick your own board and grade")),
     roster.length ? h("div", { class: "students" },
       roster.map((st) => h("button", { class: "student", type: "button", onclick: () => tap(st) },
         h("span", { class: "av" }, st.emo || "🙂"), h("b", null, st.name),

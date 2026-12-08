@@ -1,0 +1,148 @@
+{
+ "subject": "english",
+ "book": "Santoor (NCERT English, Class 5)",
+ "units": [
+  {
+   "id": "eu1",
+   "num": 1,
+   "name": "Let's Have Fun",
+   "power": "Giggle Guard",
+   "color": "#E23744",
+   "icon": "😄"
+  },
+  {
+   "id": "eu2",
+   "num": 2,
+   "name": "My Colourful World",
+   "power": "Rainbow Reader",
+   "color": "#7E57C2",
+   "icon": "🌈"
+  },
+  {
+   "id": "eu3",
+   "num": 3,
+   "name": "Water",
+   "power": "Water Wise",
+   "color": "#2F5BEA",
+   "icon": "💧"
+  },
+  {
+   "id": "eu4",
+   "num": 4,
+   "name": "Ups and Downs",
+   "power": "Brave Heart",
+   "color": "#F29D0A",
+   "icon": "🏏"
+  },
+  {
+   "id": "eu5",
+   "num": 5,
+   "name": "Work is Worship",
+   "power": "Skill Star",
+   "color": "#17955A",
+   "icon": "🛠️"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "e1",
+   "unit": "eu1",
+   "title": "Papa's Spectacles",
+   "emoji": "👓",
+   "mission": "Enjoy a funny poem about lost spectacles and practise rhyme and nouns.",
+   "qn": 40,
+   "cn": 5,
+   "v": "61b79df8d2912402"
+  },
+  {
+   "id": "e2",
+   "unit": "eu1",
+   "title": "Gone with the Scooter",
+   "emoji": "🛵",
+   "mission": "Read a lively story about boys at play and practise past tense and describing words.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e12383be503370f9"
+  },
+  {
+   "id": "e3",
+   "unit": "eu2",
+   "title": "The Rainbow",
+   "emoji": "🌈",
+   "mission": "Read a poem about the beauty of nature and learn about colours and comparing words.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8e2ab3da8b9e4df1"
+  },
+  {
+   "id": "e4",
+   "unit": "eu2",
+   "title": "The Wise Parrot",
+   "emoji": "🦜",
+   "mission": "Read a story about a parrot that teaches us the value of freedom.",
+   "qn": 40,
+   "cn": 5,
+   "v": "1bb2bf41d1091f85"
+  },
+  {
+   "id": "e5",
+   "unit": "eu3",
+   "title": "The Frog",
+   "emoji": "🐸",
+   "mission": "Enjoy a poem about a frog and learn about animal words and describing sounds.",
+   "qn": 40,
+   "cn": 5,
+   "v": "419150267646b284"
+  },
+  {
+   "id": "e6",
+   "unit": "eu3",
+   "title": "What a Tank!",
+   "emoji": "🏺",
+   "mission": "Learn how traditional water tanks in rural Punjab saved water, and why every drop counts.",
+   "qn": 40,
+   "cn": 5,
+   "v": "3cd3f4cf5106da7a"
+  },
+  {
+   "id": "e7",
+   "unit": "eu4",
+   "title": "Gilli Danda",
+   "emoji": "🏏",
+   "mission": "Enjoy a poem about a traditional Indian game and learn about teamwork and playing fair.",
+   "qn": 40,
+   "cn": 5,
+   "v": "703af9c522080a96"
+  },
+  {
+   "id": "e8",
+   "unit": "eu4",
+   "title": "The Decision of the Panchayat",
+   "emoji": "⚖️",
+   "mission": "Read a story about a village panchayat and learn how truth and presence of mind win.",
+   "qn": 40,
+   "cn": 5,
+   "v": "49237825d93b84be"
+  },
+  {
+   "id": "e9",
+   "unit": "eu5",
+   "title": "Vocation",
+   "emoji": "🧑‍🌾",
+   "mission": "Read Rabindranath Tagore's poem about a boy who dreams of other people's jobs, and learn about work.",
+   "qn": 40,
+   "cn": 5,
+   "v": "648393f9caec4341"
+  },
+  {
+   "id": "e10",
+   "unit": "eu5",
+   "title": "Glass Bangles",
+   "emoji": "💍",
+   "mission": "Read a story about a glass-bangle craft family and the bond between a father and daughter.",
+   "qn": 40,
+   "cn": 5,
+   "v": "539000633b6c4bc7"
+  }
+ ]
+}
