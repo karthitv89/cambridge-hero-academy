@@ -54,7 +54,10 @@ test("Content Security Policy: the pages can only talk to this site, Google Font
 
 test("every outside address in the game is expected", () => {
   const hosts = new Set(HTML.match(/https:\/\/[a-z0-9.-]+/g));
-  for (const h of hosts) assert.ok(["https://fonts.googleapis.com", "https://fonts.gstatic.com", "https://gsszlmvuxmdpunyidgpk.supabase.co", "https://wa.me"].includes(h), "unexpected: " + h);
+  for (const h of hosts) assert.ok(["https://fonts.googleapis.com", "https://fonts.gstatic.com", "https://gsszlmvuxmdpunyidgpk.supabase.co", "https://wa.me", "https://karthitv89.github.io"].includes(h), "unexpected: " + h);
+  // The site's own address appears only in the search and link-preview tags at the top of the page.
+  const own = HTML.match(/https:\/\/karthitv89\.github\.io[^"]*/g) || [];
+  for (const u of own) assert.match(u, /^https:\/\/karthitv89\.github\.io\/cambridge-hero-academy\//, "own address only: " + u);
 });
 
 test("the game can't be shown inside another website's frame; the dashboard never in any frame", () => {
