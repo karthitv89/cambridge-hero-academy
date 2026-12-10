@@ -2340,6 +2340,8 @@ const ERRS = {
   bad_password: "The password needs at least 6 characters, and can't be the same as the username.",
   bad_full_name: "Please type your full name (2 to 60 letters).",
   upgrade_first: "Pick a username and password first.",
+  need_current: "Type the current password first.",
+  bad_current: "The current password isn't right.",
   locked: "Too many wrong tries. Please wait at least 15 minutes, then try again.",
   class_full: "This class is full (200 players).",
   network: "Can't reach the internet. Check the Wi-Fi, or play offline on this device."
@@ -2852,12 +2854,14 @@ function PrivacyNote() {
 }
 // Online accounts (username + password): new password, and join or change a class.
 function AccountPanel() {
+  const curPw = h("input", { type: "password", maxlength: "64", autocomplete: "current-password", placeholder: "Current password" });
   const pw = h("input", { type: "password", maxlength: "64", autocomplete: "new-password", placeholder: "New password (6+ characters)" });
   const code = h("input", { type: "text", maxlength: "12", autocomplete: "off", autocapitalize: "characters", placeholder: "e.g. K7P2QX", style: "text-transform:uppercase;width:14ch" });
   const savePw = async () => {
     const p = pw.value;
+    if (!curPw.value) { toast(ERRS.need_current); curPw.focus(); return; }
     if (p.length < 6 || p.toLowerCase() === student.user) { toast(ERRS.bad_password); return; }
-    try { await rpc("change_password", { p_token: student.token, p_password: p }); pw.value = ""; toast("New password saved for " + student.user); }
+    try { await rpc("change_password", { p_token: student.token, p_password: p, p_current: curPw.value }); curPw.value = ""; pw.value = ""; toast("New password saved for " + student.user + ". Other devices are logged out."); }
     catch (e) { toast(e.code === "bad_token" ? "Log in again first, then change the password." : errText(e)); }
   };
   const join = async () => {
@@ -2897,7 +2901,7 @@ function AccountPanel() {
     h("div", { class: "section-title" }, h("h2", null, "Account"), h("span", { class: "kicker" }, student.code ? "Online · class " + student.code : "Online · no class yet")),
     h("p", { class: "note", style: "margin:8px 0 10px" }, student.name + " logs in with the username " + student.user + " and a password. Only " + student.name.split(" ")[0] + " and you see the full name; other players see it hidden."),
     h("div", { class: "row" }, field("Full name", full), field("Username", user), h("button", { class: "btn", type: "button", onclick: saveNames }, "Save name")),
-    h("div", { class: "row", style: "margin-top:10px" }, pinField("New password", pw), h("button", { class: "btn", type: "button", onclick: savePw }, "Change password")),
+    h("div", { class: "row", style: "margin-top:10px" }, pinField("Current password", curPw), pinField("New password", pw), h("button", { class: "btn", type: "button", onclick: savePw }, "Change password")),
     recBox,
     h("div", { class: "row", style: "margin-top:10px" }, field(student.code ? "Move to another class" : "Join a class (for the class leaderboard)", code),
       h("button", { class: "btn", type: "button", onclick: join }, student.code ? "Change class" : "Join class")),

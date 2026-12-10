@@ -54,7 +54,8 @@ test("the full name is private: explained on the forms, masked for others by the
 
 test("Parents page: change password and join a class later", () => {
   const ACC = fn("AccountPanel");
-  assert.match(ACC, /rpc\("change_password", \{ p_token: student\.token, p_password: p \}\)/);
+  assert.match(ACC, /rpc\("change_password", \{ p_token: student\.token, p_password: p, p_current: curPw\.value \}\)/);
+  assert.match(ACC, /pinField\("Current password", curPw\)/);
   assert.match(ACC, /rpc\("join_class", \{ p_token: student\.token, p_code: c \}\)/);
   assert.match(fn("PinPanel"), /if \(cloud && student\.user\) return AccountPanel\(\);/);
 });
