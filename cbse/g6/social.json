@@ -1,0 +1,188 @@
+{
+ "subject": "social",
+ "book": "Exploring Society: India and Beyond (NCERT, Class 6)",
+ "units": [
+  {
+   "id": "xu1",
+   "num": 1,
+   "name": "India and the World: Land and the People",
+   "power": "Map Master",
+   "color": "#2A9D5C",
+   "icon": "🗺️"
+  },
+  {
+   "id": "xu2",
+   "num": 2,
+   "name": "Tapestry of the Past",
+   "power": "Time Traveller",
+   "color": "#B5651D",
+   "icon": "🏺"
+  },
+  {
+   "id": "xu3",
+   "num": 3,
+   "name": "Our Cultural Heritage and Knowledge Traditions",
+   "power": "Culture Keeper",
+   "color": "#E76F51",
+   "icon": "🪔"
+  },
+  {
+   "id": "xu4",
+   "num": 4,
+   "name": "Governance and Democracy",
+   "power": "Village Voice",
+   "color": "#2F5BEA",
+   "icon": "🏛️"
+  },
+  {
+   "id": "xu5",
+   "num": 5,
+   "name": "Economic Life Around Us",
+   "power": "Work Wizard",
+   "color": "#6A4C93",
+   "icon": "💼"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "x1",
+   "unit": "xu1",
+   "title": "Locating Places on the Earth",
+   "emoji": "🧭",
+   "mission": "Read maps and globes, and use latitudes and longitudes to find places.",
+   "qn": 40,
+   "cn": 5,
+   "v": "f576fbff0f4e7c54"
+  },
+  {
+   "id": "x2",
+   "unit": "xu1",
+   "title": "Oceans and Continents",
+   "emoji": "🌊",
+   "mission": "Name the seven continents and five oceans and learn about them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "99257c3da8e131cd"
+  },
+  {
+   "id": "x3",
+   "unit": "xu1",
+   "title": "Landforms and Life",
+   "emoji": "🏔️",
+   "mission": "Learn about mountains, plateaus, plains and deserts, and life in them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e1533825c04ac651"
+  },
+  {
+   "id": "x4",
+   "unit": "xu2",
+   "title": "Timeline and Sources of History",
+   "emoji": "⏳",
+   "mission": "Learn how historians count time and find out about the past.",
+   "qn": 40,
+   "cn": 5,
+   "v": "80003a5f025938db"
+  },
+  {
+   "id": "x5",
+   "unit": "xu2",
+   "title": "India, That Is Bharat",
+   "emoji": "🇮🇳",
+   "mission": "Discover the many names of our country and where they came from.",
+   "qn": 40,
+   "cn": 5,
+   "v": "257416ba0eb78e46"
+  },
+  {
+   "id": "x6",
+   "unit": "xu2",
+   "title": "The Beginnings of Indian Civilisation",
+   "emoji": "🏺",
+   "mission": "Explore the cities of the Harappan (Sindhu–Sarasvati) civilisation.",
+   "qn": 40,
+   "cn": 5,
+   "v": "dd0a1aa8176b6d69"
+  },
+  {
+   "id": "x7",
+   "unit": "xu3",
+   "title": "India's Cultural Roots",
+   "emoji": "🕉️",
+   "mission": "Learn about the Vedas, Buddhism, Jainism and folk and tribal traditions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e97229e7ac4526b6"
+  },
+  {
+   "id": "x8",
+   "unit": "xu3",
+   "title": "Unity in Diversity, or 'Many in the One'",
+   "emoji": "🪔",
+   "mission": "See how India's many languages, foods, clothes and festivals share a common thread.",
+   "qn": 40,
+   "cn": 5,
+   "v": "45de583a9c8ce612"
+  },
+  {
+   "id": "x9",
+   "unit": "xu4",
+   "title": "Family and Community",
+   "emoji": "👨‍👩‍👧",
+   "mission": "Understand roles in families and how communities help one another.",
+   "qn": 40,
+   "cn": 5,
+   "v": "992678bcb04478bf"
+  },
+  {
+   "id": "x10",
+   "unit": "xu4",
+   "title": "Grassroots Democracy — Part 1: Governance",
+   "emoji": "🏛️",
+   "mission": "Learn what governance is, and the three organs and three levels of government.",
+   "qn": 40,
+   "cn": 5,
+   "v": "088b021f56bedea0"
+  },
+  {
+   "id": "x11",
+   "unit": "xu4",
+   "title": "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+   "emoji": "🌾",
+   "mission": "Learn how the Panchayati Raj system governs villages.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8d8cca418d9d9afe"
+  },
+  {
+   "id": "x12",
+   "unit": "xu4",
+   "title": "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+   "emoji": "🏙️",
+   "mission": "Find out how towns and cities are governed by municipal bodies.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6fe9fdf40c2e4934"
+  },
+  {
+   "id": "x13",
+   "unit": "xu5",
+   "title": "The Value of Work",
+   "emoji": "🛠️",
+   "mission": "Understand economic and non-economic work, and why all work has value.",
+   "qn": 40,
+   "cn": 5,
+   "v": "948815cfc46d07d8"
+  },
+  {
+   "id": "x14",
+   "unit": "xu5",
+   "title": "Economic Activities Around Us",
+   "emoji": "🏭",
+   "mission": "Sort work into primary, secondary and tertiary activities and see how they connect.",
+   "qn": 40,
+   "cn": 5,
+   "v": "dc0df03f0607b852"
+  }
+ ]
+}

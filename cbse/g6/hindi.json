@@ -1,0 +1,104 @@
+{
+ "subject": "hindi",
+ "book": "मल्हार (NCERT हिंदी, कक्षा 6)",
+ "units": [
+  {
+   "id": "hu1",
+   "num": 1,
+   "name": "देश, खेल और सच्चाई (Country, sport and honesty)",
+   "power": "देश का सितारा",
+   "color": "#E76F51",
+   "icon": "🇮🇳"
+  },
+  {
+   "id": "hu2",
+   "num": 2,
+   "name": "कविता, कहानी और यात्रा (Poems, stories and travel)",
+   "power": "कलम का जादूगर",
+   "color": "#6A4C93",
+   "icon": "📜"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "h1",
+   "unit": "hu1",
+   "title": "मातृभूमि",
+   "emoji": "🇮🇳",
+   "mission": "सोहनलाल द्विवेदी की कविता से अपनी मातृभूमि भारत की सुंदरता जानो। (A poem about our motherland.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "06276e46cbf32f0b"
+  },
+  {
+   "id": "h2",
+   "unit": "hu1",
+   "title": "गोल",
+   "emoji": "🏑",
+   "mission": "हॉकी के जादूगर मेजर ध्यानचंद के अनुभव से खेल-भावना सीखो। (Learn sportsmanship from Major Dhyan Chand.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "658b6cb014eae92b"
+  },
+  {
+   "id": "h3",
+   "unit": "hu1",
+   "title": "हार की जीत",
+   "emoji": "🐎",
+   "mission": "सुदर्शन की कहानी में बाबा भारती और उनके घोड़े सुलतान से विश्वास का मूल्य समझो। (Trust and kindness.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "09d45cca9d950c63"
+  },
+  {
+   "id": "h4",
+   "unit": "hu1",
+   "title": "परीक्षा",
+   "emoji": "📝",
+   "mission": "प्रेमचंद की कहानी में दीवान चुनने की अनोखी परीक्षा देखो। (A test of true character.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "cb0b2b202d1ce649"
+  },
+  {
+   "id": "h5",
+   "unit": "hu2",
+   "title": "रहीम के दोहे",
+   "emoji": "📜",
+   "mission": "रहीम के दोहों से जीवन की सीख लो। (Learn life lessons from Rahim's couplets.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "8cea506f6fca44d8"
+  },
+  {
+   "id": "h6",
+   "unit": "hu2",
+   "title": "मैया मैं नहिं माखन खायो",
+   "emoji": "🧈",
+   "mission": "सूरदास के पद में बाल कृष्ण की प्यारी बातें सुनो। (Surdas's song of little Krishna.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "f8f79ed3d385bf24"
+  },
+  {
+   "id": "h7",
+   "unit": "hu2",
+   "title": "चेतक की वीरता",
+   "emoji": "🐴",
+   "mission": "श्यामनारायण पांडेय की कविता में महाराणा प्रताप के वीर घोड़े चेतक को जानो। (The brave horse Chetak.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "930bc23f84f30fc0"
+  },
+  {
+   "id": "h8",
+   "unit": "hu2",
+   "title": "हिंद महासागर में छोटा-सा हिंदुस्तान",
+   "emoji": "🏝️",
+   "mission": "मॉरीशस की यात्रा करो, जहाँ भारत की भाषा और संस्कृति आज भी जीवित है। (Mauritius, a little India in the ocean.)",
+   "qn": 40,
+   "cn": 5,
+   "v": "6416a309e916bb6f"
+  }
+ ]
+}

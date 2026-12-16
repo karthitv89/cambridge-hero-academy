@@ -1,0 +1,132 @@
+{
+ "subject": "maths",
+ "book": "Ganita Prakash (NCERT Maths, Class 6)",
+ "units": [
+  {
+   "id": "mu1",
+   "num": 1,
+   "name": "Patterns, Lines and Numbers",
+   "power": "Pattern Spotter",
+   "color": "#2F5BEA",
+   "icon": "🔢"
+  },
+  {
+   "id": "mu2",
+   "num": 2,
+   "name": "Data, Primes, Area and Fractions",
+   "power": "Number Ninja",
+   "color": "#E63946",
+   "icon": "🍕"
+  },
+  {
+   "id": "mu3",
+   "num": 3,
+   "name": "Shapes, Symmetry and Integers",
+   "power": "Shape Shifter",
+   "color": "#2A9D5C",
+   "icon": "📐"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "m1",
+   "unit": "mu1",
+   "title": "Patterns in Mathematics",
+   "emoji": "🔷",
+   "mission": "Spot number patterns: odd, even, square, triangular and more.",
+   "qn": 40,
+   "cn": 5,
+   "v": "5cac66515fbb10ec"
+  },
+  {
+   "id": "m2",
+   "unit": "mu1",
+   "title": "Lines and Angles",
+   "emoji": "📐",
+   "mission": "Name points, lines, rays and angles, and measure angles.",
+   "qn": 40,
+   "cn": 5,
+   "v": "feeca79ebdbe235c"
+  },
+  {
+   "id": "m3",
+   "unit": "mu1",
+   "title": "Number Play",
+   "emoji": "🎲",
+   "mission": "Play with digits, palindromes, digit sums and mental maths.",
+   "qn": 40,
+   "cn": 5,
+   "v": "844290f5b1d6d7c7"
+  },
+  {
+   "id": "m4",
+   "unit": "mu2",
+   "title": "Data Handling and Presentation",
+   "emoji": "📊",
+   "mission": "Collect data, use tally marks, and read pictographs and bar graphs.",
+   "qn": 40,
+   "cn": 5,
+   "v": "a86f64357d382df7"
+  },
+  {
+   "id": "m5",
+   "unit": "mu2",
+   "title": "Prime Time",
+   "emoji": "🔑",
+   "mission": "Explore factors, multiples, primes and divisibility rules.",
+   "qn": 40,
+   "cn": 5,
+   "v": "354213c70ee0bd11"
+  },
+  {
+   "id": "m6",
+   "unit": "mu2",
+   "title": "Perimeter and Area",
+   "emoji": "🟩",
+   "mission": "Find the distance around shapes and the space inside them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "898f48d1f81101b4"
+  },
+  {
+   "id": "m7",
+   "unit": "mu2",
+   "title": "Fractions",
+   "emoji": "🍕",
+   "mission": "Understand fractions on a number line, equivalent fractions and adding them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "751924cb57c2431f"
+  },
+  {
+   "id": "m8",
+   "unit": "mu3",
+   "title": "Playing with Constructions",
+   "emoji": "✏️",
+   "mission": "Draw circles, squares and rectangles with a compass and ruler.",
+   "qn": 40,
+   "cn": 5,
+   "v": "58d7d59552a3138b"
+  },
+  {
+   "id": "m9",
+   "unit": "mu3",
+   "title": "Symmetry",
+   "emoji": "🦋",
+   "mission": "Find lines of symmetry and rotational symmetry in shapes and designs.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2fc52d2774f8094e"
+  },
+  {
+   "id": "m10",
+   "unit": "mu3",
+   "title": "The Other Side of Zero",
+   "emoji": "➖",
+   "mission": "Meet negative numbers and add and subtract integers on a number line.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2169c95b232f5046"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "subject": "english",
+ "book": "Poorvi (NCERT English, Class 6)",
+ "units": [
+  {
+   "id": "eu1",
+   "num": 1,
+   "name": "Fables and Folk Tales",
+   "power": "Story Sage",
+   "color": "#E76F51",
+   "icon": "🦊"
+  },
+  {
+   "id": "eu2",
+   "num": 2,
+   "name": "Friendship",
+   "power": "Friendship Force",
+   "color": "#F29D0A",
+   "icon": "🤝"
+  },
+  {
+   "id": "eu3",
+   "num": 3,
+   "name": "Nurturing Nature",
+   "power": "Green Guardian",
+   "color": "#2A9D5C",
+   "icon": "🌳"
+  },
+  {
+   "id": "eu4",
+   "num": 4,
+   "name": "Sports and Wellness",
+   "power": "Fit Champion",
+   "color": "#2F5BEA",
+   "icon": "🏅"
+  },
+  {
+   "id": "eu5",
+   "num": 5,
+   "name": "Culture and Tradition",
+   "power": "Heritage Hero",
+   "color": "#6A4C93",
+   "icon": "🪁"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "e1",
+   "unit": "eu1",
+   "title": "Fables and Folk Tales",
+   "emoji": "🦊",
+   "mission": "Read fables and folk tales and find the lesson in each story.",
+   "qn": 40,
+   "cn": 5,
+   "v": "74f3bfee3ff743ad"
+  },
+  {
+   "id": "e2",
+   "unit": "eu1",
+   "title": "Grammar: Nouns and Pronouns",
+   "emoji": "🏷️",
+   "mission": "Spot nouns of every kind and use pronouns correctly.",
+   "qn": 40,
+   "cn": 5,
+   "v": "2f22b6b92007b82d"
+  },
+  {
+   "id": "e3",
+   "unit": "eu2",
+   "title": "Friendship",
+   "emoji": "🤝",
+   "mission": "Read about friendships — even between unlikely friends — and what makes a good friend.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e6bb3fb2cc8af7ee"
+  },
+  {
+   "id": "e4",
+   "unit": "eu2",
+   "title": "Grammar: Adjectives and Adverbs",
+   "emoji": "🎨",
+   "mission": "Use describing words for nouns and verbs, and compare with -er and -est.",
+   "qn": 40,
+   "cn": 5,
+   "v": "d089541d4c481ffd"
+  },
+  {
+   "id": "e5",
+   "unit": "eu3",
+   "title": "Nurturing Nature",
+   "emoji": "🌳",
+   "mission": "Read about the neem tree, birds and healing spices, and learn nature words.",
+   "qn": 40,
+   "cn": 5,
+   "v": "269eeec233fe5d7e"
+  },
+  {
+   "id": "e6",
+   "unit": "eu3",
+   "title": "Grammar: Verbs and Tenses",
+   "emoji": "⏱️",
+   "mission": "Use verbs in the present, past and future, and make subjects and verbs agree.",
+   "qn": 40,
+   "cn": 5,
+   "v": "3df985baba68aa7f"
+  },
+  {
+   "id": "e7",
+   "unit": "eu4",
+   "title": "Sports and Wellness",
+   "emoji": "🏅",
+   "mission": "Read about winning, losing, sportsmanship and yoga for a healthy life.",
+   "qn": 40,
+   "cn": 5,
+   "v": "ceb5187c040162d2"
+  },
+  {
+   "id": "e8",
+   "unit": "eu4",
+   "title": "Grammar: Prepositions, Conjunctions and Punctuation",
+   "emoji": "🔗",
+   "mission": "Join ideas with conjunctions, place things with prepositions and punctuate correctly.",
+   "qn": 40,
+   "cn": 5,
+   "v": "9fea07916987f69d"
+  },
+  {
+   "id": "e9",
+   "unit": "eu5",
+   "title": "Culture and Tradition",
+   "emoji": "🪁",
+   "mission": "Explore India's diversity, kite festivals, a brave embroiderer and the National War Memorial.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e463bc84dc9d1cac"
+  },
+  {
+   "id": "e10",
+   "unit": "eu5",
+   "title": "Vocabulary: Synonyms, Antonyms, Prefixes and Idioms",
+   "emoji": "📖",
+   "mission": "Grow your word power with synonyms, antonyms, homophones, prefixes, suffixes and idioms.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8029c9665e553494"
+  }
+ ]
+}

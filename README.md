@@ -4,6 +4,7 @@ A superhero quiz game for primary school. Each player picks their own board and 
 
 - 🇮🇳 **CBSE · Class 4** (NCERT books): Science, Maths, English, Hindi, Tamil, in `cbse/g4/`
 - 🇮🇳 **CBSE · Class 5** (NCERT books): EVS, Maths, English, Hindi, Tamil, in `cbse/g5/`
+- 🇮🇳 **CBSE · Class 6** (new NCERT books): Science, Maths, English, Social Science, Hindi, Tamil, in `cbse/g6/`
 - 🇸🇬 **Cambridge Primary · Grade 3** (Stage 3 books): Science, Maths, English, Global Perspectives, Tamil, in `cambridge/g3/`
 - 🇸🇬 **Cambridge Primary · Grade 4** (Stage 4 topics): Science, Maths, English, Global Perspectives, Tamil, in `cambridge/g4/`
 

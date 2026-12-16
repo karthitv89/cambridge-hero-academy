@@ -1,0 +1,160 @@
+{
+ "subject": "science",
+ "book": "Curiosity (NCERT Science, Class 6)",
+ "units": [
+  {
+   "id": "su1",
+   "num": 1,
+   "name": "Science and Living Things",
+   "power": "Curious Mind",
+   "color": "#2A9D5C",
+   "icon": "🔍"
+  },
+  {
+   "id": "su2",
+   "num": 2,
+   "name": "Magnets, Measuring and Materials",
+   "power": "Magnet Master",
+   "color": "#2F5BEA",
+   "icon": "🧲"
+  },
+  {
+   "id": "su3",
+   "num": 3,
+   "name": "Heat, Water and Separating",
+   "power": "Lab Wizard",
+   "color": "#E76F51",
+   "icon": "🌡️"
+  },
+  {
+   "id": "su4",
+   "num": 4,
+   "name": "Life, Resources and Space",
+   "power": "Star Seeker",
+   "color": "#1D2B64",
+   "icon": "🪐"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "s1",
+   "unit": "su1",
+   "title": "The Wonderful World of Science",
+   "emoji": "🔬",
+   "mission": "Learn how scientists ask questions, observe and test ideas.",
+   "qn": 40,
+   "cn": 5,
+   "v": "b1a7b5af054960b4"
+  },
+  {
+   "id": "s2",
+   "unit": "su1",
+   "title": "Diversity in the Living World",
+   "emoji": "🌳",
+   "mission": "Explore the variety of plants and animals and how we group them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "c18401c73c8db60b"
+  },
+  {
+   "id": "s3",
+   "unit": "su1",
+   "title": "Mindful Eating: A Path to a Healthy Body",
+   "emoji": "🥗",
+   "mission": "Learn about nutrients, a balanced diet and testing foods.",
+   "qn": 40,
+   "cn": 5,
+   "v": "31c7193c48707632"
+  },
+  {
+   "id": "s4",
+   "unit": "su2",
+   "title": "Exploring Magnets",
+   "emoji": "🧲",
+   "mission": "Find out what magnets attract, how poles behave and how a compass works.",
+   "qn": 40,
+   "cn": 5,
+   "v": "ede8606317108469"
+  },
+  {
+   "id": "s5",
+   "unit": "su2",
+   "title": "Measurement of Length and Motion",
+   "emoji": "📏",
+   "mission": "Measure length correctly in standard units and learn the types of motion.",
+   "qn": 40,
+   "cn": 5,
+   "v": "6941c69e600e6bc2"
+  },
+  {
+   "id": "s6",
+   "unit": "su2",
+   "title": "Materials Around Us",
+   "emoji": "🧱",
+   "mission": "Sort materials by their properties: shiny, hard, soluble, transparent and more.",
+   "qn": 40,
+   "cn": 5,
+   "v": "e76a650022edc0f1"
+  },
+  {
+   "id": "s7",
+   "unit": "su3",
+   "title": "Temperature and its Measurement",
+   "emoji": "🌡️",
+   "mission": "Measure how hot or cold things are with the right thermometer.",
+   "qn": 40,
+   "cn": 5,
+   "v": "5a12d5a19bac829c"
+  },
+  {
+   "id": "s8",
+   "unit": "su3",
+   "title": "A Journey through States of Water",
+   "emoji": "💧",
+   "mission": "Follow water as it melts, evaporates, condenses and freezes.",
+   "qn": 40,
+   "cn": 5,
+   "v": "03696a4189de5668"
+  },
+  {
+   "id": "s9",
+   "unit": "su3",
+   "title": "Methods of Separation in Everyday Life",
+   "emoji": "⚗️",
+   "mission": "Learn handpicking, sieving, winnowing, filtration, evaporation and more.",
+   "qn": 40,
+   "cn": 5,
+   "v": "372e14ee036f2446"
+  },
+  {
+   "id": "s10",
+   "unit": "su4",
+   "title": "Living Creatures: Exploring their Characteristics",
+   "emoji": "🐛",
+   "mission": "Find out what makes something living and how seeds and animals grow.",
+   "qn": 40,
+   "cn": 5,
+   "v": "b8988072abe5484e"
+  },
+  {
+   "id": "s11",
+   "unit": "su4",
+   "title": "Nature's Treasures",
+   "emoji": "💎",
+   "mission": "Learn about air, water, soil, forests, minerals and fuels — and how to save them.",
+   "qn": 40,
+   "cn": 5,
+   "v": "bb4a9ec37f018847"
+  },
+  {
+   "id": "s12",
+   "unit": "su4",
+   "title": "Beyond Earth",
+   "emoji": "🪐",
+   "mission": "Explore stars, constellations, the Solar System and India's space missions.",
+   "qn": 40,
+   "cn": 5,
+   "v": "8bd100f3554cfc66"
+  }
+ ]
+}
